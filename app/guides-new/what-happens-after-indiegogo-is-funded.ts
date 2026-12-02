@@ -4,9 +4,9 @@ import { contentDates } from "../content-dates";
 /*
  * Post funding guide for Indiegogo, written December 2, 2026 to mirror
  * /guides/what-happens-after-kickstarter-is-funded. Indiegogo facts come only
- * from the Indiegogo pages listed in sources. Payout timing is not stated as a
- * number because we could not confirm the current figure; the guide points to
- * Indiegogo's own payouts article instead.
+ * from the Indiegogo pages listed in sources. Payout timing and the payout
+ * reserve were checked on December 2, 2026 against Indiegogo's "Payouts in
+ * crowdfunding" (updated October 13, 2026) and "Reserved Funds" articles.
  */
 const date = contentDates.seoRefreshDecember;
 
@@ -28,7 +28,8 @@ export const guide: LaunchGuide = {
     { label: "What are instant payments and how do they work on Indiegogo?", publisher: "Indiegogo", href: "https://help.indiegogo.com/article/554-what-are-instant-payments-and-how-do-they-work-on-indiegogo" },
     { label: "Creator Guidelines", publisher: "Indiegogo", href: "https://www.indiegogo.com/cs/terms/creators" },
     { label: "What changed with the Platform Upgrade?", publisher: "Indiegogo", href: "https://help.indiegogo.com/article/645-what-changed-with-the-platform-upgrade" },
-    { label: "Payments and refunds, including Payouts in crowdfunding", publisher: "Indiegogo", href: "https://help.indiegogo.com/category/466-payments-and-refunds" },
+    { label: "Payouts in crowdfunding", publisher: "Indiegogo", href: "https://help.indiegogo.com/article/474-payouts-in-crowdfunding" },
+    { label: "Reserved Funds: Understand Your Payout Reserve", publisher: "Indiegogo", href: "https://help.indiegogo.com/article/766-reserved-funds-understand-your-payout-reserve" },
     { label: "Backer Guidelines", publisher: "Indiegogo", href: "https://www.indiegogo.com/en/terms/backers" },
     { label: "Indiegogo's acquisition by Gamefound", publisher: "Indiegogo", href: "https://support.indiegogo.com/hc/en-us/articles/39600950083988-Indiegogo-s-Acquisition-by-Gamefound" },
   ],
@@ -48,7 +49,7 @@ export const guide: LaunchGuide = {
           ["Platform fee", "5% plus processing", "5% of the collected amount plus processing"],
           ["Selling after the deadline", "Late Pledges, switched on before the campaign ends", "Late Pledge stage, which replaced InDemand"],
           ["Collecting shipping and addresses", "Kickstarter's Pledge Manager or another tool", "Indiegogo's Pledge Manager, required for every crowdfunding project"],
-          ["Payout", "Starts 14 days after the deadline", "Set out in Indiegogo's Payouts in crowdfunding article"],
+          ["Payout", "Starts 14 days after the deadline", "Weekly on Fridays, the first about one week after the deadline"],
         ],
       },
       source: 0,
@@ -82,15 +83,17 @@ export const guide: LaunchGuide = {
       paragraphs: [
         "Fees carry on after the campaign. New payments collected in the Pledge Manager, such as shipping and add ons, carry 5% plus processing, the same as the campaign.",
         "Refunds work differently by stage. During crowdfunding, Indiegogo says creators can refund only 100% of a pledge, and Indiegogo covers the payment processing fee on that refund. After payment, its Backer Guidelines say creators may refund individual pledges, including after the campaign ends and during the Pledge Manager. Any cancellation or reduction has to be arranged with you directly.",
-        "Indiegogo sets out payout timing in its help center article called Payouts in crowdfunding, under Payments and refunds. We could not confirm the current schedule for this guide, so read that article for your project before you book a factory deposit against the money.",
+        "Payouts are weekly. Indiegogo's Payouts in crowdfunding article says backer funds reach your Adyen account three to five business days after they are collected, and the first payout goes out on the Friday after that. Its example: a campaign that ends on Thursday, 2 December pays out first on Friday, 10 December. After that, payouts run every Friday night (CET).",
+        "Not everything arrives in the first payout. Indiegogo processes payments for up to two weeks after the campaign ends, so later charges land in later weekly payouts. Depending on your bank, a Friday payout can show on Friday or the following Monday.",
+        "Indiegogo also holds a payout reserve for refunds and chargebacks: 5% of your project's net payment volume from the last six months, recalculated every week. Only the confirmed balance above the reserve is paid out, so plan your factory deposit on roughly 95% of what you have collected, not 100%.",
       ],
       list: [
         "Reconcile the collected total against refunds before ordering stock",
-        "Put the payout date from Indiegogo's article beside your factory deposit date",
+        "Plan the factory deposit on weekly payouts over about three weeks, minus the 5% reserve",
         "Price shipping with the 5% plus processing already inside it",
         "Decide your refund policy before the Pledge Manager opens",
       ],
-      source: 2,
+      source: 5,
     },
     {
       id: "fulfillment",
@@ -124,7 +127,7 @@ export const guide: LaunchGuide = {
     { question: "How much does Indiegogo take after funding?", answer: "Indiegogo charges 5% of the collected amount plus payment processing of 3% and 0.20 per transaction in the project currency. New payments in the Pledge Manager carry the same fees." },
     { question: "What happened to Indiegogo InDemand?", answer: "InDemand became the Late Pledge stage in Indiegogo's October 2025 platform upgrade. It takes new pledges and upgrades after the campaign, before shipping is set, and leads into the Pledge Manager." },
     { question: "Do I have to use Indiegogo's Pledge Manager?", answer: "Yes. Indiegogo's Creator Guidelines say every crowdfunding project on Indiegogo must use the Pledge Manager tool, because it is part of the process." },
-    { question: "When will I receive my Indiegogo funds?", answer: "Indiegogo sets out its payout schedule in the Payouts in crowdfunding article in its help center. Check it for your project before you commit to a factory deposit date." },
+    { question: "When will I receive my Indiegogo funds?", answer: "Indiegogo pays out weekly, on Fridays. Funds reach your Adyen account three to five business days after collection and the first payout goes on the next Friday, about a week after a campaign ends. Payments can still be processed for up to two weeks after the end, and Indiegogo keeps a reserve of 5% of your last six months of net payment volume for refunds and chargebacks." },
     { question: "Can I refund a backer after an Indiegogo campaign?", answer: "Yes. Indiegogo's Backer Guidelines say creators may refund individual pledges after receiving payment, including after the campaign ends and during the Pledge Manager." },
   ],
 };

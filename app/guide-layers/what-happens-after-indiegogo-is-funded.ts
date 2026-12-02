@@ -7,7 +7,7 @@ export const layer: GuideLayer = {
       takeaway: "Indiegogo backers pay when they pledge, so a funded campaign already holds the money. Shipping and addresses still have to be collected.",
     },
     money: {
-      takeaway: "Fees continue in the Pledge Manager, and payout timing comes from Indiegogo's own payouts article, not from Kickstarter's 14 day rule.",
+      takeaway: "Fees continue in the Pledge Manager, and payouts run weekly on Fridays from about a week after the deadline, minus a 5% reserve.",
     },
   },
 };
