@@ -38,6 +38,8 @@ import {guide as ngKickstarterVsGamefound} from "./guides-new/kickstarter-vs-gam
 import {guide as ngPledgeManagersCompared} from "./guides-new/pledge-managers-compared";
 import {guide as ngBoardGameTariffsShippingUs} from "./guides-new/board-game-tariffs-shipping-us";
 import {guide as ngKickstarterAgencyCost} from "./guides-new/kickstarter-agency-cost";
+import {guide as ngHowToChooseAKickstarterAgency} from "./guides-new/how-to-choose-a-kickstarter-agency";
+import {guide as ngKickstarterAgencyVsFreelancerVsDiy} from "./guides-new/kickstarter-agency-vs-freelancer-vs-diy";
 import {guide as ngKickstarterFees} from "./guides-new/kickstarter-fees";
 import {guide as ngKickstarterFollowersBeforeLaunch} from "./guides-new/kickstarter-followers-before-launch";
 import {guide as ngKickstarterImageSizes} from "./guides-new/kickstarter-image-sizes";
@@ -65,6 +67,9 @@ const originalLaunchGuides:LaunchGuide[]=[
   ngHowToMarketAKickstarter,
   ngIsMyGameReadyForKickstarter,
   ngKickstarterAgencyCost,
+  // buyer intent guides, 2 Dec 2026
+  ngHowToChooseAKickstarterAgency,
+  ngKickstarterAgencyVsFreelancerVsDiy,
   ngKickstarterCampaignCost,
   ngKickstarterCampaignTimeline,
   ngKickstarterFees,

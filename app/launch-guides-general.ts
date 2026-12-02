@@ -39,6 +39,9 @@ export const generalGuideStages: Record<string, "start" | "products"> = {
   "kickstarter-product-photography": "products",
   "manufacturing-quotes-before-kickstarter": "products",
   "kickstarter-shipping-physical-products": "products",
+  // 2 Dec 2026 buyer intent guides (files in app/guides-new)
+  "how-to-choose-a-kickstarter-agency": "start",
+  "kickstarter-agency-vs-freelancer-vs-diy": "start",
 };
 
 export const generalGuideSlugs = new Set(Object.keys(generalGuideStages));
