@@ -1,35 +1,42 @@
 import type {GuideLayer} from "../guide-visual-layer";
+import {contentDates} from "../content-dates";
 
+// Merged with the general campaign brief guide on December 2, 2026. The section
+// text lives in app/launch-guides.ts; this layer only adds visuals and takeaways.
 export const layer: GuideLayer = {
-  updated: "2026-11-26",
+  updated: contentDates.seoRefreshDecember,
   sections: {
-    summary: {
-      paragraphs: [
-        "We can only explain a project we understand, so the brief starts in plain language. Describe the product and who it's for.",
-        "For a board game, explain the choices players make. For an RPG, describe a session and any required system, and for an accessory, say what it does and what it fits.",
-        "Explain the tone you want, too. If you share campaign references, say what you like about each one, such as the layout, the reward comparison or the colors. That tells a designer more than a request to copy another game's page.",
-        "Start the brief with these four items.",
-      ],
-      takeaway: "A Kickstarter campaign designer can only explain what they understand. Open the brief with a plain pitch, the audience, the platform and references with reasons.",
+    "short-version": {
+      takeaway: "A Kickstarter campaign brief has eight parts: summary, files, facts, rewards, production, audience, platform and dates, and approvals. Send it with the gaps marked rather than waiting until it is perfect.",
     },
-    art: {
+    summary: {
+      takeaway: "Your one paragraph summary becomes the opening section of the Kickstarter page. Say what it is, who it is for and why someone would choose it over the alternatives.",
+    },
+    files: {
       visuals: [
         {
-          kind: "tips",
-          title: "Five habits that make an artwork folder usable on day one",
-          tips: [
-            {label: "Originals first", text: "Send original files and transparent versions of the logo and box art where you have them."},
-            {label: "Readable card text", text: "Card images need enough resolution for their text to stay readable on the campaign page."},
-            {label: "Five folders", text: "Group files into logos, product images, gameplay, interiors and rewards."},
-            {label: "Names that explain", text: "Name each file by product, version and status, so a placeholder never passes as final."},
-            {label: "A contents sheet", text: "For several editions or bundles, add a PDF or spreadsheet of what each one contains."},
+          kind: "flow",
+          title: "Three checks decide whether an image goes into the brief folder as it is",
+          start: "You have an image you want on the campaign page",
+          nodes: [
+            {question: "Is this a hardware or product design project?", yes: "Go on to the prototype check", no: "Go to the label check, and mark any render as a render"},
+            {question: "Is the image a real photo or footage of the working prototype?", yes: "Go on to the label check", no: "Kickstarter does not allow photorealistic renderings here, so shoot the prototype instead"},
+            {question: "Is the file named as final or draft?", yes: "Ready for the folder", no: "Rename it first, such as front_view_final.jpg"},
           ],
+          end: "Add it to the shared folder for the campaign designer",
+          source: "Kickstarter rules for hardware and product design projects",
         },
       ],
-      takeaway: "Send your campaign designer original, labelled artwork grouped by type. Clear file names keep placeholders off the finished Kickstarter page.",
+      takeaway: "Label every file in the brief as final, draft or render. Product and hardware projects need real photos of a working prototype, because Kickstarter does not allow photorealistic renderings.",
     },
-    facts: {
-      takeaway: "Keep reward names, contents, prices and status in one table. Your designer then works from one approved source for every reward graphic.",
+    rewards: {
+      takeaway: "Keep every Kickstarter reward in one sheet with contents, price, limit, regions and delivery month. Price above cost, because fees come off every pledge.",
+    },
+    "production-audience": {
+      takeaway: "Tell your campaign designer where production and your audience really stand. A quote, a sample or only a plan changes the delivery dates and risks section, and list size changes who the page is written for.",
+    },
+    "not-yet": {
+      takeaway: "You do not need polished copy, a video, a website or a perfect logo before sending a Kickstarter campaign brief. Send the facts and the rough notes, and the page writing follows.",
     },
     handoff: {
       visuals: [
@@ -38,17 +45,17 @@ export const layer: GuideLayer = {
           title: "Share your project now, or settle the facts first",
           start: "You want a designer to start on your campaign page",
           nodes: [
-            {question: "Do you have a short summary and a link to your artwork?", yes: "The opening section has something to work from", no: "Write the pitch and gather the artwork folder first"},
-            {question: "Do you know the platform and your launch plans?", yes: "Share the project and book a 30 minute call", no: "Settle Kickstarter or Gamefound and a rough date first"},
-            {question: "Are the reward sheet and production facts ready to publish?", yes: "Agree scope, fee and schedule for the full page", no: "Agree the launch strategy while you prepare the rest"},
+            {question: "Do you have a short summary and a link to your files?", yes: "The opening section has something to work from", no: "Write the summary and gather the folder first"},
+            {question: "Do you know the platform and a rough launch window?", yes: "Share the project and book a 30 minute call", no: "Pick a platform and a date range first"},
+            {question: "Are the reward sheet and production facts ready to publish?", yes: "Agree scope, price and dates for the full page", no: "Agree the launch strategy while you prepare the rest"},
           ],
-          end: "The full campaign design project starts once scope, fee and schedule are agreed",
+          end: "Work starts once scope, price and dates are agreed in writing",
         },
       ],
-      takeaway: "Name one person to collect feedback and agree who owns each fact. A summary, artwork link, platform and launch plan are enough to share your project and book a call.",
+      takeaway: "Name one person who approves facts. A summary, a link to your files, the platform and a launch window are enough to share your project and book a call.",
     },
     "working-checklist": {
-      takeaway: "Settle the game explanation, artwork folder and reward sheet before the first call. Every fact fixed now saves a revision later.",
+      takeaway: "Settle the summary, the labeled files and the reward sheet before the first call. Every fact fixed now saves a revision later.",
     },
   },
 };

@@ -112,7 +112,7 @@ export const productCampaignDelivery: ServiceDelivery = {
       { slug: "kickstarter-product-photography", label: "Product photos and renders for your page" },
       { slug: "kickstarter-for-existing-products", label: "Launch version two of a product you sell" },
       { slug: "product-kickstarter-page", label: "What goes on a product Kickstarter page" },
-      { slug: "kickstarter-campaign-brief", label: "The campaign brief to send your designer" },
+      { slug: "what-to-send-kickstarter-campaign-designer", label: "The campaign brief to send your designer" },
       { slug: "kickstarter-funding-goal", label: "How to set your Kickstarter funding goal" },
       { slug: "kickstarter-campaign-timeline", label: "A 12 week Kickstarter campaign timeline" },
       { slug: "kickstarter-prototype-rules", label: "Kickstarter prototype and render rules" },
