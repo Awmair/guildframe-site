@@ -1,7 +1,7 @@
 import type {GuideLayer} from "../guide-visual-layer";
 
 export const layer: GuideLayer = {
-  updated: "2026-11-26",
+  updated: "2026-12-02",
   sections: {
     "where-backers-come-from": {
       paragraphs: [
@@ -82,5 +82,27 @@ export const layer: GuideLayer = {
       ],
       takeaway: "Keep playtests, community replies and demos yourself. We can build the prelaunch page, emails, tracking and ad tests that turn interest into Kickstarter backers.",
     },
+  },
+  insertAfter: {
+    "where-backers-come-from": [
+      {
+        id: "backer-tracker",
+        title: "A first 100 backers tracker, ring by ring",
+        paragraphs: [
+          "Keep one sheet with a row for every person you can name, grouped by ring. The goal is not a big number on day one. It is knowing who each early backer is and what you asked them to do.",
+          "This guide is about finding those first people by name. To turn your funding goal into a follower target, see [how many Kickstarter followers you need](/guides/kickstarter-followers-before-launch). For the full marketing plan around them, see [how to market a Kickstarter](/guides/how-to-market-a-kickstarter).",
+        ],
+        table: {
+          headers: ["Ring", "Who to list", "What to ask them", "Where to record it"],
+          rows: [
+            ["People who played it", "Playtesters, friends at the table, local groups", "Follow the prelaunch page and join the email list", "Name, how you reach them, date asked"],
+            ["Your communities", "Discord servers, forums, groups and subreddits where your players talk", "Read one useful post, then follow if it fits them", "Community, post link, replies"],
+            ["People who saw it shown", "Game nights, store demos, conventions", "Sign up on the spot with a short link or QR code", "Event, signups, date"],
+            ["Reviewers", "Creators whose audience plays games like yours", "Preview the game before launch", "Reviewer, copy sent, publish date"],
+            ["Ads", "Cold traffic, once the page and signup work", "Sign up for launch news", "Spend, signups, cost per signup"],
+          ],
+        },
+      },
+    ],
   },
 };

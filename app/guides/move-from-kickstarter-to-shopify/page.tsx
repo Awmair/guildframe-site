@@ -10,9 +10,9 @@ import { pageMetadata } from "../../site-config";
 import { contentDates } from "../../content-dates";
 
 export const metadata = pageMetadata({
-  title: "Kickstarter to Shopify Migration Guide",
+  title: "Kickstarter to Shopify Migration, Step by Step",
   description:
-    "Move from Kickstarter to Shopify by sorting what moves, what stays and what you rebuild, including Kickstarter's official Shopify app for backer orders.",
+    "Move from Kickstarter to Shopify: sort what moves and what stays, turn reward tiers into products, keep backer orders apart and tell backers first.",
   path: "/guides/move-from-kickstarter-to-shopify",
   kind: "article",
   publishedTime: "2026-07-16",
@@ -20,7 +20,7 @@ export const metadata = pageMetadata({
   keywords: [
     "move from Kickstarter to Shopify",
     "Kickstarter to Shopify migration guide",
-    "Kickstarter Shopify app",
+    "shopify kickstarter",
     "migrate Kickstarter products to Shopify",
   ],
 });
@@ -60,11 +60,18 @@ export default function MoveKickstarterToShopifyGuide() {
       category="Kickstarter to Shopify"
       title="Kickstarter to Shopify Migration Guide"
       description="Sort your campaign into what moves to Shopify, what stays on Kickstarter and what you rebuild for new buyers, so backer orders and store orders never get mixed up."
-      answer="To move from Kickstarter to Shopify, sort everything into three groups: what moves into Shopify, what stays on Kickstarter and what you rebuild for new buyers. Backer orders can now flow into Shopify through Kickstarter's official app, while reward tiers and campaign copy need rewriting as store products."
+      answer="To move from Kickstarter to Shopify, sort everything into three groups: what moves into Shopify, what stays on Kickstarter and what you rebuild for new buyers. Then turn each reward tier into a product, variant or bundle, keep backer orders on their own record, and tell backers about the store before anyone else. Backer orders can flow into Shopify through Kickstarter's official app, but the store products have to exist first."
       published="2026-07-16"
       updated={contentDates.moveFromKickstarter}
       readTime="8 minute read"
       faqs={faqs}
+      related={[
+        { href: "/kickstarter-to-shopify", label: "What the Kickstarter Shopify app syncs" },
+        { href: "/guides/kickstarter-to-shopify-launch-timeline", label: "Kickstarter to Shopify launch timeline" },
+        { href: "/resources/kickstarter-to-shopify-migration-checklist", label: "Kickstarter to Shopify migration checklist" },
+        { href: "/resources/board-game-shopify-store-checklist", label: "Board game Shopify store checklist" },
+        { href: "/guides/sell-board-game-expansions-add-ons-shopify", label: "Selling expansions and bundles on Shopify" },
+      ]}
       sources={[
         {
           label: "Kickstarter app for Shopify",
@@ -88,6 +95,7 @@ export default function MoveKickstarterToShopifyGuide() {
         },
       ]}
       toc={[
+        { id: "steps", label: "Five steps" },
         { id: "three-groups", label: "What moves, stays or gets rebuilt" },
         { id: "kickstarter-app", label: "Kickstarter's Shopify app" },
         { id: "backer-data", label: "Backer data and permission" },
@@ -108,6 +116,40 @@ export default function MoveKickstarterToShopifyGuide() {
         <Link href="/guides/what-happens-after-kickstarter-is-funded">what happens after a Kickstarter is funded</Link>.
         This guide picks up when you are ready to decide what Shopify takes on.
       </p>
+      <ArticleTable
+        caption="Which Kickstarter to Shopify page answers your question"
+        headers={["Your question", "Read this", "What it covers"]}
+        rows={[
+          ["What does the Kickstarter Shopify app do?", "Kickstarter to Shopify app page", "Order sync, SKU matching and tracking, and what the app does not move"],
+          ["How do I move the project into a store?", "This guide", "What moves, what stays, what you rebuild, and the order to do it in"],
+          ["When should the store open?", "Kickstarter to Shopify launch timeline", "Phases from campaign close to a public store date"],
+          ["Have I missed anything?", "Migration checklist", "A tick list to run before the store goes live"],
+        ]}
+      />
+      <p>
+        See the <Link href="/kickstarter-to-shopify">Kickstarter Shopify app page</Link>, the{" "}
+        <Link href="/guides/kickstarter-to-shopify-launch-timeline">launch timeline</Link> and the{" "}
+        <Link href="/resources/kickstarter-to-shopify-migration-checklist">migration checklist</Link> for those parts.
+      </p>
+      <h2 id="steps">Kickstarter to Shopify in five steps</h2>
+      <ol>
+        <li><strong>Sort the campaign into three groups.</strong> What moves into Shopify, what stays on Kickstarter and what you rebuild.</li>
+        <li><strong>Turn each reward tier into store products.</strong> A core game becomes a product, editions become variants, and an all in pledge becomes a bundle.</li>
+        <li><strong>Connect backer orders, if you want them in Shopify.</strong> Create the products and SKUs first, then install Kickstarter&apos;s app.</li>
+        <li><strong>Rewrite campaign copy for strangers.</strong> Campaign FAQ answers become product details and policies.</li>
+        <li><strong>Tell backers before new buyers.</strong> Say whether the store changes anything about their rewards.</li>
+      </ol>
+      <ArticleTable
+        caption="How common reward tiers map to Shopify products"
+        headers={["Campaign reward", "Shopify setup", "Check before publishing"]}
+        rows={[
+          ["Core game pledge", "One product", "Contents, player count and delivery timing are on the page"],
+          ["Standard and deluxe editions", "One product with an edition variant, or two products", "Each edition lists what is inside the box"],
+          ["All in pledge", "A bundle of existing products", "Stock is counted from the items, not a separate pile"],
+          ["Add ons and accessories", "Separate products linked from the game", "Compatibility with the base game is stated"],
+          ["Kickstarter exclusive items", "Leave out of the store, or label as limited", "Backers were told how exclusives would be handled"],
+        ]}
+      />
 
       <h2 id="three-groups">What moves, what stays and what you rebuild</h2>
       <p>

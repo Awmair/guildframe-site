@@ -8,12 +8,14 @@ import { contentDates, formatContentDate } from "../content-dates";
 import { GuideVisual, type GuideVisualData } from "../components/GuideVisual";
 
 export const metadata = pageMetadata({
-  title: "Kickstarter to Shopify: Official App and Store Setup",
+  title: "Shopify Kickstarter App: Order Sync and Setup",
   description:
-    "The free Kickstarter app for Shopify sends finalized Pledge Manager orders to your store and tracking back. See what syncs, what does not and how to plan.",
+    "The free Shopify Kickstarter app sends finalized Pledge Manager orders to your store and tracking back. See what syncs, what does not and how to set it up.",
   path: "/kickstarter-to-shopify",
   keywords: [
     "Kickstarter to Shopify",
+    "shopify kickstarter",
+    "kickstarter shopify",
     "Kickstarter Shopify app",
     "Kickstarter Shopify integration",
     "sell board game after Kickstarter",

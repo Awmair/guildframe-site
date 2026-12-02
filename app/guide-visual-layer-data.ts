@@ -46,6 +46,7 @@ import {layer as glTcgKickstarterLaunchGuide} from "./guide-layers/tcg-kickstart
 import {layer as glTerrainAndDiceKickstarterLaunchGuide} from "./guide-layers/terrain-and-dice-kickstarter-launch-guide";
 import {layer as glTtrpgKickstarterCampaignPageDesign} from "./guide-layers/ttrpg-kickstarter-campaign-page-design";
 import {layer as glTtrpgKickstarterLaunchGuide} from "./guide-layers/ttrpg-kickstarter-launch-guide";
+import {layer as glWhatHappensAfterIndiegogoIsFunded} from "./guide-layers/what-happens-after-indiegogo-is-funded";
 import {layer as glWhatToSendKickstarterCampaignDesigner} from "./guide-layers/what-to-send-kickstarter-campaign-designer";
 import {layer as glWhenToHireKickstarterCampaignDesigner} from "./guide-layers/when-to-hire-kickstarter-campaign-designer";
 import {layer as glWhenToLaunchAKickstarter} from "./guide-layers/when-to-launch-a-kickstarter";
@@ -100,6 +101,7 @@ export const visualLayers: Record<string, GuideLayer> = {
   "terrain-and-dice-kickstarter-launch-guide": glTerrainAndDiceKickstarterLaunchGuide,
   "ttrpg-kickstarter-campaign-page-design": glTtrpgKickstarterCampaignPageDesign,
   "ttrpg-kickstarter-launch-guide": glTtrpgKickstarterLaunchGuide,
+  "what-happens-after-indiegogo-is-funded": glWhatHappensAfterIndiegogoIsFunded,
   "what-to-send-kickstarter-campaign-designer": glWhatToSendKickstarterCampaignDesigner,
   "when-to-hire-kickstarter-campaign-designer": glWhenToHireKickstarterCampaignDesigner,
   "when-to-launch-a-kickstarter": glWhenToLaunchAKickstarter,

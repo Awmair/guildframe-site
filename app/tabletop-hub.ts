@@ -52,6 +52,7 @@ export const tabletopHub = {
       { href: "/guides/kickstarter-stretch-goals-planning", label: "Stretch goals for card and board games" },
       { href: "/guides/board-game-kickstarter-campaign-design-cost", label: "Board game campaign design cost" },
       { href: "/resources/tabletop-campaign-page-study", label: "Tabletop campaign page study" },
+      { href: "/campaign-creative", label: "Campaign scripts, renders and motion" },
     ] },
     { name: "By genre and platform", links: [
       { href: "/guides/card-game-kickstarter-launch-guide", label: "Card game launch guide" },
@@ -67,6 +68,9 @@ export const tabletopHub = {
       { href: "/resources/kickstarter-tabletop-games-benchmark", label: "Highest funded tabletop Kickstarters of 2024" },
       { href: "/resources/tabletop-campaign-launch-worksheet", label: "Tabletop campaign launch worksheet" },
       { href: "/shopify-theme-for-board-games", label: "Shopify store setup for board games" },
+      { href: "/resources/board-game-shopify-store-checklist", label: "Board game Shopify store checklist" },
+      { href: "/guides/build-a-tabletop-shopify-store-with-ai", label: "Build a tabletop Shopify store with AI" },
+      { href: "/guides/what-happens-after-kickstarter-is-funded", label: "What happens after your Kickstarter funds" },
     ] },
   ],
   faqs: [

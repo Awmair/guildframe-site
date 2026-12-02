@@ -1,7 +1,7 @@
 import type {GuideLayer} from "../guide-visual-layer";
 
 export const layer: GuideLayer = {
-  updated: "2026-11-26",
+  updated: "2026-12-02",
   sections: {
     "what-it-does": {
       paragraphs: [
@@ -84,6 +84,24 @@ export const layer: GuideLayer = {
     },
   },
   insertAfter: {
+    "what-it-does": [
+      {
+        id: "which-guide",
+        title: "Pledge managers compared vs our other pledge manager guides",
+        paragraphs: [
+          "This page compares four pledge managers on published fees and 2026 features, so you can shortlist one. Two other guides answer different questions, and it helps to know which one you need.",
+          "If you are still deciding which system does which job after funding, read [BackerKit vs Shopify vs Gamefound](/guides/backerkit-vs-shopify-vs-gamefound). If you have a shortlist and want to test it with your own orders, use the [pledge manager checklist](/guides/board-game-pledge-manager-checklist).",
+        ],
+        table: {
+          headers: ["Your question", "Read", "What you get"],
+          rows: [
+            ["Which pledge manager costs what, and what does each do?", "This guide", "Fees and features for Kickstarter, BackerKit, Gamefound and PledgeBox"],
+            ["Do I need a pledge manager, a store or both?", "BackerKit vs Shopify vs Gamefound", "The job each platform does after funding"],
+            ["How do I test the tools on my shortlist?", "Pledge manager checklist", "Test orders and exports to run before you sign"],
+          ],
+        },
+      },
+    ],
     compare: [
       {
         id: "before-you-sign",

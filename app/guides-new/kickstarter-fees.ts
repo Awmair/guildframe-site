@@ -2,14 +2,14 @@ import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: "2026-11-25",
+  updated: "2026-12-02",
   slug: "kickstarter-fees",
   title: "Kickstarter Fees Explained for Tabletop Creators (2026)",
-  seoTitle: "Kickstarter Fees Explained: 2026 Tabletop Guide",
-  description: "Kickstarter takes 5% plus payment processing from a funded project. See the cost on a $40 game, plus late pledges, VAT and tariff surcharges.",
+  seoTitle: "Kickstarter Fees 2026: What Kickstarter Takes",
+  description: "Kickstarter fees in 2026: 5% plus payment processing, charged only if you fund. See when cards are charged and what Kickstarter takes from $10,000.",
   tag: "Budget planning",
-  answer: "Kickstarter charges nothing unless your project funds. If it does, Kickstarter takes a 5% platform fee plus payment processing, which for a US project is 3% plus $0.20 per pledge, so a $40 pledge costs you $3.40 in fees.",
-  relatedSlugs: ["board-game-kickstarter-funding-goal", "board-game-kickstarter-reward-pricing", "kickstarter-advertising-budget-board-games", "kickstarter-campaign-cost"],
+  answer: "Kickstarter charges nothing unless your project funds. If it does, Kickstarter takes a 5% platform fee plus payment processing, which for a US project is 3% plus $0.20 per pledge. Backers' cards are charged when the campaign ends, so on $10,000 raised from 200 backers Kickstarter takes about $840 and you keep about $9,160.",
+  relatedSlugs: ["kickstarter-funding-goal", "kickstarter-campaign-cost", "kickstarter-reward-pricing-physical-products", "board-game-kickstarter-funding-goal", "kickstarter-vs-indiegogo", "kickstarter-advertising-budget-board-games"],
   servicePath: "/kickstarter-launch-services",
   serviceLabel: "Kickstarter launch services for tabletop games",
   sources: [
@@ -19,8 +19,58 @@ export const guide: LaunchGuide = {
     { label: "VAT Flexibility in Pledge Manager (release note, April 13, 2026)", publisher: "Kickstarter", href: "https://start.kickstarter.com/kickstarter-release-notes/vat-flexibility-in-pledge-manager" },
     { label: "Can I charge a tariff surcharge through the pledge manager?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236621-can-i-charge-a-tariff-surcharge-through-the-pledge-manager" },
     { label: "Options for charging shipping costs", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236769-what-options-do-i-have-for-charging-shipping-costs" },
+    { label: "When is my card charged?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236544-when-is-my-card-charged" },
+    { label: "If my project is successfully funded, how do I receive my funds?", publisher: "Kickstarter", href: "https://help.kickstarter.com/hc/en-us/articles/360010120934-If-my-project-is-successfully-funded-how-do-I-receive-my-funds" },
   ],
   sections: [
+    {
+      id: "fee-table",
+      title: "Kickstarter fees at a glance: how much does Kickstarter take?",
+      paragraphs: [
+        "Kickstarter takes 5% of the total you raise, plus a payment processing fee on every pledge. For a US project, processing is 3% plus $0.20 per pledge, and pledges under $10 use a micropledge rate of 5% plus $0.05. If the project does not reach its goal, nobody is charged and Kickstarter takes nothing.",
+        "So what percentage does Kickstarter take in practice? On pledges of $10 or more, plan on about 8% of the money plus 20 cents a backer. The table shows each charge, then a $10,000 example. Rates outside the US differ, so check your country on Kickstarter's fee page before you set a goal.",
+      ],
+      table: {
+        headers: ["Kickstarter charge", "US rate", "When it applies"],
+        rows: [
+          ["Platform fee", "5% of funds raised", "Only if the project reaches its goal"],
+          ["Payment processing", "3% plus $0.20 per pledge", "Each pledge of $10 or more"],
+          ["Micropledge processing", "5% plus $0.05 per pledge", "Each pledge under $10"],
+          ["Late pledges and Kickstarter's pledge manager", "Same 5% plus processing", "Money collected after the campaign through Kickstarter"],
+          ["Unfunded project", "Nothing", "Backers are never charged"],
+        ],
+      },
+      source: 0,
+    },
+    {
+      id: "ten-thousand-example",
+      title: "How much does Kickstarter take from $10,000?",
+      paragraphs: [
+        "Here is an illustrative US example, not a quote: a project raises exactly $10,000 from 200 backers, an average pledge of $50, and every pledge collects.",
+        "The 5% platform fee is $500. Processing is 3% of $10,000, which is $300, plus $0.20 on each of the 200 pledges, which is $40. Kickstarter's charges total $840, and about $9,160 reaches your bank before you pay for making, shipping or anything else. With more, smaller pledges the fixed 20 cents adds up faster, so the same $10,000 from 1,000 backers at $10 costs $1,000 in fees.",
+      ],
+      table: {
+        headers: ["Line", "200 backers at $50", "1,000 backers at $10"],
+        rows: [
+          ["Raised", "$10,000", "$10,000"],
+          ["Platform fee (5%)", "$500", "$500"],
+          ["Processing (3%)", "$300", "$300"],
+          ["Processing ($0.20 per pledge)", "$40", "$200"],
+          ["Total Kickstarter fees", "$840", "$1,000"],
+          ["Paid out before your costs", "$9,160", "$9,000"],
+        ],
+      },
+      source: 0,
+    },
+    {
+      id: "when-charged",
+      title: "When does Kickstarter charge backers, and when are you paid?",
+      paragraphs: [
+        "Backers' cards are charged when a funded campaign reaches its deadline, not when they pledge. A campaign that misses its goal never charges anyone.",
+        "Kickstarter then spends 14 calendar days collecting pledges, including retrying cards that fail, and starts the payout after that window. Kickstarter says the money can take another 3 to 14 business days to reach your bank, depending on the bank. The fees are taken out before the payout, so the amount that lands is already net of them. Our guide to [what happens after a Kickstarter is funded](/guides/what-happens-after-kickstarter-is-funded) covers the weeks that follow.",
+      ],
+      source: 6,
+    },
     {
       id: "platform-fee",
       title: "What Kickstarter takes from a funded project",
@@ -152,6 +202,9 @@ export const guide: LaunchGuide = {
     { question: "Are there fees on late pledges and the pledge manager?", answer: "Yes. Late pledges carry the same fees as campaign pledges. Kickstarter's pledge manager has no upfront cost, but Kickstarter deducts its usual fees from payments made inside it." },
     { question: "Do fees apply to shipping?", answer: "Shipping collected during the campaign counts toward your goal, so it is part of the funding total the fees come from. Shipping paid later in Kickstarter's pledge manager is a payment made there, so the usual fees apply too." },
     { question: "Can I charge US backers for tariffs after the campaign?", answer: "If Kickstarter accepts your project for the Tariff Manager, you can add a surcharge to each item in its pledge manager for backers with a US shipping address. Backers see the total at checkout." },
+    { question: "What percentage does Kickstarter take?", answer: "Kickstarter takes 5% of the funds raised plus payment processing. For a US project, processing is 3% plus $0.20 per pledge, so on pledges of $10 or more you lose about 8% plus 20 cents a backer. If the project does not fund, it takes nothing." },
+    { question: "When does Kickstarter charge backers?", answer: "Cards are charged when a funded campaign reaches its deadline. Kickstarter then collects pledges for 14 calendar days and starts the payout, which can take another 3 to 14 business days to reach your bank." },
+    { question: "How much does Kickstarter take from $10,000?", answer: "In a US example where 200 backers pledge $50 each, Kickstarter takes $500 in platform fees and $340 in processing, $840 in total, leaving about $9,160 before your own costs. More, smaller pledges raise the processing share." },
     { question: "Should I raise my funding goal to cover fees?", answer: "Yes. Set the goal from what you need after fees, then divide by the share you keep. With a $40 average pledge on the US schedule, an illustrative $30,000 need becomes a goal of about $32,800." },
   ],
 };

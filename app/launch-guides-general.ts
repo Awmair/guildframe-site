@@ -39,6 +39,8 @@ export const generalGuideStages: Record<string, "start" | "products"> = {
   "kickstarter-product-photography": "products",
   "manufacturing-quotes-before-kickstarter": "products",
   "kickstarter-shipping-physical-products": "products",
+  // 2 Dec 2026 SEO pass; listed under After funding on /guides
+  "what-happens-after-indiegogo-is-funded": "products",
 };
 
 export const generalGuideSlugs = new Set(Object.keys(generalGuideStages));

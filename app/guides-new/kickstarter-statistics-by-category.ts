@@ -2,14 +2,14 @@ import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-26",
-  updated: "2026-11-26",
+  updated: "2026-12-02",
   slug: "kickstarter-statistics-by-category",
   title: "Kickstarter Statistics by Category: Success Rates and Average Raise (2026)",
   seoTitle: "Kickstarter Statistics: Success Rate by Category",
   description: "Kickstarter statistics by category: success rates, the average and median raise, funding brackets and 2026 dollars per category, each dated and sourced.",
   tag: "Resources",
   answer: "About 42% of Kickstarter projects reach their goal, according to Kickstarter data published by Statista as of January 2025, and most successful projects raise between $1,000 and $9,999. Success rates vary a lot by category, from 21% in Technology to 62% in Dance across 2009 to 2020.",
-  relatedSlugs: ["why-kickstarter-campaigns-fail", "kickstarter-campaign-cost", "how-to-launch-a-kickstarter-campaign", "kickstarter-fees", "crowdfunding-glossary"],
+  relatedSlugs: ["why-kickstarter-campaigns-fail", "kickstarter-campaign-cost", "how-to-launch-a-kickstarter-campaign", "kickstarter-fees", "crowdfunding-glossary", "kickstarter-funding-goal", "tech-gadget-kickstarter-launch-guide", "how-to-launch-a-book-on-kickstarter"],
   servicePath: "/kickstarter-launch-services",
   serviceLabel: "Kickstarter launch services",
   sources: [
@@ -50,6 +50,49 @@ export const guide: LaunchGuide = {
         source: "Statista using Kickstarter data (January 2025); Kickstarter (March 2025)",
       },
       takeaway: "Roughly four in ten Kickstarter projects fund, and Kickstarter no longer shows a live stats table, so always quote a Kickstarter statistic with its date.",
+    },
+    {
+      id: "product-category-benchmark",
+      title: "Product category benchmark: success rate and money per campaign",
+      paragraphs: [
+        "This table puts the two sourced views of each product category side by side: how often projects in it reached their goal over the long run, and how much successful campaigns raised in Q1 2026. The last column is our own division of the Q1 total by the number of campaigns counted, so read it as a rough average, not a typical result.",
+        "Technology is the clearest example of why both columns matter. It funds least often of any category in the long run data, yet the campaigns that do fund raise far more than anything else. Design products sit between the two, and comics fund often but raise smaller amounts. For tabletop games project by project, see our [tabletop Kickstarter benchmark](/resources/kickstarter-tabletop-games-benchmark).",
+      ],
+      table: {
+        headers: ["Category", "Success rate, 2009 to 2020", "Pledged to successful campaigns, Q1 2026", "Campaigns counted, Q1 2026", "Average per counted campaign"],
+        rows: [
+          ["Technology (gadgets, hardware)", "21.1%", "$52,888,420", "145", "about $364,700"],
+          ["Design (everyday and design products)", "39.1%", "$14,339,810", "169", "about $84,900"],
+          ["Games (tabletop and video)", "42.4%", "$19,667,450", "483", "about $40,700"],
+          ["Film and Video", "37.7%", "$4,753,552", "166", "about $28,600"],
+          ["Publishing (books)", "34.2%", "$3,254,490", "173", "about $18,800"],
+          ["Comics", "60.7%", "$3,532,220", "213", "about $16,600"],
+          ["Fashion (watches, accessories)", "29.1%", "Not in the Q1 table", "Not in the Q1 table", "Not available"],
+        ],
+      },
+      takeaway: "Success rates come from Kickstarter data at ICPSR for 2009 to 2020. Q1 2026 dollars and counts are TCF agency data. Averages are Guildframe calculations from those two TCF columns.",
+    },
+    {
+      id: "what-to-measure",
+      title: "What to measure for your own category before you launch",
+      paragraphs: [
+        "Category averages are a starting point. The numbers that decide your campaign are your own, and you can collect most of them before launch. Use this list beside the benchmark above.",
+      ],
+      table: {
+        headers: ["Measure", "Why it matters", "Where to find it"],
+        rows: [
+          ["Category success rate", "Sets how cautious your goal should be", "The benchmark table above"],
+          ["Five similar funded campaigns", "Shows realistic pledge levels and backer counts in your niche", "Kickstarter search, filtered by category and funded"],
+          ["Your average pledge", "Turns a funding goal into a backer target", "Your reward sheet"],
+          ["Followers and email subscribers", "Predicts launch day support better than any category figure", "Your prelaunch page and email platform"],
+          ["Goal after fees", "Stops a goal that funds at a loss", "Our Kickstarter fees guide"],
+        ],
+      },
+      list: [
+        "Write your category's success rate and the period it covers beside your goal.",
+        "Find five funded campaigns like yours and note their goal, backers and top reward price.",
+        "Check your goal against the fees and your real follower count before you set it.",
+      ],
     },
     {
       id: "sources",

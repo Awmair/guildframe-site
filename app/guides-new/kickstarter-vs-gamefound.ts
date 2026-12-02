@@ -2,16 +2,16 @@ import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: "2026-11-25",
+  updated: "2026-12-02",
   slug: "kickstarter-vs-gamefound",
   title: "Kickstarter vs Gamefound for Board Games in 2026",
-  seoTitle: "Kickstarter vs Gamefound for Board Games (2026)",
-  description: "Kickstarter vs Gamefound for board games in 2026: fees, audience, pledge managers, Adfound and Jellop ads, the Indiegogo deal and which one fits your game.",
+  seoTitle: "Kickstarter vs Gamefound: Which to Use in 2026",
+  description: "Kickstarter vs Gamefound in 2026: both take 5%, so compare audience, pledge managers, Adfound or your own ads, and which platform fits your board game.",
   tag: "Platform planning",
   servicePath: "/gamefound-launch-services",
   serviceLabel: "Gamefound launch services for tabletop creators",
   answer: "Both platforms take a 5% platform fee, so fees rarely decide it. Pick Kickstarter when your audience reaches beyond hobby gaming or you run your own ads. Pick Gamefound when you sell to tabletop regulars and want stretch goals, late pledges, a pledge manager and ads in one system.",
-  relatedSlugs: ["kickstarter-vs-gamefound-campaign-page-design", "gamefound-launch-page-checklist", "pledge-managers-compared", "kickstarter-advertising-budget-board-games", "kickstarter-vs-indiegogo"],
+  relatedSlugs: ["kickstarter-vs-gamefound-campaign-page-design", "gamefound-launch-page-checklist", "pledge-managers-compared", "kickstarter-advertising-budget-board-games", "kickstarter-vs-indiegogo", "kickstarter-fees", "board-game-kickstarter-gameplay-rulebook"],
   sources: [
     { label: "Kickstarter fees and payment processing", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236674-what-are-the-fees" },
     { label: "Fees for projects funded on Gamefound", publisher: "Gamefound", href: "https://help.gamefound.com/article/284-fees-for-projects-funded-on-gamefound" },
@@ -23,12 +23,22 @@ export const guide: LaunchGuide = {
   sections: [
     {
       id: "short-answer",
-      title: "Your audience decides more than the platform",
+      title: "Gamefound vs Kickstarter: the short answer",
       paragraphs: [
         "Your own audience matters more than the platform you pick. Kickstarter and Gamefound both take 5% of the money you collect, so the choice rests on who your backers are and how you want to run the months after funding.",
         "Kickstarter is a general crowdfunding site, so your game sits beside books, films and gadgets, and people browsing for those can find it too. Gamefound is built for tabletop. Stretch goals, a Late Pledge stage, a pledge manager and its own ad service all live in one system.",
         "We build campaign pages, prelaunch email and paid ads for both platforms, so this guide is about fit rather than loyalty. Start from your backers, then let the platform follow.",
       ],
+      table: {
+        headers: ["Question", "Kickstarter", "Gamefound"],
+        rows: [
+          ["Platform fee", "5% plus processing (US: 3% + $0.20 per pledge)", "5% plus processing per transaction"],
+          ["Who browses it", "A wide site where books, films and gadgets sit beside games", "Tabletop players by design"],
+          ["After the campaign", "Late Pledges and Kickstarter's own Pledge Manager", "Late Pledge stage and pledge manager in the same system"],
+          ["Paid ads", "Your own Meta ads or an agency such as Jellop", "Adfound, Gamefound's ad service, or your own ads"],
+          ["Usually fits", "Crossover games and creators who run their own ads", "Hobby games sold to tabletop regulars"],
+        ],
+      },
     },
     {
       id: "fees",
@@ -153,6 +163,7 @@ export const guide: LaunchGuide = {
   ],
   faqs: [
     { question: "Is Gamefound or Kickstarter better for a first board game?", answer: "Neither is better for every first game. Pick Kickstarter when your audience reaches beyond hobby gaming, and Gamefound when your backers are tabletop regulars. Your own email list matters more than either platform's traffic." },
+    { question: "Gamefound vs Kickstarter: where will board game backers find me?", answer: "Kickstarter puts your game inside a much wider site, so people who came for books, films or gadgets can find it. Gamefound's crowd is tabletop players by design, and it says it hosted 8 of the 10 biggest board game campaigns of 2024. A first time creator does not inherit either audience, so where your own followers already pledge matters more." },
     { question: "Are Gamefound fees lower than Kickstarter fees?", answer: "Not in any meaningful way. Both take a 5% platform fee plus payment processing. The bigger differences come from ad service fees and pledge manager fees on money raised after the campaign." },
     { question: "Can I fund on Kickstarter and use Gamefound's pledge manager?", answer: "Yes. Gamefound accepts campaigns funded on other platforms into its pledge manager and Late Pledge stages after a review. Ask Gamefound for the fees on your project before you commit." },
     { question: "How much does Adfound cost?", answer: "Adfound charges a share of revenue attributed to your ads. A dedicated campaign is free in the Upcoming phase and 5% during crowdfunding, Late Pledge and pledge manager. Catalog campaigns cost 15%." },

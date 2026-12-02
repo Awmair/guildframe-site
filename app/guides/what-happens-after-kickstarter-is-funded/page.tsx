@@ -12,7 +12,7 @@ import { GuideVisual } from "../../components/GuideVisual";
 export const metadata = pageMetadata({
   title: "What Happens After Your Kickstarter Is Funded?",
   description:
-    "What happens after a Kickstarter is funded: a dated timeline for payment collection, payout, the pledge manager, production, delivery and new sales.",
+    "What happens after a Kickstarter is funded: cards are charged at the deadline, pledges collect for 14 days, payout takes 3 to 14 business days, then surveys.",
   path: "/guides/what-happens-after-kickstarter-is-funded",
   kind: "article",
   publishedTime: "2026-07-18",
@@ -69,6 +69,14 @@ export default function WhatHappensAfterKickstarterPage() {
       updated={contentDates.whatHappensAfterKickstarter}
       readTime="9 minute read"
       faqs={faqs}
+      related={[
+        { href: "/guides/kickstarter-fees", label: "Kickstarter fees and when cards are charged" },
+        { href: "/guides/kickstarter-shipping-physical-products", label: "Shipping and fulfillment for physical products" },
+        { href: "/guides/manufacturing-quotes-before-kickstarter", label: "Manufacturing quotes before you launch" },
+        { href: "/guides/pledge-managers-compared", label: "Pledge managers compared" },
+        { href: "/guides/what-happens-after-indiegogo-is-funded", label: "What happens after an Indiegogo campaign funds" },
+        { href: "/guides/kickstarter-campaign-timeline", label: "The full Kickstarter campaign timeline" },
+      ]}
       sources={[
         {
           label: "If my project is successfully funded, how do I receive my funds?",
@@ -221,12 +229,12 @@ export default function WhatHappensAfterKickstarterPage() {
       />
       <p>
         Kickstarter&apos;s tool is not the only option. Our <Link href="/guides/backerkit-vs-shopify-vs-gamefound">BackerKit vs Shopify vs Gamefound comparison</Link> shows
-        when an outside pledge manager or a store makes more sense.
+        when an outside pledge manager or a store makes more sense. Funded on Indiegogo instead? The steps and payout rules differ, so see <Link href="/guides/what-happens-after-indiegogo-is-funded">what happens after an Indiegogo campaign is funded</Link>.
       </p>
 
       <h2 id="fulfillment">Produce and deliver the rewards</h2>
       <p>
-        After funding, finalize files, place production orders, inspect samples, arrange freight and collect missing delivery details. Keep a record of each reward, extra, quantity, address and fulfillment status.
+        After funding, finalize files, place production orders, inspect samples, arrange freight and collect missing delivery details. Keep a record of each reward, extra, quantity, address and fulfillment status. For a physical product, our <Link href="/guides/kickstarter-shipping-physical-products">shipping and fulfillment guide</Link> covers carriers, regions and packing, and the <Link href="/guides/manufacturing-quotes-before-kickstarter">manufacturing quotes guide</Link> lists what to confirm with the factory before you place the order.
       </p>
       <ArticleTable
         caption="The post funding operating sequence"

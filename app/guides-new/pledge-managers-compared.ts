@@ -2,7 +2,7 @@ import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: "2026-11-25",
+  updated: "2026-12-02",
   slug: "pledge-managers-compared",
   title: "Pledge Managers Compared: Kickstarter, BackerKit, Gamefound, PledgeBox",
   seoTitle: "Pledge Managers Compared: BackerKit and More",
@@ -11,7 +11,7 @@ export const guide: LaunchGuide = {
   servicePath: "/post-campaign-support",
   serviceLabel: "Post campaign support for funded tabletop games",
   answer: "A pledge manager turns pledges into shippable orders by collecting addresses and choices, selling add ons and charging shipping. Kickstarter's own is the simplest route after a Kickstarter campaign, and BackerKit suits complex catalogs and RPG digital delivery. Gamefound suits creators who want one system, and PledgeBox charges nothing on funds you already raised.",
-  relatedSlugs: ["board-game-pledge-manager-checklist", "kickstarter-vs-gamefound", "kickstarter-shipping-delivery-page", "kickstarter-live-campaign-updates"],
+  relatedSlugs: ["board-game-pledge-manager-checklist", "kickstarter-vs-gamefound", "kickstarter-shipping-delivery-page", "kickstarter-live-campaign-updates", "what-happens-after-indiegogo-is-funded", "kickstarter-shipping-physical-products"],
   sources: [
     { label: "Bringing the Kickstarter Pledge Manager to all creators", publisher: "Kickstarter", href: "https://updates.kickstarter.com/bringing-the-kickstarter-pledge-manager-to-all-creators/" },
     { label: "Kickstarter release notes", publisher: "Kickstarter", href: "https://start.kickstarter.com/kickstarter-release-notes" },

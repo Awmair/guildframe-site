@@ -123,7 +123,7 @@ Current design price: https://guildframe.com/campaign-design#pricing
 - [Kickstarter Prelaunch Page or Your Own Landing Page?](https://guildframe.com/guides/kickstarter-prelaunch-page-vs-landing-page): Compare Kickstarter followers with your own email signup page. Choose the right prelaunch flow for a board game, card game or tabletop RPG campaign.
 - [Board Game Tariffs and US Shipping in 2026: What Creators Need to Know](https://guildframe.com/guides/board-game-tariffs-shipping-us): What 2026 US tariff changes mean for board game creators: the IEEPA ruling, Section 301 at 12.5% on China, the end of de minimis and reward pricing.
 - [How Much Does a Kickstarter Agency Cost?](https://guildframe.com/guides/kickstarter-agency-cost): Kickstarter agency cost depends on the model: fixed fee, retainer or a share of pledges. See published prices, what is never included and red flags.
-- [Kickstarter Fees Explained for Tabletop Creators (2026)](https://guildframe.com/guides/kickstarter-fees): Kickstarter takes 5% plus payment processing from a funded project. See the cost on a $40 game, plus late pledges, VAT and tariff surcharges.
+- [Kickstarter Fees Explained for Tabletop Creators (2026)](https://guildframe.com/guides/kickstarter-fees): Kickstarter fees in 2026: 5% plus payment processing, charged only if you fund. See when cards are charged and what Kickstarter takes from $10,000.
 - [How Many Kickstarter Followers Do You Need Before Launch?](https://guildframe.com/guides/kickstarter-followers-before-launch): How many Kickstarter followers you need before launch, using published conversion figures, three scenarios and a worked funding goal example.
 - [Kickstarter Image Sizes and Video Specs (2026 Cheat Sheet)](https://guildframe.com/guides/kickstarter-image-sizes): Kickstarter and Gamefound image sizes, reward image ratios and video limits in one table, taken from both Help Centers, plus the export sizes we use.
 - [Kickstarter vs Gamefound for Board Games in 2026](https://guildframe.com/guides/kickstarter-vs-gamefound): Kickstarter vs Gamefound for board games in 2026: fees, audience, pledge managers, Adfound and Jellop ads, the Indiegogo deal and which one fits your game.
@@ -140,6 +140,7 @@ Current design price: https://guildframe.com/campaign-design#pricing
 - [Shopify Store and Theme Setup for TTRPG Publishers](https://guildframe.com/shopify-theme-for-ttrpg)
 - [Shopify Store and Theme Setup for Miniatures](https://guildframe.com/shopify-theme-for-miniatures)
 - [What Happens After Your Kickstarter Is Funded?](https://guildframe.com/guides/what-happens-after-kickstarter-is-funded)
+- [What Happens After Your Indiegogo Campaign Is Funded?](https://guildframe.com/guides/what-happens-after-indiegogo-is-funded): Indiegogo after funding in 2026: backers pay when they pledge, 5% plus processing, reviewed Late Pledge and Pledge Manager stages, and where payout timing is published.
 - [Kickstarter to Shopify Migration Guide](https://guildframe.com/guides/move-from-kickstarter-to-shopify)
 - [6 Best Shopify Themes for Board Games in 2026](https://guildframe.com/guides/best-shopify-themes-for-board-games)
 - [Shopify Developer vs DIY Theme](https://guildframe.com/guides/shopify-developer-vs-diy-theme)

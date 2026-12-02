@@ -1,7 +1,7 @@
 import type {GuideLayer} from "../guide-visual-layer";
 
 export const layer: GuideLayer = {
-  updated: "2026-11-26",
+  updated: "2026-12-02",
   sections: {
     "short-answer": {
       takeaway: "In Kickstarter vs Gamefound, your audience decides more than the platform. Both take 5%, so start from where your backers already pledge.",
