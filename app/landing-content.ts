@@ -1,5 +1,6 @@
 import type { LandingPageContent } from "./components/SeoLandingPage";
 import { contentDates } from "./content-dates";
+import { brandToLaunch } from "./packages";
 
 function storeContent(
   slug: string,
@@ -50,62 +51,66 @@ function storeContent(
 }
 
 /**
- * The board game page owns one question: what a Shopify theme has to show
- * for a board game catalog. Theme picks live in the best themes guide,
- * page copy in the product page checklist and catalog structure in the
- * expansions guide.
+ * The board game page is the service page: Umair and his team plan and set up
+ * a board game Shopify store after the campaign. Theme comparisons live in the
+ * best themes guide, page copy in the product page checklist and catalog
+ * structure in the expansions guide.
  */
 export const boardGameContent = storeContent(
   "shopify-theme-for-board-games", "board game", "board-games",
   "core games, expansions and bundles", contentDates.boardGames,
   [
-    { title: "An edition selector with contents beside it", copy: "The standard and deluxe boxes need their contents shown next to the choice, not in a separate tab." },
-    { title: "An expansion block that names the base game", copy: "Every expansion page needs a visible line naming the game it requires, linked to that product." },
-    { title: "Player count and play time near the price", copy: "These decide fit, so the theme should show them on the first screen, ideally from metafields." },
-    { title: "Preorder labels the buyer cannot miss", copy: "Stock ready to ship and preorders need different wording beside the button, including in a mixed cart." },
+    { title: "A catalog plan before anything is built", copy: "Every core game, edition, expansion, add on and bundle sorted into Shopify products, variants or bundles, with titles and SKUs that match your campaign." },
+    { title: "Product pages from your campaign material", copy: "Your artwork and approved copy adapted into product pages with price, edition choice and delivery timing on the first screen, and the full contents list below." },
+    { title: "Theme setup for a board game catalog", copy: "A suitable Shopify theme set up to show edition contents, the base game line on every expansion, player count and play time, and preorder wording beside the button." },
+    { title: "The store pages buyers look for", copy: "Homepage, collections, about, FAQ, contact, shipping and returns, as listed in the agreed brief." },
+    { title: "Backer reward mapping, if orders sync", copy: "If backer rewards ship through Kickstarter's Shopify app, the products are built first so each reward maps to them, and one backer order is tested item by item." },
+    { title: "Testing and handoff", copy: "Real products checked on a phone and desktop through cart, checkout and notifications. The store opens after you approve it, with access, files and notes handed over." },
   ],
   { src: "/images/pdp-board-game-store-responsive-v2.jpg", width: 1586, height: 992, alt: "Studio concept Shopify product page for a fictional board game on desktop and phone, with an edition choice, stock status and delivery line" },
   {
-    title: "Shopify theme setup",
-    highlight: "for board games.",
-    answer: "A Shopify theme for board games has to show four things well: an edition selector with contents beside it, an expansion block naming the base game, player count and play time near the price, and clear preorder labels. Plan your board game store around those, then pick and set up a theme that shows them without custom code.",
-    audience: "Theme requirements for a board game catalog",
+    title: "Plan your board game",
+    highlight: "Shopify store.",
+    answer: "Umair and his team plan and set up a Shopify store for your board game after the campaign: the catalog of core games, editions, expansions and bundles, product pages built from your campaign material, a theme set up to show them and a tested checkout. A store is quoted on its own after we review your products, and it stays in your own Shopify account.",
+    audience: "Board game store setup after a campaign",
+    heroLink: { label: "Comparing themes yourself? Read the theme guide", href: "/guides/best-shopify-themes-for-board-games" },
     benefits: [
-      { title: "Test with your real game", copy: "Load one base game, one deluxe edition and one expansion into a theme trial before paying for it." },
-      { title: "Check the four board game needs", copy: "Edition contents, the base game line, fit facts and preorder wording should all show without code." },
-      { title: "Set it up once, reuse it", copy: "Store the shared facts in metafields so every new expansion page fills itself in." },
+      { title: "For creators with a funded game", copy: "Your campaign has funded, or is about to, and you want one place to sell the game afterwards. You have final artwork, a product list and someone handling shipping." },
+      { title: "For catalogs with more than one box", copy: "A core game, a deluxe edition, expansions, add ons or bundles that a new buyer has to tell apart without reading the campaign page." },
+      { title: "For stores you keep", copy: "The store is built in your Shopify account. It is not a theme purchase: the work is scoped to your catalog and handed over when it opens." },
     ],
-    proofTitle: "What a board game theme has to display",
-    proofCopy: "A shirt has a size and a color. A board game has editions, a base game it depends on and a contents list, so the theme needs to show more than a photo and a price. These are the four things we check first.",
-    visualHeading: "Test a theme in five checks",
+    proofTitle: "What the store setup includes",
+    proofCopy: "Every store project is scoped to your catalog. The proposal names the products, pages, theme work, apps, review rounds and support period it covers, so you know what is included before work starts.",
+    visualHeading: "Included, and what stays with you",
     visual: {
-      kind: "steps",
-      title: "One real game tells you more than a theme demo",
-      steps: [
-        { label: "Load a base game with two editions", detail: "Does the selector show what each box contains?" },
-        { label: "Load one expansion", detail: "Can you show the base game line without code?" },
-        { label: "Add player count and play time", detail: "Do they appear near the price on a phone?" },
-        { label: "Mark one item as a preorder", detail: "Is the delivery wording visible beside the button?" },
-        { label: "Open the cart with both", detail: "Can a buyer tell what ships now and what ships later?" },
+      kind: "compare",
+      title: "The brief sets out who handles each part",
+      columns: [
+        { name: "Umair and his team", points: ["Catalog plan, titles and SKUs", "Product pages and store pages", "Theme setup, metafields and agreed apps", "Testing on a phone and desktop"], verdict: "Named in the store proposal", highlight: true },
+        { name: "You and your suppliers", points: ["Shopify plan, paid theme and app subscriptions", "Inventory, delivery, tax and shipping facts", "Fulfillment and shipping of orders", "Final approval before the store opens"], verdict: "Kept visible in the budget" },
+        { name: "Outside this service", points: ["Custom apps", "Warehouse integrations", "Ongoing ad management"], verdict: "Needs another supplier" },
       ],
-      source: "Guildframe review method for store themes",
+      source: "Guildframe store planning scope",
     },
     steps: [
-      { title: "Send the catalog", copy: "Share the campaign link, the products that stay on sale and any theme you are already trying." },
-      { title: "Agree the theme work", copy: "We list which of the four board game needs the theme covers and which need a section, app or metafield." },
-      { title: "Set up and review", copy: "We test the real products on a phone, then you approve the store before it opens." },
+      { title: "Send the brief", copy: "Your campaign link, product list with prices and stock status, final artwork, shipping regions, target opening date and budget. Mark anything still unconfirmed." },
+      { title: "Get the scope and quote", copy: "We review the catalog and send a proposal naming the products, pages, theme work, apps and review rounds, with the price and timing." },
+      { title: "Build, test and open", copy: "Products first, then pages and theme. You review the store on a phone and desktop, and it opens only after you approve it." },
     ],
     faqs: [
-      { question: "What should a Shopify theme for board games include?", answer: "An edition selector with contents beside it, a visible line naming the base game on every expansion, player count and play time near the price, and clear preorder wording beside the button. Test all four with your own products before paying for a theme." },
-      { question: "Which Shopify theme is best for board games?", answer: "It depends on the catalog size and how much you want to customize. Our best Shopify themes for board games guide compares six options, and this page lists what to test in any of them." },
-      { question: "Do I need a custom theme for a board game store?", answer: "Not always. Most of the four board game needs can be met with a suitable theme, metafields and an app or two. Record the gaps from a theme trial before commissioning custom development." },
-      { question: "Can Guildframe set up the theme?", answer: "We adapt campaign artwork and product content and organize the post campaign handoff. Optional Shopify theme setup is scoped under a separate brief, with price, timing and software costs agreed after reviewing the catalog." },
+      { question: "What does board game Shopify store setup include?", answer: "A catalog plan for your core games, editions, expansions and bundles, product pages built from your campaign material, store pages such as shipping, returns and FAQ, theme setup, backer reward mapping if orders sync, and testing before you approve the store. The proposal lists exactly what your project covers." },
+      { question: "How much does a board game Shopify store cost?", answer: `A store is quoted on its own after we review your products, pages and apps, because a small catalog and a store with editions, bundles and backer order sync are different jobs. Shopify plans, paid themes and apps are separate costs. If you are starting before your campaign, ${brandToLaunch.name} is ${brandToLaunch.priceText} and includes a website of up to five pages.` },
+      { question: "Which Shopify theme will you use?", answer: "One that fits your catalog. We load a base game, a deluxe edition and an expansion into a theme trial before committing, and note any gaps a section, app or metafield has to fill. If you want to compare themes yourself, our best Shopify themes for board games guide covers that." },
+      { question: "Do I need a custom theme for a board game store?", answer: "Not always. Most board game needs can be met with a suitable theme, metafields and an app or two. Record the gaps from a theme trial before commissioning custom development." },
+      { question: "Can backer rewards ship through the store?", answer: "Yes, through Kickstarter's official Shopify app, listed on July 31, 2026. It matches each reward to products and variants that already exist, so we build the catalog before the first sync and test one backer order item by item." },
+      { question: "Do you handle fulfillment and shipping?", answer: "No. Your production and fulfillment team confirms inventory, delivery, tax and shipping facts. We put them into the store and check that each order reaches whoever ships it." },
     ],
     related: [
-      { title: "Compare six Shopify themes", copy: "Named theme picks for board game catalogs, with what each one suits.", href: "/guides/best-shopify-themes-for-board-games" },
-      { title: "Plan expansions and bundles", copy: "Decide what is a product, a variant or a bundle before setting up the theme.", href: "/guides/sell-board-game-expansions-add-ons-shopify" },
-      { title: "Check each product page", copy: "Seven zones every board game product page needs, from first screen to related products.", href: "/resources/board-game-product-page-checklist" },
-      { title: "Prepare your store brief", copy: "Choose the help you need and gather the inputs for a separate store project.", href: "/done-for-you-shopify-store" },
+      { title: "Compare Shopify themes for board games", copy: "Six named themes compared by catalog size and setup work, if you are choosing a theme yourself.", href: "/guides/best-shopify-themes-for-board-games" },
+      { title: "Plan expansions and bundles", copy: "Decide what is a product, a variant or a bundle before anything is built.", href: "/guides/sell-board-game-expansions-add-ons-shopify" },
+      { title: "Check each product page", copy: "Seven zones every board game product page needs, and where campaign sections go.", href: "/resources/board-game-product-page-checklist" },
+      { title: "Use the free store checklist", copy: "Check the catalog, content, shipping, mobile pages and complete order path before opening.", href: "/resources/board-game-shopify-store-checklist" },
+      { title: "Prepare your store brief", copy: "What to send, how the scope is agreed and how a store project is quoted.", href: "/done-for-you-shopify-store" },
     ],
   },
 );

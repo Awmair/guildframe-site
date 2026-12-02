@@ -30,6 +30,8 @@ export type LandingPageContent = {
   visual?: GuideVisualData;
   /** Optional heading for the infographic section. */
   visualHeading?: string;
+  /** Optional secondary hero link; defaults to the free store checklist. */
+  heroLink?: { label: string; href: string };
 };
 
 export function SeoLandingPage({ content }: { content: LandingPageContent }) {
@@ -104,7 +106,7 @@ export function SeoLandingPage({ content }: { content: LandingPageContent }) {
           <p className="sh-lead">{content.answer}</p>
           <div className="sh-actions">
             <Link className="w-btn w-btn--coral" href="/done-for-you-shopify-store" data-title="Shopify store planning" data-analytics-event="service_interest" data-analytics-label="Plan my store brief" data-analytics-location={`${content.slug} hero`}><Roll>Plan my store brief</Roll><Icon name="arrow" /></Link>
-            <Link className="w-link" href="/resources/board-game-shopify-store-checklist">Use the free store checklist</Link>
+            <Link className="w-link" href={content.heroLink?.href ?? "/resources/board-game-shopify-store-checklist"}>{content.heroLink?.label ?? "Use the free store checklist"}</Link>
           </div>
           <ul className="sh-meta">
             <li>Separate store brief</li>

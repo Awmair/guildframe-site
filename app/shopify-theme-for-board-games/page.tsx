@@ -5,9 +5,9 @@ import { pageMetadata } from "../site-config";
 export const metadata = pageMetadata({
   title: "Shopify Theme and Store Setup for Board Games",
   description:
-    "What a Shopify theme for board games must show, from edition contents and the base game line to player count and preorder labels, and how to test one.",
+    "Umair and his team plan and set up your board game Shopify store after the campaign: catalog, product pages, theme and checkout, quoted on its own.",
   path: "/shopify-theme-for-board-games",
-  keywords: ["Shopify theme for board games", "board game Shopify theme", "Shopify theme setup for board games", "tabletop Shopify theme"],
+  keywords: ["Shopify theme for board games", "board game Shopify store setup", "Shopify theme setup for board games", "Shopify store after Kickstarter"],
 });
 
 export default function BoardGameThemePage() {

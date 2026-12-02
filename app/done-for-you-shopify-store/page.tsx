@@ -116,9 +116,9 @@ export default function Page() {
           <p>
             Compare <Link href="/guides/best-shopify-themes-for-board-games">Shopify themes for board games</Link>{" "}
             and <Link href="/guides/shopify-developer-vs-diy-theme">hiring a developer versus building yourself</Link>{" "}
-            if you are still choosing the route. The four things any board game
-            theme has to show are listed in{" "}
-            <Link href="/shopify-theme-for-board-games">Shopify theme setup for board games</Link>.
+            if you are still choosing the route. For what a board game store
+            project covers, from the catalog plan to theme setup, see{" "}
+            <Link href="/shopify-theme-for-board-games">board game Shopify store setup</Link>.
           </p>
         </section>
         <section>
