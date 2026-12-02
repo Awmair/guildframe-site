@@ -32,7 +32,7 @@ export const launchServices: CampaignPage[] = [
   },
   {
     slug: "kickstarter-advertising", title: "Kickstarter Advertising Agency: Tabletop Games",
-    description: "Kickstarter advertising for first time creators, run by Umair: ad creative, capped tests and clear reports. An add on, quoted on top of a $2,500 or $3,500 package.",
+    description: "Kickstarter ads for first time creators, run by Umair: ad creative, capped tests and clear reports. An add on, quoted on top of a $2,500 or $3,500 package.",
     headline: "Kickstarter advertising", accent: "for first time creators.", image: "card-games",
     lead: "Guildframe runs Kickstarter ads for first time creators as an add on to a campaign package. Umair makes the ad creative, runs capped tests and reports what the spend brought in, and the work is quoted on top of Creator Launch ($2,500) or Founder Launch ($3,500). Ad spend stays separate in your own account, and we do not run large ad managed launches.",
     faqs: adsFaqs, visuals: [adPageResults, adsFit],
