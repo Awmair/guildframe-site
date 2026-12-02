@@ -89,7 +89,7 @@ export const layer: GuideLayer = {
         id: "backer-tracker",
         title: "A first 100 backers tracker, ring by ring",
         paragraphs: [
-          "Keep one sheet with a row for every person you can name, grouped by ring. The goal is not a big number on day one. It is knowing who each early backer is and what you asked them to do.",
+          "Keep one sheet with a row for every person you can name, grouped by ring. For each early backer, you should know who they are and what you asked them to do.",
           "This guide is about finding those first people by name. To turn your funding goal into a follower target, see [how many Kickstarter followers you need](/guides/kickstarter-followers-before-launch). For the full marketing plan around them, see [how to market a Kickstarter](/guides/how-to-market-a-kickstarter).",
         ],
         table: {

@@ -28,8 +28,8 @@ export const guide: LaunchGuide = {
       id: "short-answer",
       title: "The short answer: pay for the work you can't do",
       paragraphs: [
-        "Every option builds the same thing: a campaign page, usually a video, and a plan for getting backers to it. What changes is who does the work, who manages it and how you pay.",
-        "The right choice depends on three things you already know: your time, your budget and which skills you are missing.",
+        "All four options build a campaign page, usually a video, and a plan for getting backers to it. They differ in who does the work, who manages it and how you pay.",
+        "Your time, your budget and the skills you are missing decide which one fits.",
       ],
       visual: {
         kind: "compare",
@@ -47,7 +47,7 @@ export const guide: LaunchGuide = {
       id: "comparison",
       title: "Side by side: cost drivers, control, speed and risk",
       paragraphs: [
-        "The table compares the four options on what matters before you sign. We only quote our own prices; for the others, it shows what pushes the cost up or down.",
+        "We only quote our own prices. For the other options, the table shows what pushes the cost up or down.",
       ],
       table: {
         headers: ["What to compare", "DIY", "Freelancer", "Design studio", "Full service agency"],
@@ -56,7 +56,7 @@ export const guide: LaunchGuide = {
           ["Your cash outlay", "Lowest", "Varies by quote", "Guildframe: $2,500 or $3,500", "Highest, plus ad spend"],
           ["Control", "Full", "High: you direct each piece", "Shared: you approve the strategy and each draft", "Lowest: you approve, they run it"],
           ["Speed", "Slowest unless you already have the skills", "Fast for one piece, slow to join many pieces", "Steady: one team on a dated plan", "Depends on the prelaunch length they recommend"],
-          ["Main risk", "A page that reads unclearly on a phone", "Pieces that do not fit together", "Choosing a studio when you really need daily ads run", "Paying a share of pledges your own audience brought"],
+          ["Main risk", "A page that reads unclearly on a phone", "Pieces that do not fit together", "Choosing a studio when you need daily ads run", "Paying a share of pledges your own audience brought"],
           ["Best for", "Small projects and creators with design skills", "Creators who need one skill", "First time creators who need a clear page and video", "Launches with a real ad budget"],
         ],
       },
@@ -73,7 +73,7 @@ export const guide: LaunchGuide = {
         title: "Agency, studio, freelancer or DIY?",
         start: "You need a Kickstarter page and a plan to launch it",
         nodes: [
-          { question: "Do you have the time and skills to write, design and set up the page yourself?", yes: "DIY, then get honest feedback before launch", no: "Go on" },
+          { question: "Do you have the time and skills to write, design and set up the page yourself?", yes: "DIY, then test the page on strangers before launch", no: "Go on" },
           { question: "Is only one piece missing, such as graphics, copy or the video?", yes: "Hire a freelancer for that piece", no: "Go on" },
           { question: "Do you need prelaunch, ads and the live campaign run for you, with budget to spend on ads?", yes: "Hire a full service agency", no: "Go on" },
           { question: "Do you want strategy, page and video built together for a price agreed up front?", yes: "Hire a design studio", no: "Mix: DIY the parts you can, hire for the rest" },
@@ -102,7 +102,7 @@ export const guide: LaunchGuide = {
       title: "When a freelancer is the right call",
       paragraphs: [
         "A freelancer is a good choice when one skill is missing. If your copy is strong but your graphics are weak, hire a designer for the graphics and keep the rest.",
-        "The catch is that you become the project manager. With a writer, a designer and a video editor, you write three briefs and make sure the pieces match. A clear [campaign brief](/guides/kickstarter-campaign-brief) saves rounds of changes.",
+        "You also become the project manager. With a writer, a designer and a video editor, you write three briefs and make sure the pieces match. A clear [campaign brief](/guides/kickstarter-campaign-brief) saves rounds of changes.",
       ],
       visual: {
         kind: "tips",
@@ -160,7 +160,7 @@ export const guide: LaunchGuide = {
       id: "mix",
       title: "You can mix the options",
       paragraphs: [
-        "These are not either or choices. Plenty of creators run their own prelaunch emails and hire for the page, or build the page themselves and hire a freelancer for the video. Hero Time's consultant list puts independent crowdfunding consultants at about $20 to $75 an hour, which suits a creator who wants advice while doing the work.",
+        "Plenty of creators run their own prelaunch emails and hire for the page, or build the page themselves and hire a freelancer for the video. Hero Time's consultant list puts independent crowdfunding consultants at about $20 to $75 an hour, which suits a creator who wants advice while doing the work.",
         "Whatever you pick, Kickstarter's fee is the same: 5% of the funds raised, plus payment processing of 3% and $0.20 per pledge for a US project, charged only if you fund.",
       ],
       takeaway: "Mix DIY, freelancers and a studio as your budget allows. Kickstarter's 5% fee and processing apply either way.",

@@ -28,7 +28,7 @@ export const guide: LaunchGuide = {
       title: "Kickstarter fees at a glance: how much does Kickstarter take?",
       paragraphs: [
         "Kickstarter takes 5% of the total you raise, plus a payment processing fee on every pledge. For a US project, processing is 3% plus $0.20 per pledge, and pledges under $10 use a micropledge rate of 5% plus $0.05. If the project does not reach its goal, nobody is charged and Kickstarter takes nothing.",
-        "So what percentage does Kickstarter take in practice? On pledges of $10 or more, plan on about 8% of the money plus 20 cents a backer. The table shows each charge, then a $10,000 example. Rates outside the US differ, so check your country on Kickstarter's fee page before you set a goal.",
+        "On pledges of $10 or more, plan on about 8% of the money plus 20 cents a backer. The table shows each charge, then a $10,000 example. Rates outside the US differ, so check your country on Kickstarter's fee page before you set a goal.",
       ],
       table: {
         headers: ["Kickstarter charge", "US rate", "When it applies"],
@@ -46,7 +46,7 @@ export const guide: LaunchGuide = {
       id: "ten-thousand-example",
       title: "How much does Kickstarter take from $10,000?",
       paragraphs: [
-        "Here is an illustrative US example, not a quote: a project raises exactly $10,000 from 200 backers, an average pledge of $50, and every pledge collects.",
+        "This illustrative US example is not a quote. A project raises exactly $10,000 from 200 backers, an average pledge of $50, and every pledge collects.",
         "The 5% platform fee is $500. Processing is 3% of $10,000, which is $300, plus $0.20 on each of the 200 pledges, which is $40. Kickstarter's charges total $840, and about $9,160 reaches your bank before you pay for making, shipping or anything else. With more, smaller pledges the fixed 20 cents adds up faster, so the same $10,000 from 1,000 backers at $10 costs $1,000 in fees.",
       ],
       table: {

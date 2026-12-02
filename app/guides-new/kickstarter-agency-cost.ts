@@ -32,7 +32,7 @@ export const guide: LaunchGuide = {
       title: "The short answer: scope sets the price",
       paragraphs: [
         "There is no standard price for a Kickstarter agency, because the word covers very different jobs. One agency designs your campaign page. Another runs your ads for four months and takes a share of every pledge.",
-        "So the first question is what you are buying. Once two quotes cover the same work, the numbers become easy to compare. The figures below are the public ones we could find, each labelled with who published it.",
+        "Start with what you are buying. Once two quotes cover the same work, the numbers are easy to compare. Below are the public figures we found, each labelled with who published it.",
       ],
       visual: {
         kind: "stats",
@@ -72,7 +72,7 @@ export const guide: LaunchGuide = {
       id: "scope-types",
       title: "DIY, freelancer, design studio or full service agency",
       paragraphs: [
-        "These are the four ways first time creators usually get a campaign built. Each one moves cost, time and risk to a different place, so the cheapest cash option is not always the cheapest overall.",
+        "First time creators usually get a campaign built in one of four ways. Each puts the cost, time and risk in a different place, so the lowest cash price is not always the cheapest overall.",
         "We only put a price on our own row. Freelancer and agency prices vary too much to average, so the table shows what drives each one instead.",
       ],
       visual: {
@@ -120,7 +120,7 @@ export const guide: LaunchGuide = {
     },
     {
       id: "commission",
-      title: "How commission pricing really works",
+      title: "How commission pricing works",
       paragraphs: [
         "Commission sounds safest because you pay when it works, and for some campaigns it is the right call. Kickstarter's partnership post with Jellop describes this model: Jellop charges a percentage of the revenue directly attributable to its work, with no upfront or setup fee. The post does not state the percentage, so ask for it in writing.",
         "The question to settle is attribution. Ask how the agency decides which pledges it brought in: tracked ad clicks, a referral link, or every pledge after a certain date. On a large campaign, a few points of commission can cost more than a flat fee would have.",
@@ -149,7 +149,7 @@ export const guide: LaunchGuide = {
       ],
       visual: {
         kind: "compare",
-        title: "Same word, different jobs: compare the scope before the price",
+        title: "Compare the scope before the price",
         columns: [
           { name: "Consultant", points: ["Advice and calls", "You do the work", "Hero Time cites about $20 to $75 an hour"], verdict: "Hourly" },
           { name: "Guildframe", points: ["Strategy, page and video", "Founder Launch adds branding and a website", "Ads and live management quoted separately"], verdict: "$2,500 or $3,500", highlight: true },
@@ -187,7 +187,7 @@ export const guide: LaunchGuide = {
       id: "not-included",
       title: "What is extra on almost every agency quote",
       paragraphs: [
-        "Several large costs sit outside nearly every agency price, and a proposal that blurs them is hard to compare. Add the same numbers to every quote you compare.",
+        "Several large costs sit outside nearly every agency price, and a proposal that blurs them is hard to compare. Add the same figures for them to every quote.",
         "Kickstarter's own fee is the one you can calculate exactly: 5% of the total raised, plus payment processing of 3% and $0.20 per pledge for a US project. Nothing is charged if the project does not fund. Our [Kickstarter fees guide](/guides/kickstarter-fees) works through the math.",
       ],
       list: [
@@ -233,7 +233,7 @@ export const guide: LaunchGuide = {
           { label: "Check ownership", detail: "Confirm who owns the files, ad account and email list at the end." },
         ],
       },
-      takeaway: "Same scope, one model, same extras, clear ownership. Then the cheaper Kickstarter agency quote is usually obvious.",
+      takeaway: "Once every quote covers the same scope, fee model, extras and ownership terms, the cheaper Kickstarter agency is usually obvious.",
     },
   ],
   faqs: [

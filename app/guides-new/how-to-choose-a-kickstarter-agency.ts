@@ -14,7 +14,7 @@ export const guide: LaunchGuide = {
   seoTitle: "How to Choose a Kickstarter Agency (Checklist)",
   description: "How to choose a Kickstarter agency or campaign designer: what to check, the questions to ask on the call, red flags and a side by side comparison.",
   tag: "Budget planning",
-  answer: "Choose a Kickstarter agency on evidence, not promises. Ask for links to past campaigns with public results and the agency's exact role on each, find out who will do the work, and get the scope, fee structure, timeline and your own homework in writing before you pay. Walk away from anyone who guarantees funding. Then match the agency to the job: a design studio for the page and video, or a full service agency if you need ads and the live campaign run for you.",
+  answer: "Judge a Kickstarter agency by campaigns you can check yourself. Ask for links to past campaigns with public results and the agency's exact role on each, find out who will do the work, and get the scope, fee structure, timeline and your own homework in writing before you pay. Walk away from anyone who guarantees funding. Then match the agency to the job: a design studio for the page and video, or a full service agency if you need ads and the live campaign run for you.",
   relatedSlugs: ["kickstarter-agency-cost", "kickstarter-agency-vs-freelancer-vs-diy", "choose-board-game-kickstarter-marketing-agency", "kickstarter-campaign-brief"],
   servicePath: "/campaign-design",
   serviceLabel: "Kickstarter campaign design for products, games and books",
@@ -27,7 +27,7 @@ export const guide: LaunchGuide = {
   sections: [
     {
       id: "short-answer",
-      title: "The short answer: proof, people and paper",
+      title: "The short answer: check before you pay",
       paragraphs: [
         "A good Kickstarter agency can show you real campaigns, tell you who will do your work, and put everything you are paying for in writing. If any of those three is missing, keep looking.",
         "Before you compare agencies, decide what kind of help you need. Most first time creators need a clear page and video more than they need a team running ads.",
@@ -43,7 +43,7 @@ export const guide: LaunchGuide = {
         ],
         end: "Shortlist two or three providers of that type and run the checklist below",
       },
-      takeaway: "Decide the kind of help first, then judge each Kickstarter agency on proof, people and paper.",
+      takeaway: "Decide the kind of help first. Then check each Kickstarter agency's past campaigns, team and written terms.",
     },
     {
       id: "checklist",
@@ -68,15 +68,15 @@ export const guide: LaunchGuide = {
         "Timeline: the dates for each draft and review, worked back from your launch",
         "What you must provide: product images, footage, facts, prices and approvals",
       ],
-      takeaway: "Proof you can open, people you can name and a scope you can sign. That is the whole Kickstarter agency checklist.",
+      takeaway: "Put every agency's answers in one table. A gap on campaign links, named people or a written scope is reason enough to keep looking.",
     },
     {
       id: "check-proof",
       title: "Check the past campaigns yourself",
       paragraphs: [
         "Open every campaign an agency shows you. The Kickstarter page lists the backers and the total pledged, so you can see the result without trusting a screenshot.",
-        "Then ask what the agency actually did. A funded campaign tells you the project worked; it does not tell you whether the agency wrote the page, ran the ads or only made one graphic.",
-        "Here is what that looks like for us. Umair and his team designed the campaign page for RaceBox Micro, a GPS data board. On Kickstarter, 1,013 backers pledged $122,811. That is the client's result, and the page was one part of it; the product and the team's audience did the rest. Our [past work](/work) lists each campaign with our role.",
+        "Then ask what the agency did on it. A funded campaign shows the project worked. It does not show whether the agency wrote the page, ran the ads or made one graphic.",
+        "We hold our own work to the same test. Umair and his team designed the campaign page for RaceBox Micro, a GPS data board. On Kickstarter, 1,013 backers pledged $122,811. That is the client's result, and the page was one part of it; the product and the team's audience did the rest. Our [past work](/work) lists each campaign with our role.",
       ],
       visual: {
         kind: "steps",
@@ -95,7 +95,7 @@ export const guide: LaunchGuide = {
       id: "questions",
       title: "Questions to ask on the call",
       paragraphs: [
-        "A short call tells you most of what you need. Ask these questions, take notes, and ask for the answers again in the written proposal.",
+        "A short call covers most of this. Take notes, then check that the written proposal gives the same answers.",
       ],
       table: {
         headers: ["Question", "A good answer sounds like"],
@@ -112,7 +112,7 @@ export const guide: LaunchGuide = {
           ["What happens if we miss the launch date?", "How rescheduling works and what it costs"],
         ],
       },
-      takeaway: "Ask the same ten questions to every Kickstarter agency, and get the answers repeated in the written proposal.",
+      takeaway: "Ask every Kickstarter agency the same ten questions, so their answers line up side by side.",
     },
     {
       id: "red-flags",
@@ -135,7 +135,7 @@ export const guide: LaunchGuide = {
       id: "compare-options",
       title: "Agency, studio, freelancer or DIY at a glance",
       paragraphs: [
-        "Sometimes the right answer is not an agency at all. This table puts the four options side by side. Our [agency vs freelancer vs DIY guide](/guides/kickstarter-agency-vs-freelancer-vs-diy) goes deeper on each.",
+        "You may not need an agency at all. This table puts the four options side by side. Our [agency vs freelancer vs DIY guide](/guides/kickstarter-agency-vs-freelancer-vs-diy) goes deeper on each.",
       ],
       table: {
         headers: ["What to compare", "DIY", "Freelancer", "Design studio", "Full service agency"],
@@ -151,7 +151,7 @@ export const guide: LaunchGuide = {
     },
     {
       id: "guildframe-fit",
-      title: "Where Guildframe fits, honestly",
+      title: "Where Guildframe fits",
       paragraphs: [
         "Guildframe is a campaign design studio. Umair and his team plan the launch and build the campaign page and video for products, games and books. We are not the right choice for a large launch that needs a team running ads every day.",
         "Creator Launch is $2,500 for the strategy, the campaign page and the video, made from the product images and videos you provide. Founder Launch is $3,500 and adds branding and a website of up to five pages. Ad management, prelaunch emails and live campaign management are quoted as extras if you want them.",

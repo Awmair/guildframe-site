@@ -55,8 +55,8 @@ export const guide: LaunchGuide = {
       id: "product-category-benchmark",
       title: "Product category benchmark: success rate and money per campaign",
       paragraphs: [
-        "This table puts the two sourced views of each product category side by side: how often projects in it reached their goal over the long run, and how much successful campaigns raised in Q1 2026. The last column is our own division of the Q1 total by the number of campaigns counted, so read it as a rough average, not a typical result.",
-        "Technology is the clearest example of why both columns matter. It funds least often of any category in the long run data, yet the campaigns that do fund raise far more than anything else. Design products sit between the two, and comics fund often but raise smaller amounts. For tabletop games project by project, see our [tabletop Kickstarter benchmark](/resources/kickstarter-tabletop-games-benchmark).",
+        "For each product category, the table shows how often projects reached their goal over the long run and how much successful campaigns raised in Q1 2026. The last column is our own division of the Q1 total by the number of campaigns counted, so read it as a rough average, not a typical result.",
+        "Technology shows why you need both columns. It funds least often of any category in the long run data, yet the campaigns that do fund raise far more than anything else. Design products sit between the two, and comics fund often but raise smaller amounts. For tabletop games project by project, see our [tabletop Kickstarter benchmark](/resources/kickstarter-tabletop-games-benchmark).",
       ],
       table: {
         headers: ["Category", "Success rate, 2009 to 2020", "Pledged to successful campaigns, Q1 2026", "Campaigns counted, Q1 2026", "Average per counted campaign"],
@@ -76,7 +76,7 @@ export const guide: LaunchGuide = {
       id: "what-to-measure",
       title: "What to measure for your own category before you launch",
       paragraphs: [
-        "Category averages are a starting point. The numbers that decide your campaign are your own, and you can collect most of them before launch. Use this list beside the benchmark above.",
+        "Your own numbers decide your campaign more than any category average, and you can collect most of them before launch. Use this list beside the benchmark above.",
       ],
       table: {
         headers: ["Measure", "Why it matters", "Where to find it"],

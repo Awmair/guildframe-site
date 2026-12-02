@@ -150,7 +150,7 @@ export default function BestThemesGuide() {
         mobile product discovery and checkout straightforward.
       </ArticleDefinition>
 
-      <h2 id="verdict">The verdict: which Shopify theme fits your board game store</h2>
+      <h2 id="verdict">Which Shopify theme fits your board game store</h2>
       <p>
         Pick by catalog size first and price second. Prices below are as listed on
         the Shopify Theme Store on November 5, 2026, in US dollars, before the
