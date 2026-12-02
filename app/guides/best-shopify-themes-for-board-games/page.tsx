@@ -81,7 +81,7 @@ export default function BestThemesGuide() {
       readTime="10 minute read"
       faqs={faqs}
       related={[
-        { href: "/shopify-theme-for-board-games", label: "Shopify theme setup for board games" },
+        { href: "/shopify-theme-for-board-games", label: "Board game Shopify store setup" },
         { href: "/done-for-you-shopify-store", label: "Plan a Shopify store after your campaign" },
         { href: "/resources/board-game-shopify-store-checklist", label: "Board game Shopify store checklist" },
         { href: "/resources/board-game-product-page-checklist", label: "Board game product page checklist" },
@@ -169,10 +169,9 @@ export default function BestThemesGuide() {
         ]}
       />
       <p>
-        Want the store planned for you instead? See{" "}
-        <Link href="/done-for-you-shopify-store">Shopify store planning after your campaign</Link>, or read what any theme
-        has to show on a{" "}
-        <Link href="/shopify-theme-for-board-games">board game Shopify theme setup</Link> before you shortlist.
+        Want the store planned and set up for you instead? See{" "}
+        <Link href="/shopify-theme-for-board-games">board game Shopify store setup</Link>, where Umair and his
+        team handle the catalog, product pages and theme after your campaign.
       </p>
 
       <h2 id="method">How we evaluated these Shopify themes</h2>
@@ -330,8 +329,8 @@ export default function BestThemesGuide() {
       <p>
         The theme should also support the catalog choices in our guide to
         <Link href="/guides/sell-board-game-expansions-add-ons-shopify"> selling expansions, add ons and bundles on Shopify</Link>.
-        For the four things every board game theme has to display, whichever
-        one you pick, see <Link href="/shopify-theme-for-board-games">Shopify theme setup for board games</Link>.
+        If you would rather have the theme set up for you, see{" "}
+        <Link href="/shopify-theme-for-board-games">board game Shopify store setup</Link>.
       </p>
 
       <ArticleCallout>

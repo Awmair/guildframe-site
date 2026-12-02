@@ -16,22 +16,26 @@ type Faq = { question: string; answer: string };
 type Source = { label: string; publisher: string; href: string };
 
 /** A case study told as a story: dark hero tinted from the artwork, the work large, the process, the quote, then the next project. */
-export function CaseStudyStory({ project: p, path, title, published, updated, readTime, faqs, sources }: {
+export function CaseStudyStory({ project: p, path, title, published, readTime: defaultReadTime, faqs: defaultFaqs, sources }: {
   project: CaseStudy;
   path: string;
   title: string;
   published: string;
-  updated: string;
   readTime: string;
   faqs: Faq[];
   sources: Source[];
 }) {
+  const updated = p.updated;
+  const faqs: Faq[] = "faqs" in p ? [...p.faqs] : defaultFaqs;
+  const readTime = "faqs" in p ? "6 min read" : defaultReadTime;
   const index = caseStudies.findIndex(other => other.slug === p.slug);
   const next = caseStudies[(index + 1) % caseStudies.length];
   const others = caseStudies.filter(other => other.slug !== p.slug && other.slug !== next.slug);
   const hasWalkthrough = p.slug === "scented-realms" || p.slug === "futureproof-terrain";
   const square = Number(p.imageWidth) === Number(p.imageHeight);
-  const toc = [{ id: "role", label: "My contribution" }, { id: "visual-details", label: "Visual details" }, ...(hasWalkthrough ? [{ id: "walkthrough", label: "Campaign walkthrough" }] : []), { id: "presentation", label: "The campaign presentation" }, { id: "takeaway", label: "For your own launch" }];
+  const designed = "designed" in p ? p.designed : undefined;
+  const outcome = "outcome" in p ? p.outcome : undefined;
+  const toc = [{ id: "role", label: "My contribution" }, ...(designed ? [{ id: "designed", label: "What was designed" }] : []), { id: "visual-details", label: "Visual details" }, ...(hasWalkthrough ? [{ id: "walkthrough", label: "Campaign walkthrough" }] : []), { id: "presentation", label: "The campaign presentation" }, ...(outcome ? [{ id: "outcome", label: "Outcome" }] : []), { id: "takeaway", label: "For your own launch" }];
   const servicePath = siteConfig.purchasePath;
   const serviceLabel = "Explore launch services";
 
@@ -84,6 +88,11 @@ export function CaseStudyStory({ project: p, path, title, published, updated, re
           <div className="wk-prose"><p>{p.role}</p><p className="wk-credit">{p.credit}</p></div>
         </section>
 
+        {designed && <section className="wk-wrap wk-process" aria-labelledby="designed">
+          <h2 className="wk-h2 wk-process-title" id="designed">What was designed</h2>
+          <ol className="wk-decisions">{designed.map(item => <li key={item.title}><h3>{item.title}</h3><p>{item.copy}</p></li>)}</ol>
+        </section>}
+
         <section className="wk-details" aria-labelledby="visual-details">
           <div className="wk-wrap wk-split">
             <h2 className="wk-h2" id="visual-details">{p.proofLabel}</h2>
@@ -107,6 +116,11 @@ export function CaseStudyStory({ project: p, path, title, published, updated, re
           <h2 className="wk-h2 wk-process-title" id="presentation">{p.headline}</h2>
           <ol className="wk-decisions">{p.decisions.map(decision => <li key={decision.title}><h3>{decision.title}</h3><p>{decision.copy}</p></li>)}</ol>
         </section>
+
+        {outcome && <section className="wk-wrap wk-split" aria-labelledby="outcome">
+          <h2 className="wk-h2" id="outcome">Outcome</h2>
+          <div className="wk-prose">{outcome.map(line => <p key={line}>{line}</p>)}</div>
+        </section>}
 
         {p.testimonial && <figure className="wk-quote">
           <div className="wk-wrap">

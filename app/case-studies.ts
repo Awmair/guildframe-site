@@ -7,6 +7,7 @@ export const workPublishedDate = contentDates.workPublished;
 const projectNotes = [
   {
     slug: "scented-realms",
+    updated: workDate,
     imageWidth: 1400,
     imageHeight: 788,
     proofLabel: "Details from the campaign artwork",
@@ -34,6 +35,7 @@ const projectNotes = [
   },
   {
     slug: "futureproof-terrain",
+    updated: workDate,
     imageWidth: 1400,
     imageHeight: 788,
     proofLabel: "Details from the original campaign artwork",
@@ -61,6 +63,7 @@ const projectNotes = [
   },
   {
     slug: "quiver-time",
+    updated: workDate,
     imageWidth: 1400,
     imageHeight: 788,
     proofLabel: "Details from Quiver Time's campaign header",
@@ -88,30 +91,51 @@ const projectNotes = [
   },
   {
     slug: "cryptic-explorers",
+    updated: contentDates.seoRefreshDecember,
     imageWidth: 1400,
     imageHeight: 788,
     proofLabel: "Details from the campaign header",
     proofIntro: "These detail views use the same campaign header shown above. Each focuses on one part of how the game is introduced.",
-    contributionSummary: "Launch facing campaign presentation",
+    contributionSummary: "Campaign page design",
     proofViews: [
       { title: "The box and the figure", copy: "The black game box and a horned figure holding a chalice fill one side of the header. They set the graphic novel atmosphere before a visitor reads a word about the rules.", alt: "Detail of the black Cryptic Explorers game box and a horned figure holding a chalice in the campaign header", position: "0% 50%", scale: 1.04 },
       { title: "Name, genre and table facts", copy: "The logo sits above the line \"Asymmetrical squad tactics and survival horror\", with the player count, play time and age underneath: 2 to 4 players, 1 to 3 hours, 13 and up.", alt: "Detail of the Cryptic Explorers logo, the genre line and the player count, play time and age icons in the campaign header", position: "100% 50%", scale: 1.04 },
     ],
     seoTitle: "Cryptic Explorers Kickstarter Campaign Design Case Study",
-    description: "Cryptic Explorers campaign by Umair: introducing the Cryptonauts, the Goddesses of Death and a survival horror tactics game for 2 to 4 players.",
+    description: "How Umair and his team designed the Kickstarter page for Cryptic Explorers, a survival horror tactics game. Client result: 961 backers pledged $55,686.",
     headline: "Introducing a survival horror world and how it plays.",
-    brief: "Cryptic Explorers is an asymmetrical squad tactics and survival horror game for 2 to 4 players from Tempest Tome Games, created by Maher Sagrillo. Its campaign had to introduce the Cryptonauts, the Goddesses of Death and a gameplay loop led by customization.",
-    role: "I created the launch facing campaign presentation. The page introduces the Cryptonauts, the Goddesses of Death and the customization led gameplay loop in a structured story, and keeps the project's graphic novel atmosphere front and center. The game, its artwork and the Cryptic Explorers identity belong to Tempest Tome Games.",
+    brief: "Umair and his team designed the Kickstarter campaign page for Cryptic Explorers, an asymmetrical squad tactics and survival horror game for 2 to 4 players from Tempest Tome Games, created by Maher Sagrillo. The brief was to introduce the Cryptonauts, the Goddesses of Death and a gameplay loop led by customization, without losing the game's graphic novel atmosphere. The campaign funded, and 961 backers pledged $55,686. That total is Tempest Tome Games' result.",
+    role: "Umair and his team designed the Kickstarter campaign page. The page introduces the Cryptonauts, the Goddesses of Death and the customization led gameplay loop as one structured story, and keeps the project's graphic novel atmosphere front and center. The game, its artwork and the Cryptic Explorers identity belong to Tempest Tome Games.",
+    designed: [
+      { title: "The page order", copy: "Header and table facts first, then the two sides of the game, then how a round plays. Each section gives the next one its context." },
+      { title: "The opening header", copy: "The game box, a horned figure holding a chalice, the logo, the line \"Asymmetrical squad tactics and survival horror\" and the table facts: 2 to 4 players, 1 to 3 hours, ages 13 and up." },
+      { title: "The character introductions", copy: "Sections that present the Cryptonauts and the Goddesses of Death before the details of play, so a visitor knows both sides of the asymmetrical game." },
+      { title: "The gameplay explanation", copy: "A section on the customization led gameplay loop, told after the characters so the rules have people to attach to." },
+      { title: "Layout and headings around the art", copy: "Headings and layout that stay out of the way of Tempest Tome Games' artwork, which carries the atmosphere of the page." },
+    ],
     decisions: [
       { title: "Meet the characters before the rules", copy: "The page introduces the Cryptonauts and the Goddesses of Death before the details of play. An asymmetrical game is easier to follow once a visitor has met the characters it is built around." },
       { title: "Tell it as a structured story", copy: "The Cryptonauts, the Goddesses of Death and the customization led gameplay loop are presented as one story rather than a list of features. Each section gives the next one its context." },
+      { title: "Keep the table facts in the header", copy: "Player count, play time and age sit under the logo and genre line. A visitor can tell whether the game suits their group before scrolling into the story." },
       { title: "Keep the graphic novel atmosphere front and center", copy: "The project's art carries the page. Layout and headings stay out of its way, so the atmosphere that sets the game apart is what a visitor remembers." },
+    ],
+    outcome: [
+      "Cryptic Explorers funded on Kickstarter. The public campaign page shows 961 backers pledged $55,686.",
+      "Once the campaign was live, the header carried banners reading Funded In 27 Hours and Unlocking Stretch Goals, the version shown above.",
+      "These are Tempest Tome Games' results. Umair and his team designed the campaign page; this case study does not attribute the campaign total to Guildframe advertising or report an ad return.",
     ],
     lesson: "For a game with asymmetrical sides and a strong art style, introduce the world and its characters first, then explain how a round plays. Let the artwork set the tone, and keep player count, play time and age close to the top.",
     imageContext: "Campaign header image from the Cryptic Explorers Kickstarter page: the game box, a horned figure holding a chalice, player count, play time and age, and banners reading Funded In 27 Hours and Unlocking Stretch Goals.",
-    credit: "Campaign presentation by Umair. The game, its artwork and the Cryptic Explorers identity belong to Tempest Tome Games.",
+    credit: "Campaign page design by Umair and his team. The game, its artwork and the Cryptic Explorers identity belong to Tempest Tome Games.",
     servicePath: "/board-game-kickstarter-campaign-design", serviceLabel: "Campaign design for board games",
     guide: "board-game-kickstarter-gameplay-rulebook", guideLabel: "Explaining gameplay on a campaign page",
+    faqs: [
+      { question: "What did Umair and his team design for Cryptic Explorers?", answer: "The Kickstarter campaign page: the order of the page, the opening header with the table facts, the sections introducing the Cryptonauts and the Goddesses of Death, and the explanation of the customization led gameplay loop. The game, its artwork and its identity belong to Tempest Tome Games." },
+      { question: "How much did Cryptic Explorers raise on Kickstarter?", answer: "The public campaign page shows 961 backers pledged $55,686, and the live header carried a banner reading Funded In 27 Hours. That is Tempest Tome Games' result, not a Guildframe figure." },
+      { question: "Why does the page introduce the characters before the rules?", answer: "Cryptic Explorers is asymmetrical, so the two sides play differently. Meeting the Cryptonauts and the Goddesses of Death first gives the gameplay explanation something to attach to." },
+      { question: "Are these paid advertising results?", answer: "No. This case study describes campaign page design. It does not attribute the campaign total to Guildframe advertising or report an ad return." },
+      { question: "What should I send for a similar board game campaign?", answer: "Your rules, player count, play time, component images, artwork and proposed rewards, sent together. Mark any specification that is still changing, so the page can be planned around what a backer can actually choose." },
+    ],
   },
 ] as const;
 
@@ -120,3 +144,8 @@ export const caseStudies = projectNotes.map((notes, index) => ({
   testimonial: clientTestimonials.find(t => t.project === pastWork[index].name),
   result: campaignResults[pastWork[index].name] as { total: string; creator: string } | undefined,
 }));
+
+/** The review date a case study publishes in its visible date, schema and sitemap entry. */
+export function caseStudyUpdated(slug: string) {
+  return caseStudies.find(study => study.slug === slug)?.updated ?? workDate;
+}

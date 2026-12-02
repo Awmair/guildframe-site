@@ -12,12 +12,13 @@ import { pageMetadata } from "../../site-config";
 export const metadata = pageMetadata({
   title: "Board Game Expansions & Bundles on Shopify",
   description:
-    "Decide when a board game expansion, edition or add on is its own Shopify product, a variant or a bundle, and how to turn pledge tiers into products.",
+    "Decide whether each board game expansion, edition or add on is a Shopify product, variant or bundle, then turn pledge tiers into a catalog buyers follow.",
   path: "/guides/sell-board-game-expansions-add-ons-shopify",
   kind: "article",
   publishedTime: "2026-07-17",
   modifiedTime: contentDates.expansionsAndAddons,
   keywords: [
+    "board game expansion SKU",
     "sell board game expansions Shopify",
     "board game add ons Shopify",
     "Shopify bundles for board games",
@@ -47,9 +48,14 @@ const faqs = [
       "Break each tier into the items it ships, create those items as products or variants, then rebuild only the useful combinations as bundles. If you use Kickstarter's Shopify app, each reward is matched to those products and variants so backer orders arrive with the right items.",
   },
   {
-    question: "How should I show expansion compatibility?",
+    question: "Should campaign add ons stay on sale after the campaign?",
     answer:
-      "Name the required base game, compatible edition and language next to the title and price. Store these facts in metafields so the same line appears on every expansion page without being typed again.",
+      "Keep an add on on sale when it works on its own and you have stock or a preorder plan for it. Leave backer only items, such as promo cards or early bird prices, off the store.",
+  },
+  {
+    question: "Can I sell an expansion as a preorder while the core game is in stock?",
+    answer:
+      "Yes, as two separate products. Label the expansion as a preorder beside its price and keep it out of bundles until it ships, because Shopify bundles do not work with purchase options such as preorders.",
   },
 ];
 
@@ -60,10 +66,10 @@ export default function SellExpansionsAddonsShopifyPage() {
       category="Tabletop catalog structure"
       title="How to Sell Board Game Expansions, Add ons and Bundles on Shopify"
       description="Decide which items are separate products, which are variants and which are bundles, then turn old pledge tiers into a catalog a new buyer can follow."
-      answer="Sell each board game expansion as its own Shopify product with the required base game named beside the price. Use variants only for versions of the same box, use bundles for fixed sets such as core plus expansion, and break pledge tiers into those products instead of copying a tier as a product."
+      answer="Sell each board game expansion as its own Shopify product with the required base game named beside the price. Use variants only for versions of the same box, such as language or deluxe finish. Use bundles for fixed sets such as core plus expansion. Break each pledge tier into those products instead of copying the tier into the store."
       published="2026-07-17"
       updated={contentDates.expansionsAndAddons}
-      readTime="7 minute read"
+      readTime="9 minute read"
       faqs={faqs}
       sources={[
         {
@@ -98,9 +104,11 @@ export default function SellExpansionsAddonsShopifyPage() {
         },
       ]}
       toc={[
+        { id: "scope", label: "What this guide decides" },
         { id: "three-questions", label: "Three questions per item" },
         { id: "models", label: "Product, variant or bundle" },
         { id: "pledge-tiers", label: "Break up the pledge tiers" },
+        { id: "naming", label: "Titles and SKUs" },
         { id: "compatibility", label: "The compatibility line" },
         { id: "collections", label: "Collections and cross links" },
         { id: "catalog-test", label: "Test the catalog" },
@@ -112,6 +120,30 @@ export default function SellExpansionsAddonsShopifyPage() {
         Shopify products, variants and bundles, so a buyer can tell what each item
         is, what it needs and what it works with.
       </ArticleDefinition>
+
+      <h2 id="scope">What this guide decides, and where the others take over</h2>
+      <p>
+        This guide answers one question for every item from your campaign: is it
+        a product, a variant, a bundle or nothing at all in Shopify? Timing and
+        channel questions sit in their own guides, so use the table to find the
+        right one.
+      </p>
+      <ArticleTable
+        caption="Which guide answers which catalog question"
+        headers={["Your question", "Where to read it"]}
+        rows={[
+          ["Is this item a product, a variant or a bundle?", "This guide"],
+          ["How do I take orders for items that have not shipped yet?", "Selling board game preorders on Shopify"],
+          ["Should a late backer order go through Kickstarter or Shopify?", "Late pledges, preorders or Shopify"],
+          ["What goes on each product page once the catalog is set?", "Board game product page checklist"],
+        ]}
+      />
+      <p>
+        For payment timing and stock caps, read{" "}
+        <Link href="/guides/sell-board-game-preorders-on-shopify">how to sell board game preorders on Shopify</Link>.
+        For which system owns a late order, read{" "}
+        <Link href="/guides/kickstarter-late-pledges-vs-shopify">Kickstarter late pledges vs Shopify</Link>.
+      </p>
 
       <h2 id="three-questions">Ask three questions about every item</h2>
       <p>
@@ -211,6 +243,31 @@ export default function SellExpansionsAddonsShopifyPage() {
         Keep every add on as a real product so late changes still map cleanly.
       </ArticleCallout>
 
+      <h2 id="naming">Give every item a title and SKU that sort together</h2>
+      <p>
+        Once each item has a shape, name it so the line reads as one family in
+        search, collections and the Shopify admin. Start every title with the
+        base game name and give every product its own SKU. A bundle has no stock
+        of its own, so it points at the SKUs inside it.
+      </p>
+      <ArticleTable
+        caption="Example naming for a fictional game called Hollow Keep"
+        headers={["Item", "Shopify title", "SKU", "Stock"]}
+        rows={[
+          ["Core game, standard", "Hollow Keep", "HK-CORE-STD", "Own count"],
+          ["Core game, deluxe", "Hollow Keep (variant: Deluxe)", "HK-CORE-DLX", "Own count"],
+          ["First expansion", "Hollow Keep: Sunken Halls Expansion", "HK-EXP-01", "Own count"],
+          ["Playmat add on", "Hollow Keep Playmat", "HK-ACC-MAT", "Own count"],
+          ["Core plus expansion", "Hollow Keep Starter Bundle", "None of its own", "Follows HK-CORE-STD and HK-EXP-01"],
+        ]}
+      />
+      <p>
+        Use the same names in the reward mapping, your fulfillment partner&apos;s
+        records and any backer updates. When the campaign calls an item one thing
+        and the store calls it another, a backer cannot tell whether it is the
+        item they already own.
+      </p>
+
       <h2 id="compatibility">Put the compatibility line beside the price</h2>
       <p>
         An expansion page has one question to answer before the cart: what do I
@@ -242,9 +299,11 @@ export default function SellExpansionsAddonsShopifyPage() {
         <li>Keep cross sells below the product explanation, not above it.</li>
       </ul>
       <p>
-        The theme has to display all of this cleanly, which is what{" "}
-        <Link href="/shopify-theme-for-board-games">Shopify theme setup for board games</Link>{" "}
-        checks.
+        The theme has to display all of this cleanly. To compare themes on that
+        basis, read{" "}
+        <Link href="/guides/best-shopify-themes-for-board-games">the best Shopify themes for board games</Link>.
+        To have the store planned and set up for you, see{" "}
+        <Link href="/shopify-theme-for-board-games">board game Shopify store setup</Link>.
       </p>
 
       <h2 id="catalog-test">Test the catalog, not just the checkout</h2>

@@ -7,7 +7,7 @@ import { contentDates } from "../../content-dates";
 export const metadata = pageMetadata({
   title: "Board Game Shopify Product Page Checklist",
   description:
-    "What a board game product page should include, zone by zone, from price, edition and delivery to player count, contents, proof and a phone check.",
+    "Check one board game Shopify product page zone by zone, and turn campaign sections into product page copy: price, edition, delivery, fit facts and contents.",
   path: "/resources/board-game-product-page-checklist",
   kind: "article",
   publishedTime: "2026-07-17",
@@ -17,6 +17,7 @@ export const metadata = pageMetadata({
     "what should a board game product page include",
     "board game Shopify product page",
     "Shopify product page checklist",
+    "Kickstarter page to Shopify product page",
   ],
 });
 
@@ -41,6 +42,16 @@ const faqs = [
     answer:
       "Put a short gameplay explanation on the page and link to the full rules or a how to play video. The aim is to help the decision without pushing the purchase button far down the page.",
   },
+  {
+    question: "Should I show my Kickstarter funding total on a product page?",
+    answer:
+      "Yes, if you state it exactly as the campaign page shows it, with the backer count and a link to the campaign. Put it in the proof zone below the contents, not in place of the price or delivery line.",
+  },
+  {
+    question: "What does an expansion product page need that a core game page does not?",
+    answer:
+      "A line beside the price naming the base game it requires, linked to that product, plus the compatible edition and language. Everything else follows the same seven zones.",
+  },
 ];
 
 export default function BoardGameProductPageChecklistPage() {
@@ -54,11 +65,11 @@ export default function BoardGameProductPageChecklistPage() {
       sidebarTitle="Page zones"
       category="Shopify product pages"
       title="Board Game Shopify Product Page Checklist"
-      description="One product page, checked from top to bottom. Seven zones, in the order a buyer scrolls, with what each zone has to answer."
+      description="One product page, checked from top to bottom. Seven zones in the order a buyer scrolls, a map for moving campaign sections into them, and a first screen template."
       answer="A board game product page should answer, in scroll order: what is it, which edition, when does it ship, who is it for, what is in the box and why trust it. Put the price, edition choice and delivery timing on the first screen, then the gameplay facts, contents list, proof and shipping answers below."
       published="2026-07-17"
       updated={contentDates.productPageChecklist}
-      readTime="6 minute reference"
+      readTime="8 minute reference"
       faqs={faqs}
       sources={[
         { label: "Product details", publisher: "Shopify Help Center", href: "https://help.shopify.com/en/manual/products/details" },
@@ -68,6 +79,7 @@ export default function BoardGameProductPageChecklistPage() {
       ]}
       toc={[
         { id: "zones", label: "The seven zones" },
+        { id: "from-campaign", label: "From campaign page to product page" },
         { id: "first-screen", label: "Zone 1: first screen" },
         { id: "gallery", label: "Zone 2: gallery" },
         { id: "fit", label: "Zone 3: fit facts" },
@@ -81,7 +93,11 @@ export default function BoardGameProductPageChecklistPage() {
       <p>
         This checklist covers one product page, read from top to bottom. We split
         the page into seven zones because each one answers a different buyer
-        question, and the order matches how people scroll.
+        question, and the order matches how people scroll. Checking the whole
+        store before it opens, including shipping, checkout and search settings?
+        Use the{" "}
+        <Link href="/resources/board-game-shopify-store-checklist">board game Shopify store checklist</Link>{" "}
+        for that, and come back here for each product.
       </p>
       <GuideVisual
         data={{
@@ -105,6 +121,28 @@ export default function BoardGameProductPageChecklistPage() {
         checklist closes.
       </p>
 
+      <h2 id="from-campaign">Move each campaign section into its zone</h2>
+      <p>
+        Most board game product pages start as a copy of the campaign page. The
+        material is good, but it is in the wrong order for someone who has never
+        heard of the game. Use this map to move each campaign section into the
+        zone where a store buyer looks for it.
+      </p>
+      <ArticleTable
+        caption="Where campaign page sections go on a Shopify product page"
+        headers={["Campaign section", "Product page zone", "What changes"]}
+        rows={[
+          ["Header and pitch", "Zone 1: first screen", "Cut to one sentence on what playing feels like, beside the price and delivery line"],
+          ["Reward tiers", "Zone 1 selector and Zone 4 contents", "Tier names become edition names a new buyer understands, each with its own contents list"],
+          ["Stretch goals", "Zone 4: box contents", "Unlocked items listed as plain contents, without goal amounts"],
+          ["Gameplay section", "Zone 3: fit facts", "A short explanation, with the full rules or a how to play video linked"],
+          ["Funding total and backer quotes", "Zone 5: proof", "Stated exactly as published, with the campaign linked"],
+          ["Shipping and risks sections", "Zone 6: delivery and returns", "Rewritten as current regions, timing and the damaged item policy"],
+          ["Creator story", "Below the contents, or the About page", "Kept, but never above the price"],
+          ["Campaign updates and comments", "Not on the product page", "Stay on the campaign"],
+        ]}
+      />
+
       <h2 id="first-screen">Zone 1: the first screen decides the click</h2>
       <p>
         On a phone, the first screen has room for very little. So we keep only the
@@ -122,6 +160,27 @@ export default function BoardGameProductPageChecklistPage() {
         A buyer should never scroll through the creator story to find the price,
         the edition choice or the delivery window.
       </ArticleCallout>
+      <p>
+        Fill in the first screen line by line before writing anything else. The
+        example uses a fictional game.
+      </p>
+      <ArticleTable
+        caption="First screen template, with a fictional example"
+        headers={["Line", "What to write", "Example"]}
+        rows={[
+          ["Title", "The name as printed on the box", "Hollow Keep"],
+          ["One line", "What playing feels like, in one sentence", "Raid a flooded castle as a crew of thieves before the tide returns"],
+          ["Fit facts", "Players, play time and age", "2 to 4 players, 60 minutes, ages 12 and up"],
+          ["Edition choice", "Each option with what it adds", "Standard, or Deluxe with painted miniatures"],
+          ["Status and delivery", "In stock or preorder, and when it ships", "Preorder, expected to ship in March"],
+        ]}
+      />
+      <p>
+        If the item is a preorder, the wording beside the button matters more
+        than anything else on the screen. The{" "}
+        <Link href="/guides/sell-board-game-preorders-on-shopify">board game preorders guide</Link>{" "}
+        covers what that line has to promise.
+      </p>
 
       <h2 id="gallery">Zone 2: every image answers one question</h2>
       <p>
@@ -212,8 +271,10 @@ export default function BoardGameProductPageChecklistPage() {
       <p>
         This page covers one product. For the whole store, use the{" "}
         <Link href="/resources/board-game-shopify-store-checklist">board game Shopify store checklist</Link>,
-        and for what the theme has to support, see{" "}
-        <Link href="/shopify-theme-for-board-games">Shopify theme setup for board games</Link>.
+        and to choose a theme that shows these zones well, compare the{" "}
+        <Link href="/guides/best-shopify-themes-for-board-games">best Shopify themes for board games</Link>.
+        To have the pages built for you, see{" "}
+        <Link href="/shopify-theme-for-board-games">board game Shopify store setup</Link>.
         If you want the product pages written from your campaign material, our{" "}
         <Link href="/post-campaign-support">post campaign support</Link>{" "}
         covers product content, with store setup scoped through the{" "}
