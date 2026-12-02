@@ -12,7 +12,7 @@ export const decisionGuides: LaunchGuide[] = [
     answer: "Choose a board game marketing agency by matching its written scope to the launch jobs you still need covered, then compare quotes over the same campaign period with service fees and ad spend on separate lines. Walk away from anyone who guarantees backers or a funding total, wants money upfront without clear terms, or cannot show a real campaign link with their exact role.",
     servicePath: "/kickstarter-launch-services",
     serviceLabel: "Kickstarter launch services for tabletop games",
-    relatedSlugs: ["kickstarter-agency-cost", "board-game-kickstarter-marketing-plan", "kickstarter-advertising-budget-board-games", "board-game-kickstarter-campaign-design-cost"],
+    relatedSlugs: ["kickstarter-agency-cost", "how-to-choose-a-kickstarter-agency", "board-game-kickstarter-marketing-plan", "kickstarter-advertising-budget-board-games", "board-game-kickstarter-campaign-design-cost"],
     sources: [
       { label: "Kickstarter's promotion handbook", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/handbook/promotion" },
       { label: "Kickstarter custom referral tags and pledge reports", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236548-how-do-i-create-a-custom-referral-tag-and-track-referral-stats" },
