@@ -19,7 +19,7 @@ import { beyondTabletop } from "../past-work";
 import { brandToLaunch, launchReady, outsideNote, packages, videoNote } from "../packages";
 import { booksSection, productCampaignDelivery, productKinds, productProofIntro, productProofStats } from "../product-campaigns";
 
-export type CampaignPage = {slug:string;title:string;description:string;headline:string;accent:string;image:string;alt:string;introTitle:string;intro:string;details:readonly string[];lead?:string;price?:string;secondTitle:string;secondCopy:string;guide:string;guideTitle:string;kind?:"launch";visuals?:readonly GuideVisualData[];variant?:"product";heroImage?:{src:string;width:number;height:number;note:string}};
+export type CampaignPage = {slug:string;title:string;description:string;headline:string;accent:string;image:string;alt:string;introTitle:string;intro:string;details:readonly string[];lead?:string;price?:string;secondTitle:string;secondCopy:string;guide:string;guideTitle:string;kind?:"launch";visuals?:readonly GuideVisualData[];variant?:"product";heroImage?:{src:string;width:number;height:number;note:string};faqs?:readonly {question:string;answer:string}[]};
 
 const hubSlug = "kickstarter-launch-services";
 const imageSize = (image: string) => image === "hero" || image === "launch-studio" ? [1774, 887] : image === "party-cards" ? [1200, 800] : [1000, 750];
@@ -41,7 +41,7 @@ export function CampaignServicePage({page}:{page:CampaignPage}){
  const commonFaqs=campaignFaqs.filter(f=>["How much does a full launch cost?","Can I hire you just for design or ads?","Do you film the campaign video?","Do I keep my accounts, contacts and files?","Do you handle manufacturing and shipping?"].includes(f.question));
  const delivery=isProduct?productCampaignDelivery:serviceDelivery[page.slug]??creativeDelivery[page.slug];
  const allFaqs=[...new Map([...(delivery?.faqs??[]),...(categoryFaqs[page.slug]??[]),...commonFaqs].map(f=>[f.question,f])).values()];
- const faqs=isProduct?(delivery?.faqs??[]):isDesign?allFaqs:allFaqs.slice(0,7);
+ const faqs=page.faqs??(isProduct?(delivery?.faqs??[]):isDesign?allFaqs:allFaqs.slice(0,7));
  const modified=campaignModifiedDate(page.slug);
  const pillarHub=isHub||isDesign?null:isLaunch?{href:`/${hubSlug}`,label:"Kickstarter launch services"}:{href:"/campaign-design",label:"Kickstarter campaign design"};
  const productOffers=isProduct?{serviceType:"Kickstarter campaign design and launch support for products"}:{};
@@ -64,7 +64,7 @@ export function CampaignServicePage({page}:{page:CampaignPage}){
      <p>{page.lead ?? page.description}</p>
      <div className="sv-actions">
       <a className="w-btn w-btn--coral" href="#start-project" data-analytics-event="service_interest" data-analytics-label={isLaunch?"Discuss my launch":"Plan my campaign"} data-analytics-location={page.slug}><Roll>{ctaLabel}</Roll><Icon name="arrow"/></a>
-      <a className="w-link" href={isDesign || isProduct ? "#pricing" : isHub ? "#track" : "#scope"}>{isDesign || isProduct ? "See the price" : isHub ? "See every service" : "See the scope"}</a>
+      <a className="w-link" href={isHub ? "#track" : "#pricing"}>{isHub ? "See every service" : "See the price"}</a>
      </div>
     </div>
     {isHub ? null : <figure className="sv-hero-figure">
@@ -84,7 +84,7 @@ export function CampaignServicePage({page}:{page:CampaignPage}){
    <a href="#working-together">Working together</a>
    {isDesign ? <a href="#pricing">Design pricing</a> : null}
    {isProduct ? <a href="#product-kinds">What we launch</a> : null}
-   {isProduct ? <a href="#pricing">Pricing</a> : null}
+   {!isDesign ? <a href="#pricing">Pricing</a> : null}
    {isProduct ? <a href="#product-proof">Past products</a> : null}
    {isProduct ? <a href="#books">Books</a> : null}
    <a href="#service-questions">Your questions</a>
@@ -204,7 +204,7 @@ export function CampaignServicePage({page}:{page:CampaignPage}){
    </div>
   </section> : null}
 
-  {(isHub || isProduct) ? <section className="sv-packages tone-board" id={isProduct ? "pricing" : undefined} aria-labelledby="packages-title">
+  {!isDesign ? <section className="sv-packages tone-board" id="pricing" aria-labelledby="packages-title">
    <div className="w-wrap-wide sv-packages-inner">
     <div>
      <h2 id="packages-title" className="w-h2" data-reveal="lines"><span className="w-line"><span>Two packages,</span></span> <span className="w-line"><span><em>campaign ready</em></span></span></h2>

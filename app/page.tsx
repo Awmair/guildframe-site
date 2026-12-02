@@ -16,7 +16,7 @@ import { WhoWeWorkWith } from "./components/home/WhoWeWorkWith";
 import { WorkFx } from "./components/work/WorkFx";
 
 const homeFaqs = [
-  { question: "How much will the project cost?", answer: `${priceSentence} Both start with a launch strategy we agree with you. Ad spend, ad management and other third party costs are quoted separately.` },
+  { question: "How much will the project cost?", answer: `${priceSentence} Both start with a launch strategy we agree with you. Ads, prelaunch emails and live campaign management are quoted on top. Ad spend and other third party costs are separate.` },
   { question: "Do you only work on games?", answer: "No. We launch everyday products, tabletop games and books. Past work includes a security system for Vespas, an Italian designed watch, a novel and four tabletop campaigns. Tabletop is a specialty, so game creators also get genre pages and guides written for them." },
   { question: "We already have artwork or product images. Can you work with them?", answer: "Yes. Bring your artwork, product photos or renders, the project details and any brand direction. We write the copy and design the campaign graphics around those assets. Any new illustration, 3D or video work is confirmed separately in the brief." },
   { question: "Do you film the campaign video?", answer: "No. We make the video from the product images and videos you provide, with a script, motion graphics, captions and licensed music. If you need new footage, we tell you what to shoot." },
@@ -47,7 +47,7 @@ export default function Home() {
         <div className="h-hero">
           <h1 id="home-title" className="h-title" data-reveal="lines"><span className="w-line"><span>Your first Kickstarter,</span></span> <span className="w-line"><span><em>done properly.</em></span></span></h1>
           <div className="h-hero-side" data-reveal="rise">
-            <p>Umair and his team take first time creators from a working prototype to a live campaign: products, games and books.</p>
+            <p>Umair and his team take first time creators from a working prototype to a live Kickstarter, Indiegogo or Gamefound campaign: products, games and books. Packages are $2,500 or $3,500, with the strategy, campaign page and video included.</p>
             <div className="h-actions">
               <a className="w-btn w-btn--coral" href="#start-project" data-analytics-event="service_interest" data-analytics-label="Discuss my project" data-analytics-location="homepage"><Roll>Discuss my project</Roll><Icon name="arrow"/></a>
               <a className="w-link" href="#pricing">See pricing</a>

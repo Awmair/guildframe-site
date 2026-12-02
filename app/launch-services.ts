@@ -1,4 +1,5 @@
 import type { CampaignPage } from "./components/CampaignServicePage";
+import { adPageResults, adsFaqs, adsFit } from "./buyer-answers";
 
 export const launchServices: CampaignPage[] = [
   {
@@ -31,10 +32,11 @@ export const launchServices: CampaignPage[] = [
   },
   {
     slug: "kickstarter-advertising", title: "Kickstarter Advertising Agency: Tabletop Games",
-    description: "Kickstarter advertising for products, games and books, run by Umair: ad creative, capped tests and clear reports. Quoted on top of a package.",
-    headline: "Kickstarter advertising", accent: "run by Umair.", image: "card-games",
-    lead: "Kickstarter advertising is the planning, running and reporting of the paid ads that bring backers to your prelaunch page and live campaign. At Guildframe, Umair runs the ads himself, with creative variants, capped tests, budget approvals and reports that separate spend from attributable pledges.",
-    price: "Paid advertising is quoted on top of a Creator Launch or Founder Launch package, or on its own, after we review your page and budget. It covers ad creative and ad management. Ad spend is separate, set by you and paid in your own ad account.",
+    description: "Kickstarter advertising for first time creators, run by Umair: ad creative, capped tests and clear reports. An add on, quoted on top of a $2,500 or $3,500 package.",
+    headline: "Kickstarter advertising", accent: "for first time creators.", image: "card-games",
+    lead: "Guildframe runs Kickstarter ads for first time creators as an add on to a campaign package. Umair makes the ad creative, runs capped tests and reports what the spend brought in, and the work is quoted on top of Creator Launch ($2,500) or Founder Launch ($3,500). Ad spend stays separate in your own account, and we do not run large ad managed launches.",
+    faqs: adsFaqs, visuals: [adPageResults, adsFit],
+    price: "Paid advertising is an add on, quoted on top of a Creator Launch or Founder Launch package after we review your page and budget. It covers ad creative and ad management. Ad spend is separate, set by you and paid in your own ad account.",
     alt: "Space themed trading card concept beside colorful party cards",
     introTitle: "Test the message before you increase the budget.",
     intro: "Umair manages paid advertising for prelaunch audience tests and live Kickstarter campaigns. We review your reward costs, current page and previous results, then choose a question the first test should answer. Before launch, that might be which message brings engaged subscribers. During the campaign, we review attributable pledges against spend and the reward cost model.",

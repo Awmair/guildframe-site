@@ -6,11 +6,12 @@ import { JsonLd } from "../components/JsonLd";
 import { absoluteUrl, pageMetadata } from "../site-config";
 import { contentDates } from "../content-dates";
 import { GuideVisual } from "../components/GuideVisual";
+import { storeFaqs } from "../buyer-answers";
 
 export const metadata = pageMetadata({
   title: "Shopify Store Planning After Your Campaign",
   description:
-    "Plan your tabletop Shopify store after crowdfunding. Prepare the product brief, compare build responsibilities and discuss optional setup with Guildframe.",
+    "Done for you Shopify store setup after a Kickstarter, Indiegogo or Gamefound campaign. Quoted on its own after we review your products; you keep the store.",
   path: "/done-for-you-shopify-store",
 });
 
@@ -23,6 +24,11 @@ export default function Page() {
         name: "Shopify Store Planning After Your Campaign",
         url: absoluteUrl("/done-for-you-shopify-store"),
         dateModified: contentDates.doneForYouShopifyStore,
+      }} />
+      <JsonLd data={{
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: storeFaqs.map(f => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })),
       }} />
       <JsonLd data={{
         "@context": "https://schema.org",
@@ -43,7 +49,7 @@ export default function Page() {
           <a className="w-btn w-btn--coral" href="#start-project" data-analytics-event="service_interest" data-analytics-label="Discuss my Shopify store" data-analytics-location="store planning hero"><Roll>Discuss my store handoff</Roll><Icon name="arrow" /></a>
           <Link className="w-link" href="/resources/board-game-shopify-store-checklist">Store checklist</Link>
         </>}
-        description="Turn campaign artwork and rewards into a clear store brief. Guildframe can help with post campaign content and scope optional Shopify planning and setup as a separate project."
+        description="Umair and his team plan and set up Shopify stores for creators after a Kickstarter, Indiegogo or Gamefound campaign, so rewards and new orders have a home. A store is quoted on its own once we have seen your products, and it stays in your own Shopify account."
         updated={contentDates.doneForYouShopifyStore}
       >
         <section>
@@ -140,6 +146,33 @@ export default function Page() {
             covers that handoff. The store opens after the agreed checks pass and
             you approve publication.
           </p>
+        </section>
+        <section>
+          <h2>Who a store project is for</h2>
+          <p>
+            It suits creators who have funded a campaign, or are about to, and
+            want one place to sell the game, product or book afterwards. You
+            have final artwork, a product list and someone to handle shipping.
+          </p>
+          <p>
+            It is not for large stores that need custom apps, a warehouse
+            integration or ongoing ad management. It is also not a theme
+            purchase: the work is scoped to your catalog.
+          </p>
+          <p>
+            Campaigns Umair and his team have worked on raised over $5M on
+            Kickstarter combined, which is our clients&apos; result. See the{" "}
+            <Link href="/work">client work</Link>.
+          </p>
+        </section>
+        <section>
+          <h2>Questions about a store project</h2>
+          {storeFaqs.map(f => (
+            <div key={f.question}>
+              <h3>{f.question}</h3>
+              <p>{f.answer}</p>
+            </div>
+          ))}
         </section>
         <section>
           <h2>Need the wider campaign handoff?</h2>

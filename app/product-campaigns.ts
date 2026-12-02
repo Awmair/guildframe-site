@@ -2,6 +2,7 @@ import type { CampaignPage } from "./components/CampaignServicePage";
 import type { GuideVisualData } from "./components/GuideVisual";
 import type { ServiceDelivery } from "./service-delivery";
 import { beyondTabletop } from "./past-work";
+import { productTimelineFaq } from "./buyer-answers";
 
 /*
  * The products wing hub (positioning pick B, November 26, 2026): everyday
@@ -23,7 +24,7 @@ export const productCampaignPage: CampaignPage = {
   image: "launch-studio",
   heroImage: { src: `/images/work/${raceBox.image}.webp`, width: 1400, height: 788, note: "Client work: the RaceBox campaign image" },
   alt: raceBox.alt,
-  lead: "Kickstarter campaign design for a product is the page copy, product creative and reward setup that show backers what you made and why it is worth backing. Umair and his team build that page for gadgets, everyday products, watches and books, on Kickstarter or Indiegogo, and can run the ads and the live campaign around it.",
+  lead: "Umair and his team design Kickstarter and Indiegogo campaigns for first time creators with a gadget, an everyday product, a watch or a book. Creator Launch is $2,500 for the launch strategy, the campaign page and the campaign video, and Founder Launch is $3,500 with branding and a website added. Ads and live campaign management can be quoted on top.",
   price: "Creator Launch is $2,500 and covers the launch strategy, the campaign page and the campaign video. The video is made from your own product images and footage. Founder Launch is $3,500 and adds branding and a professional website. Prelaunch, paid ads and live campaign management are quoted on top. Ad spend, software and platform fees are separate, and you pay them in your own accounts.",
   introTitle: "A product page that explains the product before the price.",
   intro: "A backer needs to see what the product does, how it gets used and what arrives in each reward. We plan that page with you, write the copy from your confirmed specifications and design the graphics from your product images.",
@@ -99,7 +100,7 @@ export const productCampaignDelivery: ServiceDelivery = {
     { question: "Is this right for a large hardware launch?", answer: "Usually not. If your goal is above $200,000 and you plan a large ad budget, a commission based agency with a media team is a better fit. We suit smaller product campaigns that need a strong page and modest, carefully tested ads." },
     { question: "Can you work from renders before the final product exists?", answer: "Yes. We label renders and prototypes clearly on the page, so backers know what they are looking at. You confirm the specifications and any changes before launch." },
     { question: "Do you film the product for the video?", answer: "No. We make the campaign video from the product images and videos you provide, with motion graphics, captions and licensed music. If you need new footage, we can tell you what to shoot." },
-    { question: "Do you handle manufacturing, certification or shipping?", answer: "No. Those stay with you and your suppliers. We turn the facts they confirm into clear page copy, reward graphics and backer updates." },
+    productTimelineFaq,
   ],
   guides: {
     intro: "Start with these guides for product creators, from the first quote to delivery.",
