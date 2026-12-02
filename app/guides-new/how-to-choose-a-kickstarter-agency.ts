@@ -15,7 +15,7 @@ export const guide: LaunchGuide = {
   description: "How to choose a Kickstarter agency or campaign designer: what to check, the questions to ask on the call, red flags and a side by side comparison.",
   tag: "Budget planning",
   answer: "Choose a Kickstarter agency on evidence, not promises. Ask for links to past campaigns with public results and the agency's exact role on each, find out who will do the work, and get the scope, fee structure, timeline and your own homework in writing before you pay. Walk away from anyone who guarantees funding. Then match the agency to the job: a design studio for the page and video, or a full service agency if you need ads and the live campaign run for you.",
-  relatedSlugs: ["kickstarter-agency-cost", "kickstarter-agency-vs-freelancer-vs-diy", "choose-board-game-kickstarter-marketing-agency", "kickstarter-campaign-brief"],
+  relatedSlugs: ["kickstarter-agency-cost", "kickstarter-agency-vs-freelancer-vs-diy", "choose-board-game-kickstarter-marketing-agency", "what-to-send-kickstarter-campaign-designer"],
   servicePath: "/campaign-design",
   serviceLabel: "Kickstarter campaign design for products, games and books",
   sources: [

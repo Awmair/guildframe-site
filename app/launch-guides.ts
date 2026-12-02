@@ -382,188 +382,239 @@ const originalLaunchGuides:LaunchGuide[]=[
     "updated": "2026-11-25"
   },
   {
-    "slug": "what-to-send-kickstarter-campaign-designer",
-    "title": "What to Send Your Kickstarter Campaign Designer",
-    "description": "Send your Kickstarter designer the game summary, artwork, reward contents and launch plans. Use this checklist to prepare a brief they can work from.",
-    "tag": "Your design brief",
-    "answer": "Send your Kickstarter campaign designer a short game summary, the artwork you have, how the game plays and one approved reward sheet with contents and prices, plus your platform and launch date. Mark which files are final and which are placeholders, so nobody builds a graphic around art that will change.",
-    "sources": [
+    slug: "what-to-send-kickstarter-campaign-designer",
+    title: "What to Send Your Kickstarter Campaign Designer: The Brief Checklist",
+    seoTitle: "What to Send Your Kickstarter Campaign Designer",
+    description: "What to send a Kickstarter campaign designer for a product, game or book: a short summary, labeled files, one reward sheet and your launch plan.",
+    tag: "Your design brief",
+    answer: "Send your Kickstarter campaign designer one paragraph on what you are making, the files you have with each one labeled final or draft, one reward sheet with contents and prices, where production and your audience stand, and your platform and launch window. Name the one person who approves facts, so the page is built on information that will not change under it.",
+    sources: [
       {
-        "label": "Guildframe campaign design scope and price",
-        "publisher": "Guildframe",
-        "href": "/campaign-design"
+        label: "Guildframe campaign design scope and price",
+        publisher: "Guildframe",
+        href: "/campaign-design"
       },
       {
-        "label": "Adding images and media to a Kickstarter project",
-        "publisher": "Kickstarter",
-        "href": "https://help.kickstarter.com/en-us/articles/16236740-how-do-i-include-images-or-other-media-in-my-project-description-and-updates"
+        label: "Adding images and media to a Kickstarter project",
+        publisher: "Kickstarter",
+        href: "https://help.kickstarter.com/en-us/articles/16236740-how-do-i-include-images-or-other-media-in-my-project-description-and-updates"
+      },
+      {
+        label: "What information should I share on my project page?",
+        publisher: "Kickstarter",
+        href: "https://help.kickstarter.com/en-us/articles/16236738-what-information-should-i-share-on-my-project-page"
+      },
+      {
+        label: "What are the rules for hardware and product design projects?",
+        publisher: "Kickstarter",
+        href: "https://help.kickstarter.com/en-us/articles/16236428-what-are-the-rules-for-hardware-and-product-design-projects"
+      },
+      {
+        label: "Kickstarter fees for creators",
+        publisher: "Kickstarter",
+        href: "https://www.kickstarter.com/help/fees"
       }
     ],
-    "sections": [
+    sections: [
       {
-        "id": "summary",
-        "title": "Start with the game in plain language",
-        "paragraphs": [
-          "We can only explain a game we understand, so the brief starts in plain language. Describe the product and who it's for. For a board game, explain the choices players make; for an RPG, describe a session and any required system; for an accessory, say what it does and what it fits.",
-          "Explain the tone you want, too. If you share campaign references, say what you like about each one, such as the layout, the reward comparison or the colors, because that tells a designer more than a request to copy another game's page. Start the brief with these four items."
+        id: "short-version",
+        title: "The brief in one table",
+        paragraphs: [
+          "Every campaign page needs the same raw material, whether you are launching an everyday product, a tabletop game or a book: what the thing is, proof that it exists, what each reward includes and when it can ship. This is the list we send after every enquiry.",
+          "You do not need every row finished, so send what you have and mark the gaps. A gap we know about is easy to plan around. A gap found halfway through the design is what moves launch dates.",
+          "If you are still working out the whole launch, our guide on [how to launch a Kickstarter campaign](/guides/how-to-launch-a-kickstarter-campaign) shows where the brief fits."
         ],
-        "list": [
-          "Game name and a short pitch",
-          "Audience, play experience and standout features",
-          "Platform and target launch date",
-          "Design references with a sentence about each"
-        ],
-        "visual": {
-          "kind": "checklist",
-          "title": "A brief a designer can work from covers four things: game, art, rewards and launch",
-          "groups": [
-            {
-              "name": "The game",
-              "items": [
-                "Name and short pitch",
-                "How it plays",
-                "Who it's for"
-              ]
-            },
-            {
-              "name": "Artwork",
-              "items": [
-                "Logo and box art",
-                "Component images",
-                "Placeholders marked"
-              ]
-            },
-            {
-              "name": "Rewards",
-              "items": [
-                "One sheet of tiers",
-                "Contents and prices",
-                "Physical or digital"
-              ]
-            },
-            {
-              "name": "Launch",
-              "items": [
-                "Platform",
-                "Target date",
-                "Who approves facts"
-              ]
-            }
+        table: {
+          headers: ["Part of the brief", "What to send", "Ready enough when"],
+          rows: [
+            ["Summary", "One paragraph: what it is, who it is for, why now", "Someone outside the project can repeat it back"],
+            ["Files", "Photos, renders, artwork, logo, brand colors and fonts, any video", "Each file is labeled final, draft or render"],
+            ["Facts", "Specs, materials, sizes, certifications, page count or component list", "You would print them on the box"],
+            ["Rewards", "Tiers, contents, prices, limits and shipping regions", "Every price has a cost behind it"],
+            ["Production", "Maker or printer, minimum order, sample status, delivery month", "You have a written quote or a named supplier"],
+            ["Audience", "Email list size, platform followers, past customers, communities", "You can give real numbers, even small ones"],
+            ["Platform and dates", "Kickstarter, Gamefound or Indiegogo, and a launch window", "A date range, not just soon"],
+            ["Approvals", "Who signs off copy, prices and claims", "One named person"]
+          ]
+        },
+        visual: {
+          kind: "checklist",
+          title: "A usable brief covers the project, the files, the rewards and the plan",
+          caption: "Send what you have and mark the gaps. We plan around known gaps before any design starts.",
+          groups: [
+            { name: "What it is", items: ["One paragraph summary", "Confirmed specs, rules or contents", "Who it is for"] },
+            { name: "What exists", items: ["Prototype photos or sample pages", "Renders labeled as renders", "Logo and brand files"] },
+            { name: "What backers get", items: ["One reward sheet", "Shipping regions", "Delivery month"] },
+            { name: "The plan", items: ["Platform and launch window", "Audience numbers", "One approver"] }
           ]
         }
       },
       {
-        "id": "art",
-        "title": "Send artwork that can actually be used",
-        "paragraphs": [
-          "Send the best available logo, box art, component images and product photos, with original files and transparent versions where you have them. Card images need enough resolution for their text to stay readable on the campaign page.",
-          "Group the folder into logos, product images, gameplay, interiors and rewards, and name files by product, version and status. For several editions or bundles, a PDF or spreadsheet of the contents helps the designer pick the right images. Send at least these five items."
+        id: "summary",
+        title: "Start with one paragraph about what you are making",
+        paragraphs: [
+          "Write it the way you would explain the project to a friend who has never heard of it. Say what it is, who it is for and what it does that the alternatives do not. Three or four plain sentences beat a page of features, because the opening section of the campaign is built from this paragraph.",
+          "Kickstarter asks creators to show what they are trying to create, how they plan to make it happen, the progress so far, the budget and the story behind it. The summary covers the first and the last of those. The rest of the brief covers the middle three.",
+          "What the paragraph leads with depends on what you are making. For a product, name the problem it solves in one sentence. For a tabletop game, say what players do on a turn, and for an RPG, describe a session and any system it needs. For a book, give the genre, the premise and the format.",
+          "Say what tone you want, too. If you share campaign pages you like, add a sentence on what you like about each one, such as the layout, the reward comparison or the colors. That tells a designer more than a request to copy someone else's page."
         ],
-        "list": [
-          "Final logo and brand colors if established",
-          "Product and component artwork",
-          "Interior spreads or sample cards where relevant",
-          "Rules, sample adventure or gameplay links",
+        list: [
+          "Project name and a one paragraph summary",
+          "Who it is for and what sets it apart",
+          "Platform and target launch window",
+          "Two or three reference pages, with a sentence on each"
+        ],
+        visual: {
+          kind: "compare",
+          title: "The summary leads with something different for a product, a game and a book",
+          columns: [
+            { name: "Product", points: ["The problem it solves, in one sentence", "Who it is for", "What it does that alternatives do not"], verdict: "Proof later: specs and a working prototype" },
+            { name: "Game", points: ["What players do on a turn", "Who it is for", "What makes it different"], verdict: "Proof later: a sample turn and component list" },
+            { name: "Book", points: ["Genre and premise", "Format", "Who it is for"], verdict: "Proof later: a sample chapter and page count" }
+          ],
+          caption: "The structure of the brief stays the same in every category. Only the lead and the proof change."
+        },
+        source: 2
+      },
+      {
+        id: "files",
+        title: "Send the files you have, labeled",
+        paragraphs: [
+          "Put everything in one shared folder and group it into logo and brand, product images, gameplay or interior pages, and rewards. Name each file by what it is and how final it is, such as front_view_final.jpg or box_render_draft.png, so a placeholder never passes as final.",
+          "Include prototype photos even when they are rough, because they tell us what the page can honestly show today. For a hardware or product design project, Kickstarter requires a working prototype and does not allow photorealistic renderings. The brief needs real photos or footage of the prototype, and any render should be labeled so it is placed correctly. Our guide to [Kickstarter prototype rules](/guides/kickstarter-prototype-rules) covers the detail.",
+          "Send original files and a transparent version of the logo where you have them, plus your colors and fonts. Cards, diagrams and book pages need enough resolution for their text to stay readable on a phone. If brand files do not exist yet, say so.",
+          "A campaign can start from product photos alone. Secubix began with product images and a short brief, and Umair and his team wrote the market research and copy from the product features. For the shots themselves, see our [Kickstarter product photography guide](/guides/kickstarter-product-photography), and for upload sizes our [Kickstarter image sizes guide](/guides/kickstarter-image-sizes)."
+        ],
+        list: [
+          "Prototype photos and any video, even rough",
+          "Renders, marked as renders",
+          "Logo, colors and fonts, or a note that they do not exist yet",
+          "Packaging, box art or a book cover if it exists",
+          "Rules, sample pages or a gameplay link where relevant",
           "A list of placeholder images that will change"
+        ],
+        source: 3
+      },
+      {
+        id: "rewards",
+        title: "Put every reward in one sheet",
+        paragraphs: [
+          "Reward lists scattered across messages are the most common reason a page needs rework. Keep one sheet with a row per reward and list optional extras separately. When the sheet changes, change it in one place and tell your designer, so the change reaches the page once.",
+          "Prices do not need to be final, but each one should have a cost behind it. Kickstarter takes a 5% platform fee and, for a US project, payment processing of 3% plus $0.20 per pledge, so a reward priced at cost loses money. Our guide to [pricing rewards for a physical product](/guides/kickstarter-reward-pricing-physical-products) shows how to build each price, and our [funding goal guide](/guides/kickstarter-funding-goal) builds the goal from the same sheet.",
+          "Before you send it, check that every image you plan to use shows only what the reward includes, or that the extras are labeled."
+        ],
+        table: {
+          headers: ["Field", "What to write"],
+          rows: [
+            ["Reward name", "The name as it will appear on the page"],
+            ["Contents", "Exact items and quantities, including anything digital"],
+            ["Price", "Amount and currency"],
+            ["Limit", "Quantity cap, if any"],
+            ["Shipping", "Regions you ship to, and whether shipping is charged later"],
+            ["Delivery", "Estimated delivery month"],
+            ["Status", "Final, estimated or waiting on a quote"]
+          ]
+        },
+        visual: {
+          kind: "tips",
+          title: "Four habits keep the reward sheet from causing rework",
+          tips: [
+            { label: "One sheet, one row per reward", text: "Name, contents, price, limit, shipping regions and delivery month all live in the same row." },
+            { label: "Change it in one place", text: "When a reward changes, update the sheet and say so, so the change reaches the page once." },
+            { label: "Put a cost behind every price", text: "Draft prices are fine, as long as each one starts from what the reward costs to make and ship." },
+            { label: "Leave room for fees", text: "A US project pays 5% to Kickstarter plus 3% and $0.20 per pledge, so a reward priced at cost loses money." }
+          ],
+          source: "Kickstarter fee page"
+        },
+        source: 4
+      },
+      {
+        id: "production-audience",
+        title: "Tell your designer where production and your audience stand",
+        paragraphs: [
+          "Production status shapes the page more than most creators expect. The delivery date on every reward, the risks section and the way the prototype is presented all depend on whether you have a quote, a sample or only a plan. Send the supplier or printer name if you can, the minimum order and the date a sample is due.",
+          "Share the production, shipping and risk details you are ready to publish, and mark anything that is still an estimate. Our guide to [manufacturing quotes before Kickstarter](/guides/manufacturing-quotes-before-kickstarter) lists what a usable quote includes.",
+          "Audience numbers shape the rest. A creator with a large email list needs a page that converts people who already like the project. A creator starting from zero needs a page that explains the project to strangers arriving from ads. Both are fine starting points, as long as you give the real number. Our guide on [followers before launch](/guides/kickstarter-followers-before-launch) explains why it matters for the goal."
         ]
       },
       {
-        "id": "facts",
-        "title": "Keep reward and production facts in a separate document",
-        "paragraphs": [
-          "Put reward names, contents and prices in one table, with a row for each tier and optional extras listed separately. Include compatibility, languages and whether each item is physical or digital.",
-          "Share the production, shipping, delivery, risk and team information you're ready to publish, and mark unresolved facts and estimates. Then check that the images only show components included in the reward, or label the extras."
+        id: "not-yet",
+        title: "What you do not need yet",
+        paragraphs: [
+          "First time creators often wait for things a designer can handle or that come later. You do not need polished copy, a finished video, a website or a perfect logo before you send the brief. Rough notes are enough for copy, because writing the page is part of the work. Unfinished art is fine too, as long as each piece is labeled.",
+          "Our Creator Launch package is $2,500 and covers the launch strategy, the campaign page with its copy, graphics and setup, and the campaign video, made from the product images and videos you provide. Founder Launch is $3,500 and adds branding and a professional website. Ad spend, ad management, prelaunch email campaigns, live campaign management and platform fees are quoted separately on top of either package. The full scope is on our [pricing page](/campaign-design#pricing)."
         ],
-        "table": {
-          "headers": [
-            "Field",
-            "Example of useful information"
-          ],
-          "rows": [
-            [
-              "Reward name",
-              "Core game, deluxe edition, digital bundle"
-            ],
-            [
-              "Contents",
-              "Specific products and quantities"
-            ],
-            [
-              "Price",
-              "Confirmed currency and amount"
-            ],
-            [
-              "Status",
-              "Final, estimated or pending confirmation"
-            ]
-          ]
-        }
-      },
-      {
-        "id": "handoff",
-        "title": "Agree who reviews the final page",
-        "paragraphs": [
-          "Choose one person to collect design feedback. If someone else checks rules, rewards or production details, agree how they'll review the page before setting the deadline, because knowing who owns each fact makes corrections faster.",
-          "To share your project with us, a game summary, an artwork link, the platform and your launch plans are enough to start. The full campaign design project starts once we agree the scope, fee and schedule."
-        ],
-        "visual": {
-          "kind": "steps",
-          "title": "From brief to finished campaign page in four steps",
-          "steps": [
-            {
-              "label": "You send the brief",
-              "detail": "Summary, artwork link, platform and date"
-            },
-            {
-              "label": "Scope agreed",
-              "detail": "Sections, files, fee and schedule in writing"
-            },
-            {
-              "label": "Design and copy",
-              "detail": "You confirm every fact"
-            },
-            {
-              "label": "Preview check",
-              "detail": "We review the page inside the platform"
-            }
+        visual: {
+          kind: "compare",
+          title: "Send the facts now, because the polish is part of the design work",
+          columns: [
+            { name: "Send with the brief", points: ["One paragraph summary", "Files labeled final, draft or render", "Draft reward sheet with costs", "Production status and audience numbers", "Launch window and one approver"], verdict: "These facts change the page, so we need them first", highlight: true },
+            { name: "Can wait or come from us", points: ["Polished campaign copy", "A finished video", "A website", "A perfect logo"], verdict: "Rough notes are enough to start" }
           ]
         },
-        "source": 0
+        source: 0
+      },
+      {
+        id: "handoff",
+        title: "Agree who approves facts and reviews the page",
+        paragraphs: [
+          "Choose one person to collect design feedback and sign off copy, prices and claims. If someone else checks specs, rules, rewards or production details, agree how they will review the page before you set the deadline, because knowing who owns each fact makes corrections faster.",
+          "After you send the brief, we reply with any questions, then agree the scope, the price and the dates in writing before any work starts. A summary, a link to your files, the platform and a rough launch window are enough to start that conversation. If you would like to talk it through first, book a 30 minute call.",
+          "Product creators can see how we approach their category on our [product campaign page](/kickstarter-product-campaign-design). When the brief is ready, or even half ready, send it through the [project enquiry form](/guides/what-to-send-kickstarter-campaign-designer#start-project) at the bottom of this page."
+        ],
+        visual: {
+          kind: "steps",
+          title: "From brief to finished campaign page in four steps",
+          steps: [
+            { label: "You send the brief", detail: "Whatever you have, with the gaps marked" },
+            { label: "Scope in writing", detail: "Questions answered, then sections, files, price and dates agreed" },
+            { label: "Design and copy", detail: "You confirm every fact before it goes on the page" },
+            { label: "Preview check", detail: "We review the page inside the platform" }
+          ]
+        },
+        source: 0
       }
     ],
-    "faqs": [
+    faqs: [
       {
-        "question": "Do I need all the art finished before I send the brief?",
-        "answer": "No. Share enough material to set a direction and label unfinished pieces clearly. Final campaign production needs the artwork that will actually appear."
+        question: "What should a Kickstarter campaign brief include?",
+        answer: "A one paragraph summary, the files you have with each marked final or draft, confirmed product facts, a reward sheet with contents and prices, your production status, your audience numbers, the platform and launch window, and the name of the person who approves facts."
       },
       {
-        "question": "Should I give a designer my account password?",
-        "answer": "No. Start with files, a brief and preview links. If platform access is needed later, agree a proper access method without putting passwords in the brief."
+        question: "Is the brief different for a product, a game and a book?",
+        answer: "The structure is the same. What changes is the proof: specs and a working prototype for a product, a sample turn and component list for a game, and a sample chapter, page count and format for a book."
       },
       {
-        "question": "Can the designer write campaign copy?",
-        "answer": "Yes. We shape the copy from your information, and you stay responsible for confirming product, gameplay, reward and production facts."
+        question: "Do I need all the art and photos finished before I send the brief?",
+        answer: "No. Send what exists, including rough prototype photos, and label unfinished pieces clearly. For hardware and product design projects Kickstarter requires a working prototype and does not allow photorealistic renderings, so real photos are needed before launch either way."
       },
       {
-        "question": "What file formats should I send for artwork?",
-        "answer": "Send the original or highest resolution files you have, plus transparent versions of logos and components where they exist. Card images need enough resolution for their text to stay readable on the page."
+        question: "Can I send the brief before the rewards are final?",
+        answer: "Yes. Mark the reward sheet as a draft and note which items may change, as long as each price has a cost behind it. We can start on the opening and page outline, then build the reward graphics once the contents are approved."
       },
       {
-        "question": "Can I send the brief before the rewards are final?",
-        "answer": "Yes. Mark the reward sheet as a draft and note which items may change. We can start on the opening and page outline, then build the reward graphics once the contents are approved."
+        question: "What file formats should I send?",
+        answer: "Send the original or highest resolution files you have, plus transparent versions of logos and product cutouts where they exist. Cards, diagrams and book pages need enough resolution for their text to stay readable on a phone."
+      },
+      {
+        question: "Should I give a designer my account password?",
+        answer: "No. Start with files, a brief and preview links. If platform access is needed later, agree a proper access method without putting passwords in the brief."
+      },
+      {
+        question: "Can the designer write the campaign copy?",
+        answer: "Yes. Umair and his team write the copy from your brief, and you confirm every product, reward and production fact before it goes on the page."
       }
     ],
-    "seoTitle": "What to Send Your Kickstarter Campaign Designer",
-    "relatedSlugs": [
+    relatedSlugs: [
       "when-to-hire-kickstarter-campaign-designer",
-      "board-game-kickstarter-campaign-design-cost",
-      "kickstarter-reward-tier-graphics",
-      "kickstarter-image-sizes",
-      "kickstarter-campaign-brief"
+      "product-kickstarter-page",
+      "kickstarter-funding-goal",
+      "kickstarter-campaign-cost",
+      "kickstarter-image-sizes"
     ],
-    "servicePath": "/campaign-design",
-    "serviceLabel": "Kickstarter campaign design for tabletop games",
-    "updated": "2026-11-25"
+    servicePath: "/campaign-design",
+    serviceLabel: "Kickstarter campaign page design",
+    updated: contentDates.seoRefreshDecember
   },
   {
     "slug": "kickstarter-reward-tier-graphics",

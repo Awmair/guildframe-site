@@ -19,7 +19,6 @@ import {layer as glHowToMarketAKickstarter} from "./guide-layers/how-to-market-a
 import {layer as glIsMyGameReadyForKickstarter} from "./guide-layers/is-my-game-ready-for-kickstarter";
 import {layer as glKickstarterAdvertisingBudgetBoardGames} from "./guide-layers/kickstarter-advertising-budget-board-games";
 import {layer as glKickstarterAgencyCost} from "./guide-layers/kickstarter-agency-cost";
-import {layer as glKickstarterCampaignBrief} from "./guide-layers/kickstarter-campaign-brief";
 import {layer as glKickstarterCampaignGraphicsMobileReadability} from "./guide-layers/kickstarter-campaign-graphics-mobile-readability";
 import {layer as glKickstarterCampaignVideoPlanning} from "./guide-layers/kickstarter-campaign-video-planning";
 import {layer as glKickstarterFees} from "./guide-layers/kickstarter-fees";
@@ -74,7 +73,6 @@ export const visualLayers: Record<string, GuideLayer> = {
   "is-my-game-ready-for-kickstarter": glIsMyGameReadyForKickstarter,
   "kickstarter-advertising-budget-board-games": glKickstarterAdvertisingBudgetBoardGames,
   "kickstarter-agency-cost": glKickstarterAgencyCost,
-  "kickstarter-campaign-brief": glKickstarterCampaignBrief,
   "kickstarter-campaign-graphics-mobile-readability": glKickstarterCampaignGraphicsMobileReadability,
   "kickstarter-campaign-video-planning": glKickstarterCampaignVideoPlanning,
   "kickstarter-fees": glKickstarterFees,
