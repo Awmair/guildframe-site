@@ -49,7 +49,7 @@ export default function Page() {
           <a className="w-btn w-btn--coral" href="#start-project" data-analytics-event="service_interest" data-analytics-label="Discuss my Shopify store" data-analytics-location="store planning hero"><Roll>Discuss my store handoff</Roll><Icon name="arrow" /></a>
           <Link className="w-link" href="/resources/board-game-shopify-store-checklist">Store checklist</Link>
         </>}
-        description="Umair and his team plan and set up Shopify stores for creators after a Kickstarter, Indiegogo or Gamefound campaign, so rewards and new orders have a home. A store is quoted on its own once we have seen your products, and it stays in your own Shopify account."
+        description="Umair and his team plan and set up Shopify stores for creators after a Kickstarter, Indiegogo or Gamefound campaign, so backer rewards and new orders run through one shop. We quote each store on its own once we have seen your products, and it lives in your own Shopify account."
         updated={contentDates.doneForYouShopifyStore}
       >
         <section>
@@ -150,18 +150,19 @@ export default function Page() {
         <section>
           <h2>Who a store project is for</h2>
           <p>
-            It suits creators who have funded a campaign, or are about to, and
-            want one place to sell the game, product or book afterwards. You
-            have final artwork, a product list and someone to handle shipping.
+            Creators who have funded a campaign, or are about to, and want one
+            place to keep selling the game, product or book. You have final
+            artwork, a product list and someone to handle shipping.
           </p>
           <p>
-            It is not for large stores that need custom apps, a warehouse
-            integration or ongoing ad management. It is also not a theme
-            purchase: the work is scoped to your catalog.
+            It isn&apos;t the right fit for a large store that needs custom
+            apps, a warehouse integration or ongoing ad management. And you
+            aren&apos;t buying a theme: we scope the work to your catalog.
           </p>
           <p>
             Campaigns Umair and his team have worked on raised over $5M on
-            Kickstarter combined, which is our clients&apos; result. See the{" "}
+            Kickstarter combined. That money is our clients&apos; result, not
+            ours. You can see the{" "}
             <Link href="/work">client work</Link>.
           </p>
         </section>
