@@ -24,7 +24,7 @@ export const productCampaignPage: CampaignPage = {
   image: "launch-studio",
   heroImage: { src: `/images/work/${raceBox.image}.webp`, width: 1400, height: 788, note: "Client work: the RaceBox campaign image" },
   alt: raceBox.alt,
-  lead: "Umair and his team design Kickstarter and Indiegogo campaigns for first time creators with a gadget, an everyday product, a watch or a book. Creator Launch is $2,500 for the launch strategy, the campaign page and the campaign video, and Founder Launch is $3,500 with branding and a website added. Ads and live campaign management can be quoted on top.",
+  lead: "Umair and his team design Kickstarter and Indiegogo campaigns for first time creators with a gadget, an everyday product, a watch or a book. Creator Launch is $2,500 and gets you the launch strategy, the campaign page and the video. Founder Launch is $3,500 and adds branding and a website. If you want us to run ads or manage the live campaign, we quote that on top.",
   price: "Creator Launch is $2,500 and covers the launch strategy, the campaign page and the campaign video. The video is made from your own product images and footage. Founder Launch is $3,500 and adds branding and a professional website. Prelaunch, paid ads and live campaign management are quoted on top. Ad spend, software and platform fees are separate, and you pay them in your own accounts.",
   introTitle: "A product page that explains the product before the price.",
   intro: "A backer needs to see what the product does, how it gets used and what arrives in each reward. We plan that page with you, write the copy from your confirmed specifications and design the graphics from your product images.",
