@@ -12,7 +12,7 @@ import { GuideVisual } from "../../components/GuideVisual";
 export const metadata = pageMetadata({
   title: "BackerKit vs Shopify vs Gamefound After Funding",
   description:
-    "BackerKit vs Shopify vs Gamefound in 2026, plus the Kickstarter Pledge Manager: what each handles after funding, what changed this year and how to choose.",
+    "BackerKit vs Shopify vs Gamefound in 2026, plus the Kickstarter Pledge Manager: what BackerKit does, what each handles after funding and how to choose.",
   path: "/guides/backerkit-vs-shopify-vs-gamefound",
   kind: "article",
   publishedTime: "2026-07-16",
@@ -35,6 +35,11 @@ const faqs = [
     question: "Does Kickstarter's Pledge Manager connect to Shopify?",
     answer:
       "Yes. Kickstarter's free Shopify app, listed on the Shopify App Store since July 31, 2026, sends finalized Pledge Manager orders to Shopify and maps rewards to your products. Tracking numbers added in Shopify sync back to Kickstarter.",
+  },
+  {
+    question: "What does BackerKit do after a Kickstarter campaign?",
+    answer:
+      "After funding, BackerKit works as a pledge manager. It collects backer addresses, confirms reward choices, sells upgrades and add ons, calculates shipping and prepares the order data your fulfillment partner needs. It documents a Shopify integration for pushing eligible orders into a store.",
   },
   {
     question: "Is BackerKit a replacement for Shopify?",
@@ -70,6 +75,13 @@ export default function BackerkitShopifyGamefoundGuide() {
       updated={contentDates.backerkitVsShopifyVsGamefound}
       readTime="9 minute read"
       faqs={faqs}
+      related={[
+        { href: "/guides/pledge-managers-compared", label: "Pledge managers compared, with published fees" },
+        { href: "/guides/board-game-pledge-manager-checklist", label: "Pledge manager checklist for board games" },
+        { href: "/guides/kickstarter-vs-gamefound", label: "Kickstarter vs Gamefound" },
+        { href: "/guides/what-happens-after-indiegogo-is-funded", label: "What happens after Indiegogo funding" },
+        { href: "/resources/backerkit-vs-shopify-vs-gamefound-comparison", label: "Platform role matrix" },
+      ]}
       sources={[
         {
           label: "How orders are pushed from BackerKit to Shopify",
@@ -116,7 +128,7 @@ export default function BackerkitShopifyGamefoundGuide() {
         { id: "compare-2026", label: "The 2026 comparison" },
         { id: "kickstarter-pledge-manager", label: "Kickstarter's Pledge Manager" },
         { id: "jobs", label: "Three different jobs" },
-        { id: "backerkit", label: "Where BackerKit fits" },
+        { id: "backerkit", label: "What BackerKit does" },
         { id: "shopify", label: "Where Shopify fits" },
         { id: "gamefound", label: "Where Gamefound fits" },
         { id: "stack", label: "Choose the right stack" },
@@ -250,7 +262,7 @@ export default function BackerkitShopifyGamefoundGuide() {
         platform before committing a live campaign.
       </ArticleCallout>
 
-      <h2 id="backerkit">Where BackerKit fits</h2>
+      <h2 id="backerkit">What BackerKit does after a campaign, and when to use it</h2>
       <p>
         BackerKit is widely used around crowdfunding. After a campaign, a creator may
         need to collect addresses, confirm choices, offer upgrades, sell add ons,

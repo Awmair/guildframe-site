@@ -36,12 +36,12 @@ export const contentDates = {
   ttrpg: "2026-11-25",
   miniatures: "2026-11-25",
   guides: "2026-11-06",
-  whatHappensAfterKickstarter: "2026-11-25",
-  moveFromKickstarter: "2026-11-25",
-  bestBoardGameThemes: "2026-11-25",
+  whatHappensAfterKickstarter: "2026-12-02",
+  moveFromKickstarter: "2026-12-02",
+  bestBoardGameThemes: "2026-12-02",
   shopifyDeveloperVsDiyTheme: "2026-11-25",
   latePledgesVsShopify: "2026-11-25",
-  backerkitVsShopifyVsGamefound: "2026-11-25",
+  backerkitVsShopifyVsGamefound: "2026-12-02",
   kickstarterToShopifyTimeline: "2026-11-25",
   boardGamePreorders: "2026-11-25",
   expansionsAndAddons: "2026-11-25",
@@ -61,6 +61,7 @@ export const contentDates = {
   howToLaunch: "2026-11-25",
   metafieldSchema: "2026-09-30",
   generalGuides: "2026-11-26",
+  seoRefreshDecember: "2026-12-02",
 } as const;
 
 export function campaignModifiedDate(slug: string) {

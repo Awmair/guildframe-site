@@ -42,6 +42,8 @@ export const generalGuideStages: Record<string, "start" | "products"> = {
   // 2 Dec 2026 buyer intent guides (files in app/guides-new)
   "how-to-choose-a-kickstarter-agency": "start",
   "kickstarter-agency-vs-freelancer-vs-diy": "start",
+  // 2 Dec 2026 SEO pass; listed under After funding on /guides
+  "what-happens-after-indiegogo-is-funded": "products",
 };
 
 export const generalGuideSlugs = new Set(Object.keys(generalGuideStages));

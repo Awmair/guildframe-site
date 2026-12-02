@@ -2,7 +2,7 @@ import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: "2026-11-25",
+  updated: "2026-12-02",
   slug: "how-to-get-kickstarter-backers",
   title: "How to Get Your First Kickstarter Backers When Nobody Knows Your Game",
   seoTitle: "How to Get Kickstarter Backers: Your First 100",
@@ -11,7 +11,7 @@ export const guide: LaunchGuide = {
   answer: "Your first Kickstarter backers come from people you reach yourself, one group at a time, starting with playtesters, local game groups, online communities where your players already talk, and people who see the game at a demo or in a review. Ask each of them to follow your prelaunch page and join your email list, so they hear the moment you launch.",
   servicePath: "/kickstarter-prelaunch-marketing",
   serviceLabel: "Kickstarter prelaunch marketing",
-  relatedSlugs: ["kickstarter-followers-before-launch", "kickstarter-prelaunch-page-guide", "board-game-reviewer-outreach"],
+  relatedSlugs: ["kickstarter-followers-before-launch", "kickstarter-prelaunch-page-guide", "board-game-reviewer-outreach", "kickstarter-campaign-timeline", "kickstarter-advertising-budget-board-games"],
   sources: [
     { label: "How can my project get featured or selected as a Project We Love?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236466-how-can-my-project-get-featured-or-selected-as-a-project-we-love" },
     { label: "From Concept to Fulfillment: The Complete Kickstarter Journey (September 9, 2026)", publisher: "Kickstarter", href: "https://updates.kickstarter.com/from-concept-to-fulfillment-the-complete-kickstarter-journey/" },

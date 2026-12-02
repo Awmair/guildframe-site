@@ -29,6 +29,12 @@ const afterFundingGuides = [
     tag: "Post funding roadmap",
   },
   {
+    title: "What Happens After Your Indiegogo Campaign Is Funded?",
+    copy: "Payout timing, fees, InDemand and fulfillment after an Indiegogo campaign closes, with sources for each step.",
+    href: "/guides/what-happens-after-indiegogo-is-funded",
+    tag: "Post funding roadmap",
+  },
+  {
     title: "Kickstarter to Shopify Migration Guide",
     copy: "A step by step plan for products, content, operations and launch timing after crowdfunding.",
     href: "/guides/move-from-kickstarter-to-shopify",
@@ -98,7 +104,7 @@ const afterFundingGuides = [
 
 // The A to Z guide is pinned first as the starting point for new creators.
 const startHere = { title: "The Complete Guide to Launching a Tabletop Kickstarter, A to Z", copy: "Every stage of a tabletop Kickstarter in order, from a tested prototype to delivery, with a plain answer for each and the guide that goes deeper.", href: "/guides/how-to-launch-a-board-game-on-kickstarter", tag: "Start here" };
-const campaignGuides = [startHere, ...launchGuides.map(g=>({title:g.title,copy:g.description,href:`/guides/${g.slug}`,tag:g.tag}))];
+const campaignGuides = [startHere, ...launchGuides.filter(g=>!afterFundingGuides.some(a=>a.href===`/guides/${g.slug}`)).map(g=>({title:g.title,copy:g.description,href:`/guides/${g.slug}`,tag:g.tag}))];
 const guides=[...campaignGuides,...afterFundingGuides];
 
 const guideFilters = [
@@ -229,7 +235,10 @@ export default function GuidesPage() {
             <Link href="/tabletop-accessories-campaign-design">Dice &amp; accessories</Link>
             <Link href="/ttrpg-kickstarter-campaign-design">TTRPGs</Link>
             <Link href="/miniatures-kickstarter-campaign-design">Miniatures</Link>
-            <Link href="/kickstarter-to-shopify">Kickstarter to Shopify</Link>
+            <Link href="/kickstarter-product-campaign-design">Product and book campaigns</Link>
+            <Link href="/tabletop-kickstarter-campaigns">Tabletop Kickstarter campaigns</Link>
+            <Link href="/campaign-creative">Campaign scripts, renders and motion</Link>
+            <Link href="/kickstarter-to-shopify">Kickstarter Shopify app and store setup</Link>
             <Link href="/resources">Checklists and references</Link>
             <Link href="/kickstarter-launch-services">Kickstarter launch services</Link>
             <Link href="/buy">Start your launch project</Link>

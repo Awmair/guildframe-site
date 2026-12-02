@@ -1,7 +1,7 @@
 import type {GuideLayer} from "../guide-visual-layer";
 
 export const layer: GuideLayer = {
-  updated: "2026-11-26",
+  updated: "2026-12-02",
   sections: {
     "platform-fee": {
       visuals: [

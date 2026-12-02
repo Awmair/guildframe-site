@@ -508,8 +508,8 @@ export const growthGuides: LaunchGuide[] = [
   {
     "slug": "kickstarter-referral-tags-tracking",
     "title": "How to Track Kickstarter Traffic with Referral Tags and UTMs",
-    "seoTitle": "How to Track Kickstarter Traffic: Referral Tags",
-    "description": "How to track Kickstarter traffic with referral tags, GA4 and Meta Pixel IDs, UTMs on your landing page, and a report that keeps clicks and pledges apart.",
+    "seoTitle": "Kickstarter Referral Tags: Track Every Pledge",
+    "description": "Set up Kickstarter referral tags, GA4, Meta Pixel and UTMs so you can see which email, ad or post brought each pledge, with a naming system you can audit.",
     "tag": "Campaign measurement",
     "answer": "To track Kickstarter traffic, create a custom referral tag in the Promotion tab for every link you share, add your GA4 measurement ID and Meta Pixel ID in the same tab, and put UTM parameters on links to your own landing page. Kickstarter's built in tracker then reports pledges and pledged amounts for each tag, and lists dropped pledges per tag once the campaign ends.",
     "sections": [
@@ -779,12 +779,14 @@ export const growthGuides: LaunchGuide[] = [
     "relatedSlugs": [
       "kickstarter-advertising-budget-board-games",
       "kickstarter-prelaunch-email-list",
-      "board-game-kickstarter-marketing-plan"
+      "board-game-kickstarter-marketing-plan",
+      "kickstarter-campaign-timeline",
+      "how-to-get-kickstarter-backers"
     ],
     "servicePath": "/kickstarter-advertising",
     "serviceLabel": "Kickstarter advertising for board games",
     "published": "2026-10-28",
-    "updated": "2026-11-25"
+    "updated": "2026-12-02"
   },
   {
     "slug": "board-game-reviewer-outreach",

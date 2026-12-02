@@ -28,6 +28,9 @@ const featuredGuides = [
   { href: "/guides/kickstarter-for-beginners", topic: "Start here", title: "Kickstarter for beginners" },
   { href: "/guides/how-to-design-a-kickstarter-page", topic: "Campaign page", title: "How to design a Kickstarter page" },
   { href: "/guides/board-game-kickstarter-marketing-plan", topic: "Tabletop", title: "Board game Kickstarter marketing plan" },
+  { href: "/guides/kickstarter-campaign-cost", topic: "Budget", title: "How much a Kickstarter campaign costs" },
+  { href: "/guides/product-kickstarter-page", topic: "Products", title: "What goes on a product Kickstarter page" },
+  { href: "/guides/kickstarter-statistics-by-category", topic: "Research", title: "Kickstarter success rates by category" },
 ];
 
 const marquee = ["Everyday products", "Campaign copy", "Tabletop games", "Page design", "Books", "Prelaunch pages", "Gadgets", "Paid advertising", "Watches", "Backer updates", "Kickstarter", "Gamefound", "Indiegogo"];

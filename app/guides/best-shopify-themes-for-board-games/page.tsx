@@ -12,7 +12,7 @@ import { GuideVisual } from "../../components/GuideVisual";
 export const metadata = pageMetadata({
   title: "6 Best Shopify Themes for Board Games in 2026",
   description:
-    "Compare six Shopify themes for board games by price, catalog needs and setup work. Includes a practical trial checklist for editions and expansions.",
+    "Six Shopify themes for board games compared by price, catalog fit and setup work, with a verdict table, a trial checklist and answers to common questions.",
   path: "/guides/best-shopify-themes-for-board-games",
   kind: "article",
   publishedTime: "2026-07-16",
@@ -42,6 +42,26 @@ const faqs = [
       "Prioritize strong product media, readable variants, flexible long form sections, collection navigation, mobile usability, performance, accessibility and editor controls your team can manage without code.",
   },
   {
+    question: "How much does a Shopify theme for a board game store cost?",
+    answer:
+      "Of the six themes here, Horizon and Dawn are free, Sunrise is $240, Novaplay is $250, and Playtime and Boost are $380 each, as listed on November 5, 2026 in US dollars. Those prices exclude the Shopify subscription and any paid apps.",
+  },
+  {
+    question: "Do I need a paid theme to sell board games on Shopify?",
+    answer:
+      "No. A free theme such as Horizon or Dawn can sell a small catalog well. A paid theme earns its price when you carry many games, expansions and accessories and need its filtering, preorder or merchandising features without custom work.",
+  },
+  {
+    question: "Which theme suits a single game after a Kickstarter?",
+    answer:
+      "Start with Horizon or Dawn and spend the budget on product pages that explain editions, contents and delivery timing. Move to a catalog theme such as Novaplay once you sell several games and expansions.",
+  },
+  {
+    question: "Can Guildframe set up the theme for me?",
+    answer:
+      "Optional Shopify planning and setup are scoped under a separate brief after we review your catalog, required features and operations. The store planning page explains what that brief covers.",
+  },
+  {
     question: "Is Guildframe unbiased in this comparison?",
     answer:
       "Guildframe offers tabletop campaign and post campaign support, including optional store planning under a separate brief. This is an editorial comparison of themes from Shopify and other developers, based on their official listings. Check the linked listings and test your own products before buying.",
@@ -55,11 +75,18 @@ export default function BestThemesGuide() {
       category="Board game Shopify themes"
       title="6 Best Shopify Themes for Board Games and Tabletop Stores in 2026"
       description="Compare six Shopify themes for board game stores by catalog size, product information and the setup work they need."
-      answer="This comparison covers Horizon and Dawn for free starting points, Novaplay for larger game catalogs, Playtime for cards and collectibles, Sunrise for a bright storefront and Boost for promotional layouts. Test a real game product in a theme trial before choosing."
+      answer="For one game and a few extras, start with Horizon (free). For a lean build you will shape yourself, use Dawn (free). For many games and expansions, pick Novaplay ($250). For trading cards and collectibles, pick Playtime ($380). Sunrise ($240) suits a bright, simple store and Boost ($380) a promotion led one. Test a real game product in a trial before you buy."
       published="2026-07-16"
       updated={contentDates.bestBoardGameThemes}
       readTime="10 minute read"
       faqs={faqs}
+      related={[
+        { href: "/shopify-theme-for-board-games", label: "Shopify theme setup for board games" },
+        { href: "/done-for-you-shopify-store", label: "Plan a Shopify store after your campaign" },
+        { href: "/resources/board-game-shopify-store-checklist", label: "Board game Shopify store checklist" },
+        { href: "/resources/board-game-product-page-checklist", label: "Board game product page checklist" },
+        { href: "/guides/build-a-tabletop-shopify-store-with-ai", label: "Build a tabletop Shopify store with AI" },
+      ]}
       sources={[
         {
           label: "Horizon theme listing",
@@ -103,6 +130,7 @@ export default function BestThemesGuide() {
         },
       ]}
       toc={[
+        { id: "verdict", label: "Quick verdict" },
         { id: "method", label: "How we evaluated themes" },
         { id: "comparison", label: "Compare all six" },
         { id: "picks", label: "The six theme picks" },
@@ -121,6 +149,31 @@ export default function BestThemesGuide() {
         tabletop products, editions, expansions and campaign stories while keeping
         mobile product discovery and checkout straightforward.
       </ArticleDefinition>
+
+      <h2 id="verdict">The verdict: which Shopify theme fits your board game store</h2>
+      <p>
+        Pick by catalog size first and price second. Prices below are as listed on
+        the Shopify Theme Store on November 5, 2026, in US dollars, before the
+        Shopify subscription and apps. We reviewed this guide again on December 2, 2026.
+      </p>
+      <ArticleTable
+        caption="Quick verdict by store type"
+        headers={["Your store", "Our pick", "Theme price", "Why"]}
+        rows={[
+          ["One game and a few extras", "Horizon", "Free", "Flexible layouts at no cost"],
+          ["A lean build you will design yourself", "Dawn", "Free", "Minimal base with product media and filtering"],
+          ["Many games, expansions and accessories", "Novaplay", "$250", "Built for large game and hobby catalogs"],
+          ["Trading cards and collectibles", "Playtime", "$380", "Deep merchandising and preorder features"],
+          ["A bright, simple family game store", "Sunrise", "$240", "Playful look without a dense feature set"],
+          ["Frequent sales and promotions", "Boost", "$380", "Promotional tiles, banners and badges"],
+        ]}
+      />
+      <p>
+        Want the store planned for you instead? See{" "}
+        <Link href="/done-for-you-shopify-store">Shopify store planning after your campaign</Link>, or read what any theme
+        has to show on a{" "}
+        <Link href="/shopify-theme-for-board-games">board game Shopify theme setup</Link> before you shortlist.
+      </p>
 
       <h2 id="method">How we evaluated these Shopify themes</h2>
       <p>

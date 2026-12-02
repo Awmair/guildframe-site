@@ -25,6 +25,7 @@ import {guide as ngManufacturingQuotesBeforeKickstarter} from "./guides-new/manu
 import {guide as ngRelaunchFailedKickstarter} from "./guides-new/relaunch-failed-kickstarter";
 import {guide as ngTechGadgetKickstarterLaunchGuide} from "./guides-new/tech-gadget-kickstarter-launch-guide";
 import {guide as ngWatchFashionAccessoriesKickstarterGuide} from "./guides-new/watch-fashion-accessories-kickstarter-guide";
+import {guide as ngWhatHappensAfterIndiegogoIsFunded} from "./guides-new/what-happens-after-indiegogo-is-funded";
 import {generalGuides} from "./launch-guides-general";
 import {guide as ngBoardGameKickstarterCost} from "./guides-new/board-game-kickstarter-cost";
 import {guide as ngHowToDesignAKickstarterPage} from "./guides-new/how-to-design-a-kickstarter-page";
@@ -92,6 +93,7 @@ const originalLaunchGuides:LaunchGuide[]=[
   ngTerrainAndDiceKickstarterLaunchGuide,
   ngTtrpgKickstarterLaunchGuide,
   ngWatchFashionAccessoriesKickstarterGuide,
+  ngWhatHappensAfterIndiegogoIsFunded,
   ngWhenToLaunchAKickstarter,
   ngWhyKickstarterCampaignsFail,
   // general guides for products, games and books (strategy section 5)
