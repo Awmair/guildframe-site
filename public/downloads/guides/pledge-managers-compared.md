@@ -2,7 +2,7 @@
 
 Guide: https://guildframe.com/guides/pledge-managers-compared
 Author: Umair at Guildframe
-Updated: 2026-11-25
+Updated: 2026-12-12
 
 - [ ] Write down your most complicated order, with edition, language, add ons and destination.
 - [ ] Note where you funded, because that narrows the tools before fees do.
@@ -26,7 +26,7 @@ Evidence and source links:
 - Bringing the Kickstarter Pledge Manager to all creators (Kickstarter): https://updates.kickstarter.com/bringing-the-kickstarter-pledge-manager-to-all-creators/
 - Kickstarter release notes (Kickstarter): https://start.kickstarter.com/kickstarter-release-notes
 - Kickstarter fees, including Pledge Manager fees (Kickstarter): https://help.kickstarter.com/en-us/articles/16236674-what-are-the-fees
-- BackerKit pledge manager pricing (BackerKit): https://backerkit.com/pricing/pledge_manager
+- BackerKit pledge manager pricing (BackerKit): https://www.backerkit.com/pricing/pledge_manager
 - DriveThruRPG integration comes to BackerKit Pledge Manager (BackerKit): https://blog.backerkit.com/drivethrurpg-integration-backerkit-pledge-manager/
 - Pledge manager and Late Pledge for external campaigns (Gamefound): https://help.gamefound.com/article/299-getting-started-with-pledge-manager-and-late-pledge-for-imported-projects
 - Fees for projects funded on Gamefound (Gamefound): https://help.gamefound.com/article/284-fees-for-projects-funded-on-gamefound

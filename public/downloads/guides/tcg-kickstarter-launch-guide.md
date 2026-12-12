@@ -25,7 +25,7 @@ Review date:
 Evidence and source links:
 - Cyberpunk TCG becomes the most funded game in crowdfunding history (Mar 31, 2026) (Kickstarter): https://updates.kickstarter.com/cyberpunk-tcg-becomes-the-most-funded-game-in-crowdfunding-history/
 - Trading card game and collectible card game FAQ (PrintNinja): https://printninja.com/create-your-own-trading-card-game
-- Card randomization for custom booster packs (QP Market Network): https://www.qpmarketnetwork.com/card-randomization
+- Card randomization for custom booster packs (QP Market Network): https://partner.qpmarketnetwork.com/custom-booster-packs-with-randomization/
 - Can I pledge to a single project more than once? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236762-can-i-pledge-to-a-single-project-more-than-once
 - How do I add rewards to my project? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236688-how-do-i-add-rewards-to-my-project
 - Backer self serve add ons (Aug 20, 2026) (Kickstarter): https://start.kickstarter.com/kickstarter-release-notes/backer-self-serve-add-ons

@@ -2,7 +2,7 @@
 
 Guide: https://guildframe.com/guides/kickstarter-agency-cost
 Author: Umair at Guildframe
-Updated: 2026-11-25
+Updated: 2026-12-12
 
 - [ ] Send each agency the same scope list of pages, emails, graphics, ads and live campaign work.
 - [ ] Ask for the total cost at a low, middle and high pledge figure.
@@ -26,8 +26,8 @@ Evidence and source links:
 - Crowdfunding marketing agency cost: an honest buyer's guide (January 2026) (BoostYourCampaign): https://www.boostyourcampaign.com/kickstarter-marketing/kickstarter-marketing-agency-pricing-2026
 - Kickstarter and Jellop (Kickstarter): https://updates.kickstarter.com/kickstarter-and-jellop-2/
 - Kickstarter consultants for board games (Hero Time): https://herotime1.com/academy/marketing/kickstarter-consultants/
-- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees
-- Guildframe launch services and packages (Guildframe): https://guildframe.com/kickstarter-launch-services
+- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees?country=US
+- Guildframe packages and prices (Guildframe): https://guildframe.com/buy
 Open decisions:
 Next action:
 

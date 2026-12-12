@@ -695,9 +695,7 @@ export function mountTable({ host, labels, caption, onReady, onHover, onOverview
     onReady();
     wake(1000);
     if (reduced) { settle(); return; }
-    const gate = document.documentElement.classList.contains("w-gate-up");
-    if (gate) window.addEventListener("gf:gate-open", intro, { once: true });
-    else intro();
+    intro();
   }).catch(() => { /* the still stays */ });
 
   return {
@@ -729,7 +727,6 @@ export function mountTable({ host, labels, caption, onReady, onHover, onOverview
       host.removeEventListener("pointerleave", onLeave);
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("keydown", onKey);
-      window.removeEventListener("gf:gate-open", intro);
       gsap.killTweensOf([rig, lamp, pipState, frame.scale, pageHinge.rotation, ...pieces]);
       scene.traverse(object => {
         const mesh = object as THREE.Mesh;

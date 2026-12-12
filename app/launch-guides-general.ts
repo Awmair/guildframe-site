@@ -41,6 +41,9 @@ export const generalGuideStages: Record<string, "start" | "products"> = {
   "manufacturing-quotes-before-kickstarter": "products",
   "kickstarter-shipping-physical-products": "products",
   // 2 Dec 2026 buyer intent guides (files in app/guides-new)
+  "jellop-alternatives": "start",
+  "launchboom-alternatives": "start",
+  "kickstarter-campaign-examples": "start",
   "how-to-choose-a-kickstarter-agency": "start",
   "kickstarter-agency-vs-freelancer-vs-diy": "start",
   // 2 Dec 2026 SEO pass; listed under After funding on /guides
@@ -49,14 +52,12 @@ export const generalGuideStages: Record<string, "start" | "products"> = {
 
 export const generalGuideSlugs = new Set(Object.keys(generalGuideStages));
 
-const kickstarterFees = { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees" };
+const kickstarterFees = { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees?country=US" };
 const hardwareRules = { label: "What are the rules for hardware and product design projects?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236428-what-are-the-rules-for-hardware-and-product-design-projects" };
 const pageInformation = { label: "What information should I share on my project page?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236738-what-information-should-i-share-on-my-project-page" };
 const allOrNothing = { label: "Why is funding all or nothing?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236582-why-is-funding-all-or-nothing" };
 const editAfterLaunch = { label: "Can a project be edited after launching?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236599-can-a-project-be-edited-after-launching" };
 const payout = { label: "If my project is successfully funded, how do I receive my funds?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236545-if-my-project-is-successfully-funded-how-do-i-receive-my-funds" };
-const duration = { label: "What is the maximum project duration?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236742-what-is-the-maximum-project-duration" };
-const review = { label: "My project is awaiting review. How does this work?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236415-my-project-is-awaiting-review-how-does-this-work" };
 const studioPricing = { label: "Guildframe campaign design scope and price", publisher: "Guildframe", href: "/campaign-design" };
 
 export const generalGuides: LaunchGuide[] = [
@@ -237,20 +238,20 @@ export const generalGuides: LaunchGuide[] = [
         id: "fees",
         title: "Divide by the share you keep",
         paragraphs: [
-          "Fees come out of the total you raise, so add them on top of the need rather than inside it. On a US project, Kickstarter takes 5%, and processing is 3% plus $0.20 per pledge. Work out what you keep from your average pledge, then divide your need by that share.",
-          "As an illustrative example: you need $20,000 and expect an average pledge of $75. Fees on each pledge are $3.75 plus $2.25 plus $0.20, so $6.20, and you keep $68.80, which is about 91.7%. $20,000 divided by 0.917 is about $21,800, so a goal of $22,000 covers the fees with a little room.",
+          "Fees come out of the total you raise, so add them on top of the need rather than inside it. On a US project, Kickstarter takes 5%, and processing is 3% plus $0.30 per pledge of $10 or more. For pledges under $10, processing costs 5% plus $0.08 each. Work out what you keep from your average pledge, then divide your need by that share.",
+          "As an illustrative example: you need $20,000 and expect an average pledge of $75. Fees on each pledge are $3.75 plus $2.25 plus $0.30, so $6.30, and you keep $68.70, which is about 91.6%. $20,000 divided by 0.916 is about $21,834, so a goal of $22,000 covers the fees with a little room.",
         ],
         visual: {
           kind: "steps",
           title: "Example: a $20,000 need becomes a $22,000 goal",
           steps: [
             { label: "Add up the need", detail: "$20,000 to make and deliver every reward" },
-            { label: "Find the share you keep", detail: "$68.80 of a $75 pledge, about 91.7%" },
-            { label: "Divide and round up", detail: "$20,000 / 0.917 = about $21,800, so $22,000" },
+            { label: "Find the share you keep", detail: "$68.70 of a $75 pledge, about 91.6%" },
+            { label: "Divide and round up", detail: "$20,000 / 0.916 = about $21,834, so $22,000" },
             { label: "Count the backers", detail: "$22,000 / $75 = 294 backers needed" },
           ],
           caption: "Illustrative example using Kickstarter's published US rates. Replace every number with your own.",
-          source: "Kickstarter fee page, checked November 26, 2026",
+          source: "Kickstarter US fee page, checked December 12, 2026",
         },
         source: 3,
       },
@@ -301,7 +302,7 @@ export const generalGuides: LaunchGuide[] = [
       { question: "What should my Kickstarter funding goal be?", answer: "The smallest amount that lets you make and deliver every reward, including your minimum order, freight, fulfillment and a reserve, divided by the share of each pledge you keep after fees." },
       { question: "Can I change my Kickstarter funding goal after launch?", answer: "No. Kickstarter says that once you launch, you cannot change your funding goal or deadline." },
       { question: "Should I set a low goal so the campaign funds faster?", answer: "Only if the low goal still covers delivery. If the campaign funds, you have to deliver every reward, so a goal set below your real need can leave you making rewards at a loss." },
-      { question: "Do Kickstarter fees come out of the funding goal?", answer: "Fees come out of the total you raise, so add them on top of what you need. On a US project with a $75 average pledge, you keep about 91.7% of each pledge." },
+      { question: "Do Kickstarter fees come out of the funding goal?", answer: "Fees come out of the total you raise, so add them on top of what you need. On a US project with a $75 average pledge, you keep about 91.6% of each pledge." },
       { question: "What happens if I miss my funding goal?", answer: "Backers are not charged, you receive no funds and Kickstarter takes no fees. You can relaunch as a new project with a new URL and a different title." },
     ],
   },

@@ -61,6 +61,11 @@ Full plan: docs/seo-pass-2026-11-25/ (BRIEF, beginner-plan, manifests). Existing
 | /guides/kickstarter-for-beginners | Plain answers to first time creator questions, routed to owners |
 | /guides/how-to-market-a-kickstarter | Beginner phrasing of Kickstarter marketing (marketing plan keeps the plan intent) |
 | /guides/how-to-get-kickstarter-backers | First backers and audience building for first timers |
+| /guides/jellop-alternatives | Compare crowdfunding advertising options and the margin left after commission |
+| /work/racebox | Original GPS product campaign page, feature hierarchy and client credits |
+| /work/a-world-without-men | Novel campaign presentation, cover readability and editions |
+| /guides/launchboom-alternatives | LaunchBoom alternatives by scope, with a worked quote comparison for a first Kickstarter |
+| /guides/kickstarter-campaign-examples | Five real campaign examples across products, books and games. Which image answers each backer question? |
 | /guides/how-to-design-a-kickstarter-page | Beginner phrasing of good Kickstarter page design (page checklist keeps the checklist intent) |
 | /guides/is-my-game-ready-for-kickstarter | Readiness before launch |
 | /guides/board-game-kickstarter-cost | Whole budget overview for a first launch (fees, agency and design cost keep their own pages) |

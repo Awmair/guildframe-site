@@ -8,7 +8,7 @@ and publishes `out/`; there is no GitHub Actions deployment workflow.
 
 ## Current commercial facts
 
-Campaign design: $975 USD per agreed Kickstarter or Gamefound project. Free opening section mockup. Contact: umair@guildframe.com. Exact deliverables and timing are confirmed in the brief. Existing after-funding articles remain editorial references.
+Creator Launch costs $2,500 USD for strategy, page design and a video edit from supplied material. Founder Launch costs $3,500 USD and adds branding and a website. New production, ads, media spend, prelaunch email and campaign management are quoted separately. Contact umair@guildframe.com.
 
 ## 1. Confirm the release scope
 

@@ -68,13 +68,13 @@ const productCompare: GuideVisualData = {
 
 export const productProofStats: GuideVisualData = {
   kind: "stats",
-  title: "Ten years of campaign design, rated 5.0 across 252 reviews",
+  title: "Backers on three Kickstarter pages we designed",
   stats: [
-    { value: "10", label: "Years designing campaigns", note: "Before Guildframe" },
-    { value: "252", label: "Client reviews", note: "Left by campaign clients" },
-    { value: "5.0", label: "Average rating", note: "Across those 252 reviews" },
+    { value: "225", label: "RaceBox", note: "GPS drag meter and lap timer" },
+    { value: "1,013", label: "RaceBox Micro", note: "GPS data board" },
+    { value: "722", label: "TubRing", note: "Bathtub drain protector" },
   ],
-  caption: "Umair's record before Guildframe, from his clients' reviews.",
+  caption: "Each count comes from the creator’s Kickstarter campaign. Follow the links above to see the original pages.",
 };
 
 export const productProofIntro = "Product and book campaigns we have worked on. The totals are public Kickstarter figures and are the creators' results, not Guildframe advertising results.";
@@ -90,7 +90,7 @@ export const productCampaignDelivery: ServiceDelivery = {
   inputs: "Product images or renders, confirmed specifications, reward contents and prices, shipping regions, a target date and your media budget if ads are included.",
   handoff: "Your Kickstarter project, ad account and contacts stay yours. The brief lists the final files, editable sources, revision rounds and support dates.",
   proof: [],
-  proofCopy: "Before Guildframe, Umair spent ten years designing campaigns, with 252 client reviews averaging 5.0. Product work includes two campaigns for RaceBox: a GPS drag meter and lap timer, then RaceBox Micro, which 1,013 backers pledged $122,811 to. It also includes Secubix, a parking surveillance system for Vespas, the TubRing drain protector, the Bacàn watch and the novel A World Without Men. Their public totals are shown below as the creators' results.",
+  proofCopy: "Umair and his team designed the Kickstarter pages for RaceBox and RaceBox Micro. The same creators came back for the second launch, this time with a GPS data board for people building their own devices. You can compare both pages below.",
   visualsIntro: "Every product project starts with a locked strategy and ends with a campaign ready for you to launch. Here is the route, then the two ways to book it.",
   visuals: [productSteps, productCompare],
   faqs: [

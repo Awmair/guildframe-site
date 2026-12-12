@@ -154,7 +154,7 @@ export default function BestThemesGuide() {
       <p>
         Pick by catalog size first and price second. Prices below are as listed on
         the Shopify Theme Store on November 5, 2026, in US dollars, before the
-        Shopify subscription and apps. We reviewed this guide again on December 2, 2026.
+        Shopify subscription and apps. Check the linked listings for the current prices.
       </p>
       <ArticleTable
         caption="Quick verdict by store type"
@@ -168,6 +168,11 @@ export default function BestThemesGuide() {
           ["Frequent sales and promotions", "Boost", "$380", "Promotional tiles, banners and badges"],
         ]}
       />
+      <ArticleCallout>
+        <strong>Already have a theme?</strong> Try the{" "}
+        <Link href="/shopify-theme-for-board-games#free-section" data-analytics-event="game_facts_preview" data-analytics-label="Try Game facts" data-analytics-location="theme comparison">free board game section for Shopify</Link>.
+        Switch between a base game and an expansion to see what buyers need to know before choosing a box. Guildframe made this optional section. It is separate from the six themes in the comparison.
+      </ArticleCallout>
       <p>
         Want the store planned and set up for you instead? See{" "}
         <Link href="/shopify-theme-for-board-games">board game Shopify store setup</Link>, where Umair and his

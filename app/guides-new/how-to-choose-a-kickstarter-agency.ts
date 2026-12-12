@@ -49,6 +49,7 @@ export const guide: LaunchGuide = {
       id: "checklist",
       title: "What to look for: a six point checklist",
       paragraphs: [
+        "If LaunchBoom is on your list, use these [five LaunchBoom alternatives](/guides/launchboom-alternatives) to see which parts of the launch each option covers.",
         "Run every agency on your shortlist through the same six checks. Write the answers in one table so you are comparing like with like.",
       ],
       visual: {

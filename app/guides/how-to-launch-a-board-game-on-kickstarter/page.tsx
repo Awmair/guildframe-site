@@ -50,7 +50,7 @@ const sources = [
   {
     label: "Kickstarter fees for creators",
     publisher: "Kickstarter",
-    href: "https://www.kickstarter.com/help/fees",
+    href: "https://www.kickstarter.com/help/fees?country=US",
   },
   {
     label: "Kickstarter is the biggest platform for games (February 5, 2025)",
@@ -167,13 +167,13 @@ const budget: GuideVisualData = {
   parts: [
     { label: "Manufacturing", share: 11000, display: "$11,000" },
     { label: "Reserve for surprises (20% of the raise)", share: 6000, display: "$6,000" },
-    { label: "Shipping and fulfillment", share: 5450, display: "$5,450" },
-    { label: "Kickstarter and payment fees (750 pledges at $40)", share: 2550, display: "$2,550" },
+    { label: "Shipping and fulfillment", share: 5375, display: "$5,375" },
+    { label: "Kickstarter and payment fees (750 pledges at $40)", share: 2625, display: "$2,625" },
     { label: "Marketing and ads", share: 2500, display: "$2,500" },
     { label: "Art, page and reviewer samples", share: 2500, display: "$2,500" },
   ],
   caption:
-    "Illustrative example, not an average. Only two figures come from a source. Kickstarter says it and its payment partners take 8 to 10 percent of funds, and it suggests a buffer of 20 to 30 percent on your fulfillment estimate. The fees use the US rates (5% plus 3% and $0.20 per pledge), and our 20% reserve of the raise covers that buffer. Every other share is a Guildframe example, the same one used in our board game cost guide.",
+    "Illustrative example, not an average. Only two figures come from a source. Kickstarter says it and its payment partners take 8 to 10 percent of funds, and it suggests a buffer of 20 to 30 percent on your fulfillment estimate. The fees use the US rates (5% plus 3% and $0.30 per pledge), and our 20% reserve of the raise covers that buffer. Every other share is a Guildframe example, the same one used in our board game cost guide.",
   source: "Kickstarter blog, June 2026, checked November 25, 2026",
 };
 
@@ -309,8 +309,8 @@ const stages: Stage[] = [
         id: "fees",
         title: "What fees does Kickstarter take?",
         paragraphs: [
-          "Kickstarter takes 5% of the total raised, plus payment processing, which for a US project is 3% plus $0.20 per pledge. If the project doesn't fund, there are no fees at all.",
-          "Kickstarter's own blog puts the combined platform and payment share at 8 to 10 percent of funds, which makes a sensible planning figure. Pledges under $10 use a micropledge rate of 5% plus $0.05, and that matters if you offer PDF or supporter tiers.",
+          "Kickstarter takes 5% of the total raised, plus payment processing, which for a US project is 3% plus $0.30 per pledge of $10 or more. If the project doesn't fund, there are no fees at all.",
+          "Kickstarter's own blog puts the combined platform and payment share at 8 to 10 percent of funds, which makes a sensible planning figure. Pledges under $10 use a micropledge rate of 5% plus $0.08, and that matters if you offer PDF or supporter tiers.",
           "Fees carry on after the campaign. Late pledges carry the same fees as campaign pledges, and Kickstarter deducts its usual fees from payments made in its pledge manager, so shipping you collect there sits inside the fee base too.",
           "Put fees in the budget as a share of everything you collect, not only the goal.",
         ],
@@ -650,7 +650,7 @@ const faqs = [
   {
     question: "What fees does Kickstarter take from a board game campaign?",
     answer:
-      "Kickstarter takes 5% of the total raised plus payment processing, which for a US project is 3% plus $0.20 per pledge. If the project doesn't fund, there are no fees.",
+      "Kickstarter takes 5% of the total raised plus payment processing, which for a US project is 3% plus $0.30 per pledge of $10 or more. If the project doesn't fund, there are no fees.",
   },
   {
     question: "Should I launch my first game on Kickstarter or Gamefound?",
@@ -861,7 +861,7 @@ export default function HowToLaunchABoardGameOnKickstarterPage() {
         </p>
         <p>
           We plan, design, advertise and run tabletop launches on Kickstarter and Gamefound. Before
-          Guildframe, Umair spent ten years designing campaigns, with 252 client reviews averaging 5.0.
+          Guildframe, Umair spent ten years designing campaigns.
           The table shows what stays with you at each stage and where we can take work off your desk.
         </p>
         <div className="article-table-wrap" role="region" aria-label="Where Guildframe can help at each stage" tabIndex={0}>

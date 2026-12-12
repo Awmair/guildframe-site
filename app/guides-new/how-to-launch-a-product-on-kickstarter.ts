@@ -1,8 +1,9 @@
+import { contentDates } from "../content-dates";
 import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-26",
-  updated: "2026-11-26",
+  updated: contentDates.feeReview,
   slug: "how-to-launch-a-product-on-kickstarter",
   title: "How to Launch a Product on Kickstarter: The A to Z Guide (2026)",
   seoTitle: "How to Launch a Product on Kickstarter: A to Z Guide",
@@ -13,7 +14,7 @@ export const guide: LaunchGuide = {
   servicePath: "/kickstarter-product-campaign-design",
   serviceLabel: "Kickstarter campaign design for products",
   sources: [
-    { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees" },
+    { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees?country=US" },
     { label: "What are the rules for hardware and product design projects?", publisher: "Kickstarter Support", href: "https://help.kickstarter.com/en-us/articles/16236428-what-are-the-rules-for-hardware-and-product-design-projects" },
     { label: "Can Kickstarter be used to fund anything?", publisher: "Kickstarter Support", href: "https://help.kickstarter.com/en-us/articles/16236681-can-kickstarter-be-used-to-fund-anything" },
     { label: "How to launch a product on Kickstarter, part 1: creating your prototype and manufacturing plan (April 12, 2020)", publisher: "Kickstarter", href: "https://updates.kickstarter.com/how-to-launch-a-product-on-kickstarter-part-1-creating-your-prototype-and-manufacturing-plan/" },
@@ -25,7 +26,7 @@ export const guide: LaunchGuide = {
     { label: "How do I use Kickstarter's Pledge Manager?", publisher: "Kickstarter Support", href: "https://help.kickstarter.com/en-us/articles/16236383-how-do-i-use-kickstarter-s-pledge-manager" },
     { label: "How do I add late pledges to my project?", publisher: "Kickstarter Support", href: "https://help.kickstarter.com/en-us/articles/16236699-how-do-i-add-late-pledges-to-my-project" },
     { label: "What changed with the platform upgrade?", publisher: "Indiegogo Help", href: "https://help.indiegogo.com/article/645-what-changed-with-the-platform-upgrade" },
-    { label: "Indiegogo's acquisition by Gamefound", publisher: "Indiegogo Support", href: "https://support.indiegogo.com/hc/en-us/articles/39600950083988-Indiegogo-s-Acquisition-by-Gamefound" },
+    { label: "Indiegogo's acquisition by Gamefound", publisher: "Gamefound", href: "https://gamefound.com/en/blog/post/gamefound-acquires-indiegogo" },
     { label: "If my project is successfully funded, how do I receive my funds?", publisher: "Kickstarter Support", href: "https://help.kickstarter.com/hc/en-us/articles/360010120934-If-my-project-is-successfully-funded-how-do-I-receive-my-funds" },
     { label: "Secubix: revolutionary surveillance system for your Vespa", publisher: "Kickstarter", href: "https://www.kickstarter.com/projects/secubix/secubix-revolutionary-surveillance-system-for-your-vespa" },
   ],
@@ -177,7 +178,7 @@ export const guide: LaunchGuide = {
       title: "Budget and funding goal for crowdfunding a product",
       paragraphs: [
         "Kickstarter is all or nothing, so the goal should be the smallest total that still pays to make and deliver your minimum order. Kickstarter's product guide says not to count on money you hope to raise later.",
-        "Fees come out of the total. On a US project that's a 5% platform fee plus payment processing of 3% and $0.20 per pledge. Kickstarter also suggests a contingency of 20 to 30 percent on top of your estimate.",
+        "Fees come out of the total. On a US project that's a 5% platform fee plus payment processing of 3% and $0.30 per pledge. Kickstarter also suggests a contingency of 20 to 30 percent on top of your estimate.",
         "Budget from money you actually collect, not the headline total, because some payments fail at the end. Our [Kickstarter campaign cost guide](/guides/kickstarter-campaign-cost) and [Kickstarter fees guide](/guides/kickstarter-fees) cover each line in detail.",
       ],
       source: 0,
@@ -189,12 +190,12 @@ export const guide: LaunchGuide = {
           { label: "Manufacturing, 500 units landed at $28", share: 14000, display: "$14,000" },
           { label: "Ad spend", share: 5000, display: "$5,000" },
           { label: "Reserve, 20% of production and fulfillment", share: 3120, display: "$3,120" },
-          { label: "Kickstarter and processing fees", share: 2928, display: "$2,928" },
+          { label: "Kickstarter and processing fees", share: 2968, display: "$2,968" },
           { label: "Fulfillment, 400 orders at $4", share: 1600, display: "$1,600" },
-          { label: "Left for you", share: 8952, display: "$8,952" },
+          { label: "Left for you", share: 8912, display: "$8,912" },
         ],
-        caption: "Illustrative example, not an average. Shipping is charged to backers separately. Fees use Kickstarter's US rates.",
-        source: "Kickstarter fee page and Why Kickstarter campaigns fail after funding, checked November 26, 2026",
+        caption: "Illustrative example, not an average. Shipping is charged to backers separately. Fees assume 400 equal US pledges of $89.",
+        source: "Kickstarter US fees checked December 12, 2026. Reserve from Why Kickstarter campaigns fail after funding.",
       },
       table: {
         headers: ["Budget line", "When you pay it", "Where the number comes from"],
@@ -224,8 +225,8 @@ export const guide: LaunchGuide = {
         kind: "compare",
         title: "Kickstarter and Indiegogo now look closer on fees and funding rules",
         columns: [
-          { name: "Kickstarter", points: ["5% platform fee", "US processing 3% plus $0.20", "All or nothing funding", "Prototype rules for hardware and product design", "Own pledge manager and late pledges"], verdict: "Our default for everyday products", highlight: true },
-          { name: "Indiegogo", points: ["Flat 5% platform fee", "Processing 3% plus $0.20 or €0.20", "Fixed funding only for new campaigns", "Runs on Gamefound technology", "InDemand is now Late Pledge"], verdict: "Worth comparing for your niche" },
+          { name: "Kickstarter", points: ["5% platform fee", "US processing 3% plus $0.30", "All or nothing funding", "Prototype rules for hardware and product design", "Own pledge manager and late pledges"], verdict: "Our default for everyday products", highlight: true },
+          { name: "Indiegogo", points: ["Flat 5% platform fee", "Processing 3% plus $0.20 or €0.20", "Fixed funding or Express for ready stock", "Runs on Gamefound technology", "InDemand is now Late Pledge"], verdict: "Worth comparing for your niche" },
         ],
         source: "Kickstarter fee page; Indiegogo Help, platform upgrade, checked November 26, 2026",
       },
@@ -444,7 +445,7 @@ export const guide: LaunchGuide = {
       title: "Doing it yourself or with a studio",
       paragraphs: [
         "You can launch a product on Kickstarter yourself with the steps above. The honest cost is time: quotes, pricing sheets, page design, prelaunch and a month of live management add up.",
-        "We're Umair and his team, with ten years of campaign design and 252 client reviews averaging 5.0. Campaigns we worked on raised more than $5M combined, which is our clients' result. We charge one price per package, take no commission and don't promise funding.",
+        "We're Umair and his team, with ten years of campaign design. We charge one price per package, take no commission and don't promise funding.",
         "For a product launch, you bring the prototype, the product images and the numbers from your quotes. We turn them into the launch strategy, the page and the campaign video, made from your product images and videos. Prelaunch, ads and live campaign management are quoted separately if you want them.",
       ],
       visual: {
@@ -468,7 +469,7 @@ export const guide: LaunchGuide = {
   faqs: [
     { question: "How do I launch a product on Kickstarter?", answer: "Build a working prototype, get factory quotes, set a funding goal that covers the minimum order, fees, shipping and a reserve, then build the page and a prelaunch audience. After review, you launch manually and run the campaign for 30 days or less." },
     { question: "Do I need a prototype to launch a product on Kickstarter?", answer: "Yes. Kickstarter's hardware and product design rules require a working prototype and don't allow photorealistic renderings. You also need to explain how you'll produce the product." },
-    { question: "How much does it cost to launch a product on Kickstarter?", answer: "Kickstarter charges nothing unless you fund. A funded US project pays a 5% platform fee plus 3% and $0.20 per pledge in processing. Before launch you pay for prototypes, photos, the page and prelaunch ads yourself. Our [Kickstarter campaign cost guide](/guides/kickstarter-campaign-cost) breaks it down." },
+    { question: "How much does it cost to launch a product on Kickstarter?", answer: "Kickstarter charges nothing unless you fund. A funded US project pays a 5% platform fee plus 3% and $0.30 per pledge in processing. Before launch you pay for prototypes, photos, the page and prelaunch ads yourself. Our [Kickstarter campaign cost guide](/guides/kickstarter-campaign-cost) breaks it down." },
     { question: "Can I sell a product on Kickstarter that I already make?", answer: "Not as the end goal. Kickstarter doesn't allow something already available elsewhere to be the end goal of a project. You can fund a new version and offer the existing product as a reward or add on." },
     { question: "How long does Kickstarter take to approve a product?", answer: "Kickstarter says review takes up to 3 business days, plus another 3 business days or more if it asks for changes. Design & Technology projects always get a manual review." },
     { question: "How long should a product campaign run?", answer: "Kickstarter allows up to 60 days but recommends 30 days or less, because shorter campaigns create urgency." },

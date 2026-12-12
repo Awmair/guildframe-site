@@ -31,20 +31,20 @@ export const layer: GuideLayer = {
     },
     "forty-dollar-pledge": {
       paragraphs: [
-        "Fees are the only costs here that are the same for every creator, so we start with them. On a US project, Kickstarter's platform fee is 5% of funds raised. Payment processing is 3% plus $0.20 per pledge.",
-        "Pledges under $10 use a micropledge rate of 5% plus $0.05. Fees are only collected if the project funds. Our [Kickstarter fees guide](/guides/kickstarter-fees) covers the full fee picture, including other countries.",
-        "For a $40 pledge that means $2.00 to Kickstarter and $1.40 to payment processing, so $3.40 in total. Everything else in the example below is illustrative, so replace it with your own quotes. It assumes shipping to the backer is charged separately.",
+        "Fees are the only costs here that are the same for every creator, so we start with them. On a US project, Kickstarter's platform fee is 5% of funds raised. Payment processing is 3% plus $0.30 per pledge.",
+        "Pledges under $10 use a micropledge rate of 5% plus $0.08. Fees are only collected if the project funds. Our [Kickstarter fees guide](/guides/kickstarter-fees) covers the full fee picture, including other countries.",
+        "For a $40 pledge that means $2.00 to Kickstarter and $1.50 to payment processing, so $3.50 in total. Everything else in the example below is illustrative, so replace it with your own quotes. It assumes shipping to the backer is charged separately.",
         "The point of the example is the last line. A $40 price can look generous and still leave less than $6 to absorb a late freight quote or a damaged shipment.",
       ],
-      takeaway: "On a US Kickstarter, a $40 pledge loses $3.40 to fees before you pay for a single component.",
+      takeaway: "On a US Kickstarter, a $40 pledge loses $3.50 to fees before you pay for a single component.",
     },
     example: {
       paragraphs: [
         "Once you know your costs, the floor price is simple arithmetic. This hypothetical example assumes $42 in product and fulfillment costs, $6 for acquisition and $6 for fixed work. Add an $8 margin you want to keep, and the total is $62.",
-        "Kickstarter's US fees are 8% of the pledge plus $0.20. So the floor price is $62 plus $0.20, divided by 0.92, which comes to about $67.61. Rounding up to $69 gives fees of $5.72 and leaves $9.28 after the $54 in costs.",
+        "For pledges of $10 or more, Kickstarter’s combined US fees are 8% plus $0.30. So the floor price is $62 plus $0.30, divided by 0.92, which comes to about $67.72. Rounding up to $69 gives fees of $5.82 and leaves $9.18 after the $54 in costs.",
         "Run the same sum for every tier, using your real quotes and the fee rates for your country.",
       ],
-      takeaway: "On US fees, your reward price floor is costs plus margin plus $0.20, divided by 0.92. Then round up to a real price and run the sum for every tier.",
+      takeaway: "On US fees, your reward price floor is costs plus margin plus $0.30, divided by 0.92. Then round up to a real price and run the sum for every tier.",
     },
     tiers: {
       paragraphs: [

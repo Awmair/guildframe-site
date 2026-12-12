@@ -12,7 +12,7 @@ Updated: 2026-11-25
 
 ## Planning example
 
-Hypothetical example: 750 backers pledge $40 each on a US project, so the campaign raises $30,000. Fees take about $2,550 and a 20% reserve keeps back $6,000. That leaves about $21,450 to make, ship and deliver every game, so if your print and freight quotes come to more, the goal has to rise before you launch.
+Hypothetical example: 750 backers pledge $40 each on a US project, so the campaign raises $30,000. Fees take about $2,625 and a 20% reserve keeps back $6,000. That leaves about $21,375 to make, ship and deliver every game, so if your print and freight quotes come to more, the goal has to rise before you launch.
 
 ## Check your work
 
@@ -23,7 +23,7 @@ Every line in both columns should carry a number or a named question, and the se
 Owner:
 Review date:
 Evidence and source links:
-- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees
+- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees?country=US
 - Why Kickstarter campaigns fail after funding, and how to avoid it (3 June 2026) (Kickstarter): https://updates.kickstarter.com/why-kickstarter-campaigns-fail-after-funding-and-how-to-avoid-it/
 - How to market a tabletop game in 7 steps (20 February 2025) (Kickstarter): https://updates.kickstarter.com/how-to-market-a-tabletop-game-in-7-steps/
 - Crowdfunding marketing agency cost: an honest buyer's guide (2026) (BoostYourCampaign): https://www.boostyourcampaign.com/kickstarter-marketing/kickstarter-marketing-agency-pricing-2026

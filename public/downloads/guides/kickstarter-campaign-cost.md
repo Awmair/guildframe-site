@@ -7,12 +7,12 @@ Updated: 2026-11-26
 - [ ] Make one column for costs you pay before launch and one for costs paid from pledges.
 - [ ] Price samples, photos and video, page design, ads and tools in the first column, even if some are zero.
 - [ ] In the second column, list manufacturing, shipping by region, packaging, pledge manager fees, duties and taxes.
-- [ ] Add Kickstarter fees at 5% plus 3% and $0.20 a pledge, and a reserve of 20 to 30 percent.
+- [ ] Add Kickstarter fees at 5% plus 3% and $0.30 a pledge, and a reserve of 20 to 30 percent.
 - [ ] Check that you could make and ship every reward at exactly 100% of the goal.
 
 ## Planning example
 
-Hypothetical example: 500 backers pledge $60 each on a US project, so the campaign raises $30,000. Fees take about $2,500 and a 20% reserve keeps back $6,000. That leaves $21,500 to make, pack and ship every reward, so if your quotes come to more, the goal rises before launch.
+Hypothetical example: 500 backers pledge $60 each on a US project, so the campaign raises $30,000. Fees take about $2,550 and a 20% reserve keeps back $6,000. That leaves $21,450 to make, pack and ship every reward, so if your quotes come to more, the goal rises before launch.
 
 ## Check your work
 
@@ -23,7 +23,7 @@ Every line in both columns carries a number or a dated question, and the goal co
 Owner:
 Review date:
 Evidence and source links:
-- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees
+- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees?country=US
 - How to set the right funding goal for your Kickstarter campaign (Kickstarter): https://help.kickstarter.com/en-us/articles/16236709-how-to-set-the-right-funding-goal-for-your-kickstarter-campaign
 - Why Kickstarter campaigns fail after funding, and how to avoid it (June 3, 2026) (Kickstarter): https://updates.kickstarter.com/why-kickstarter-campaigns-fail-after-funding-and-how-to-avoid-it/
 - What are the rules for hardware and product design projects? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236428-what-are-the-rules-for-hardware-and-product-design-projects

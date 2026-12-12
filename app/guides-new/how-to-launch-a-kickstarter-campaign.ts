@@ -1,8 +1,9 @@
+import { contentDates } from "../content-dates";
 import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-26",
-  updated: "2026-11-26",
+  updated: contentDates.feeReview,
   slug: "how-to-launch-a-kickstarter-campaign",
   title: "How to Launch a Kickstarter Campaign: The Complete A to Z Guide for Any Project",
   seoTitle: "How to Launch a Kickstarter Campaign: A to Z Guide",
@@ -16,7 +17,7 @@ export const guide: LaunchGuide = {
     { label: "Who can use Kickstarter?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236650-who-can-use-kickstarter" },
     { label: "Can Kickstarter be used to fund anything?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236681-can-kickstarter-be-used-to-fund-anything" },
     { label: "What are the rules for hardware and product design projects?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236428-what-are-the-rules-for-hardware-and-product-design-projects" },
-    { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees" },
+    { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees?country=US" },
     { label: "What is Kickstarter?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236556-what-is-kickstarter" },
     { label: "My project is awaiting review. How does this work?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236415-my-project-is-awaiting-review-how-does-this-work" },
     { label: "How do I launch my project after it's been approved?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236427-how-do-i-launch-my-project-after-it-s-been-approved" },
@@ -30,7 +31,7 @@ export const guide: LaunchGuide = {
     { label: "How long does it take to build and launch a project?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236411-how-long-does-it-take-to-build-and-launch-a-project" },
     { label: "Post campaign fulfillment timeline: what creators need to know (January 29, 2026)", publisher: "Kickstarter", href: "https://updates.kickstarter.com/post-campaign-fulfillment-timeline-what-creators-need-to-know/" },
     { label: "What changed with the platform upgrade? (updated October 13, 2026)", publisher: "Indiegogo", href: "https://help.indiegogo.com/article/645-what-changed-with-the-platform-upgrade" },
-    { label: "Indiegogo's acquisition by Gamefound", publisher: "Indiegogo", href: "https://support.indiegogo.com/hc/en-us/articles/39600950083988-Indiegogo-s-Acquisition-by-Gamefound" },
+    { label: "Indiegogo's acquisition by Gamefound", publisher: "Gamefound", href: "https://gamefound.com/en/blog/post/gamefound-acquires-indiegogo" },
     { label: "Fees for projects funded on Gamefound (updated August 10, 2026)", publisher: "Gamefound", href: "https://help.gamefound.com/article/284-fees-for-projects-funded-on-gamefound" },
     { label: "When and how should I start planning my promotion strategy?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236407-when-and-how-should-i-start-planning-my-promotion-strategy" },
     { label: "How do I relaunch a project?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236727-how-do-i-relaunch-a-project" },
@@ -173,7 +174,7 @@ export const guide: LaunchGuide = {
       title: "Set your budget and Kickstarter funding goal",
       paragraphs: [
         "Your funding goal should come from a budget, not from a number that feels safe. Kickstarter only collects pledges if you reach the goal, and the goal locks once you launch.",
-        "On a funded project Kickstarter takes a 5% platform fee, and US payment processing adds 3% plus $0.20 per pledge. Pledges under $10 pay 5% plus $0.05, and a project that doesn't fund pays no fees at all.",
+        "On a funded project Kickstarter takes a 5% platform fee, and US payment processing adds 3% plus $0.30 per pledge. Pledges under $10 pay 5% plus $0.08, and a project that doesn't fund pays no fees at all.",
         "Build the sheet in this order, so every cost has a line before you pick the goal. Our [Kickstarter fees guide](/guides/kickstarter-fees) and [Kickstarter campaign cost guide](/guides/kickstarter-campaign-cost) go deeper on each line:",
       ],
       list: [
@@ -189,17 +190,17 @@ export const guide: LaunchGuide = {
         title: "Work the goal backwards from what you need after fees",
         steps: [
           { label: "Add up what you need", detail: "Example: $20,000 for production, shipping and setup" },
-          { label: "Find the share you keep", detail: "Example: a $49 pledge pays $4.12 in US fees and keeps $44.88, about 91.6%" },
-          { label: "Divide the need by that share", detail: "Example: $20,000 divided by 0.916 is about $21,840" },
-          { label: "Turn the goal into backers", detail: "Example: about 446 backers at $49 reach that goal" },
+          { label: "Find the share you keep", detail: "Example: a $49 pledge pays $4.22 in US fees and keeps $44.78, about 91.4%" },
+          { label: "Divide the need by that share", detail: "Divide $20,000 by the share kept ($44.78 divided by $49) for about $21,885" },
+          { label: "Turn the goal into backers", detail: "447 pledges of $49 leave $20,016.66. Reprice a 400 unit quote before promising 447 physical rewards." },
         ],
         caption: "Illustrative example on Kickstarter's published US fee schedule. Compare the backer count with your signup list before you commit.",
-        source: "Kickstarter fee page, checked November 26, 2026",
+        source: "Kickstarter US fee page, checked December 12, 2026",
       },
       source: 3,
       takeaway: "Set the Kickstarter funding goal from your costs after fees, then check you can reach it with backers you can actually name.",
       table: {
-        headers: ["Example budget line", "Example: 400 units of a $49 product"],
+        headers: ["Example budget line", "Fixed quote for a first run of 400 units"],
         rows: [
           ["Production at $14 a unit", "$5,600"],
           ["Packaging and inserts", "$800"],
@@ -247,7 +248,7 @@ export const guide: LaunchGuide = {
       title: "Kickstarter, Indiegogo or Gamefound: choose the platform",
       paragraphs: [
         "Most creators we talk to start on Kickstarter, and it is worth checking the alternatives once. The fees are now close, so the real difference is where your backers already browse.",
-        "Gamefound acquired Indiegogo in July 2025, and Indiegogo moved to a new platform in October 2025. It now runs fixed funding only, with a 5% platform fee plus 3% and $0.20 per transaction for processing. The table and the decision flow below sum up a first launch.",
+        "Gamefound acquired Indiegogo in July 2025, and Indiegogo moved to a new platform in October 2025. Its regular campaigns use fixed funding, with a 5% platform fee plus 3% and $0.20 per transaction for processing. The table and the decision flow below sum up a first launch.",
       ],
       visual: {
         kind: "flow",
@@ -268,8 +269,8 @@ export const guide: LaunchGuide = {
         rows: [
           ["What it funds", "15 categories, from design and technology to publishing, music and games", "Products and creative projects, now owned by Gamefound", "Mostly tabletop games"],
           ["Platform fee", "5% of funds raised", "5% platform fee", "5% of the collected amount"],
-          ["Processing", "3% plus $0.20 per pledge in the US", "3% plus $0.20 per transaction", "A fixed fee per transaction on top, listed on its help page"],
-          ["If you miss the goal", "No one is charged and no fees", "Fixed funding only since October 2025", "You pay nothing, including processing"],
+          ["Processing", "3% plus $0.30 per pledge in the US", "3% plus $0.20 per transaction", "A fixed fee per transaction on top, listed on its help page"],
+          ["If you miss the goal", "No one is charged and no fees", "Fixed funding requires the goal. Express has no goal.", "You pay nothing, including processing"],
           ["Read next", "[Kickstarter for beginners](/guides/kickstarter-for-beginners)", "[Kickstarter vs Indiegogo](/guides/kickstarter-vs-indiegogo)", "[Kickstarter vs Gamefound](/guides/kickstarter-vs-gamefound)"],
         ],
       },
@@ -317,7 +318,7 @@ export const guide: LaunchGuide = {
       ],
       list: [
         "Price from landed cost, meaning production plus packing and freight to the warehouse",
-        "Add the fee share of each pledge, about 8.4% on a $49 US pledge",
+        "Add the fee share of each pledge, about 8.6% on a $49 US pledge",
         "Keep early bird savings small enough that the main price still pays",
         "Offer add ons for extras rather than adding near duplicate tiers",
         "Limit quantities only where scarcity is real, because limits can rise but never fall",
@@ -492,7 +493,7 @@ export const guide: LaunchGuide = {
       id: "how-we-help",
       title: "Launching your Kickstarter with us",
       paragraphs: [
-        "We are Umair and a small team, and we have written and designed campaigns for ten years, with 252 client reviews averaging 5.0. We charge one price per package, take no commission and don't promise funding results.",
+        "We are Umair and a small team, and we have written and designed campaigns for ten years. We charge one price per package, take no commission and don't promise funding results.",
         "Our [Kickstarter launch services](/kickstarter-launch-services) start with Creator Launch at $2,500: the launch strategy, the campaign page built on the platform, and the campaign video, made from the product images and videos you provide. Founder Launch is $3,500 and adds branding and a professional website.",
         "Ad spend, ad management, prelaunch email campaigns, live campaign management, software, platform fees and production are quoted or paid separately. To talk through your project first, share your project through the [enquiry form](/buy) or book a 30 minute call.",
       ],
@@ -505,7 +506,7 @@ export const guide: LaunchGuide = {
           { value: "$5,149", label: "A World Without Men", note: "A novel by Shay Horch, 25 backers" },
           { value: "$55,686", label: "Cryptic Explorers", note: "Tabletop project, 961 backers" },
         ],
-        caption: "These are our clients' results, not a promise. Across ten years, campaigns we worked on raised more than $5M combined.",
+        caption: "These figures belong to the creators. Each case study explains Umair’s role in the campaign.",
       },
       table: {
         headers: ["What you bring", "What we do in Creator Launch", "What Founder Launch adds"],
@@ -522,7 +523,7 @@ export const guide: LaunchGuide = {
   faqs: [
     { question: "How do I start a Kickstarter campaign?", answer: "Check that you live in one of Kickstarter's 25 supported countries and can verify ID, a local bank account and a card. Then confirm your project fits the rules, build a budget and goal, finish a prototype, complete the project editor, submit for review and click Launch when you are ready." },
     { question: "How long does it take to launch a Kickstarter campaign?", answer: "Plan about three months from a working prototype to launch day for a first campaign, and longer if you still need production quotes. Kickstarter review can take up to 3 business days, plus another 3 or more if changes are requested." },
-    { question: "How much does it cost to launch a Kickstarter?", answer: "Setting up a project is free, and Kickstarter charges no fees if you don't fund. If you do, it takes 5% plus processing, which is 3% plus $0.20 per pledge in the US. Your own costs, from prototype and page to ads and shipping, depend on the project." },
+    { question: "How much does it cost to launch a Kickstarter?", answer: "Setting up a project is free, and Kickstarter charges no fees if you don't fund. If you do, it takes 5% plus processing, which is 3% plus $0.30 per pledge in the US. Your own costs, from prototype and page to ads and shipping, depend on the project." },
     { question: "Can I launch a Kickstarter from outside the United States?", answer: "Yes, if you live in one of the 25 countries Kickstarter supports, including the UK, Canada, Australia, Japan, Mexico and much of Europe. You need a government ID and a bank account in that country." },
     { question: "Do I need a prototype to launch on Kickstarter?", answer: "For hardware and product design projects, yes. Kickstarter requires a working prototype and doesn't allow photorealistic renders. For books and creative projects, show samples of what backers will get, such as sample pages, artwork or a recording." },
     { question: "What happens if my Kickstarter doesn't reach its goal?", answer: "No one is charged and Kickstarter takes no fee. You can build a new draft, copy over parts of the old one and relaunch, but pledges don't transfer, so backers pledge again on the new page." },

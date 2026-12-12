@@ -1,13 +1,14 @@
+import { featuredWork } from "./featured-work";
 import { pastWork, clientTestimonials, campaignResults } from "./past-work";
 
 import { contentDates } from "./content-dates";
-export const workDate = contentDates.work;
+export const workDate = contentDates.featuredWork;
 export const workPublishedDate = contentDates.workPublished;
 
 const projectNotes = [
   {
     slug: "scented-realms",
-    updated: workDate,
+    updated: contentDates.work,
     imageWidth: 1400,
     imageHeight: 788,
     proofLabel: "Details from the campaign artwork",
@@ -35,7 +36,7 @@ const projectNotes = [
   },
   {
     slug: "futureproof-terrain",
-    updated: workDate,
+    updated: contentDates.work,
     imageWidth: 1400,
     imageHeight: 788,
     proofLabel: "Details from the original campaign artwork",
@@ -63,7 +64,7 @@ const projectNotes = [
   },
   {
     slug: "quiver-time",
-    updated: workDate,
+    updated: contentDates.work,
     imageWidth: 1400,
     imageHeight: 788,
     proofLabel: "Details from Quiver Time's campaign header",
@@ -139,11 +140,13 @@ const projectNotes = [
   },
 ] as const;
 
-export const caseStudies = projectNotes.map((notes, index) => ({
-  ...pastWork[index], ...notes,
+const tabletopStudies = projectNotes.map((notes, index) => ({
+  ...pastWork[index], ...notes, published: workPublishedDate,
   testimonial: clientTestimonials.find(t => t.project === pastWork[index].name),
   result: campaignResults[pastWork[index].name] as { total: string; creator: string } | undefined,
 }));
+
+export const caseStudies = [...tabletopStudies, ...featuredWork];
 
 /** The review date a case study publishes in its visible date, schema and sitemap entry. */
 export function caseStudyUpdated(slug: string) {

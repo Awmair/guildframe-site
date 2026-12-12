@@ -26,7 +26,7 @@ Evidence and source links:
 - From Concept to Fulfillment: The Complete Kickstarter Journey (9 September 2026) (Kickstarter): https://updates.kickstarter.com/from-concept-to-fulfillment-the-complete-kickstarter-journey/
 - Why Kickstarter Campaigns Fail After Funding (And How to Avoid It) (3 June 2026) (Kickstarter): https://updates.kickstarter.com/why-kickstarter-campaigns-fail-after-funding-and-how-to-avoid-it/
 - How To Market a Tabletop Game in 7 Steps (20 February 2025) (Kickstarter): https://updates.kickstarter.com/how-to-market-a-tabletop-game-in-7-steps/
-- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees
+- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees?country=US
 - Kickstarter is the biggest platform for games (5 February 2025) (Kickstarter): https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/
 - My project is awaiting review. How does this work? (Kickstarter Support): https://help.kickstarter.com/en-us/articles/16236415-my-project-is-awaiting-review-how-does-this-work
 - How do I launch my project after it's been approved? (Kickstarter Support): https://help.kickstarter.com/en-us/articles/16236427-how-do-i-launch-my-project-after-it-s-been-approved

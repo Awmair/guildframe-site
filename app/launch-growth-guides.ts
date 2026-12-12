@@ -1,3 +1,4 @@
+import { contentDates } from "./content-dates";
 import type {LaunchGuide} from "./launch-guides";
 export const growthGuides: LaunchGuide[] = [
   {
@@ -6,7 +7,7 @@ export const growthGuides: LaunchGuide[] = [
     "seoTitle": "Kickstarter Funding Goal: Board Game Calculator",
     "description": "Set a board game Kickstarter funding goal from factory minimums, fees, fulfillment and a reserve. Includes a calculator and a worked example.",
     "tag": "Funding and production",
-    "answer": "Set your Kickstarter funding goal at the amount you need to deliver the promised game if the campaign ends exactly on target, covering the factory order, fulfillment, fixed work and a reserve, minus money you already hold. Then divide that cash need by the share of pledges left after fees, because Kickstarter takes a 5% platform fee plus US payment processing of 3% and $0.20 per pledge from a funded project.",
+    "answer": "Set your Kickstarter funding goal at the amount you need to deliver the promised game if the campaign ends exactly on target, covering the factory order, fulfillment, fixed work and a reserve, minus money you already hold. Then divide that cash need by the share of pledges left after fees, because Kickstarter takes a 5% platform fee plus US payment processing of 3% and $0.30 per pledge of $10 or more from a funded project.",
     "sections": [
       {
         "id": "formula",
@@ -78,7 +79,7 @@ export const growthGuides: LaunchGuide[] = [
         "id": "fees",
         "title": "Budget for Kickstarter fees before you pick the number",
         "paragraphs": [
-          "Fees are an easy line to add too late. Kickstarter's fee page lists a 5% platform fee on total funds raised, plus US payment processing of 3% and $0.20 per pledge, with a discounted rate for pledges under $10. Fees apply only when a project funds.",
+          "Fees are an easy line to add too late. Kickstarter's fee page lists a 5% platform fee on total funds raised, plus US payment processing of 3% and $0.30 per pledge, while pledges under $10 cost 5% plus $0.08 each to process. Fees apply only when a project funds.",
           "Because the fees come off the total raised, we divide the cash need by what remains instead of adding fees as one flat line. If postage is charged inside the pledge, it is part of that total too. So a goal that exactly equals your costs leaves you short."
         ],
         "source": 1
@@ -87,18 +88,18 @@ export const growthGuides: LaunchGuide[] = [
         "id": "example",
         "title": "Work through a simple funding model",
         "paragraphs": [
-          "This invented USD example uses one reward and assumes that all stated costs are complete. It is not a platform fee quote or an industry benchmark. A $60 reward has $30 in variable production and fulfillment costs, an assumed 8% payment and platform allowance of $4.80 and $6 in acquisition costs. That leaves $19.20 toward fixed costs and the reserve.",
-          "If the remaining fixed cost and reserve requirement is $9,600, the example needs 500 successfully collected pledges, because $9,600 divided by $19.20 is 500. The matching gross pledge total is $30,000. Replace every input with your quotes, actual fee schedule and reward mix, then add any minimum order stock the simplified example leaves out. The $6 acquisition line comes from your ad plan, which the [advertising budget guide](/guides/kickstarter-advertising-budget-board-games) walks through."
+          "This invented USD example uses one reward and assumes that all stated costs are complete. It is not a platform fee quote or an industry benchmark. A $60 reward has $30 in variable production and fulfillment costs, US payment and platform fees of $5.10 and $6 in acquisition costs. That leaves $18.90 toward fixed costs and the reserve.",
+          "If the remaining fixed cost and reserve requirement is $9,600, the example needs 508 successfully collected pledges. Divide $9,600 by $18.90 and round up to a whole backer. The matching gross pledge total is $30,480. Replace every input with your quotes, actual fee schedule and reward mix, then add any minimum order stock the simplified example leaves out. The $6 acquisition line comes from your ad plan, which the [advertising budget guide](/guides/kickstarter-advertising-budget-board-games) walks through."
         ],
         "visual": {
           "kind": "split",
-          "title": "Example: only $19.20 of a $60 pledge pays for fixed costs",
+          "title": "Example: only $18.90 of a $60 pledge pays for fixed costs",
           "total": "Example: one $60 reward",
           "parts": [
             { "label": "Production and fulfillment", "share": 30, "display": "$30.00" },
-            { "label": "Fee allowance (8%)", "share": 4.8, "display": "$4.80" },
+            { "label": "US fees (8% + $0.30)", "share": 5.1, "display": "$5.10" },
             { "label": "Acquisition", "share": 6, "display": "$6.00" },
-            { "label": "Toward fixed costs and reserve", "share": 19.2, "display": "$19.20" }
+            { "label": "Toward fixed costs and reserve", "share": 18.9, "display": "$18.90" }
           ],
           "caption": "Illustrative numbers from the worked example on this page, not an industry average."
         },
@@ -117,8 +118,8 @@ export const growthGuides: LaunchGuide[] = [
               "$30.00"
             ],
             [
-              "Assumed percentage fee allowance",
-              "$4.80"
+              "US fees (8% + $0.30)",
+              "$5.10"
             ],
             [
               "Acquisition cost",
@@ -126,11 +127,11 @@ export const growthGuides: LaunchGuide[] = [
             ],
             [
               "Contribution remaining",
-              "$19.20"
+              "$18.90"
             ],
             [
               "Fixed requirement divided by contribution",
-              "500 pledges"
+              "508 pledges"
             ]
           ]
         }
@@ -166,7 +167,7 @@ export const growthGuides: LaunchGuide[] = [
       },
       {
         "question": "How much does Kickstarter take from a funded project?",
-        "answer": "Kickstarter's fee page lists a 5% platform fee on total funds raised, plus US payment processing of 3% and $0.20 per pledge. Pledges under $10 have a discounted rate. Fees apply only if the project funds."
+        "answer": "Kickstarter's fee page lists a 5% platform fee on total funds raised, plus US payment processing of 3% and $0.30 per pledge. Pledges under $10 cost 5% plus $0.08 each to process. Fees apply only if the project funds."
       },
       {
         "question": "Should the funding goal include shipping?",
@@ -194,7 +195,7 @@ export const growthGuides: LaunchGuide[] = [
       {
         "label": "Kickstarter fees",
         "publisher": "Kickstarter",
-        "href": "https://www.kickstarter.com/help/fees"
+        "href": "https://www.kickstarter.com/help/fees?country=US"
       }
     ],
     "relatedSlugs": [
@@ -214,7 +215,7 @@ export const growthGuides: LaunchGuide[] = [
     "seoTitle": "Kickstarter Pricing for Board Game Rewards",
     "description": "Kickstarter pricing for board games: build each reward price from its real costs, fees and margin. See where a $40 pledge goes and test core and deluxe tiers.",
     "tag": "Reward pricing",
-    "answer": "Price each Kickstarter reward from its own manufacturing, freight and fulfillment costs, then add platform and payment fees, an advertising allowance, a share of fixed work and the margin you need. On a US project Kickstarter takes 5% and payment processing takes 3% plus $0.20 per pledge, so a $40 pledge loses $3.40 to fees before any production cost.",
+    "answer": "Price each Kickstarter reward from its own manufacturing, freight and fulfillment costs, then add platform and payment fees, an advertising allowance, a share of fixed work and the margin you need. On a US project Kickstarter takes 5% and payment processing takes 3% plus $0.30 per pledge, so a $40 pledge loses $3.50 to fees before any production cost.",
     "sections": [
       {
         "id": "contents",
@@ -270,13 +271,13 @@ export const growthGuides: LaunchGuide[] = [
         "id": "forty-dollar-pledge",
         "title": "Where a $40 pledge goes",
         "paragraphs": [
-          "Fees are the only costs here that are the same for every creator, so we start with them. On a US project, Kickstarter's platform fee is 5% of funds raised and payment processing is 3% plus $0.20 per pledge. Pledges under $10 use a micropledge rate of 5% plus $0.05. Fees are only collected if the project funds. Our [Kickstarter fees guide](/guides/kickstarter-fees) covers the full fee picture, including other countries.",
-          "For a $40 pledge that means $2.00 to Kickstarter and $1.40 to payment processing, so $3.40 in total. Everything else in the example below is illustrative, and you should replace it with your own quotes. It assumes shipping to the backer is charged separately.",
+          "Fees are the only costs here that are the same for every creator, so we start with them. On a US project, Kickstarter's platform fee is 5% of funds raised and payment processing is 3% plus $0.30 per pledge. Pledges under $10 use a micropledge rate of 5% plus $0.08. Fees are only collected if the project funds. Our [Kickstarter fees guide](/guides/kickstarter-fees) covers the full fee picture, including other countries.",
+          "For a $40 pledge that means $2.00 to Kickstarter and $1.50 to payment processing, so $3.50 in total. Everything else in the example below is illustrative, and you should replace it with your own quotes. It assumes shipping to the backer is charged separately.",
           "The point of the example is the last line. A $40 price can look generous and still leave less than $6 to absorb a late freight quote or a damaged shipment."
         ],
         "visual": {
           "kind": "split",
-          "title": "In this example, $5.60 of a $40 pledge is left once fees and costs are paid",
+          "title": "In this example, $5.50 of a $40 pledge is left once fees and costs are paid",
           "total": "Example: a $40 core game pledge on a US Kickstarter project",
           "parts": [
             {
@@ -285,9 +286,9 @@ export const growthGuides: LaunchGuide[] = [
               "display": "$2.00"
             },
             {
-              "label": "Payment processing (3% + $0.20)",
-              "share": 1.4,
-              "display": "$1.40"
+              "label": "Payment processing (3% + $0.30)",
+              "share": 1.5,
+              "display": "$1.50"
             },
             {
               "label": "Manufacturing (illustrative)",
@@ -311,8 +312,8 @@ export const growthGuides: LaunchGuide[] = [
             },
             {
               "label": "Remaining margin",
-              "share": 5.6,
-              "display": "$5.60"
+              "share": 5.5,
+              "display": "$5.50"
             }
           ],
           "caption": "Fee rates are Kickstarter's published US rates. Every other amount is an invented example, not an industry average or a Guildframe quote.",
@@ -325,7 +326,7 @@ export const growthGuides: LaunchGuide[] = [
         "title": "Work out a price floor, then round to a real price",
         "paragraphs": [
           "Once you know your costs, the floor price is simple arithmetic. This hypothetical example assumes $42 in product and fulfillment costs, $6 for acquisition, $6 for fixed work and an $8 margin you want to keep, which totals $62.",
-          "Kickstarter's US fees are 8% of the pledge plus $0.20. So the floor price is $62 plus $0.20, divided by 0.92, which comes to about $67.61. Rounding up to $69 gives fees of $5.72 and leaves $9.28 after the $54 in costs.",
+          "For pledges of $10 or more, Kickstarter’s combined US fees are 8% plus $0.30. So the floor price is $62 plus $0.30, divided by 0.92, which comes to about $67.72. Rounding up to $69 gives fees of $5.82 and leaves $9.18 after the $54 in costs.",
           "Run the same sum for every tier, using your real quotes and the fee rates for your country."
         ],
         "table": {
@@ -340,15 +341,15 @@ export const growthGuides: LaunchGuide[] = [
             ],
             [
               "Floor price before rounding",
-              "($62 + $0.20) divided by 0.92 = $67.61"
+              "($62 + $0.30) divided by 0.92 = $67.72"
             ],
             [
               "Fees at a $69 price",
-              "$3.45 platform + $2.27 processing = $5.72"
+              "$3.45 platform + $2.37 processing = $5.82"
             ],
             [
               "Margin after stated costs",
-              "$69 minus $5.72 minus $54 = $9.28"
+              "$69 minus $5.82 minus $54 = $9.18"
             ]
           ]
         },
@@ -436,11 +437,11 @@ export const growthGuides: LaunchGuide[] = [
     "faqs": [
       {
         "question": "What fees does Kickstarter take from a pledge?",
-        "answer": "On a US project Kickstarter's platform fee is 5% of funds raised, and payment processing is 3% plus $0.20 per pledge. Pledges under $10 use a 5% plus $0.05 micropledge rate. Fees are only collected if the project funds."
+        "answer": "On a US project Kickstarter's platform fee is 5% of funds raised, and payment processing is 3% plus $0.30 per pledge. Pledges under $10 use a 5% plus $0.08 micropledge rate. Fees are only collected if the project funds."
       },
       {
         "question": "How much of a $40 pledge does the creator keep?",
-        "answer": "On a US project, $3.40 of a $40 pledge goes to fees, so $36.60 is left for manufacturing, freight, advertising, fixed work and margin. In our illustrative example only $5.60 remains once those costs are paid."
+        "answer": "On a US project, $3.50 of a $40 pledge goes to fees, so $36.50 is left for manufacturing, freight, advertising, fixed work and margin. In our illustrative example only $5.50 remains once those costs are paid."
       },
       {
         "question": "Should every reward have the same margin percentage?",
@@ -486,7 +487,7 @@ export const growthGuides: LaunchGuide[] = [
       {
         "label": "Kickstarter fees for creators (US)",
         "publisher": "Kickstarter",
-        "href": "https://www.kickstarter.com/help/fees"
+        "href": "https://www.kickstarter.com/help/fees?country=US"
       },
       {
         "label": "Pledge Manager release notes: shipping at pledge or in Pledge Manager",
@@ -508,11 +509,28 @@ export const growthGuides: LaunchGuide[] = [
   {
     "slug": "kickstarter-referral-tags-tracking",
     "title": "How to Track Kickstarter Traffic with Referral Tags and UTMs",
-    "seoTitle": "Kickstarter Referral Tags: Track Every Pledge",
-    "description": "Set up Kickstarter referral tags, GA4, Meta Pixel and UTMs so you can see which email, ad or post brought each pledge, with a naming system you can audit.",
+    "seoTitle": "Kickstarter Referral Tags and UTM Examples",
+    "description": "Create a Kickstarter referral link, tag your landing page with UTMs and download a CSV to compare traffic, collected pledges and dropped payments.",
     "tag": "Campaign measurement",
-    "answer": "To track Kickstarter traffic, create a custom referral tag in the Promotion tab for every link you share, add your GA4 measurement ID and Meta Pixel ID in the same tab, and put UTM parameters on links to your own landing page. Kickstarter's built in tracker then reports pledges and pledged amounts for each tag, and lists dropped pledges per tag once the campaign ends.",
+    "answer": "Use the Promotion tab to create a Kickstarter referral tag before launch, or the creator dashboard once you are live. Copy the generated link for each placement. Use UTMs for traffic to your own page. Kickstarter reports pledges by tag, including dropped amounts after collection. It does not identify each backer’s source.",
     "sections": [
+      {
+        "id": "link-sheet",
+        "title": "Which tracking link should you send?",
+        "paragraphs": [
+          "Suppose one newsletter sends readers to a sample chapter and another sends them straight to Kickstarter. Give the sample its own UTM link. For the launch email, paste the referral URL Kickstarter gives you.",
+          "The spreadsheet has a separate row for each placement. Replace example.com with your own address. Leave the Kickstarter URL column empty until you have generated each link. Keep names and email addresses out of tracking codes."
+        ],
+        "table": {
+          "headers": ["Placement", "Label to use", "Where to check results"],
+          "rows": [
+            ["Sample chapter on your site", "utm_source=newsletter, utm_medium=email, utm_campaign=atlas", "Analytics visits and completed signups"],
+            ["Launch email to Kickstarter", "Name the tag atlas_launch_email", "Kickstarter Backer Source"],
+            ["Reviewer video to Kickstarter", "Name the tag atlas_review_video", "Kickstarter Backer Source"]
+          ]
+        },
+        "source": 0
+      },
       {
         "id": "tracker",
         "title": "Set up Kickstarter's built in tracker before launch",
@@ -786,7 +804,7 @@ export const growthGuides: LaunchGuide[] = [
     "servicePath": "/kickstarter-advertising",
     "serviceLabel": "Kickstarter advertising for board games",
     "published": "2026-10-28",
-    "updated": "2026-12-02"
+    "updated": contentDates.comparisonGuides
   },
   {
     "slug": "board-game-reviewer-outreach",

@@ -46,7 +46,7 @@ export const layer: GuideLayer = {
       takeaway: "The need behind a Kickstarter funding goal is your full minimum order, tooling, packaging, freight, fulfillment, certification and a reserve. Cost it at the goal, not at a hoped for total.",
     },
     "fees": {
-      takeaway: "Add Kickstarter fees on top of your need by dividing it by the share you keep. With a $75 average pledge on a US project, you keep about 91.7%.",
+      takeaway: "Add Kickstarter fees on top of your need by dividing it by the share you keep. With a $75 average pledge on a US project, you keep about 91.6%.",
     },
     "backers": {
       paragraphs: [

@@ -2,11 +2,11 @@
 
 Guide: https://guildframe.com/guides/how-to-launch-a-product-on-kickstarter
 Author: Umair at Guildframe
-Updated: 2026-11-26
+Updated: 2026-12-12
 
 - [ ] Film your working prototype doing every main feature, with real hands in a real setting.
 - [ ] Ask two or three factories for written quotes with unit price, MOQ, tooling and lead time.
-- [ ] Build a budget from the minimum order, fees of about 8% plus $0.20 a pledge, fulfillment and a 20 to 30 percent reserve.
+- [ ] Build a budget from the minimum order, fees of about 8% plus $0.30 a pledge, fulfillment and a 20 to 30 percent reserve.
 - [ ] Get shipping quotes for your top five backer countries using the packed weight.
 - [ ] Put a signup page live with real photos and count signups each week.
 
@@ -23,7 +23,7 @@ Every stage before your launch date is marked done or has a date, and the goal c
 Owner:
 Review date:
 Evidence and source links:
-- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees
+- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees?country=US
 - What are the rules for hardware and product design projects? (Kickstarter Support): https://help.kickstarter.com/en-us/articles/16236428-what-are-the-rules-for-hardware-and-product-design-projects
 - Can Kickstarter be used to fund anything? (Kickstarter Support): https://help.kickstarter.com/en-us/articles/16236681-can-kickstarter-be-used-to-fund-anything
 - How to launch a product on Kickstarter, part 1: creating your prototype and manufacturing plan (April 12, 2020) (Kickstarter): https://updates.kickstarter.com/how-to-launch-a-product-on-kickstarter-part-1-creating-your-prototype-and-manufacturing-plan/
@@ -35,6 +35,6 @@ Evidence and source links:
 - How do I use Kickstarter's Pledge Manager? (Kickstarter Support): https://help.kickstarter.com/en-us/articles/16236383-how-do-i-use-kickstarter-s-pledge-manager
 - How do I add late pledges to my project? (Kickstarter Support): https://help.kickstarter.com/en-us/articles/16236699-how-do-i-add-late-pledges-to-my-project
 - What changed with the platform upgrade? (Indiegogo Help): https://help.indiegogo.com/article/645-what-changed-with-the-platform-upgrade
-- Indiegogo's acquisition by Gamefound (Indiegogo Support): https://support.indiegogo.com/hc/en-us/articles/39600950083988-Indiegogo-s-Acquisition-by-Gamefound
+- Indiegogo's acquisition by Gamefound (Gamefound): https://gamefound.com/en/blog/post/gamefound-acquires-indiegogo
 - If my project is successfully funded, how do I receive my funds? (Kickstarter Support): https://help.kickstarter.com/hc/en-us/articles/360010120934-If-my-project-is-successfully-funded-how-do-I-receive-my-funds
 - Secubix: revolutionary surveillance system for your Vespa (Kickstarter): https://www.kickstarter.com/projects/secubix/secubix-revolutionary-surveillance-system-for-your-vespa

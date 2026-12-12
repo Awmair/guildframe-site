@@ -22,6 +22,6 @@ Every part of the campaign has one owner, a price and a due date.
 Owner:
 Review date:
 Evidence and source links:
-- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees
+- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees?country=US
 - Guildframe packages and prices (Guildframe): https://guildframe.com/buy
 - Kickstarter consultants for board games (Hero Time): https://herotime1.com/academy/marketing/kickstarter-consultants/

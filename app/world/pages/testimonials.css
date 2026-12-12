@@ -1,4 +1,4 @@
-/* Home: client reviews, shown as a hand of cards above the past work. */
+/* Home: client reviews, shown as a hand of cards after the portfolio. */
 .h-reviews{position:relative;background:var(--baize-900);color:var(--board-100);padding:var(--section) 0;overflow:hidden}
 .h-reviews::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 85% 30%,rgb(239 100 77 / .08),transparent 70%),radial-gradient(50% 60% at 10% 90%,rgb(92 192 164 / .06),transparent 70%);pointer-events:none}
 .hr-inner{position:relative;width:var(--wrap-wide);margin:0 auto;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(32px,5vw,88px);align-items:start}
@@ -8,9 +8,6 @@
 .h-reviews h2{margin:0;font:400 var(--t-display-l)/1 var(--font-sans);letter-spacing:-.03em}
 .h-reviews h2 em{font-family:var(--font-serif);font-style:italic;color:var(--saffron-500)}
 .hr-lead{margin:0;max-width:44ch;color:var(--mist-300);font-size:var(--t-lead);line-height:1.5}
-.hr-score{display:flex;align-items:center;gap:18px}
-.hr-score-num{font:400 var(--t-figure)/.9 var(--font-sans);letter-spacing:-.04em;color:var(--board-100)}
-.hr-score-meta{display:grid;gap:8px;font-size:var(--t-small);color:var(--mist-300)}
 .hr-all{justify-self:start}
 /* Five pips, like a die face rolled to five: the rating mark. */
 .hr-pips{display:inline-flex;gap:5px;align-items:center}
@@ -27,6 +24,7 @@
 .hr-feature .hr-pips i{background:var(--ink-900)}
 /* The deck: cream cards, slightly askew, straightening when picked up. */
 .hr-deck{columns:2 280px;column-gap:18px}
+.hr-deck:focus-visible{outline:2px solid var(--saffron-500);outline-offset:-2px;border-radius:var(--r-card)}
 .hr-card{break-inside:avoid;margin:0 0 18px;padding:22px 22px 20px;border-radius:18px;background:var(--board-100);color:var(--ink-900);box-shadow:0 1px 0 rgb(255 255 255 / .5) inset,0 22px 40px -26px rgb(0 0 0 / .65);display:grid;gap:14px;transform:rotate(var(--tilt,0deg));transition:transform 650ms var(--ease-spring),box-shadow 400ms var(--ease-out)}
 .hr-card:nth-child(4n+1){--tilt:-1.1deg}.hr-card:nth-child(4n+2){--tilt:.8deg}.hr-card:nth-child(4n+3){--tilt:-.5deg}.hr-card:nth-child(4n){--tilt:1.2deg}
 .hr-card:nth-child(3n){background:var(--greyboard-100,#E6DDCA)}
@@ -49,11 +47,10 @@ html.w-js .hr-card[data-reveal="rise"].is-in{transform:rotate(var(--tilt,0deg))}
   .hr-deck{columns:auto;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--page-pad) * -1);padding:8px var(--page-pad) 18px;scrollbar-width:none}
   .hr-deck::-webkit-scrollbar{display:none}
   .hr-card{flex:0 0 82vw;margin:0;scroll-snap-align:center}
-  .hr-score-num{font-size:3rem}
 }
 @media (prefers-reduced-motion:reduce){.hr-card,.hr-feature{transition:none}}
 
-/* Home: Who we work with, three doors into the studio under the mixed work deck. */
+/* Home: Who we work with, three project categories before the package details. */
 .h-wings{position:relative;background:var(--baize-900);color:var(--board-100);padding:var(--section) 0;border-top:1px solid var(--line-dusk);overflow:hidden}
 .h-wings-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:20px clamp(40px,6vw,96px);align-items:end;margin-bottom:clamp(28px,4vw,56px)}
 .h-wings-head p{color:var(--mist-300);line-height:1.55}

@@ -1,13 +1,13 @@
+import { FilmLink } from "./components/StudioFilm";
 import Link from "next/link";
 import { SeoHeader, SeoFooter } from "./components/SeoChrome";
 import { JsonLd } from "./components/JsonLd";
 import { Table } from "./components/world/Table";
 import { PackageTiers } from "./components/PackageTiers";
-import { priceSentence } from "./packages";
-import { Gate, gateBootScript } from "./components/world/Gate";
+import { launchReady, priceSentence } from "./packages";
 import { HomeFx } from "./components/world/HomeFx";
 import { Icon, Roll } from "./components/chrome/Icon";
-import { contentDates } from "./content-dates";
+import { contentDates, formatContentDate } from "./content-dates";
 import { absoluteUrl, siteConfig } from "./site-config";
 import { launchService } from "./seo-entities";
 import { Testimonials } from "./components/home/Testimonials";
@@ -17,7 +17,7 @@ import { WorkFx } from "./components/work/WorkFx";
 
 const homeFaqs = [
   { question: "How much will the project cost?", answer: `${priceSentence} Both start with a launch strategy we agree with you. Ads, prelaunch emails and live campaign management are quoted on top of either package. Ad spend and other third party costs are separate.` },
-  { question: "Do you only work on games?", answer: "No. We launch everyday products, tabletop games and books. Past work includes a security system for Vespas, an Italian designed watch, a novel and four tabletop campaigns. Tabletop is a specialty, so game creators also get genre pages and guides written for them." },
+  { question: "Do you only work on games?", answer: "No. I work with creators of physical products, games, books and other creative projects. Past campaigns include the RaceBox lap timer, the board game Cryptic Explorers and the novel A World Without Men. Tabletop is a specialty. I also help returning creators plan their next launch." },
   { question: "We already have artwork or product images. Can you work with them?", answer: "Yes. Bring your artwork, product photos or renders, the project details and any brand direction. We write the copy and design the campaign graphics around those assets. Any new illustration, 3D or video work is confirmed separately in the brief." },
   { question: "Do you film the campaign video?", answer: "No. We make the video from the product images and videos you provide, with a script, motion graphics, captions and licensed music. If you need new footage, we tell you what to shoot." },
   { question: "What is the difference between the two packages?", answer: "Creator Launch is for creators who already have a brand and a website: it covers the launch strategy, the campaign page and the campaign video. Founder Launch is for founders starting from scratch and adds the branding and a professional website. Prelaunch, paid advertising and live campaign management can be added to either." },
@@ -26,7 +26,7 @@ const homeFaqs = [
 ];
 const featuredGuides = [
   { href: "/guides/kickstarter-for-beginners", topic: "Start here", title: "Kickstarter for beginners" },
-  { href: "/guides/how-to-design-a-kickstarter-page", topic: "Campaign page", title: "How to design a Kickstarter page" },
+  { href: "/guides/kickstarter-campaign-examples", topic: "Campaign page", title: "Five Kickstarter campaigns to learn from" },
   { href: "/guides/board-game-kickstarter-marketing-plan", topic: "Tabletop", title: "Board game Kickstarter marketing plan" },
   { href: "/guides/kickstarter-campaign-cost", topic: "Budget", title: "How much a Kickstarter campaign costs" },
   { href: "/guides/product-kickstarter-page", topic: "Products", title: "What goes on a product Kickstarter page" },
@@ -43,14 +43,13 @@ export default function Home() {
       { "@type": "FAQPage", mainEntity: homeFaqs.map(f => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })) },
     ] }}/>
     <a className="skip-link" href="#main-content">Skip to content</a><SeoHeader/>
-    <script dangerouslySetInnerHTML={{ __html: gateBootScript }}/>
     <main id="main-content" className="gfr gfr-home h" tabIndex={-1}>
       <section className="gfr-hero-shell" aria-labelledby="home-title">
         <Table/>
         <div className="h-hero">
-          <h1 id="home-title" className="h-title" data-reveal="lines"><span className="w-line"><span>Your first Kickstarter,</span></span> <span className="w-line"><span><em>done properly.</em></span></span></h1>
-          <div className="h-hero-side" data-reveal="rise">
-            <p>Umair and his team take first time creators with a product, game or book from a working prototype to a live Kickstarter, Indiegogo or Gamefound campaign. There are two packages, $2,500 and $3,500, and both include the strategy, the campaign page and the video.</p>
+          <h1 id="home-title" className="h-title"><span className="w-line"><span>Your first Kickstarter,</span></span> <span className="w-line"><span><em>done properly.</em></span></span></h1>
+          <div className="h-hero-side">
+            <p>Bring your prototype, playable game or manuscript. Get a launch plan, campaign page and video from {launchReady.priceText}.</p>
             <div className="h-actions">
               <a className="w-btn w-btn--coral" href="#start-project" data-analytics-event="service_interest" data-analytics-label="Discuss my project" data-analytics-location="homepage"><Roll>Discuss my project</Roll><Icon name="arrow"/></a>
               <a className="w-link" href="#pricing">See pricing</a>
@@ -60,12 +59,7 @@ export default function Home() {
         <a className="h-scroll" href="#past-work" aria-label="Scroll to the work"><span/></a>
       </section>
 
-      <div className="h-marquee" aria-hidden="true">
-        <div className="h-marquee-track">{[0, 1].map(copy => <div className="h-marquee-row" key={copy}>{marquee.map(item => <span key={item}>{item}<i/></span>)}</div>)}</div>
-      </div>
-
-      <Testimonials />
-      <MixedWork />
+      <FilmLink />
       <WhoWeWorkWith />
 
       <section className="h-pricing tone-board" id="services" aria-labelledby="pricing-title">
@@ -73,13 +67,20 @@ export default function Home() {
           <div className="h-pricing-head">
             <h2 id="pricing-title" className="w-h2" data-reveal="lines"><span className="w-line"><span>Two packages,</span></span> <span className="w-line"><span><em>campaign ready</em></span></span></h2>
             <div>
-              <p>Both start with planning: we lock down the strategy with you before anything is designed. Not sure which one fits? Tell us about your project and we will recommend one.</p>
-              <div className="h-actions"><a className="w-link" href="#start-project">Ask which package fits</a><Link className="w-link" href="/campaign-design#pricing">See the full scope</Link></div>
+              <p>Both include a launch plan, a campaign page and a video edited from your photos and footage. Choose Founder Launch if you also need a brand and a website.</p>
+              <div className="h-actions"><a className="w-link" href="#start-project" data-service-interest="Help deciding the scope" data-analytics-event="service_interest" data-analytics-label="Help deciding the scope" data-analytics-location="home pricing">Ask which package fits</a><Link className="w-link" href="/campaign-design#pricing">See the full scope</Link></div>
             </div>
           </div>
           <PackageTiers location="homepage pricing"/>
+          <p className="gf-pricing-date">Package details reviewed <time dateTime={contentDates.home}>{formatContentDate(contentDates.home)}</time></p>
         </div>
       </section>
+
+      <div className="h-marquee" aria-hidden="true">
+        <div className="h-marquee-track">{[0, 1].map(copy => <div className="h-marquee-row" key={copy}>{marquee.map(item => <span key={item}>{item}<i/></span>)}</div>)}</div>
+      </div>
+      <MixedWork />
+      <Testimonials />
 
       <section className="h-process" id="process" aria-label="How it works">
         <div className="h-process-sticky">
@@ -114,7 +115,6 @@ export default function Home() {
         </div>
       </section>
     </main>
-    <Gate/>
     <HomeFx/>
     <WorkFx/>
     <SeoFooter/>

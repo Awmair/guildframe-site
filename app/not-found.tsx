@@ -37,10 +37,10 @@ export default function NotFound() {
           </div>
           <div className="nf-scene" aria-hidden="true">
             <div className="nf-board">
-              <img className="nf-board-art" src="/images/table/mat-base-v1.webp" width="1536" height="1024" alt="" />
+              <img className="nf-board-art" src="/images/table/mat-base-v1.webp" width="1536" height="1024" alt="" loading="lazy" />
               <BrandMark className="nf-frame" />
             </div>
-            <img className="nf-pawn" src="/images/table/dressing-parcel-v1.webp" width="512" height="448" alt="" />
+            <img className="nf-pawn" src="/images/table/dressing-parcel-v1.webp" width="512" height="448" alt="" loading="lazy" />
           </div>
         </div>
       </main>

@@ -15,7 +15,7 @@ export const guide: LaunchGuide = {
   sources: [
     { label: "How to Launch a Product on Kickstarter, Part 1: Creating Your Prototype and Manufacturing Plan", publisher: "Kickstarter", href: "https://updates.kickstarter.com/how-to-launch-a-product-on-kickstarter-part-1-creating-your-prototype-and-manufacturing-plan/" },
     { label: "How to set the right funding goal for your Kickstarter campaign", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236709-how-to-set-the-right-funding-goal-for-your-kickstarter-campaign" },
-    { label: "What are the fees?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236674-what-are-the-fees" },
+    { label: "Kickstarter US fees", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees?country=US" },
     { label: "Developing Your Sample and Prototype (LaunchBoom lesson, February 9, 2025)", publisher: "Kickstarter", href: "https://updates.kickstarter.com/launchboom-lessons/developing-your-sample-prototype/" },
     { label: "Understanding Your Costs and MOQs (LaunchBoom lesson, February 9, 2025)", publisher: "Kickstarter", href: "https://updates.kickstarter.com/launchboom-lessons/understanding-your-costs-and-moqs/" },
     { label: "Partner Case Study: What It Takes to Actually Build What You Promised (April 28, 2026)", publisher: "Kickstarter", href: "https://updates.kickstarter.com/partner-case-study-what-it-takes-to-actually-build-what-you-promised/" },
@@ -147,7 +147,7 @@ export const guide: LaunchGuide = {
       id: "goal",
       title: "How manufacturing quotes shape your funding goal",
       paragraphs: [
-        "Once you have landed cost and the MOQ, the goal is arithmetic. Kickstarter takes a 5% fee on funds collected and payment processing adds about 3% plus $0.20 per pledge for a US project ([Kickstarter fees explained](/guides/kickstarter-fees)), so we divide what you need by the share you keep.",
+        "Once you have landed cost and the MOQ, the goal is arithmetic. Kickstarter takes a 5% fee on funds collected and payment processing adds about 3% plus $0.30 per pledge of $10 or more on a US project ([Kickstarter fees explained](/guides/kickstarter-fees)), so we divide what you need by the share you keep.",
         "Here is the full chain on the example product, with every number labeled as an example. Our [campaign cost guide](/guides/kickstarter-campaign-cost) and [reward pricing guide](/guides/kickstarter-reward-pricing-physical-products) cover the other lines:",
       ],
       source: 1,
@@ -163,7 +163,7 @@ export const guide: LaunchGuide = {
           { label: "Check the backer count", detail: "At $59 a pledge, that is about 600 backers for 1,000 units" },
         ],
         caption: "Hypothetical example. Fees assume 5% plus about 4% processing. The 400 units left over become stock to sell later.",
-        source: "Kickstarter fees and funding goal help articles, checked November 26, 2026",
+        source: "Kickstarter US fees, checked December 12, 2026, and funding goal help, checked November 26, 2026",
       },
       takeaway: "Build the goal from the full minimum order, tooling, samples, freight, a reserve and fees. Then check how many backers that goal needs, and whether you can reach them.",
     },

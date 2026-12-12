@@ -1,21 +1,23 @@
 import { absoluteUrl, siteConfig } from "./site-config";
-import { launchReady } from "./packages";
+import { brandToLaunch, launchReady } from "./packages";
 
 export const authorId = () => absoluteUrl("/authors/guildframe#umair");
 export const campaignService = (includePrice = false) => ({
   "@type": "Service",
   "@id": absoluteUrl("/campaign-design#service"),
-  name: "Guildframe Creator Launch: campaign strategy, page and video",
+  name: "Guildframe launch packages",
   serviceType: "Crowdfunding campaign strategy, page design and video",
   description: "A locked launch strategy, campaign copy, page graphics, platform setup and a campaign video made from the creator’s own product images and videos.",
   provider: { "@id": absoluteUrl("/#organization") },
   url: absoluteUrl("/campaign-design"),
-  ...(includePrice ? { offers: {
+  ...(includePrice ? { offers: [launchReady, brandToLaunch].map(pack => ({
     "@type": "Offer",
-    price: String(launchReady.price),
+    name: pack.name,
+    description: pack.summary,
+    price: String(pack.price),
     priceCurrency: "USD",
     url: absoluteUrl("/campaign-design#pricing"),
-  } } : {}),
+  })) } : {}),
 });
 
 export const launchService = (slug = "kickstarter-launch-services", name = "Kickstarter, Gamefound and Indiegogo launch services", description = siteConfig.description) => ({

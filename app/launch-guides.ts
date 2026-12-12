@@ -1,4 +1,7 @@
 import type {GuideVisualData} from "./components/GuideVisual";
+import {jellopAlternatives} from "./guides-new/jellop-alternatives";
+import {launchboomAlternatives} from "./guides-new/launchboom-alternatives";
+import {kickstarterCampaignExamples} from "./guides-new/kickstarter-campaign-examples";
 import {growthGuides} from "./launch-growth-guides";
 import {reviseLaunchGuide} from "./launch-guide-revisions";
 import {reviseBuyerGuide} from "./growth-buyer-revisions";
@@ -47,7 +50,7 @@ import {guide as ngKickstarterImageSizes} from "./guides-new/kickstarter-image-s
 import {guide as ngTcgKickstarterLaunchGuide} from "./guides-new/tcg-kickstarter-launch-guide";
 import {guide as ngTerrainAndDiceKickstarterLaunchGuide} from "./guides-new/terrain-and-dice-kickstarter-launch-guide";
 import {guide as ngTtrpgKickstarterLaunchGuide} from "./guides-new/ttrpg-kickstarter-launch-guide";
-export type LaunchSection={id:string;title:string;paragraphs:string[];list?:string[];table?:{headers:string[];rows:string[][]};source?:number;visual?:GuideVisualData;visuals?:GuideVisualData[];takeaway?:string};
+export type LaunchSection={artwork?:{image:string;alt:string};id:string;title:string;paragraphs:string[];list?:string[];table?:{headers:string[];rows:string[][]};source?:number;visual?:GuideVisualData;visuals?:GuideVisualData[];takeaway?:string};
 export type LaunchGuide={published?:string;updated?:string;slug:string;title:string;seoTitle?:string;relatedSlugs:string[];servicePath:string;serviceLabel:string;description:string;tag:string;answer:string;sections:LaunchSection[];faqs:{question:string;answer:string}[];sources:{label:string;publisher:string;href:string}[]};
 export const launchGuideDate="2026-09-30";
 const originalLaunchGuides:LaunchGuide[]=[
@@ -69,6 +72,9 @@ const originalLaunchGuides:LaunchGuide[]=[
   ngIsMyGameReadyForKickstarter,
   ngKickstarterAgencyCost,
   // buyer intent guides, 2 Dec 2026
+  jellopAlternatives,
+  launchboomAlternatives,
+  kickstarterCampaignExamples,
   ngHowToChooseAKickstarterAgency,
   ngKickstarterAgencyVsFreelancerVsDiy,
   ngKickstarterCampaignCost,
@@ -412,7 +418,7 @@ const originalLaunchGuides:LaunchGuide[]=[
       {
         label: "Kickstarter fees for creators",
         publisher: "Kickstarter",
-        href: "https://www.kickstarter.com/help/fees"
+        href: "https://www.kickstarter.com/help/fees?country=US"
       }
     ],
     sections: [
@@ -500,7 +506,7 @@ const originalLaunchGuides:LaunchGuide[]=[
         title: "Put every reward in one sheet",
         paragraphs: [
           "Reward lists scattered across messages are the most common reason a page needs rework. Keep one sheet with a row per reward and list optional extras separately. When the sheet changes, change it in one place and tell your designer, so the change reaches the page once.",
-          "Prices do not need to be final, but each one should have a cost behind it. Kickstarter takes a 5% platform fee and, for a US project, payment processing of 3% plus $0.20 per pledge, so a reward priced at cost loses money. Our guide to [pricing rewards for a physical product](/guides/kickstarter-reward-pricing-physical-products) shows how to build each price, and our [funding goal guide](/guides/kickstarter-funding-goal) builds the goal from the same sheet.",
+          "Prices do not need to be final, but each one should have a cost behind it. Kickstarter takes a 5% platform fee and, for a US project, payment processing of 3% plus $0.30 per pledge of $10 or more, so a reward priced at cost loses money. Our guide to [pricing rewards for a physical product](/guides/kickstarter-reward-pricing-physical-products) shows how to build each price, and our [funding goal guide](/guides/kickstarter-funding-goal) builds the goal from the same sheet.",
           "Before you send it, check that every image you plan to use shows only what the reward includes, or that the extras are labeled."
         ],
         table: {
@@ -522,7 +528,7 @@ const originalLaunchGuides:LaunchGuide[]=[
             { label: "One sheet, one row per reward", text: "Name, contents, price, limit, shipping regions and delivery month all live in the same row." },
             { label: "Change it in one place", text: "When a reward changes, update the sheet and say so, so the change reaches the page once." },
             { label: "Put a cost behind every price", text: "Draft prices are fine, as long as each one starts from what the reward costs to make and ship." },
-            { label: "Leave room for fees", text: "A US project pays 5% to Kickstarter plus 3% and $0.20 per pledge, so a reward priced at cost loses money." }
+            { label: "Leave room for fees", text: "A US project pays 5% to Kickstarter plus 3% and $0.30 per pledge of $10 or more, so a reward priced at cost loses money." }
           ],
           source: "Kickstarter fee page"
         },
@@ -1497,5 +1503,28 @@ const originalLaunchGuides:LaunchGuide[]=[
 
 ];
 
+const feeReviewedSlugs = new Set([
+  "board-game-kickstarter-funding-goal",
+  "board-game-kickstarter-reward-pricing",
+  "kickstarter-funding-goal",
+  "what-to-send-kickstarter-campaign-designer",
+  "board-game-kickstarter-cost",
+  "creative-project-kickstarter-guide",
+  "how-to-launch-a-book-on-kickstarter",
+  "kickstarter-agency-vs-freelancer-vs-diy",
+  "kickstarter-campaign-cost",
+  "kickstarter-for-existing-products",
+  "kickstarter-reward-pricing-physical-products",
+  "manufacturing-quotes-before-kickstarter",
+  "tech-gadget-kickstarter-launch-guide",
+  "watch-fashion-accessories-kickstarter-guide",
+  "why-kickstarter-campaigns-fail",
+  "kickstarter-for-beginners",
+  "how-to-launch-a-kickstarter-campaign",
+  "how-to-launch-a-product-on-kickstarter",
+  "kickstarter-vs-indiegogo",
+  "crowdfunding-glossary",
+]);
 const growthUpdatedSlugs = new Set(["choose-board-game-kickstarter-marketing-agency", "board-game-kickstarter-campaign-design-cost", "kickstarter-prelaunch-email-list", "kickstarter-campaign-video-planning", "kickstarter-advertising-budget-board-games"]);
-export const launchGuides = originalLaunchGuides.map(reviseLaunchGuide).map(reviseBuyerGuide).map(guide => growthUpdatedSlugs.has(guide.slug) && !(guide.updated && guide.updated > contentDates.growthReview) ? {...guide, updated:contentDates.growthReview} : guide).map(applyVisualLayer);
+export const launchGuides = originalLaunchGuides.map(reviseLaunchGuide).map(reviseBuyerGuide).map(guide => growthUpdatedSlugs.has(guide.slug) && !(guide.updated && guide.updated > contentDates.growthReview) ? {...guide, updated:contentDates.growthReview} : guide).map(applyVisualLayer)
+  .map(guide => feeReviewedSlugs.has(guide.slug) ? { ...guide, updated: contentDates.feeReview } : guide);

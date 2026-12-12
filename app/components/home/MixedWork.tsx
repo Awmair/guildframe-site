@@ -10,8 +10,8 @@ export function MixedWork() {
       <div className="w-wrap-wide h-work-head">
         <h2 id="past-work-title" className="w-h2" data-reveal="lines"><span className="w-line"><span>Products, games</span></span> <span className="w-line"><span><em>and a novel</em></span></span></h2>
         <div className="h-work-total" data-reveal="rise">
-          <strong className="h-figure">$5M<sup>+</sup></strong>
-          <p>Raised on Kickstarter by the campaigns Umair and his team have worked on. These are our clients’ results, and they include campaigns not shown here.</p>
+          <strong className="h-figure">{mixedWork.length}</strong>
+          <p>Featured projects, each linked to its Kickstarter page. Pledges and backer counts are the creators’ results.</p>
           <Link className="w-link" href="/work">All client work</Link>
         </div>
       </div>

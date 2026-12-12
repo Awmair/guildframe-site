@@ -22,8 +22,8 @@ const reviews: Review[] = [
   { handle: "polaris2007", country: "United States", quote: "Very responsive to both the initial request and subsequent revisions. The end result was an excellent product." },
 ];
 
-function Pips({ label = "Rated 5 out of 5" }: { label?: string }) {
-  return <span className="hr-pips" role="img" aria-label={label}>{Array.from({ length: 5 }, (_, i) => <i key={i} />)}</span>;
+function Pips() {
+  return <span className="hr-pips" aria-hidden="true">{Array.from({ length: 5 }, (_, i) => <i key={i} />)}</span>;
 }
 
 function Card({ review, index }: { review: Review; index: number }) {
@@ -43,18 +43,14 @@ export function Testimonials() {
         <div className="hr-side">
           <p className="hr-eyebrow">Before Guildframe</p>
           <h2 id="reviews-title" data-reveal="lines"><span className="w-line"><span>Ten years of</span></span><span className="w-line"><span><em>happy creators</em></span></span></h2>
-          <p className="hr-lead">Before Guildframe, Umair and his team spent ten years designing campaigns for creators around the world. These are ten of the 252 reviews those creators left, in their own words.</p>
-          <div className="hr-score" data-reveal="rise">
-            <span className="hr-score-num">5.0</span>
-            <span className="hr-score-meta"><Pips label="Average rating 5.0 out of 5" /><span>Average from 252 client reviews</span></span>
-          </div>
+          <p className="hr-lead">Here’s what clients said about working with Umair and his team before Guildframe. These ten excerpts are in the creators’ own words.</p>
           <figure className="hr-feature" data-reveal="rise">
             <span className="hr-feature-tag">{featured.about}</span>
             <blockquote><p>{featured.quote}</p></blockquote>
             <figcaption><Pips /><strong>{featured.handle}</strong><span>{featured.country}</span></figcaption>
           </figure>
         </div>
-        <div className="hr-deck">
+        <div className="hr-deck" role="region" aria-label="More client reviews" tabIndex={0}>
           {reviews.map((review, index) => <Card key={review.handle} review={review} index={index} />)}
         </div>
       </div>

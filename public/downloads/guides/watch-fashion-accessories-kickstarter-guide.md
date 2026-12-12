@@ -33,7 +33,7 @@ Evidence and source links:
 - Clothing and textiles business guidance (US Federal Trade Commission): https://www.ftc.gov/business-guidance/industry/clothing-and-textiles
 - Pledge Over Time FAQ (Kickstarter): https://help.kickstarter.com/en-us/articles/16236386-pledge-over-time-faq
 - How do I issue a refund to one of my backers? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236695-how-do-i-issue-a-refund-to-one-of-my-backers
-- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees
+- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees?country=US
 - Setting up your project's prelaunch page (Kickstarter): https://help.kickstarter.com/en-us/articles/16236379-setting-up-your-project-s-pre-launch-page
 - My project is awaiting review, how does this work? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236415-my-project-is-awaiting-review-how-does-this-work
 - What is the maximum project duration? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236742-what-is-the-maximum-project-duration

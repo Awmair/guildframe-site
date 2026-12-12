@@ -290,7 +290,7 @@ export function mountBoard({ host, labels, onReady, onHover, onOverview }: Optio
 
   let ready = false, introStarted = false;
   const startIntro = () => { if (introStarted) return; introStarted = true; intro(); };
-  const visibility = new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; if (visible) { loop(); if (ready && !document.documentElement.classList.contains("w-gate-up")) startIntro(); } }, { threshold: 0.25 });
+  const visibility = new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; if (visible) { loop(); if (ready) startIntro(); } }, { threshold: 0.25 });
   visibility.observe(host);
   const onTab = () => { if (!document.hidden) loop(); };
   document.addEventListener("visibilitychange", onTab);
@@ -407,9 +407,7 @@ export function mountBoard({ host, labels, onReady, onHover, onOverview }: Optio
     onReady();
     loop();
     ready = true;
-    const gate = document.documentElement.classList.contains("w-gate-up");
-    if (gate) window.addEventListener("gf:gate-open", startIntro, { once: true });
-    else if (visible) startIntro();
+    if (visible) startIntro();
     else { rig.intro = 0; render(performance.now()); }
   }).catch(() => { /* the static board stays */ });
 
@@ -424,7 +422,6 @@ export function mountBoard({ host, labels, onReady, onHover, onOverview }: Optio
     window.removeEventListener("pointerup", onUp);
     host.removeEventListener("pointerleave", onLeave);
     window.removeEventListener("scroll", onScroll);
-    window.removeEventListener("gf:gate-open", startIntro);
     gsap.killTweensOf([rig, board.position, board.rotation, pawn.position]);
     scene.traverse(object => {
       const mesh = object as THREE.Mesh;

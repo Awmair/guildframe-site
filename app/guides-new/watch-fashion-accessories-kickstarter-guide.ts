@@ -23,7 +23,7 @@ export const guide: LaunchGuide = {
     { label: "Clothing and textiles business guidance", publisher: "US Federal Trade Commission", href: "https://www.ftc.gov/business-guidance/industry/clothing-and-textiles" },
     { label: "Pledge Over Time FAQ", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236386-pledge-over-time-faq" },
     { label: "How do I issue a refund to one of my backers?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236695-how-do-i-issue-a-refund-to-one-of-my-backers" },
-    { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees" },
+    { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees?country=US" },
     { label: "Setting up your project's prelaunch page", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236379-setting-up-your-project-s-pre-launch-page" },
     { label: "My project is awaiting review, how does this work?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236415-my-project-is-awaiting-review-how-does-this-work" },
     { label: "What is the maximum project duration?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236742-what-is-the-maximum-project-duration" },
@@ -302,7 +302,7 @@ export const guide: LaunchGuide = {
       id: "pricing",
       title: "Reward pricing, early birds and Pledge Over Time",
       paragraphs: [
-        "Price rewards from your landed cost: the unit price, packaging, shipping, duties, fees and a reserve. Kickstarter takes 5% of the total, and payment processing on a US project adds 3% plus $0.20 per pledge.",
+        "Price rewards from your landed cost: the unit price, packaging, shipping, duties, fees and a reserve. Kickstarter takes 5% of the total, and payment processing on a US project adds 3% plus $0.30 per pledge of $10 or more.",
         "Example: a watch costs $96 a unit at the factory and $9 for the box and inserts. Shipping to an average backer costs $14, and fees on a $169 pledge come to about $14. That leaves $36 for duties, exchanges, defects and your margin, which is thinner than it first looks.",
         "Watches and premium bags can use Pledge Over Time, which splits a pledge into three equal payments with no interest. It needs a pledge of at least 125 on USD and EUR projects, or 100 on GBP projects. You turn it on in the Basics tab before launch.",
       ],
@@ -402,8 +402,8 @@ export const guide: LaunchGuide = {
         ],
       },
       list: [
-        "Ten years of campaign design and 252 client reviews averaging 5.0",
-        "Campaigns we worked on raised more than $5M combined, which is our clients' result",
+        "Ten years of campaign design",
+        "See the [novel, hardware and game campaigns](/work) and what Umair designed for each",
         "Not the right fit for a $500K launch with a big media budget",
         "See [Kickstarter campaign design for products](/kickstarter-product-campaign-design), or [book a call](/buy)",
       ],

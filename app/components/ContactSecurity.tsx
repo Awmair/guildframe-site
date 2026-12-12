@@ -42,7 +42,7 @@ export function ContactSecurity({ onToken, resetKey }: { onToken: (token: string
 
   return <div className="gf-form-wide">
     <Script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" strategy="afterInteractive" onReady={mount} onError={() => setError(true)} />
-    <div ref={container} aria-label="Security check" />
+    <div ref={container} role="group" aria-label="Security check" />
     {error && <p role="status">The security check could not load. Please reload the page or email <a href="mailto:umair@guildframe.com">umair@guildframe.com</a>.</p>}
     <noscript><p>Please enable JavaScript for the security check, or email <a href="mailto:umair@guildframe.com">umair@guildframe.com</a>.</p></noscript>
   </div>;

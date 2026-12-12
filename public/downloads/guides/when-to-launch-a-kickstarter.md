@@ -2,7 +2,7 @@
 
 Guide: https://guildframe.com/guides/when-to-launch-a-kickstarter
 Author: Umair at Guildframe
-Updated: 2026-11-25
+Updated: 2026-12-12
 
 - [ ] Estimate how much of your goal your email list could raise in the first 24 hours.
 - [ ] Show the preview to someone who hasn't played and ask them to explain the game back.
@@ -28,7 +28,7 @@ Evidence and source links:
 - My project is awaiting review. How does this work? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236415-my-project-is-awaiting-review-how-does-this-work
 - What is the maximum project duration? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236742-what-is-the-maximum-project-duration
 - Board game Kickstarter marketing 101 (14 October 2020) (Meeple Mountain): https://www.meeplemountain.com/articles/board-game-kickstarter-marketing-101/
-- PAX Unplugged 2026 news (PAX): https://unplugged.paxsite.com/en-us/info/news.html
+- PAX Unplugged Philadelphia dates (PAX): https://unplugged.paxsite.com/philly/en-us/info/about-pax-unplugged.html
 - Zinetopia 2027 (BackerKit): https://www.backerkit.com/c/events/zinetopia-2027
 - Exhibit at UK Games Expo 2027 (UK Games Expo): https://www.ukgamesexpo.co.uk/exhibit/
 - When is Gen Con? (Gen Con): https://gencon.zendesk.com/hc/en-us/articles/360053945412-When-is-Gen-Con

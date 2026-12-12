@@ -46,7 +46,7 @@ export default function Page() {
         heading={<><span className="w-line"><span>Plan a Shopify store</span></span> <span className="w-line"><span><em>after crowdfunding</em></span></span></>}
         art={<OfferArt kind="shop" />}
         actions={<>
-          <a className="w-btn w-btn--coral" href="#start-project" data-analytics-event="service_interest" data-analytics-label="Discuss my Shopify store" data-analytics-location="store planning hero"><Roll>Discuss my store handoff</Roll><Icon name="arrow" /></a>
+          <a className="w-btn w-btn--coral" href="#start-project" data-service-interest="Shopify planning and setup" data-analytics-event="service_interest" data-analytics-label="Discuss my Shopify store" data-analytics-location="store planning hero"><Roll>Discuss my store handoff</Roll><Icon name="arrow" /></a>
           <Link className="w-link" href="/resources/board-game-shopify-store-checklist">Store checklist</Link>
         </>}
         description="Umair and his team plan and set up Shopify stores for creators after a Kickstarter, Indiegogo or Gamefound campaign, so backer rewards and new orders run through one shop. We quote each store on its own once we have seen your products, and it lives in your own Shopify account."
@@ -61,9 +61,14 @@ export default function Page() {
             which stay with your team and what needs another supplier.
           </p>
           <p>
-            <a href="#start-project" data-analytics-event="service_interest" data-analytics-label="Discuss my Shopify store" data-analytics-location="store planning">Discuss my store handoff</a>{" "}
+            <a href="#start-project" data-service-interest="Shopify planning and setup" data-analytics-event="service_interest" data-analytics-label="Discuss my Shopify store" data-analytics-location="store planning">Discuss my store handoff</a>{" "}
             or start with the free{" "}
             <Link href="/resources/board-game-shopify-store-checklist">board game Shopify store checklist</Link>.
+          </p>
+          <p>
+            Already have a board game store?{" "}
+            <Link href="/shopify-theme-for-board-games#free-section" data-analytics-event="game_facts_preview" data-analytics-label="Try Game facts" data-analytics-location="store planning">Preview the free Shopify section</Link>{" "}
+            and see how your product page could show game length, expansion requirements and shipping.
           </p>
           <GuideVisual
             data={{
@@ -160,10 +165,11 @@ export default function Page() {
             aren&apos;t buying a theme: we scope the work to your catalog.
           </p>
           <p>
-            Campaigns Umair and his team have worked on raised over $5M on
-            Kickstarter combined. That money is our clients&apos; result, not
-            ours. You can see the{" "}
-            <Link href="/work">client work</Link>.
+            We designed two Kickstarter pages for the team behind{" "}
+            <Link href="/work/racebox">RaceBox and RaceBox Micro</Link>.
+            Their campaigns drew 225 and 1,013 backers respectively. For a store,
+            we’d start with the same question those pages had to answer. Which
+            version should a customer choose?
           </p>
         </section>
         <section>

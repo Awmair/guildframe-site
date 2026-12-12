@@ -23,7 +23,7 @@
   --shadow-contact:0 18px 40px -16px rgb(4 14 15 / .7),0 4px 10px -4px rgb(4 14 15 / .45);
   --ease-out:cubic-bezier(.16,1,.3,1);--ease-inout:cubic-bezier(.87,0,.13,1);--ease-spring:cubic-bezier(.34,1.56,.64,1);
   --d-feedback:150ms;--d-state:220ms;--d-move:400ms;--d-enter:800ms;--d-wipe:900ms;
-  --z-header:80;--z-menu:90;--z-consent:95;--z-curtain:100;--z-cursor:110;--z-gate:120;
+  --z-header:80;--z-menu:90;--z-consent:95;--z-curtain:100;--z-cursor:110;
 }
 [data-tone="board"],.tone-board{--bg:var(--greyboard-200);--bg-raised:var(--greyboard-100);--fg:var(--ink-900);--fg-2:var(--ink-700);--fg-3:var(--ink-500);--line:var(--line-board);--link:var(--coral-700);--focus:var(--ink-900)}
 
@@ -198,23 +198,33 @@ html.w-has-cursor input,html.w-has-cursor textarea,html.w-has-cursor select{curs
 @keyframes w-contact-st{0%{transform:scaleX(0)}45%,100%{transform:scaleX(1)}}
 @keyframes w-contact-sl{0%,45%{transform:scaleY(0)}100%{transform:scaleY(1)}}
 .w-contact .w-small{font-size:var(--t-small);color:var(--mist-500)}
-.w-form{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:clamp(20px,3vw,32px);border-radius:var(--r-panel);background:var(--baize-800);box-shadow:inset 0 0 0 1px var(--line-dusk)}
-.w-form label{display:grid;gap:8px;font-size:var(--t-small);color:var(--mist-300)}
+.w-form{display:grid;min-width:0;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding:clamp(20px,3vw,32px);border-radius:var(--r-panel);background:var(--baize-800);box-shadow:inset 0 0 0 1px var(--line-dusk)}
+.w-form label{display:grid;grid-template-columns:minmax(0,1fr);min-width:0;gap:8px;font-size:var(--t-small);color:var(--mist-300)}
 .w-form label small{color:var(--mist-500)}
-.w-form input,.w-form select,.w-form textarea{width:100%;min-height:50px;padding:12px 14px;border-radius:var(--r-control);border:1px solid transparent;background:var(--baize-700);color:var(--board-100);font:400 1rem/1.4 var(--font-sans);transition:border-color var(--d-feedback),background-color var(--d-feedback)}
+.w-form input,.w-form select,.w-form textarea{min-width:0;width:100%;min-height:50px;padding:12px 14px;border-radius:var(--r-control);border:1px solid transparent;background:var(--baize-700);color:var(--board-100);font:400 1rem/1.4 var(--font-sans);transition:border-color var(--d-feedback),background-color var(--d-feedback)}
 .w-form select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--mist-300) 50%),linear-gradient(135deg,var(--mist-300) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:36px}
 .w-form textarea{min-height:130px;resize:vertical}
 .w-form input::placeholder,.w-form textarea::placeholder{color:var(--mist-500)}
 .w-form input:hover,.w-form select:hover,.w-form textarea:hover{border-color:var(--line-dusk)}
 .w-form input:focus,.w-form select:focus,.w-form textarea:focus{outline:2px solid var(--saffron-500);outline-offset:2px;background:var(--baize-600)}
 .w-form .gf-form-wide,.w-form .w-form-wide{grid-column:1/-1}
+/* The same fields fit inside the narrow column on smaller laptops. */
+.w-form-extras{min-width:0;border-block:1px solid var(--line-dusk)}
+.w-form-extras summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;padding:12px 0;cursor:pointer;list-style:none;font-size:var(--t-ui);line-height:1.4;color:var(--board-100)}
+.w-form-extras summary::-webkit-details-marker{display:none}
+.w-form-extras summary::after{content:"";flex:none;width:9px;height:9px;margin-right:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+.w-form-extras[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.w-form-extras summary:hover{color:var(--saffron-500)}
+.w-form-extras>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding:8px 0 20px}
 .w-form button[type="submit"]{justify-self:start}
 .w-form button[disabled]{opacity:.55;cursor:not-allowed}
 .w-form .gf-form-status{font-size:var(--t-small);color:var(--mist-500);margin:0}
 .w-form .gf-form-status a{color:var(--board-100);text-decoration:underline;text-underline-offset:4px}
 .w-form .project-inquiry-honeypot{position:absolute;left:-9999px}
 @media(max-width:900px){.w-contact-inner{grid-template-columns:1fr}}
-@media(max-width:560px){.w-form{grid-template-columns:1fr}}
+@media(max-width:600px),(min-width:901px) and (max-width:1050px){
+  .w-form,.w-form-extras>div{grid-template-columns:minmax(0,1fr)}
+}
 
 /* ---------- reveals ---------- */
 html.w-js [data-reveal="lines"] .w-line>span{transform:translateY(130%);opacity:0}
@@ -255,7 +265,7 @@ html body .analytics-consent-actions button{flex:none;min-height:32px;padding:0 
 html body .analytics-consent-actions button+button{background:transparent;color:var(--ink-700);box-shadow:inset 0 0 0 1px var(--line-board)}
 html body .analytics-consent-actions button:hover{background:var(--saffron-500);color:var(--ink-900)}
 html body .analytics-consent :focus-visible{outline:2px solid var(--ink-900);outline-offset:2px}
-html.w-gate-up .analytics-consent,html.w-menu-open .analytics-consent{display:none}
+html.w-menu-open .analytics-consent{display:none}
 @keyframes w-consent-in{from{opacity:0;transform:translateY(16px)}}
 @media(max-width:520px){html body .analytics-consent{inset:auto 10px 10px 10px;justify-content:space-between}html body .analytics-consent p{white-space:normal}}
 .w-header::before{content:"";position:absolute;inset:0 0 -48px;z-index:-1;background:linear-gradient(rgb(10 27 29 / .78),rgb(10 27 29 / 0));opacity:0;transition:opacity 500ms var(--ease-out);pointer-events:none}
@@ -287,10 +297,10 @@ html.w-menu-open .w-corner{opacity:0;pointer-events:none}
 .df-sr{transform-origin:80px 20px}
 .df-sb{transform-origin:80px 80px}
 /* Hover: the draft lines thicken toward done, the point swells, the letters lift in a wave. */
-:is(.w-brand,.w-footer-word,.w-gate-logo,.nf-mark):hover .df-dt{transform:scaleY(2.33)}
-:is(.w-brand,.w-footer-word,.w-gate-logo,.nf-mark):hover .df-dl{transform:scaleX(2.33)}
-:is(.w-brand,.w-footer-word,.w-gate-logo,.nf-mark):hover .df-dc{transform:scale(1.7)}
-:is(.w-brand,.w-footer-word,.w-gate-logo,.nf-mark):hover .df-pip-h{transform:scale(1.25)}
+:is(.w-brand,.w-footer-word,.nf-mark):hover .df-dt{transform:scaleY(2.33)}
+:is(.w-brand,.w-footer-word,.nf-mark):hover .df-dl{transform:scaleX(2.33)}
+:is(.w-brand,.w-footer-word,.nf-mark):hover .df-dc{transform:scale(1.7)}
+:is(.w-brand,.w-footer-word,.nf-mark):hover .df-pip-h{transform:scale(1.25)}
 .w-brand .hl-letter{transition:transform 600ms var(--ease-spring);transition-delay:calc(var(--i) * 22ms)}
 .w-brand:hover .hl-letter{transform:translateY(-9%)}
 /* Assembly: the finished sides draw in, the draft dashes pop in one by one, the point drops onto its corner. */
@@ -299,13 +309,13 @@ html.w-menu-open .w-corner{opacity:0;pointer-events:none}
 @keyframes df-d{from{transform:scale(0);opacity:0}}
 @keyframes df-drop{0%{transform:translateY(-34px) scale(.3);opacity:0}55%{transform:translateY(3px) scale(1.12);opacity:1}78%{transform:translateY(-2px) scale(.97)}}
 @keyframes df-rise{from{transform:translateY(60%);opacity:0}}
-:is(.w-footer-word.is-in,.w-gate-logo,.nf-mark) .df-sr{animation:df-sr 550ms var(--ease-out) backwards}
-:is(.w-footer-word.is-in,.w-gate-logo,.nf-mark) .df-sb{animation:df-sb 600ms 400ms var(--ease-out) backwards}
-:is(.w-footer-word.is-in,.w-gate-logo,.nf-mark,.w-header .w-brand) .df-d{animation:df-d 500ms var(--ease-spring) backwards;animation-delay:calc(750ms + var(--k) * 60ms)}
-:is(.w-footer-word.is-in,.w-gate-logo,.nf-mark) .df-pip{animation:df-drop 800ms 1200ms var(--ease-out) backwards}
+:is(.w-footer-word.is-in,.nf-mark) .df-sr{animation:df-sr 550ms var(--ease-out) backwards}
+:is(.w-footer-word.is-in,.nf-mark) .df-sb{animation:df-sb 600ms 400ms var(--ease-out) backwards}
+:is(.w-footer-word.is-in,.nf-mark,.w-header .w-brand) .df-d{animation:df-d 500ms var(--ease-spring) backwards;animation-delay:calc(750ms + var(--k) * 60ms)}
+:is(.w-footer-word.is-in,.nf-mark) .df-pip{animation:df-drop 800ms 1200ms var(--ease-out) backwards}
 .w-header .w-brand .df-d{animation-delay:calc(250ms + var(--k) * 50ms)}
 .w-header .w-brand .df-pip{animation:df-drop 800ms 550ms var(--ease-out) backwards}
-:is(.w-footer-word.is-in,.w-gate-logo) .hl-letter{animation:df-rise 900ms var(--ease-out) backwards;animation-delay:calc(400ms + var(--i) * 45ms)}
+.w-footer-word.is-in .hl-letter{animation:df-rise 900ms var(--ease-out) backwards;animation-delay:calc(400ms + var(--i) * 45ms)}
 /* Once settled, the footer mark keeps working: the point runs along the draft and turns it solid,
    the frame gives a small "done" pulse, then the draft comes back and the point hops home. */
 @keyframes df-run{0%,8%{transform:translate(0,0);animation-timing-function:cubic-bezier(.6,0,.3,1)}28%{transform:translate(-60px,0);animation-timing-function:cubic-bezier(.6,0,.3,1)}48%,74%{transform:translate(-60px,60px);animation-timing-function:cubic-bezier(.16,1,.3,1)}82%{transform:translate(-26px,26px) scale(.55)}90%{transform:translate(0,0) scale(1.15)}100%{transform:translate(0,0)}}
@@ -317,7 +327,6 @@ html.w-menu-open .w-corner{opacity:0;pointer-events:none}
 .w-footer-word.is-in .df-sl{animation:df-sl 8s 3s infinite}
 .w-footer-word.is-in .df-frame{animation:df-done 8s 3s infinite}
 html.w-js .w-footer-word:not(.is-in) :is(.df-sr,.df-sb,.df-d,.df-pip,.hl-letter){opacity:0}
-.w-gate-logo{color:var(--ink-900);--df-accent:var(--board-100)}
 @media (prefers-reduced-motion:reduce){
   .df *,.hl-letter{animation:none!important;transition:none!important}
   .df-st,.df-sl{transform:scaleX(0)!important}
@@ -351,7 +360,11 @@ html body .w-form :is(input,select,textarea){font-size:16px}
 @media(max-width:560px){
   .w-form{padding:20px 16px;gap:16px}
   .w-form button[type="submit"]{justify-self:stretch;justify-content:center}
-  .w-contact-mark{width:96px;height:96px;margin-top:24px}
+  .w-contact-mark{display:none}
+  .w-contact-inner{gap:20px}
+  .w-contact-copy .w-contact-mail{margin-top:0}
+  .w-contact h2{margin-bottom:16px}
+  .w-contact{padding-block:56px var(--section)}
   .w-contact-points{margin:20px 0}
 }
 @media(max-width:520px){

@@ -263,11 +263,11 @@ const launchSteps = (title: string, steps: { label: string; detail: string }[]):
 
 const launchExtras: Record<string, Pick<ServiceDelivery, "proofCopy" | "visualsIntro" | "visuals" | "guides">> = {
   "kickstarter-launch-services": {
-    proofCopy: "Before Guildframe, Umair spent ten years designing campaigns, with 252 client reviews averaging 5.0. Recent tabletop work includes Cryptic Explorers for Tempest Tome Games, FutureProof Terrain for Snot Goblin Gaming, the Quiver Time CITADEL Deck Block and ScentedRealms. Each case study explains our part and leaves the funding total with the creator.",
-    visualsIntro: "Every launch moves through the same five stages, so you always know what comes next. You approve each stage before we start the one after it.",
+    proofCopy: "Umair and his team designed the Kickstarter pages for RaceBox, RaceBox Micro and the tabletop game Cryptic Explorers. The team behind RaceBox had 225 backers on the first campaign and 1,013 on RaceBox Micro. These counts come from the creators’ Kickstarter pages.",
+    visualsIntro: "A full launch with optional prelaunch and live support has five stages. You approve each one before the next begins.",
     visuals: [
       launchSteps("A launch runs in five stages, each approved before the next", [
-        { label: "Send the brief", detail: "Your game, artwork, rewards and target date. We reply with the package that fits." },
+        { label: "Send the brief", detail: "Your project, sample images, rewards and target date. We reply with the package that fits." },
         { label: "Agree the proposal", detail: "Deliverables, owners, fees and dates in writing before you pay." },
         { label: "Build the prelaunch", detail: "Signup page, emails and the first capped ad tests in your own accounts." },
         { label: "Finish the campaign page", detail: "Copy, graphics and reward tiers, checked on a phone before Kickstarter review." },
@@ -278,15 +278,15 @@ const launchExtras: Record<string, Pick<ServiceDelivery, "proofCopy" | "visualsI
         { name: "A package plus launch support", highlight: true, points: ["We write and design the page from your artwork", "We build the prelaunch page, signup and emails", "Umair runs the ad creative, tests and reports", "We draft updates and keep the page current"], verdict: "Launch support is quoted on top of a package. Ad spend, software and platform fees stay separate." },
       ], caption: "Creator Launch is $2,500 and covers the launch strategy, the campaign page and the campaign video. Founder Launch is $3,500 and adds branding and a professional website." },
     ],
-    guides: { intro: "These guides cover the planning and cost questions creators ask before they book. Start with fees and the funding goal, then compare what an agency should cost.", links: [
-      { slug: "kickstarter-fees", label: "What Kickstarter fees cost a tabletop creator" },
+    guides: { intro: "Start with an example close to your project. Work out what you need to raise, then decide which parts of the launch to hire out.", links: [
+      { slug: "kickstarter-campaign-examples", label: "Compare Kickstarter campaign examples" },
+      { slug: "kickstarter-fees", label: "Calculate Kickstarter fees" },
+      { slug: "kickstarter-funding-goal", label: "Set your first funding goal" },
       { slug: "kickstarter-agency-cost", label: "What a Kickstarter agency costs" },
-      { slug: "board-game-kickstarter-funding-goal", label: "Set a funding goal for a board game" },
-      { slug: "board-game-tariffs-shipping-us", label: "Board game tariffs and US shipping" },
-      { slug: "board-game-kickstarter-marketing-plan", label: "Build a board game Kickstarter marketing plan" },
-      { slug: "choose-board-game-kickstarter-marketing-agency", label: "Choose a Kickstarter marketing agency" },
-      { slug: "board-game-kickstarter-launch-day-checklist", label: "The launch day checklist" },
-      { slug: "kickstarter-vs-gamefound", label: "Kickstarter or Gamefound for your game" },
+      { slug: "launchboom-alternatives", label: "Compare LaunchBoom alternatives" },
+      { slug: "how-to-launch-a-product-on-kickstarter", label: "Launch a physical product" },
+      { slug: "how-to-launch-a-book-on-kickstarter", label: "Launch a book" },
+      { slug: "board-game-kickstarter-marketing-plan", label: "Build a board game marketing plan" },
     ] },
   },
   "kickstarter-prelaunch-marketing": {

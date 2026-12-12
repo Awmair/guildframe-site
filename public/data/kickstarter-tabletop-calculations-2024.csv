@@ -1,0 +1,22 @@
+period,metric,value,unit,calculation,qualification,source_date,source_url,reviewed
+2024,Success rate,79.9579,percent,100 * 5314 / 6646,Calculated from successful and launched counts,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Projects outside successful count,1332,projects,6646 - 5314,Does not distinguish project status,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Mean for all successes,41400.0753,USD,220000000 / 5314,Reported category total held fixed,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Top ten share of successful projects,0.1882,percent,100 * 10 / 5314,Project count share,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Top ten funding floor,41100000,USD,15100000 + 6700000 + 3300000 + 3100000 + 3000000 + 2400000 + 2200000 + 2000000 + 1700000 + 1600000,Lower bound using published plus signs,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Top ten funding floor relative to category,18.6818,percent,100 * 41100000 / 220000000,Reported category total held fixed,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Top ten backer counts,232773,campaign backers,55106 + 14997 + 20170 + 33210 + 17223 + 27549 + 20684 + 15237 + 15137 + 13460,Individuals can count more than once,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Top ten funding floor per backer,176.5669,USD,41100000 / 232773,Ratio of sums,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Other successful projects,5304,projects,5314 - 10,All successful projects outside top ten,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Remaining funding estimate,178900000,USD,220000000 - 41100000,Upper estimate conditional on the rounded total,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Other projects mean,33729.2609,USD,(220000000 - 41100000) / (5314 - 10),Upper estimate conditional on the rounded total. Not a median or a debut cohort.,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Brandon Sanderson's Cosmere RPG,274.0173,USD per backer,15100000 / 55106,Published floor per backer. Campaign rank 1,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Altered TCG,446.756,USD per backer,6700000 / 14997,Published floor per backer. Campaign rank 2,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Trench Crusade,163.6093,USD per backer,3300000 / 20170,Published floor per backer. Campaign rank 3,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Twisted Cryptids,93.3454,USD per backer,3100000 / 33210,Published floor per backer. Campaign rank 4,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Terry Pratchett's Discworld RPG: Adventures in Ankh-Morpork,174.1857,USD per backer,3000000 / 17223,Published floor per backer. Campaign rank 5,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Root: The Homeland Expansion,87.1175,USD per backer,2400000 / 27549,Published floor per backer. Campaign rank 6,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,DC20,106.3624,USD per backer,2200000 / 20684,Published floor per backer. Campaign rank 7,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Terraria: The Board Game,131.2594,USD per backer,2000000 / 15237,Published floor per backer. Campaign rank 8,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Return To The 7th Citadel,112.3076,USD per backer,1700000 / 15137,Published floor per backer. Campaign rank 9,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12
+2024,Thunder Road: Vendetta - Carnival of Chaos,118.8707,USD per backer,1600000 / 13460,Published floor per backer. Campaign rank 10,2025-02-05,https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/,2026-12-12

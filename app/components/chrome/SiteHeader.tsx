@@ -10,11 +10,13 @@ import { BrandLockup } from "./Brand";
 const nav = [
   { href: "/kickstarter-launch-services", label: "Services" },
   { href: "/work", label: "Work" },
+  { href: "/#pricing", label: "Pricing" },
   { href: "/guides", label: "Guides" },
 ];
 const menu = [
   { href: "/kickstarter-launch-services", label: "Services" },
   { href: "/work", label: "Work" },
+  { href: "/#pricing", label: "Pricing" },
   { href: "/guides", label: "Guides" },
   { href: "/about", label: "The studio" },
   { href: "#start-project", label: "Start a project" },
@@ -142,7 +144,7 @@ export function SiteHeader() {
               <div className="w-menu-foot">
                 <a href={`mailto:${siteConfig.contactEmail}`} data-analytics-event="email_click" data-analytics-location="menu">{siteConfig.contactEmail}</a>
                 <nav aria-label="Menu extras">
-                  <a href="https://cal.com/guildframe/30min" target="_blank" rel="noopener noreferrer">Book a 30 minute call</a>
+                  <a href="https://cal.com/guildframe/30min" data-analytics-event="call_booking_click" data-analytics-location="menu" target="_blank" rel="noopener noreferrer">Book a 30 minute call</a>
                   <Link href="/privacy" onClick={() => setOpen(false)}>Privacy</Link>
                   <Link href="/terms" onClick={() => setOpen(false)}>Terms</Link>
                 </nav>

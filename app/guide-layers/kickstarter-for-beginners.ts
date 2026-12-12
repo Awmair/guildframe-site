@@ -33,7 +33,7 @@ export const layer: GuideLayer = {
     "money": {
       paragraphs: [
         "Money is where most beginner worries sit, so here are the plain facts with a link to the page that has the detail.",
-        "Is Kickstarter free? Setting up a project costs nothing, and there are no fees if you don't fund. If you do, Kickstarter takes 5% of the total raised, and payment processing adds 3% plus $0.20 per pledge on a US project.",
+        "Is Kickstarter free? Setting up a project costs nothing, and there are no fees if you don't fund. If you do, Kickstarter takes 5% of the total raised, and US payment processing adds 3% plus $0.30 per pledge of $10 or more. For pledges under $10, processing costs 5% plus $0.08 each.",
         "Our guide to [Kickstarter fees](/guides/kickstarter-fees) works through the math on a real pledge.",
         "When do I get the money? Kickstarter spends 14 calendar days after your deadline collecting and processing pledges, then starts the payout. Your bank may take another 3 to 14 business days to show it.",
         "Our guide on [what happens after Kickstarter is funded](/guides/what-happens-after-kickstarter-is-funded) covers what to do in those weeks.",
@@ -106,11 +106,11 @@ export const layer: GuideLayer = {
     "next-steps": {
       paragraphs: [
         "You don't need every answer before you start, only the next one, so pick the step that matches where you are.",
-        "If you want the whole map, our guide on [how to launch a board game on Kickstarter](/guides/how-to-launch-a-board-game-on-kickstarter) walks from prototype to delivery in order.",
-        "If you want a second pair of eyes, we do this for a living. Our [Kickstarter launch services for tabletop games](/kickstarter-launch-services) cover planning, the page, prelaunch and the live campaign.",
+        "If you want the whole map, our guide on [how to launch a Kickstarter campaign](/guides/how-to-launch-a-kickstarter-campaign) walks from prototype to delivery in order.",
+        "If you want a second pair of eyes, we do this for a living. Our [Kickstarter launch packages](/kickstarter-launch-services) include planning, page design and video editing. We quote prelaunch email and live campaign support separately.",
         "When you are ready, share your project through the [enquiry form](/buy) or book a 30 minute call.",
       ],
-      takeaway: "Start with the next question, not every question. The tabletop A to Z guide gives the whole map, and a 30 minute call is an easy first step.",
+      takeaway: "Choose the next decision for your project. Use the launch guide to plan it yourself or bring your questions to a 30 minute call.",
     },
   },
 };

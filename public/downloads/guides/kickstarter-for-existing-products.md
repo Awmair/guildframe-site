@@ -34,4 +34,4 @@ Evidence and source links:
 - If my project is successfully funded, how do I receive my funds? (Kickstarter Support): https://help.kickstarter.com/hc/en-us/articles/360010120934-If-my-project-is-successfully-funded-how-do-I-receive-my-funds
 - Why Kickstarter campaigns fail after funding, and how to avoid it (June 3, 2026) (Kickstarter): https://updates.kickstarter.com/why-kickstarter-campaigns-fail-after-funding-and-how-to-avoid-it/
 - How do I add late pledges to my project? (Kickstarter Support): https://help.kickstarter.com/en-us/articles/16236699-how-do-i-add-late-pledges-to-my-project
-- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees
+- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees?country=US

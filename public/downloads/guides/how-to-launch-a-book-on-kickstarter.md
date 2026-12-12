@@ -37,7 +37,7 @@ Evidence and source links:
 - International Standard Book Numbers (ISBN) (Library and Archives Canada): https://www.canada.ca/en/library-archives/services/publishers/isbn.html
 - Can I send digital rewards to my backers through Kickstarter? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236640-can-i-send-digital-rewards-to-my-backers-through-kickstarter
 - What is Spotify for Authors and how does it work? (August 6, 2026) (Kickstarter): https://help.kickstarter.com/en-us/articles/16236724-what-is-spotify-for-authors-and-how-does-it-work
-- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees
+- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees?country=US
 - Domestic Mail Manual 173, Media Mail and Library Mail (United States Postal Service): https://pe.usps.com/Text/DMM300/173.htm
 - Setting up your project's prelaunch page (Kickstarter): https://help.kickstarter.com/en-us/articles/16236379-setting-up-your-project-s-pre-launch-page
 - My project is awaiting review, how does this work? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236415-my-project-is-awaiting-review-how-does-this-work

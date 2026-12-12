@@ -62,7 +62,6 @@
 .h-work-total{display:grid;gap:12px;padding-left:24px;border-left:1px solid var(--line-dusk)}
 .h-work-total p{color:var(--mist-300);font-size:var(--t-small);max-width:34ch}
 .h-figure{font:400 var(--t-figure)/.9 var(--font-sans);letter-spacing:-.04em;color:var(--saffron-500);font-variant-numeric:tabular-nums}
-.h-figure sup{font-size:.45em;vertical-align:super;margin-left:2px}
 .h-projects{width:var(--wrap-wide);margin:0 auto;display:grid;gap:24px}
 .h-project{position:sticky;top:calc(84px + var(--stack,0) * 18px);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;min-height:min(78vh,720px);padding:clamp(18px,2.4vw,32px);border-radius:28px;background:var(--tone);color:var(--board-100);box-shadow:0 -30px 60px -30px rgb(0 0 0 / .55);overflow:hidden;transform-origin:50% 0}
 .h-project:nth-child(2){--stack:1}.h-project:nth-child(3){--stack:2}.h-project:nth-child(4){--stack:3}.h-project:nth-child(5){--stack:4}.h-project:nth-child(6){--stack:5}.h-project:nth-child(7){--stack:6}
@@ -184,27 +183,6 @@
 .h-faq-list details p{padding:0 0 24px;color:var(--mist-300);max-width:60ch}
 @media(max-width:900px){.h-faq-inner{grid-template-columns:1fr}}
 
-/* ---------- the lid ---------- */
-.w-gate{display:none}
-html.w-gate-up .w-gate{position:fixed;inset:0;z-index:var(--z-gate);display:block;perspective:1600px;animation:w-gate-failsafe 0s 10s forwards}
-@keyframes w-gate-failsafe{to{visibility:hidden;pointer-events:none}}
-.w-gate-lid{position:absolute;inset:0;background:var(--coral-500);color:var(--ink-900);display:grid;place-items:center;transform-origin:50% 0;box-shadow:0 40px 80px rgb(0 0 0 / .45);background-image:radial-gradient(120% 80% at 20% 0%,rgb(255 255 255 / .18),transparent 55%),radial-gradient(100% 100% at 100% 100%,rgb(0 0 0 / .14),transparent 60%)}
-.w-gate-lid::before{content:"";position:absolute;inset:14px;border:1.5px solid rgb(20 36 38 / .25);border-radius:14px;pointer-events:none}
-.w-gate-inner{display:grid;justify-items:center;gap:28px;text-align:center;padding:24px}
-.w-gate-logo{display:block;width:min(260px,60vw);height:auto;overflow:visible}
-.w-gate-line{font-size:clamp(1.25rem,2.4vw,1.75rem);max-width:22ch;line-height:1.2;letter-spacing:-.01em}
-.w-gate-line em{font-family:var(--font-serif)}
-/* The loader is the logo's draft line: dashes that turn solid as the page gets ready. */
-.w-gate-load{position:relative;width:148px;height:6px;background:repeating-linear-gradient(90deg,var(--ink-900) 0 14px,transparent 14px 24px);opacity:.9}
-.w-gate-load i{position:absolute;inset:-2px auto -2px 0;width:calc(var(--p) * 100%);border-radius:5px;background:var(--ink-900);transition:width 260ms var(--ease-out)}
-.w-gate-load::after{content:"";position:absolute;top:50%;left:calc(var(--p) * 100%);width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--board-100);transition:left 260ms var(--ease-out)}
-.w-gate-actions{display:grid;justify-items:center;gap:14px}
-.w-gate-sound{background:none;border:0;padding:6px;font:500 var(--t-small)/1 var(--font-sans);color:var(--ink-900);text-decoration:underline;text-underline-offset:5px;cursor:pointer}
-.w-gate.is-opening .w-gate-lid{animation:w-lid-open 1250ms var(--ease-inout) forwards}
-.w-gate.is-opening .w-gate-inner{animation:w-lid-fade 400ms ease-in forwards}
-@keyframes w-lid-open{0%{transform:none}22%{transform:translateY(-3%) rotateX(9deg) scale(1.02)}100%{transform:translateY(-115%) rotateX(38deg) scale(1.08);box-shadow:0 120px 120px rgb(0 0 0 / 0)}}
-@keyframes w-lid-fade{to{opacity:0;transform:translateY(-20px)}}
-
 /* ---------- responsive pass ---------- */
 /* The still board's landmarks: one row that scrolls sideways instead of wrapping up into the hero copy. */
 .w-board:not(.is-live) .w-board-labels{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x pan-y}
@@ -279,17 +257,16 @@ html.w-gate-up .w-gate{position:fixed;inset:0;z-index:var(--z-gate);display:bloc
   .h-faq-list summary{padding:18px 0;min-height:44px}
 }
 
-/* The lid on short screens, such as a phone held sideways. */
-@media(max-height:520px){
-  .w-gate-inner{gap:16px;padding:16px}
-  .w-gate-logo{width:min(200px,50vw)}
-  .w-gate-load{display:none}
-  .w-gate-lid::before{inset:8px}
-}
 /* Laptops and up with the cookie note showing: lift the hero card so the note never covers its buttons. */
 @media(min-width:641px){html:has(.analytics-consent) .h-hero{padding-bottom:calc(var(--page-pad) + 68px)}}
 /* The hero card may rise beside the title instead of being pushed under the fold on shorter windows. */
-@media(min-width:901px){.h-title{grid-row:1}.h-hero-side{grid-row:3;align-self:end}}
+@media(min-width:901px){
+  .h-title{grid-row:1}
+  .h-hero-side{position:relative;isolation:isolate;grid-row:3;align-self:end;max-width:clamp(328px,29vw,410px)}
+  /* Soften the table grid only where it crosses the pitch. Keep the scene interactive. */
+  .h-hero-side::before{content:"";position:absolute;z-index:-1;inset:-60% -28% -60% -50%;pointer-events:none;background:radial-gradient(ellipse at 46% 50%,rgb(8 27 28 / .91) 16%,rgb(8 27 28 / .76) 44%,transparent 72%)}
+  .h-hero-side p{color:var(--board-100);text-wrap:pretty}
+}
 
 /* Phones: a calm, stacked hero. Words first, then the board as a single framed picture.
    No live 3D table, no floating labels, nothing layered over the text. */
@@ -324,6 +301,7 @@ html.w-gate-up .w-gate{position:fixed;inset:0;z-index:var(--z-gate);display:bloc
 .w-table-status.is-proto>span:first-child{transform:none}
 .w-table-status.is-final>span+span{transform:none;opacity:1}
 .w-table-status.is-proto>span+span{transform:translateY(110%)}
+.w-table:not(.is-live) .w-board-hint{visibility:hidden}
 .w-table .w-board-hint{align-items:center;bottom:clamp(20px,4vh,40px);pointer-events:none}
 .w-table-play{pointer-events:auto;display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 12px 0 8px;border:0;border-radius:var(--r-pill);background:rgb(14 35 37 / .7);box-shadow:inset 0 0 0 1px var(--line-dusk);color:var(--board-100);font:500 var(--t-small)/1 var(--font-sans);cursor:pointer;transition:background-color var(--d-state)}
 .w-table-play:hover{background:var(--baize-700)}
@@ -364,7 +342,7 @@ html.w-gate-up .w-gate{position:fixed;inset:0;z-index:var(--z-gate);display:bloc
   .w-table-card-tag{position:absolute;left:50%;top:18px;z-index:2;display:inline-flex;align-items:center;gap:7px;padding:5px 10px;border-radius:var(--r-pill);background:rgb(14 35 37 / .7);color:var(--lilac-300);font:500 var(--t-count)/1 var(--font-sans);transform:translateX(-50%)}
   .w-table-card-tag i{width:6px;height:6px;border-radius:50%;background:var(--lilac-300)}
   .w-table-pills{display:flex;gap:8px}
-  .w-table-pills button{flex:1;height:40px;padding:0 10px;border:0;border-radius:var(--r-pill);background:rgb(14 35 37 / .7);box-shadow:inset 0 0 0 1px var(--line-dusk);color:var(--board-100);font:500 var(--t-small)/1 var(--font-sans);white-space:nowrap;cursor:pointer;transition:background-color var(--d-state),color var(--d-state)}
+  .w-table-pills button{flex:1;height:44px;padding:0 10px;border:0;border-radius:var(--r-pill);background:rgb(14 35 37 / .7);box-shadow:inset 0 0 0 1px var(--line-dusk);color:var(--board-100);font:500 var(--t-small)/1 var(--font-sans);white-space:nowrap;cursor:pointer;transition:background-color var(--d-state),color var(--d-state)}
   .w-table-pills button[aria-pressed="true"]{background:var(--board-100);color:var(--ink-900)}
   .gfr-hero-shell .w-table .w-board-labels{display:none!important}
 }
@@ -390,3 +368,4 @@ html.w-gate-up .w-gate{position:fixed;inset:0;z-index:var(--z-gate);display:bloc
 .h-tier-notes p{margin:0;padding:18px 22px;border-radius:var(--r-card);background:rgb(20 36 38 / .06);color:var(--ink-700);font-size:var(--t-small);line-height:1.55}
 .h-tier-notes strong{color:var(--ink-900);font-weight:500}
 @media(max-width:900px){.h-tiers,.h-tier-notes{grid-template-columns:1fr}}
+.h-pricing .gf-pricing-date{font-size:14px;color:var(--ink-700);margin:18px 0 0}

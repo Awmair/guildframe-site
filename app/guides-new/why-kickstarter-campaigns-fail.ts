@@ -20,6 +20,7 @@ export const guide: LaunchGuide = {
     { label: "How do I relaunch a project?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236727-how-do-i-relaunch-a-project" },
     { label: "Why Kickstarter campaigns fail after funding, and how to avoid it (June 3, 2026)", publisher: "Kickstarter", href: "https://updates.kickstarter.com/why-kickstarter-campaigns-fail-after-funding-and-how-to-avoid-it/" },
     { label: "If I am unable to complete my project as promised, what should I do?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236654-if-i-am-unable-to-complete-my-project-as-promised-what-should-i-do" },
+    { label: "Kickstarter US fees", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees?country=US" },
   ],
   sections: [
     {
@@ -70,9 +71,9 @@ export const guide: LaunchGuide = {
       paragraphs: [
         "Numbers sink campaigns quietly, because a goal that looks fine on the page can hide a price backers won't pay or a budget that can't deliver.",
         "Backers pay months before they receive anything, so Stegmaier notes the price has to feel justified by what they get. A first game often feels expensive next to established titles, because a small print run costs more per copy. The goal has the opposite problem. Set it too low and you fund without enough money to make the game, and set it too high and you scare off people who would otherwise back.",
-        "Work the goal up from your smallest real print run, plus freight, fulfillment, fees and a buffer. Kickstarter takes a 5% fee from a funded project, and its payment processor takes 3% and $0.20 per pledge in the US on top. Our guides to the [board game Kickstarter funding goal](/guides/board-game-kickstarter-funding-goal) and [reward pricing](/guides/board-game-kickstarter-reward-pricing) take you through both. The takeaway is that a goal is the least you need to deliver, never a sales target.",
+        "Work the goal up from your smallest real print run, plus freight, fulfillment, fees and a buffer. Kickstarter takes a 5% fee from a funded project, and its payment processor takes 3% and $0.30 per US pledge of $10 or more. Below $10, US processing costs 5% plus $0.08 per pledge. Our guides to the [board game Kickstarter funding goal](/guides/board-game-kickstarter-funding-goal) and [reward pricing](/guides/board-game-kickstarter-reward-pricing) take you through both. The takeaway is that a goal is the least you need to deliver, never a sales target.",
       ],
-      source: 2,
+      source: 7,
     },
     {
       id: "trust",

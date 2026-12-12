@@ -5,9 +5,9 @@ export const layer: GuideLayer = {
   sections: {
     tracker: {
       paragraphs: [
-        "Kickstarter already has a tracker, so you rarely need a third party tool to see where pledges come from.",
+        "For a launch email, name the tag atlas_launch_email and copy the whole link Kickstarter generates. Send yourself a test email and open the delivered link on a phone.",
         "You create custom referral tags in the Promotion tab of the project editor before launch, or from the creator dashboard once the campaign is live. Each tag gives you a link. The dashboard then reports the pledges, share of funds and amount pledged through it.",
-        "The same Promotion tab takes your Google Analytics 4 measurement ID and your Meta Pixel ID. Add both before launch, because neither can be added once the project has ended, and Google data can take up to 24 hours to appear.",
+        "If you use Google Analytics 4 or Meta Pixel, add the appropriate IDs in the Promotion tab before launch because neither can be added once the project has ended, and Google data can take up to 24 hours to appear.",
         "Kickstarter also says a collaborator can't add the Analytics ID, so the creator account has to do it.",
       ],
       takeaway: "Kickstarter referral tags, GA4 and the Meta Pixel all live in the Promotion tab. Set them up from the creator account before launch.",
@@ -84,7 +84,7 @@ export const layer: GuideLayer = {
       paragraphs: [
         "We set up tracking as part of our paid advertising and live campaign management, because ad decisions are only as good as the links behind them. Before the first paid click, we build the referral tag list and connect GA4 and the Meta Pixel. Then we test every link on a phone and agree who reads which report.",
         "You can run this yourself with a spreadsheet and an afternoon. The honest limit is keeping it clean once the campaign is live and links multiply.",
-        "If you'd rather hand that over, see our [Kickstarter advertising for board games](/kickstarter-advertising) service, or start earlier with [Kickstarter prelaunch marketing for board games](/kickstarter-prelaunch-marketing).",
+        "If you'd rather hand that over, see our [Kickstarter advertising](/kickstarter-advertising) service, or start earlier with [Kickstarter prelaunch marketing](/kickstarter-prelaunch-marketing).",
       ],
       takeaway: "Build the referral tag list, connect GA4 and the Meta Pixel, and test every link before the first paid click.",
     },

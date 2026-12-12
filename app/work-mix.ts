@@ -53,7 +53,7 @@ const fromStudy = (slug: string, label: string, summary: string, tone: string, a
 const fromProduct = (name: string, wing: Wing, label: string, tone: string): MixItem => {
   const p = product(name);
   return {
-    key: p.image, name: p.name, wing, label, summary: p.line,
+    key: p.image, name: p.name, wing, label, summary: p.line, caseStudy: caseStudies.find(study => study.image === p.image)?.slug,
     image: p.image, imageWidth: 1400, imageHeight: 788, alt: p.alt, href: p.href, tone,
     result: p.result, role: "role" in p ? p.role : undefined,
   };

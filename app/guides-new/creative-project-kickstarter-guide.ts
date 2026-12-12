@@ -18,7 +18,7 @@ export const guide: LaunchGuide = {
     { label: "What is a fiscal sponsor, and should I get one?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236662-what-is-a-fiscal-sponsor-and-should-i-get-one" },
     { label: "What can be offered as a reward?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236477-what-can-be-offered-as-a-reward" },
     { label: "Can I send digital rewards to my backers through Kickstarter?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236640-can-i-send-digital-rewards-to-my-backers-through-kickstarter" },
-    { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees" },
+    { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees?country=US" },
     { label: "Make 100: Dream Big, Make Small (November 24, 2025)", publisher: "Kickstarter", href: "https://updates.kickstarter.com/make-100-dream-big-make-small/" },
     { label: "How can I make sure my project is included in an Open Call?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236803-how-can-i-make-sure-my-project-is-included-in-an-open-call" },
     { label: "Kickstarter Culture Fund", publisher: "Kickstarter", href: "https://landing.kickstarter.com/culture-fund" },
@@ -211,7 +211,7 @@ export const guide: LaunchGuide = {
       title: "Digital rewards for artists, musicians and filmmakers",
       paragraphs: [
         "Digital rewards cost almost nothing to deliver, which makes them perfect entry tiers. Kickstarter can send PDF, PNG, JPG, MP3, MP4, ZIP, STL or EPUB files up to 1 GB each. Each project gets 2 GB of storage, and backers keep access for two years.",
-        "Small pledges also get a lighter processing fee. On a US project, pledges under $10 pay 5% plus $0.05 in processing instead of 3% plus $0.20, on top of Kickstarter's 5% platform fee.",
+        "Small pledges also get a lighter processing fee. On a US project, pledges under $10 pay 5% plus $0.08 in processing instead of 3% plus $0.30, on top of Kickstarter's 5% platform fee.",
       ],
       source: 4,
       visual: {
@@ -219,13 +219,13 @@ export const guide: LaunchGuide = {
         title: "Example: what you keep from each digital tier on a US project",
         unit: "",
         bars: [
-          { label: "Example: $1 thank you", value: 0.85, display: "$0.85 kept" },
-          { label: "Example: $5 download", value: 4.45, display: "$4.45 kept", highlight: true },
-          { label: "Example: $10 digital bundle", value: 9, display: "$9.00 kept" },
-          { label: "Example: $25 deluxe digital", value: 22.8, display: "$22.80 kept" },
+          { label: "Example: $1 thank you", value: 0.82, display: "$0.82 kept" },
+          { label: "Example: $5 download", value: 4.42, display: "$4.42 kept", highlight: true },
+          { label: "Example: $10 digital bundle", value: 8.9, display: "$8.90 kept" },
+          { label: "Example: $25 deluxe digital", value: 22.7, display: "$22.70 kept" },
         ],
-        caption: "Worked from Kickstarter's published US fees: 5% platform fee, plus 5% and $0.05 processing under $10, or 3% and $0.20 from $10 up.",
-        source: "Kickstarter fees for creators, checked November 26, 2026",
+        caption: "Worked from Kickstarter's published US fees: 5% platform fee, plus 5% and $0.08 processing under $10, or 3% and $0.30 from $10 up.",
+        source: "Kickstarter US fees for creators, checked December 12, 2026",
       },
       list: [
         "Music: album download, stems, demos or a lyric booklet PDF",
@@ -416,8 +416,8 @@ export const guide: LaunchGuide = {
         ],
       },
       list: [
-        "Ten years of campaign design and 252 client reviews averaging 5.0",
-        "Campaigns we worked on raised more than $5M combined, which is our clients' result",
+        "Ten years of campaign design",
+        "See the [novel, hardware and game campaigns](/work) and what Umair designed for each",
         "No commission, no ad agency retainers and no funding guarantees",
         "Ad spend, software, platform fees and production are separate from our fee",
         "See [Kickstarter launch services](/kickstarter-launch-services), or [book a call](/buy)",

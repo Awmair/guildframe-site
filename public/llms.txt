@@ -16,6 +16,8 @@ This supplemental summary does not replace the HTML pages or sitemap.
 - Platforms: Kickstarter, Gamefound and Indiegogo.
 - Accounts and email contacts stay with the creator. Email signup flows require clear permission.
 - Manufacturing, physical fulfilment, freight and tax decisions belong to the creator and relevant suppliers. Guildframe prepares the scoped launch work and communication.
+- The Solaris 3D film is an original Blender study. New 3D production is quoted separately. Hardware and product design projects on Kickstarter require working prototype footage.
+- Board game stores can download the free Game Facts Shopify section. The $49 bundle adds two more sections. Installation and custom setup are separate.
 - Concept imagery: original fictional game mockups generated with ImageGen and labelled as concepts.
 - Past work: campaign page design for RaceBox (a GPS drag meter and lap timer, 225 backers pledged $44,681) and RaceBox Micro (a DIY GPS data board, 1,013 backers pledged $122,811), FutureProof Fully Painted (2,569 backers pledged $754,782), Secubix (a parking surveillance system for Vespas), TubRing (a bathtub drain protector), Bacàn (an Italian designed watch), A World Without Men (a novel), Fraud (a card game), ScentedRealms, FutureProof Terrain, Quiver Time and Cryptic Explorers, with real Kickstarter links. Totals are public Kickstarter figures and the clients' results. These are creative examples, not attributed advertising results.
 - Testimonials: two verbatim client excerpts about the creative work, matched to ScentedRealms and FutureProof Terrain.
@@ -31,69 +33,69 @@ This supplemental summary does not replace the HTML pages or sitemap.
 
 ## Start here: first campaigns for products, games and books
 
-- [How to Launch a Kickstarter Campaign: The Complete A to Z Guide for Any Project](https://guildframe.com/guides/how-to-launch-a-kickstarter-campaign): How to launch a Kickstarter campaign for a product, book or creative project: rules, budget, page, rewards, shipping, prelaunch, launch day and delivery.
-- [What to Send Your Kickstarter Campaign Designer: The Brief Checklist](https://guildframe.com/guides/what-to-send-kickstarter-campaign-designer): What to send a Kickstarter campaign designer for a product, game or book: a short summary, labeled files, one reward sheet and your launch plan.
-- [How to Set Your Kickstarter Funding Goal](https://guildframe.com/guides/kickstarter-funding-goal): Set a Kickstarter funding goal from what it costs to deliver, plus fees and a reserve, then check it against how many backers you can reach. Worked example.
+- [How to Launch a Kickstarter Campaign: A to Z Guide](https://guildframe.com/guides/how-to-launch-a-kickstarter-campaign) | How to launch a Kickstarter campaign for a product, book or creative project: rules, budget, page, rewards, shipping, prelaunch, launch day and delivery.
+- [What to Send Your Kickstarter Campaign Designer](https://guildframe.com/guides/what-to-send-kickstarter-campaign-designer) | What to send a Kickstarter campaign designer for a product, game or book: a short summary, labeled files, one reward sheet and your launch plan.
+- [How to Set Your Kickstarter Funding Goal](https://guildframe.com/guides/kickstarter-funding-goal) | Set a Kickstarter funding goal from what it costs to deliver, plus fees and a reserve, then check it against how many backers you can reach. Worked example.
 - [What Goes on a Product Kickstarter Page, Section by Section](https://guildframe.com/guides/product-kickstarter-page): The sections of a product Kickstarter page in the order backers read them: opening, how it works, specs, prototype, rewards, shipping, risks and FAQ.
-- [How to Launch a Product on Kickstarter: The A to Z Guide (2026)](https://guildframe.com/guides/how-to-launch-a-product-on-kickstarter): How to launch a product on Kickstarter, from prototype rules and factory quotes to pricing, shipping, prelaunch, launch week and fulfillment.
-- [Tech Kickstarter Launch Guide: How to Launch a Gadget on Kickstarter](https://guildframe.com/guides/tech-gadget-kickstarter-launch-guide): A tech Kickstarter launch from prototype to delivery: hardware rules, FCC and CE basics, battery shipping, factory test stages and an honest delivery plan.
-- [How to Launch a Book on Kickstarter: The A to Z Guide for Authors](https://guildframe.com/guides/how-to-launch-a-book-on-kickstarter): How to launch a book on Kickstarter, from print quotes, ISBNs and ebook rewards to media mail, signed editions and the Publishing and Comics categories.
-- [Watch Kickstarter Campaign and Fashion Launch Guide: Watches, Bags, Apparel and Jewelry](https://guildframe.com/guides/watch-fashion-accessories-kickstarter-guide): Plan a watch Kickstarter campaign or fashion launch: samples, MOQs, size curves in pledges, color add ons, provable material claims, returns and photography.
-- [Creative Project Kickstarter Guide: Art, Music, Film, Events and Community Projects](https://guildframe.com/guides/creative-project-kickstarter-guide): A creative project Kickstarter guide for artists, musicians, filmmakers and organizers: charity rules, digital and experience rewards, goals and community.
-- [How Much Does a Kickstarter Campaign Cost? A 2026 Budget Guide](https://guildframe.com/guides/kickstarter-campaign-cost): How much a Kickstarter campaign costs: fees, samples, photos, page design, ads, shipping, pledge manager and taxes, with three example budgets by size.
-- [Kickstarter vs Indiegogo in 2026: Fees, Rules and Which to Choose](https://guildframe.com/guides/kickstarter-vs-indiegogo): Kickstarter vs Indiegogo in 2026: the same 5% fee, all or nothing on both, Indiegogo now runs on Gamefound, plus Express mode and a verdict by situation.
+- [How to Launch a Product on Kickstarter: A to Z Guide](https://guildframe.com/guides/how-to-launch-a-product-on-kickstarter) | How to launch a product on Kickstarter, from prototype rules and factory quotes to pricing, shipping, prelaunch, launch week and fulfillment.
+- [Tech Kickstarter Launch: How to Launch a Gadget](https://guildframe.com/guides/tech-gadget-kickstarter-launch-guide) | A tech Kickstarter launch from prototype to delivery: hardware rules, FCC and CE basics, battery shipping, factory test stages and an honest delivery plan.
+- [How to Launch a Book on Kickstarter: A to Z Guide](https://guildframe.com/guides/how-to-launch-a-book-on-kickstarter) | How to launch a book on Kickstarter, from print quotes, ISBNs and ebook rewards to media mail, signed editions and the Publishing and Comics categories.
+- [Watch Kickstarter Campaign and Fashion Launch Guide](https://guildframe.com/guides/watch-fashion-accessories-kickstarter-guide) | Plan a watch Kickstarter campaign or fashion launch: samples, MOQs, size curves in pledges, color add ons, provable material claims, returns and photography.
+- [Creative Project Kickstarter Guide: Art, Music, Film](https://guildframe.com/guides/creative-project-kickstarter-guide) | A creative project Kickstarter guide for artists, musicians, filmmakers and organizers: charity rules, digital and experience rewards, goals and community.
+- [How Much Does a Kickstarter Campaign Cost? (2026)](https://guildframe.com/guides/kickstarter-campaign-cost) | How much a Kickstarter campaign costs: fees, samples, photos, page design, ads, shipping, pledge manager and taxes, with three example budgets by size.
+- [Kickstarter vs Indiegogo in 2026: Which to Choose](https://guildframe.com/guides/kickstarter-vs-indiegogo) | Kickstarter vs Indiegogo in 2026: the same 5% fee, all or nothing on both, Indiegogo now runs on Gamefound, plus Express mode and a verdict by situation.
 - [Kickstarter Campaign Timeline: A 12 Week Plan From Brief to Launch and Delivery](https://guildframe.com/guides/kickstarter-campaign-timeline): A Kickstarter campaign timeline, week by week: 12 weeks from brief to launch, 30 days live, then payout and about a year to deliver physical rewards.
-- [Kickstarter for Existing Products: Launching Version Two or a New Edition](https://guildframe.com/guides/kickstarter-for-existing-products): Can you Kickstart an existing product? Yes, if the campaign makes something new. Rules, past backers, upgrade pricing and cash flow for version two.
+- [Kickstarter for Existing Products: Version Two Guide](https://guildframe.com/guides/kickstarter-for-existing-products) | Can you Kickstart an existing product? Yes, if the campaign makes something new. Rules, past backers, upgrade pricing and cash flow for version two.
 - [How to Relaunch a Failed Kickstarter: What to Do Next](https://guildframe.com/guides/relaunch-failed-kickstarter): Your Kickstarter failed, so what next? Diagnose traffic, conversion, goal and price, decide when to cancel early, and relaunch without losing your backers.
 - [Kickstarter Prototype Requirements and Rules for Renders (2026)](https://guildframe.com/guides/kickstarter-prototype-rules): Kickstarter prototype requirements from its own help center: working prototypes, the real prototype video, the render ban, AI disclosure and review.
 - [Kickstarter Product Photography: Shot List, Renders and GIFs](https://guildframe.com/guides/kickstarter-product-photography): Kickstarter product photography made simple: photos versus renders, a full shot list, lifestyle and studio shots, GIFs and what to brief a photographer.
-- [Manufacturing Quotes Before Kickstarter: MOQ, Samples and Landed Cost](https://guildframe.com/guides/manufacturing-quotes-before-kickstarter): Get a manufacturing quote before Kickstarter: what to send a factory, quotes at several quantities, MOQ, samples, landed cost and how it sets your goal.
+- [Manufacturing Quotes Before Kickstarter: A Guide](https://guildframe.com/guides/manufacturing-quotes-before-kickstarter) | Get a manufacturing quote before Kickstarter: what to send a factory, quotes at several quantities, MOQ, samples, landed cost and how it sets your goal.
 - [Kickstarter Shipping and Fulfillment for Physical Products (2026)](https://guildframe.com/guides/kickstarter-shipping-physical-products): Kickstarter shipping for physical products: charge now or later, regions, fulfillment centers, customs, VAT, the pledge manager and US de minimis in 2026.
-- [How to Price Kickstarter Rewards for a Physical Product](https://guildframe.com/guides/kickstarter-reward-pricing-physical-products): How to price Kickstarter rewards for a physical product: landed cost, fees, shipping, early bird and bundles, with a worked example on a $79 product.
-- [Kickstarter Statistics by Category: Success Rates and Average Raise (2026)](https://guildframe.com/guides/kickstarter-statistics-by-category): Kickstarter statistics by category: success rates, the average and median raise, funding brackets and 2026 dollars per category, each dated and sourced.
-- [Crowdfunding Glossary: 72 Kickstarter Terms in Plain Words](https://guildframe.com/guides/crowdfunding-glossary): A crowdfunding glossary of 72 Kickstarter terms in plain words, grouped by platform, page, money, marketing, after funding and shipping, with guide links.
+- [How to Price Kickstarter Rewards for Products](https://guildframe.com/guides/kickstarter-reward-pricing-physical-products) | How to price Kickstarter rewards for a physical product: landed cost, fees, shipping, early bird and bundles, with a worked example on a $79 product.
+- [Kickstarter Statistics: Success Rate by Category](https://guildframe.com/guides/kickstarter-statistics-by-category) | Kickstarter statistics by category: success rates, the average and median raise, funding brackets and 2026 dollars per category, each dated and sourced.
+- [Crowdfunding Glossary: Kickstarter Terms Explained](https://guildframe.com/guides/crowdfunding-glossary) | A crowdfunding glossary of 72 Kickstarter terms in plain words, grouped by platform, page, money, marketing, after funding and shipping, with guide links.
 
 ## Start here: launching a tabletop Kickstarter
 
-- [How to Launch a Board Game on Kickstarter](https://guildframe.com/guides/how-to-launch-a-board-game-on-kickstarter)
-- [Kickstarter for Beginners: Questions First Time Tabletop Creators Ask](https://guildframe.com/guides/kickstarter-for-beginners): Kickstarter for beginners: plain answers to the questions first time tabletop creators ask about how it works, money, rules and where to start.
+- [How to Launch a Board Game on Kickstarter](https://guildframe.com/guides/how-to-launch-a-board-game-on-kickstarter) | How to launch a board game on Kickstarter, from prototype and budget to page, marketing, launch day, shipping and delivery. Plain answers for first timers.
+- [Kickstarter for Beginners: Your First Campaign](https://guildframe.com/guides/kickstarter-for-beginners) | Plan your first Kickstarter for a product, game, book or creative project. Learn how pledges, rewards, goals, fees and delivery work before you launch.
 - [How to Market a Kickstarter Campaign: A Beginner's Guide for Tabletop Creators](https://guildframe.com/guides/how-to-market-a-kickstarter): How to market a Kickstarter when you have never done marketing before. What to do first, which channels suit a board game and what can wait.
-- [How to Get Your First Kickstarter Backers When Nobody Knows Your Game](https://guildframe.com/guides/how-to-get-kickstarter-backers): How to get backers on Kickstarter when you have no audience. Where the first 100 people come from for a board game and what to ask them to do.
+- [How to Get Kickstarter Backers: Your First 100](https://guildframe.com/guides/how-to-get-kickstarter-backers) | How to get backers on Kickstarter when you have no audience. Where the first 100 people come from for a board game and what to ask them to do.
 - [How to Design a Good Kickstarter Page for Your Board Game](https://guildframe.com/guides/how-to-design-a-kickstarter-page): How to design a good Kickstarter page for a board game. What goes first, what backers look for and how to make it look professional yourself.
 - [Is My Game Ready for Kickstarter? What You Need Before You Launch](https://guildframe.com/guides/is-my-game-ready-for-kickstarter): What you need before you launch a board game on Kickstarter: how finished the game should be, how much art, and whether a prototype is enough.
-- [How Much Does It Cost to Launch a Board Game on Kickstarter?](https://guildframe.com/guides/board-game-kickstarter-cost): How much it costs to launch a board game on Kickstarter, line by line. What you pay before launch, what comes out of the funding and where to save.
-- [When Should You Launch Your Kickstarter, and How Long Does It Take to Prepare?](https://guildframe.com/guides/when-to-launch-a-kickstarter): How long it takes to prepare a board game Kickstarter and how to pick a launch date. Readiness signs, best days and dates to avoid.
-- [What Makes a Kickstarter Fail, and How to Avoid It](https://guildframe.com/guides/why-kickstarter-campaigns-fail): Why board game Kickstarters fail and how to avoid it. The common reasons first time creators miss their goal, and what to do if a campaign is slow.
+- [Board Game Kickstarter Cost: What You Pay](https://guildframe.com/guides/board-game-kickstarter-cost) | How much it costs to launch a board game on Kickstarter, line by line. What you pay before launch, what comes out of the funding and where to save.
+- [When to Launch a Kickstarter: Timing and Prep](https://guildframe.com/guides/when-to-launch-a-kickstarter) | How long it takes to prepare a board game Kickstarter and how to pick a launch date. Readiness signs, best days and dates to avoid.
+- [Why Kickstarter Campaigns Fail: How to Avoid It](https://guildframe.com/guides/why-kickstarter-campaigns-fail) | Why board game Kickstarters fail and how to avoid it. The common reasons first time creators miss their goal, and what to do if a campaign is slow.
 
 ## Who we work with
 
-- [Kickstarter Campaign Design for New Products](https://guildframe.com/kickstarter-product-campaign-design): products and, in a short section, books and creative projects.
+- [Kickstarter Campaign Design for New Products](https://guildframe.com/kickstarter-product-campaign-design) | Kickstarter and Indiegogo campaign design for gadgets, everyday products, watches and books: strategy, page, video and website. From $2,500.
 - [Tabletop Kickstarter Campaigns for Board Games & RPGs](https://guildframe.com/tabletop-kickstarter-campaigns): the tabletop hub, linking every genre page, the Gamefound pages, the tabletop case studies, guides and benchmark.
 
 ## Launch and campaign services
 
 - [Kickstarter Campaign Designer: Copy & Graphics](https://guildframe.com/campaign-design)
 - [Gamefound Campaign Design for Tabletop Games](https://guildframe.com/gamefound-campaign-design)
-- [Kickstarter Launch Services for Tabletop Games](https://guildframe.com/kickstarter-launch-services)
-- [Kickstarter Prelaunch Marketing: Tabletop Games](https://guildframe.com/kickstarter-prelaunch-marketing)
-- [Kickstarter Advertising Agency: Tabletop Games](https://guildframe.com/kickstarter-advertising)
-- [Kickstarter Campaign Management: Tabletop Games](https://guildframe.com/kickstarter-campaign-management)
+- [Kickstarter Launch Services for New Creators](https://guildframe.com/kickstarter-launch-services)
+- [Kickstarter Prelaunch Marketing for Creators](https://guildframe.com/kickstarter-prelaunch-marketing)
+- [Kickstarter Advertising Agency for New Creators](https://guildframe.com/kickstarter-advertising)
+- [Kickstarter Campaign Management for Creators](https://guildframe.com/kickstarter-campaign-management)
 - [Gamefound Launch Services for Tabletop Games](https://guildframe.com/gamefound-launch-services)
-- [Post Campaign Support for Funded Tabletop Games](https://guildframe.com/post-campaign-support)
+- [Post Campaign Support for Kickstarter Creators](https://guildframe.com/post-campaign-support)
 - [Board Game Kickstarter Campaign Design](https://guildframe.com/board-game-kickstarter-campaign-design)
 - [Card Game & TCG Kickstarter Campaign Design](https://guildframe.com/card-game-kickstarter-campaign-design)
 - [TTRPG Kickstarter Campaign Design](https://guildframe.com/ttrpg-kickstarter-campaign-design)
 - [Miniatures & Terrain Kickstarter Campaign Design](https://guildframe.com/miniatures-kickstarter-campaign-design)
 - [Tabletop Accessories Kickstarter Campaign Design](https://guildframe.com/tabletop-accessories-campaign-design)
-- [Kickstarter Campaign Creative: Tabletop Games](https://guildframe.com/campaign-creative)
+- [Kickstarter Videos and Campaign Creative](https://guildframe.com/campaign-creative)
 
 Current design price: https://guildframe.com/campaign-design#pricing
 
 ## Launch guides
 
-- [How to Set a Kickstarter Funding Goal for a Board Game](https://guildframe.com/guides/board-game-kickstarter-funding-goal): Set a board game Kickstarter funding goal from factory minimums, fees, fulfillment and a reserve. Includes a calculator and a worked example.
-- [How to Price Kickstarter Rewards for a Board Game](https://guildframe.com/guides/board-game-kickstarter-reward-pricing): Kickstarter pricing for board games: build each reward price from its real costs, fees and margin. See where a $40 pledge goes and test core and deluxe tiers.
-- [How to Track Kickstarter Traffic with Referral Tags and UTMs](https://guildframe.com/guides/kickstarter-referral-tags-tracking): How to track Kickstarter traffic with referral tags, GA4 and Meta Pixel IDs, UTMs on your landing page, and a report that keeps clicks and pledges apart.
+- [Kickstarter Funding Goal: Board Game Calculator](https://guildframe.com/guides/board-game-kickstarter-funding-goal) | Set a board game Kickstarter funding goal from factory minimums, fees, fulfillment and a reserve. Includes a calculator and a worked example.
+- [Kickstarter Pricing for Board Game Rewards](https://guildframe.com/guides/board-game-kickstarter-reward-pricing) | Kickstarter pricing for board games: build each reward price from its real costs, fees and margin. See where a $40 pledge goes and test core and deluxe tiers.
+- [Kickstarter Referral Tags and UTM Examples](https://guildframe.com/guides/kickstarter-referral-tags-tracking) | Create a Kickstarter referral link, tag your landing page with UTMs and download a CSV to compare traffic, collected pledges and dropped payments.
 - [Plan Board Game Reviewer Previews Before Kickstarter](https://guildframe.com/guides/board-game-reviewer-outreach): Prepare board game reviewer outreach with a prototype brief, press kit, dispatch plan and clear permissions before your Kickstarter launch.
 - [Board Game Kickstarter Launch Checklist: 90 Days to Launch Day](https://guildframe.com/guides/board-game-kickstarter-launch-day-checklist): A board game Kickstarter launch checklist from 90 days out to launch day. Lock rewards, open the prelaunch page, test ads, pass review and run the first hour.
 - [Choose a Pledge Manager for Your Board Game Campaign](https://guildframe.com/guides/board-game-pledge-manager-checklist): Compare pledge managers for a board game Kickstarter by upgrades, shipping, fees, order exports and support. Use a practical selection checklist.
@@ -121,14 +123,17 @@ Current design price: https://guildframe.com/campaign-design#pricing
 - [How to Choose a Kickstarter Marketing Agency for Your Board Game](https://guildframe.com/guides/choose-board-game-kickstarter-marketing-agency): How to choose a board game marketing agency for Kickstarter. Compare fixed fee, retainer and commission pricing, spot scam red flags and check real proof.
 - [Kickstarter Prelaunch Page or Your Own Landing Page?](https://guildframe.com/guides/kickstarter-prelaunch-page-vs-landing-page): Compare Kickstarter followers with your own email signup page. Choose the right prelaunch flow for a board game, card game or tabletop RPG campaign.
 - [Board Game Tariffs and US Shipping in 2026: What Creators Need to Know](https://guildframe.com/guides/board-game-tariffs-shipping-us): What 2026 US tariff changes mean for board game creators: the IEEPA ruling, Section 301 at 12.5% on China, the end of de minimis and reward pricing.
-- [How Much Does a Kickstarter Agency Cost?](https://guildframe.com/guides/kickstarter-agency-cost): What a Kickstarter agency costs: the three fee models, published prices, DIY vs freelancer vs studio vs full service, what is extra and the red flags.
+- [Kickstarter Agency Cost by Budget and Scope](https://guildframe.com/guides/kickstarter-agency-cost) | Compare Kickstarter agency prices, decide what a $2,500 or $5,000 budget can cover, and calculate when a commission costs more than a flat fee.
+- [5 Jellop Alternatives for Kickstarter Ads](https://guildframe.com/guides/jellop-alternatives) | Compare Backercamp, LaunchBoom, Agency 2.0, TCF and running your own Kickstarter ads. Work out a spending limit from the margin on one reward.
+- [5 LaunchBoom Alternatives for Kickstarter](https://guildframe.com/guides/launchboom-alternatives) | Compare Agency 2.0, Jellop, Guildframe, BackerKit Launch and Kickstarter’s own tools. See who handles each job and how to compare two quotes.
+- [5 Kickstarter Campaign Examples for Beginners](https://guildframe.com/guides/kickstarter-campaign-examples) | Study five real Kickstarter campaigns for a gadget, a novel, a board game, terrain and a household product. See what each image explains and what to show next.
 - [How to Choose a Kickstarter Agency: Checklist, Questions and Red Flags](https://guildframe.com/guides/how-to-choose-a-kickstarter-agency): How to choose a Kickstarter agency or campaign designer: what to check, the questions to ask on the call, red flags and a side by side comparison.
-- [Kickstarter Agency vs Freelancer vs DIY: Which Fits Your Campaign?](https://guildframe.com/guides/kickstarter-agency-vs-freelancer-vs-diy): Kickstarter agency vs freelancer vs DIY: compare cost drivers, control, speed and risk, follow a short decision flow and see which fits your launch.
-- [Kickstarter Fees Explained for Tabletop Creators (2026)](https://guildframe.com/guides/kickstarter-fees): Kickstarter fees in 2026: 5% plus payment processing, charged only if you fund. See when cards are charged and what Kickstarter takes from $10,000.
+- [Kickstarter Agency vs Freelancer vs DIY](https://guildframe.com/guides/kickstarter-agency-vs-freelancer-vs-diy) | Kickstarter agency vs freelancer vs DIY: compare cost drivers, control, speed and risk, follow a short decision flow and see which fits your launch.
+- [Kickstarter Fee Calculator and US Payout Guide](https://guildframe.com/guides/kickstarter-fees) | Calculate Kickstarter fees by country, pledge amount and backer count. See your estimated payout, including the different rate for small pledges.
 - [How Many Kickstarter Followers Do You Need Before Launch?](https://guildframe.com/guides/kickstarter-followers-before-launch): How many Kickstarter followers you need before launch, using published conversion figures, three scenarios and a worked funding goal example.
 - [Kickstarter Image Sizes and Video Specs (2026 Cheat Sheet)](https://guildframe.com/guides/kickstarter-image-sizes): Kickstarter and Gamefound image sizes, reward image ratios and video limits in one table, taken from both Help Centers, plus the export sizes we use.
-- [Kickstarter vs Gamefound for Board Games in 2026](https://guildframe.com/guides/kickstarter-vs-gamefound): Kickstarter vs Gamefound for board games in 2026: fees, audience, pledge managers, Adfound and Jellop ads, the Indiegogo deal and which one fits your game.
-- [Pledge Managers Compared: Kickstarter, BackerKit, Gamefound, PledgeBox](https://guildframe.com/guides/pledge-managers-compared): Compare pledge managers for tabletop campaigns: the Kickstarter Pledge Manager, BackerKit, Gamefound and PledgeBox, with published fees and 2026 features.
+- [Kickstarter vs Gamefound for Board Games](https://guildframe.com/guides/kickstarter-vs-gamefound) | Compare Kickstarter and Gamefound fees on a $10,000 board game launch, then choose a platform based on your backers, ads and pledge manager.
+- [BackerKit Alternatives and Pledge Manager Fees](https://guildframe.com/guides/pledge-managers-compared) | Compare Kickstarter, Gamefound and PledgeBox as BackerKit alternatives. See what each charges on existing pledges, surveys and $4,000 in new orders.
 - [Trading Card Game Kickstarter Guide: Print Runs, Boosters and Scalpers](https://guildframe.com/guides/tcg-kickstarter-launch-guide): Plan a trading card game Kickstarter: booster randomization at the printer, print run size, starter decks, scalper proof rewards and organized play.
 - [Launching Terrain, Dice and Accessories on Kickstarter](https://guildframe.com/guides/terrain-and-dice-kickstarter-launch-guide): Launch terrain, dice or accessories on Kickstarter: show scale and assembly, separate STL and physical rewards, plan add ons and price shipping by box size.
 - [TTRPG Kickstarter Launch Guide (2026)](https://guildframe.com/guides/ttrpg-kickstarter-launch-guide): Plan a TTRPG Kickstarter: the new RPG subcategory, Zine Quest or Zinetopia, PDF delivery through DriveThruRPG, audience channels and a launch timeline.
@@ -140,10 +145,10 @@ Current design price: https://guildframe.com/campaign-design#pricing
 - [Kickstarter to Shopify: Official App and Store Setup](https://guildframe.com/kickstarter-to-shopify)
 - [Shopify Store and Theme Setup for TTRPG Publishers](https://guildframe.com/shopify-theme-for-ttrpg)
 - [Shopify Store and Theme Setup for Miniatures](https://guildframe.com/shopify-theme-for-miniatures)
-- [What Happens After Your Kickstarter Is Funded?](https://guildframe.com/guides/what-happens-after-kickstarter-is-funded)
-- [What Happens After Your Indiegogo Campaign Is Funded?](https://guildframe.com/guides/what-happens-after-indiegogo-is-funded): Indiegogo after funding in 2026: backers pay when they pledge, 5% plus processing, reviewed Late Pledge and Pledge Manager stages, and where payout timing is published.
+- [What Happens After Your Kickstarter Is Funded?](https://guildframe.com/guides/what-happens-after-kickstarter-is-funded) | What happens after a Kickstarter is funded: cards are charged at the deadline, pledges collect for 14 days, payout takes 3 to 14 business days, then surveys.
+- [Indiegogo Payouts and Next Steps After Funding](https://guildframe.com/guides/what-happens-after-indiegogo-is-funded) | When Indiegogo pays creators, how to check transfers, what changes for Express campaigns and when to collect shipping, addresses and final choices.
 - [Kickstarter to Shopify Migration Guide](https://guildframe.com/guides/move-from-kickstarter-to-shopify)
-- [6 Best Shopify Themes for Board Games in 2026](https://guildframe.com/guides/best-shopify-themes-for-board-games)
+- [6 Best Shopify Themes for Board Games in 2026](https://guildframe.com/guides/best-shopify-themes-for-board-games) | Six Shopify themes for board games compared by price, catalog fit and setup work, with a verdict table, a trial checklist and answers to common questions.
 - [Shopify Developer vs DIY Theme](https://guildframe.com/guides/shopify-developer-vs-diy-theme)
 - [Kickstarter Late Pledges vs a Shopify Store](https://guildframe.com/guides/kickstarter-late-pledges-vs-shopify)
 - [BackerKit vs Shopify vs Gamefound After Funding](https://guildframe.com/guides/backerkit-vs-shopify-vs-gamefound)
@@ -166,11 +171,15 @@ Current design price: https://guildframe.com/campaign-design#pricing
 - [Highest Funded Tabletop Kickstarters of 2024](https://guildframe.com/resources/kickstarter-tabletop-games-benchmark)
 - [Tabletop Campaign Launch Worksheet](https://guildframe.com/resources/tabletop-campaign-launch-worksheet)
 
-Dataset: https://guildframe.com/data/kickstarter-tabletop-games-benchmark-2024.csv
+- [2024 tabletop benchmark](https://guildframe.com/data/kickstarter-tabletop-games-benchmark-2024.csv)
+- [Tabletop calculations, assumptions and sources](https://guildframe.com/data/kickstarter-tabletop-calculations-2024.csv)
+- [Category figures, years, denominators and sources](https://guildframe.com/data/kickstarter-category-comparisons.csv)
 
 ## Case studies
 
-- [Tabletop Kickstarter Campaign Design Case Studies](https://guildframe.com/work)
+- [Kickstarter Campaign Design Case Studies](https://guildframe.com/work)
+- [RaceBox Kickstarter Page Design Case Study](https://guildframe.com/work/racebox)
+- [A World Without Men Kickstarter Book Campaign](https://guildframe.com/work/a-world-without-men)
 - [ScentedRealms Kickstarter Campaign Design Case Study](https://guildframe.com/work/scented-realms)
 - [FutureProof Terrain Kickstarter Campaign Design Case Study](https://guildframe.com/work/futureproof-terrain)
 - [Quiver Time CITADEL Kickstarter Campaign Design Case Study](https://guildframe.com/work/quiver-time)
@@ -179,7 +188,7 @@ Dataset: https://guildframe.com/data/kickstarter-tabletop-games-benchmark-2024.c
 ## Company pages
 
 - [Kickstarter Campaigns for First Time Creators](https://guildframe.com/)
-- [Start Your Tabletop Launch Project](https://guildframe.com/buy)
+- [Plan Your Crowdfunding Launch](https://guildframe.com/buy)
 - [About Guildframe](https://guildframe.com/about)
 - [Editorial Policy](https://guildframe.com/editorial-policy)
 - [Umair: Campaign Designer & Guide Author](https://guildframe.com/authors/guildframe)

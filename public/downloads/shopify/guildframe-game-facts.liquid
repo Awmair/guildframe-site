@@ -1,0 +1,116 @@
+{% comment %}
+  Guildframe Game facts, 1.0. Free to use and edit in your stores.
+  Save as sections/guildframe-game-facts.liquid in a duplicate theme.
+  Add Game facts to a JSON product template. Populate product metafields
+  in the tabletop namespace. Every field is optional. No app or script.
+  Integer: player_count_min, player_count_max, playtime_minutes_min,
+  playtime_minutes_max, age_minimum
+  Single line text: edition, release_status, shipping_note, required_base_name
+  Product reference: requires_base_game
+  List of single line text: compatible_editions
+  Date: expected_delivery
+  URL: rulebook_url, how_to_play_url (use https:// addresses)
+{% endcomment %}
+
+{% liquid
+  assign game = product.metafields.tabletop
+  assign pmin = game.player_count_min.value
+  assign pmax = game.player_count_max.value
+  assign tmin = game.playtime_minutes_min.value
+  assign tmax = game.playtime_minutes_max.value
+  assign age = game.age_minimum.value
+  assign base = game.requires_base_game.value
+  assign base_name = game.required_base_name.value
+  assign editions = game.compatible_editions.value
+  assign release = game.release_status.value
+  assign delivery = game.expected_delivery.value
+  assign shipping = game.shipping_note.value
+  assign rules = game.rulebook_url.value | strip
+  assign video = game.how_to_play_url.value | strip
+  assign rules_scheme = rules | slice: 0, 8 | downcase
+  assign video_scheme = video | slice: 0, 8 | downcase
+%}
+
+{% capture players %}
+  {% if pmin != blank and pmax != blank %}
+    {% if pmin == pmax %}{{ pmin | escape }}{% elsif pmin < pmax %}{{ pmin | escape }} to {{ pmax | escape }}{% endif %}
+  {% elsif pmin != blank %}At least {{ pmin | escape }}
+  {% elsif pmax != blank %}Up to {{ pmax | escape }}{% endif %}
+{% endcapture %}
+{% capture minutes %}
+  {% if tmin != blank and tmax != blank %}
+    {% if tmin == tmax %}{{ tmin | escape }}{% elsif tmin < tmax %}{{ tmin | escape }} to {{ tmax | escape }}{% endif %}
+  {% elsif tmin != blank %}At least {{ tmin | escape }}
+  {% elsif tmax != blank %}Up to {{ tmax | escape }}{% endif %}
+{% endcapture %}
+{% assign players = players | strip %}
+{% assign minutes = minutes | strip %}
+
+{% capture facts %}
+  {% if game.edition.value != blank or players != blank or minutes != blank or age != blank %}
+    <dl class="gf-game__stats">
+      {% if game.edition.value != blank %}<div><dt>Edition</dt><dd>{{ game.edition.value | escape }}</dd></div>{% endif %}
+      {% if players != blank %}<div><dt>Players</dt><dd>{{ players }}</dd></div>{% endif %}
+      {% if minutes != blank %}<div><dt>Play time</dt><dd>{{ minutes }} min</dd></div>{% endif %}
+      {% if age != blank %}<div><dt>Ages</dt><dd>{{ age | escape }}+</dd></div>{% endif %}
+    </dl>
+  {% endif %}
+  {% if base != blank or base_name != blank or editions != blank %}
+    <div class="gf-game__need">
+      {% if base != blank %}
+        <strong>Requires <a href="{{ base.url | escape }}">{{ base.title | escape }}</a>.</strong>
+      {% elsif base_name != blank %}
+        <strong>Requires {{ base_name | escape }}.</strong>
+      {% endif %}
+      {% if editions != blank %}<div>Compatible editions: {{ editions | join: ', ' | escape }}</div>{% endif %}
+    </div>
+  {% endif %}
+  {% if release != blank or shipping != blank or delivery != blank %}
+    <div>
+      {% if release != blank %}<strong>{{ release | escape }}</strong>{% endif %}
+      {% if shipping != blank %}<div>{{ shipping | escape }}</div>{% endif %}
+      {% if delivery != blank %}<div>Expected delivery: <time datetime="{{ delivery | date: '%Y-%m-%d' }}">{{ delivery | date: '%B %d, %Y' }}</time></div>{% endif %}
+    </div>
+  {% endif %}
+  {% if rules_scheme == 'https://' or video_scheme == 'https://' %}
+    <div class="gf-game__links">
+      {% if rules_scheme == 'https://' %}<a href="{{ rules | escape }}">Read the rulebook</a>{% endif %}
+      {% if video_scheme == 'https://' %}<a href="{{ video | escape }}">How to play</a>{% endif %}
+    </div>
+  {% endif %}
+{% endcapture %}
+
+{% assign facts = facts | strip %}
+{% if facts != blank %}
+  <section class="gf-game" aria-labelledby="gf-game-{{ section.id }}">
+    <h2 id="gf-game-{{ section.id }}">{{ section.settings.heading | default: 'Game facts' | escape }}</h2>
+    {{ facts }}
+  </section>
+{% elsif request.design_mode %}
+  <p class="gf-game">Add tabletop product metafields to see game facts here. Empty sections are hidden from customers.</p>
+{% endif %}
+
+{% stylesheet %}
+  .gf-game { box-sizing: border-box; width: min(100% - 32px, 960px); margin: 28px auto; display: grid; gap: 20px; color: inherit; line-height: 1.5; overflow-wrap: anywhere; }
+  .gf-game h2, .gf-game dl, .gf-game dd { margin: 0; color: inherit; }
+  .gf-game__stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 125px), 1fr)); gap: 14px; padding: 16px 0; border-block: 1px solid currentColor; }
+  .gf-game dt { font-size: .9em; }
+  .gf-game dd { font-size: 1.13em; font-weight: bold; }
+  .gf-game__need { border-inline-start: 4px solid currentColor; padding-inline-start: 14px; }
+  .gf-game__links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+  .gf-game a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+  .gf-game__links a { display: inline-flex; align-items: center; min-height: 44px; }
+  .gf-game a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Game facts",
+  "enabled_on": { "templates": ["product"] },
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Game facts" },
+    { "type": "paragraph", "content": "Facts come from each product's tabletop metafields. Add a base game reference and backup name for expansions." }
+  ],
+  "presets": [{ "name": "Game facts" }]
+}
+{% endschema %}

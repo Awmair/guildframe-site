@@ -5,14 +5,14 @@ Author: Umair at Guildframe
 Updated: 2026-11-26
 
 - [ ] Add up landed cost per unit: factory price, packaging, a share of tooling, freight and duties.
-- [ ] Add pick and pack, about 8% plus $0.20 in fees on a US pledge, a reserve and your ad cost per backer.
+- [ ] Add pick and pack, about 8% plus $0.30 in fees on a US pledge, a reserve and your ad cost per backer.
 - [ ] Set the future retail price, then place the Kickstarter price and a capped early bird below it.
 - [ ] Price a two pack and check it earns more per backer than a single unit.
 - [ ] Raise landed cost by 15% and confirm every tier still leaves money.
 
 ## Planning example
 
-Hypothetical example: your landed cost is $21, pick and pack is $3 and ads cost $8 per backer. A $59 Kickstarter price pays $4.92 in fees and a $4.20 reserve, leaving $17.88. A $49 early bird leaves $8.68, so you cap it rather than leave it open.
+Hypothetical example: your landed cost is $21, pick and pack is $3 and ads cost $8 per backer. A $59 Kickstarter price pays $5.02 in fees and a $4.20 reserve, leaving $17.78. A $49 early bird leaves $8.58, so you cap it rather than leave it open.
 
 ## Check your work
 
@@ -23,7 +23,7 @@ Every tier stays positive after a 15% cost rise, and each one shows its saving a
 Owner:
 Review date:
 Evidence and source links:
-- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees
+- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees?country=US
 - The psychology of pricing your rewards: 7 strategies every creator should know (November 7, 2024) (Kickstarter): https://updates.kickstarter.com/the-psychology-of-pricing-your-rewards-7-strategies-every-creator-should-know/
 - What options do I have for charging shipping costs? (Kickstarter Support): https://help.kickstarter.com/en-us/articles/16236769-what-options-do-i-have-for-charging-shipping-costs
 - How do I use Kickstarter's Pledge Manager? (Kickstarter Support): https://help.kickstarter.com/en-us/articles/16236383-how-do-i-use-kickstarter-s-pledge-manager

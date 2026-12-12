@@ -12,7 +12,7 @@ import { WorkFilter } from "../components/work/WorkFilter";
 import { formatContentDate } from "../content-dates";
 import { GuideVisual, type GuideVisualData } from "../components/GuideVisual";
 
-export const metadata = pageMetadata({ title: "Tabletop Kickstarter Campaign Design Case Studies", description: "Campaign design for products, tabletop games and a novel: RaceBox, FutureProof, Secubix, TubRing, Bacàn, ScentedRealms, Quiver Time, Cryptic Explorers and more.", path: "/work" });
+export const metadata = pageMetadata({ title: "Kickstarter Campaign Design Case Studies", description: "Campaign design for products, tabletop games and a novel: RaceBox, FutureProof, Secubix, TubRing, Bacàn, ScentedRealms, Quiver Time, Cryptic Explorers and more.", path: "/work" });
 
 // Built from the client work data, so the wings and names always match the cards below.
 const wings: Wing[] = ["products", "tabletop", "books"];
@@ -48,13 +48,13 @@ export default function WorkPage() {
           <h1 className="wk-title" data-reveal="lines"><span className="w-line"><span>Campaign design</span></span> <span className="w-line"><span><em>case studies.</em></span></span></h1>
           <div className="wk-hero-foot">
             <div className="wk-hero-lead" data-reveal="rise">
-              <p>A security system for Vespas, an Italian watch, a novel, an RPG accessory, modular terrain, card storage and a survival horror board game. Each project shows what the creator brought, what we did and the published campaign.</p>
+              <p>See how I explained a GPS timer, presented a novel and helped tabletop creators show what comes in the box. Each project links to its original campaign.</p>
               <p className="wk-updated">Updated <time dateTime={workDate}>{formatContentDate(workDate)}</time></p>
             </div>
             <div className="wk-total" data-reveal="rise">
-              <strong className="wk-figure">$5M<sup>+</sup></strong>
-              <p className="wk-total-label"><span className="w-dot">Client results</span></p>
-              <p>Raised on Kickstarter by the campaigns Umair and his team have worked on. These are our clients’ results, and they include campaigns not shown here.</p>
+              <strong className="wk-figure">{caseStudies.length}</strong>
+              <p className="wk-total-label"><span className="w-dot">Case studies</span></p>
+              <p>Each study names my contribution and links to the creator’s Kickstarter page. Funding totals belong to the creators.</p>
             </div>
           </div>
         </div>

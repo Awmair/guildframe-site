@@ -9,8 +9,8 @@ const tones = ["#6E2D24", "#22463B", "#2B2E3A"];
 export function PastWork() {
   return <section className="sv-work" id="past-work" aria-labelledby="past-work-title">
     <div className="w-wrap-wide sv-work-head">
-      <h2 id="past-work-title" className="w-h2" data-reveal="lines"><span className="w-line"><span>Tabletop Kickstarter</span></span> <span className="w-line"><span><em>campaigns I’ve worked on</em></span></span></h2>
-      <p>Creative work for four tabletop projects. Follow the links to see their published Kickstarter campaigns.</p>
+      <h2 id="past-work-title" className="w-h2" data-reveal="lines"><span className="w-line"><span>Kickstarter</span></span> <span className="w-line"><span><em>campaigns I’ve worked on</em></span></span></h2>
+      <p>See what went into the presentation of each product, game and book, then open the campaigns on Kickstarter.</p>
     </div>
     <div className="sv-projects">{caseStudies.map((project, index) => <article className="sv-project" key={project.slug} style={{ "--tone": tones[index % tones.length] } as React.CSSProperties}>
       <Link className="sv-project-media" href={`/work/${project.slug}`} data-title={project.name} data-cursor-label="Read the case study" data-reveal="media" tabIndex={-1} aria-hidden="true">

@@ -2,7 +2,7 @@
 
 Guide: https://guildframe.com/guides/how-to-launch-a-kickstarter-campaign
 Author: Umair at Guildframe
-Updated: 2026-11-26
+Updated: 2026-12-12
 
 - [ ] Confirm you live in a supported country and can verify ID, a local bank account and a card.
 - [ ] Run your idea through the fit questions: something new, a clear end point and rewards you made.
@@ -26,7 +26,7 @@ Evidence and source links:
 - Who can use Kickstarter? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236650-who-can-use-kickstarter
 - Can Kickstarter be used to fund anything? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236681-can-kickstarter-be-used-to-fund-anything
 - What are the rules for hardware and product design projects? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236428-what-are-the-rules-for-hardware-and-product-design-projects
-- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees
+- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees?country=US
 - What is Kickstarter? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236556-what-is-kickstarter
 - My project is awaiting review. How does this work? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236415-my-project-is-awaiting-review-how-does-this-work
 - How do I launch my project after it's been approved? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236427-how-do-i-launch-my-project-after-it-s-been-approved
@@ -40,7 +40,7 @@ Evidence and source links:
 - How long does it take to build and launch a project? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236411-how-long-does-it-take-to-build-and-launch-a-project
 - Post campaign fulfillment timeline: what creators need to know (January 29, 2026) (Kickstarter): https://updates.kickstarter.com/post-campaign-fulfillment-timeline-what-creators-need-to-know/
 - What changed with the platform upgrade? (updated October 13, 2026) (Indiegogo): https://help.indiegogo.com/article/645-what-changed-with-the-platform-upgrade
-- Indiegogo's acquisition by Gamefound (Indiegogo): https://support.indiegogo.com/hc/en-us/articles/39600950083988-Indiegogo-s-Acquisition-by-Gamefound
+- Indiegogo's acquisition by Gamefound (Gamefound): https://gamefound.com/en/blog/post/gamefound-acquires-indiegogo
 - Fees for projects funded on Gamefound (updated August 10, 2026) (Gamefound): https://help.gamefound.com/article/284-fees-for-projects-funded-on-gamefound
 - When and how should I start planning my promotion strategy? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236407-when-and-how-should-i-start-planning-my-promotion-strategy
 - How do I relaunch a project? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236727-how-do-i-relaunch-a-project

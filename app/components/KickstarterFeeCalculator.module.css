@@ -1,0 +1,39 @@
+.tool {
+  max-width: 68ch;
+  margin: 24px 0;
+  padding: clamp(16px, 3vw, 32px);
+  border-radius: var(--r-panel);
+  background: var(--board-100);
+  color: var(--ink-900);
+  border: 1px solid var(--line-board);
+  font: 400 1rem/1.45 var(--font-sans);
+  container-type: inline-size;
+}
+.tool label {display:grid; min-width:0; gap:6px; font-weight:500}
+.tool :is(input,select,button) {
+  font-family: inherit;
+  font-size: 1rem;
+  min-height: 46px;
+  color: var(--ink-900);
+  border-radius: 10px;
+  background: white;
+  border: 1px solid var(--ink-500);
+  padding: 8px 12px;
+}
+.tool :is(input,select) {width:100%; min-width:0; font-variant-numeric:tabular-nums}
+.tool :is(input,select,button):focus-visible {outline: 2px solid var(--ink-900); outline-offset: 3px}
+.tool button {cursor:pointer; background:transparent; border-color:transparent; padding-inline:6px; text-decoration:underline}
+.tool .actions button:first-child:not(:only-child) {color:var(--board-100); background:var(--baize-800); padding-inline:18px; border-radius:var(--r-pill); text-decoration:none}
+.row {display:grid; align-items:end; gap:12px; grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto; margin-top:16px}
+.row label:last-child {grid-column:2 / -1}
+.actions, .result > div {display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 12px}
+.actions {margin-block:12px 18px}
+.result {font-variant-numeric:tabular-nums; overflow-wrap:anywhere}
+.result > div {padding-block:6px}
+.result > div:last-child {font-weight:500; font-size:clamp(1.2rem, 4cqw, 1.5rem); border-top:1px solid var(--ink-500); margin-top:8px; padding-top:14px}
+.note {margin-top:14px; font-size:.9375rem; color:var(--ink-700)}
+@container (max-width: 400px) {
+  .row {grid-template-columns:1fr 1fr; gap:6px 12px}
+  .row button {grid-column:1 / -1; justify-self:end}
+  .row + .row {margin-top:6px}
+}

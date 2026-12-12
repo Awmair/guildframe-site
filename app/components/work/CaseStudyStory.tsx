@@ -41,8 +41,8 @@ export function CaseStudyStory({ project: p, path, title, published, readTime: d
 
   return <>
     <JsonLd data={{ "@context": "https://schema.org", "@graph": [
-      { "@type": "WebPage", "@id": absoluteUrl(path), url: absoluteUrl(path), name: title, description: p.description, isPartOf: { "@id": absoluteUrl("/#website") }, breadcrumb: { "@id": absoluteUrl(`${path}#breadcrumb`) }, primaryImageOfPage: { "@type": "ImageObject", url: absoluteUrl(siteConfig.socialImage) }, datePublished: published, dateModified: updated, inLanguage: "en" },
-      { "@type": "Article", "@id": absoluteUrl(`${path}#article`), headline: title, description: p.description, datePublished: published, dateModified: updated, mainEntityOfPage: { "@id": absoluteUrl(path) }, image: absoluteUrl(siteConfig.socialImage), articleSection: p.category, inLanguage: "en", isAccessibleForFree: true, author: { "@id": authorId() }, publisher: { "@id": absoluteUrl("/#organization") }, citation: sources.map(source => ({ "@type": "CreativeWork", name: source.label, url: source.href.startsWith("/") ? absoluteUrl(source.href) : source.href, publisher: { "@type": "Organization", name: source.publisher } })), about: [p.category, "Kickstarter campaign design"] },
+      { "@type": "WebPage", "@id": absoluteUrl(path), url: absoluteUrl(path), name: title, description: p.description, isPartOf: { "@id": absoluteUrl("/#website") }, breadcrumb: { "@id": absoluteUrl(`${path}#breadcrumb`) }, primaryImageOfPage: { "@type": "ImageObject", url: absoluteUrl(`/images/work/${p.image}.webp`) }, datePublished: published, dateModified: updated, inLanguage: "en" },
+      { "@type": "Article", "@id": absoluteUrl(`${path}#article`), headline: title, description: p.description, datePublished: published, dateModified: updated, mainEntityOfPage: { "@id": absoluteUrl(path) }, image: absoluteUrl(`/images/work/${p.image}.webp`), articleSection: p.category, inLanguage: "en", isAccessibleForFree: true, author: { "@id": authorId() }, publisher: { "@id": absoluteUrl("/#organization") }, citation: sources.map(source => ({ "@type": "CreativeWork", name: source.label, url: source.href.startsWith("/") ? absoluteUrl(source.href) : source.href, publisher: { "@type": "Organization", name: source.publisher } })), about: [p.category, "Kickstarter campaign design"] },
       { "@type": "BreadcrumbList", "@id": absoluteUrl(`${path}#breadcrumb`), itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") }, { "@type": "ListItem", position: 2, name: "Past work", item: absoluteUrl("/work") }, { "@type": "ListItem", position: 3, name: title, item: absoluteUrl(path) }] },
       { "@type": "FAQPage", "@id": absoluteUrl(`${path}#faq`), isPartOf: { "@id": absoluteUrl(path) }, mainEntity: faqs.map(faq => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) },
     ] }} />
@@ -63,7 +63,7 @@ export function CaseStudyStory({ project: p, path, title, published, readTime: d
             <div><dt>Category</dt><dd>{p.category}</dd></div>
             <div><dt>Platform</dt><dd>Kickstarter</dd></div>
             <div><dt>Visual shown here</dt><dd>{p.imageNote}</dd></div>
-            {p.result && <div className="wk-fact-result"><dt>Client result</dt><dd>{p.result.total} on Kickstarter. This is {p.result.creator}&apos;s result; my part was the campaign presentation.</dd></div>}
+            {p.result && <div className="wk-fact-result"><dt>Client result</dt><dd>{p.result.total} on Kickstarter. This is {p.result.creator}&apos;s result. My part was the campaign presentation.</dd></div>}
           </dl>
         </div>
       </header>
@@ -78,7 +78,7 @@ export function CaseStudyStory({ project: p, path, title, published, readTime: d
       <article className="wk-story" id="article-content">
         <nav className="wk-chapters wk-wrap" aria-label="Table of contents">
           {toc.map(item => <a href={`#${item.id}`} key={item.id}>{item.label}</a>)}
-          <Link className="wk-chapters-cta" href={servicePath} data-analytics-event="service_interest" data-analytics-label={serviceLabel} data-analytics-location="article sidebar">Plan your game launch</Link>
+          <Link className="wk-chapters-cta" href={servicePath} data-analytics-event="service_interest" data-analytics-label={serviceLabel} data-analytics-location="article sidebar">Plan your launch</Link>
         </nav>
 
         <div className="wk-wrap wk-answer" aria-label="Direct answer"><p>{p.brief}</p></div>
@@ -161,7 +161,7 @@ export function CaseStudyStory({ project: p, path, title, published, readTime: d
         <div className="wk-wrap wk-cta">
           <h2 className="wk-h2">Need help preparing <em>your launch?</em></h2>
           <div>
-            <p>Guildframe handles prelaunch setup, campaign creative, paid advertising and live support for tabletop projects. Share your game and launch plans to agree a scope.</p>
+            <p>Share your project, the materials you have and your target date. I’ll tell you what I can take on and what it would cost.</p>
             <div className="wk-cta-actions">
               <Link className="w-btn" href={servicePath} data-analytics-event="service_interest" data-analytics-label={serviceLabel} data-analytics-location="article CTA">{serviceLabel}<Icon name="arrow" /></Link>
               <a className="w-btn w-btn--coral" href="#start-project" data-analytics-event="service_interest" data-analytics-label="Plan my campaign" data-analytics-location="article CTA">Plan my campaign<Icon name="arrow" /></a>

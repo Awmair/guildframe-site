@@ -2,7 +2,7 @@
 
 Guide: https://guildframe.com/guides/how-to-get-kickstarter-backers
 Author: Umair at Guildframe
-Updated: 2026-11-25
+Updated: 2026-12-12
 
 - [ ] Write down everyone who has played your game, with how to reach them.
 - [ ] Add the local game stores and game nights where you can run a demo.
@@ -28,7 +28,7 @@ Evidence and source links:
 - How To Market a Tabletop Game in 7 Steps (February 20, 2025) (Kickstarter): https://updates.kickstarter.com/how-to-market-a-tabletop-game-in-7-steps/
 - Guide to Promoting Your Game (BoardGameGeek): https://boardgamegeek.com/wiki/page/Guide_to_Promoting_Your_Game
 - How to Get Featured on Kickstarter (updated February 15, 2024) (Kickstarter): https://updates.kickstarter.com/how-to-get-featured-on-kickstarter/
-- PAX Unplugged news and dates (PAX Unplugged): https://unplugged.paxsite.com/en-us/info/news.html
+- PAX Unplugged Philadelphia dates (PAX Unplugged): https://unplugged.paxsite.com/philly/en-us/info/about-pax-unplugged.html
 - Exhibit at UK Games Expo (UK Games Expo): https://www.ukgamesexpo.co.uk/exhibit/
 - When is Gen Con? (Gen Con): https://gencon.zendesk.com/hc/en-us/articles/360053945412-When-is-Gen-Con
 - SPIEL Essen (SPIEL Essen): https://spiel-essen.de/en

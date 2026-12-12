@@ -32,6 +32,7 @@ export function pageMetadata({
   kind = "website",
   publishedTime,
   modifiedTime,
+  socialImage,
 }: {
   title: string;
   description: string;
@@ -40,6 +41,7 @@ export function pageMetadata({
   kind?: "website" | "article";
   publishedTime?: string;
   modifiedTime?: string;
+  socialImage?: { url: string; width: number; height: number; alt: string };
 }): Metadata {
   const sharedOpenGraph = {
     title: `${title} | Guildframe`,
@@ -47,7 +49,7 @@ export function pageMetadata({
     siteName: "Guildframe",
     url: path,
     images: [
-      {
+      socialImage ?? {
         url: siteConfig.socialImage,
         width: 1200,
         height: 630,
@@ -77,7 +79,7 @@ export function pageMetadata({
       card: "summary_large_image",
       title: `${title} | Guildframe`,
       description,
-      images: [siteConfig.socialImage],
+      images: [socialImage?.url ?? siteConfig.socialImage],
     },
   };
 }

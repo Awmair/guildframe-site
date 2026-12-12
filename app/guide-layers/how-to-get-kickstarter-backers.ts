@@ -1,7 +1,8 @@
+import {contentDates} from "../content-dates";
 import type {GuideLayer} from "../guide-visual-layer";
 
 export const layer: GuideLayer = {
-  updated: "2026-12-02",
+  updated: contentDates.eventCalendar,
   sections: {
     "where-backers-come-from": {
       paragraphs: [

@@ -1,8 +1,9 @@
+import { contentDates } from "../content-dates";
 import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-26",
-  updated: "2026-11-26",
+  updated: contentDates.feeReview,
   slug: "kickstarter-vs-indiegogo",
   title: "Kickstarter vs Indiegogo in 2026: Fees, Rules and Which to Choose",
   seoTitle: "Kickstarter vs Indiegogo in 2026: Which to Choose",
@@ -10,13 +11,13 @@ export const guide: LaunchGuide = {
   tag: "Platforms and costs",
   servicePath: "/kickstarter-launch-services",
   serviceLabel: "Kickstarter launch services",
-  answer: "In 2026 Kickstarter and Indiegogo charge the same fees, 5% plus 3% and $0.20 per pledge in the US, and both run regular campaigns as all or nothing. So choose Kickstarter vs Indiegogo on rules and tools: Kickstarter for a prototype backed launch with payment plans, Indiegogo for stock that is nearly ready to ship or a goal free Express campaign.",
+  answer: "Kickstarter and Indiegogo both charge 5% on regular funded campaigns. On 100 payments of $100 in the US, Kickstarter leaves $9,170 and Indiegogo leaves $9,180 before other costs. Choose by audience and project readiness. Kickstarter requires a working prototype for hardware. Indiegogo Express suits stock close to shipping.",
   relatedSlugs: ["kickstarter-fees", "kickstarter-vs-gamefound", "kickstarter-campaign-cost", "how-to-launch-a-product-on-kickstarter", "pledge-managers-compared"],
   sources: [
-    { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees" },
+    { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees?country=US" },
     { label: "Fees (updated October 13, 2026)", publisher: "Indiegogo", href: "https://help.indiegogo.com/article/596-fees" },
     { label: "What changed with the Platform Upgrade?", publisher: "Indiegogo", href: "https://help.indiegogo.com/article/645-what-changed-with-the-platform-upgrade" },
-    { label: "Indiegogo's acquisition by Gamefound", publisher: "Indiegogo", href: "https://support.indiegogo.com/hc/en-us/articles/39600950083988-Indiegogo-s-Acquisition-by-Gamefound" },
+    { label: "Indiegogo's acquisition by Gamefound", publisher: "Gamefound", href: "https://gamefound.com/en/blog/post/gamefound-acquires-indiegogo" },
     { label: "Express Crowdfunding (updated June 11, 2026)", publisher: "Indiegogo", href: "https://help.indiegogo.com/article/641-express-crowdfunding" },
     { label: "Getting started with crowdfunding (updated October 13, 2026)", publisher: "Indiegogo", href: "https://help.indiegogo.com/article/494-getting-started-with-crowdfunding" },
     { label: "What are instant payments and how do they work on Indiegogo?", publisher: "Indiegogo", href: "https://help.indiegogo.com/article/554-what-are-instant-payments-and-how-do-they-work-on-indiegogo" },
@@ -29,6 +30,7 @@ export const guide: LaunchGuide = {
     { label: "Can a project be edited after launching?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236599-can-a-project-be-edited-after-launching" },
     { label: "What is the maximum project duration?", publisher: "Kickstarter", href: "https://help.kickstarter.com/hc/en-us/articles/115005128434-What-is-the-maximum-project-duration" },
     { label: "Gamefound acquires Indiegogo (press release, July 24, 2025)", publisher: "PR Newswire", href: "https://www.prnewswire.com/news-releases/gamefound-acquires-indiegogo-a-groundbreaking-leap-forward-for-global-creativity-and-creator-empowerment-302511967.html" },
+    { label: "When Indiegogo charges backers", publisher: "Indiegogo", href: "https://help.indiegogo.com/article/565-when-will-i-be-charged-for-my-pledge" },
   ],
   sections: [
     {
@@ -42,34 +44,34 @@ export const guide: LaunchGuide = {
         kind: "compare",
         title: "Fees and funding now match, so tools and rules decide",
         columns: [
-          { name: "Kickstarter", points: ["5% fee plus 3% and $0.20 per pledge (US)", "All or nothing, cards charged at the deadline", "Working prototype required for hardware", "Pledge Over Time in 3 payments", "Late Pledges and its own Pledge Manager"], verdict: "Best for a prototype backed first launch", highlight: true },
-          { name: "Indiegogo", points: ["5% fee plus 3% and 0.20 per transaction", "Fixed funding: refunds if the goal is missed", "Backers pay when they pledge", "Express mode with no goal for ready stock", "Late Pledge and Pledge Manager, also for outside campaigns"], verdict: "Best when stock is nearly ready to ship" },
+          { name: "Kickstarter", points: ["5% fee plus 3% and $0.30 per pledge (US)", "All or nothing, cards charged at the deadline", "Working prototype required for hardware", "Pledge Over Time in 3 payments", "Late Pledges and its own Pledge Manager"], verdict: "Best for a prototype backed first launch", highlight: true },
+          { name: "Indiegogo", points: ["5% fee plus 3% and 0.20 per transaction", "Fixed funding: refunds if the goal is missed", "Standard cards charged after success", "Express mode with no goal for ready stock", "Late Pledge and Pledge Manager, also for outside campaigns"], verdict: "Best when stock is nearly ready to ship" },
         ],
         source: "Kickstarter and Indiegogo help centers, checked November 26, 2026",
       },
-      takeaway: "Kickstarter and Indiegogo cost the same in 2026 and both refund backers when a regular campaign misses its goal. Pick on product rules, payment options and how ready your stock is.",
+      takeaway: "Compare product rules, payment options and stock readiness. A failed regular campaign does not collect standard card pledges.",
       source: 2,
     },
     {
       id: "fees",
       title: "Kickstarter fees vs Indiegogo fees on the same raise",
       paragraphs: [
-        "Fees are the first thing creators compare, and in 2026 the numbers line up almost exactly. Kickstarter takes 5% of the funds raised, and US payment processing adds 3% plus $0.20 per pledge.",
-        "Indiegogo charges 5% of the collected amount, plus 3% of each payment and a fixed 0.20 per transaction in the project currency. Neither platform charges anything when a project misses its goal, and pledges under $10 on Kickstarter use a lower micropledge rate of 5% plus $0.05.",
+        "Fees are the first thing creators compare, and in 2026 the numbers line up almost exactly. Kickstarter takes 5% of the funds raised, and US payment processing adds 3% plus $0.30 per pledge.",
+        "Indiegogo charges 5% of the collected amount, plus 3% of each payment and a fixed 0.20 per transaction in the project currency. Neither platform charges anything when a project misses its goal, and pledges under $10 on Kickstarter use a different processing rate of 5% plus $0.08.",
       ],
       visual: {
         kind: "split",
-        title: "Example: a $10,000 raise keeps $9,180 on either platform",
+        title: "What remains from $10,000 on a US Kickstarter",
         total: "Example: 100 backers pledge $100 each, $10,000 in total",
         parts: [
-          { label: "You keep", share: 9180, display: "$9,180" },
+          { label: "You keep", share: 9170, display: "$9,170" },
           { label: "Platform fee (5%)", share: 500, display: "$500" },
-          { label: "Processing (3% plus $0.20 x 100)", share: 320, display: "$320" },
+          { label: "Processing (3% plus $0.30 x 100)", share: 330, display: "$330" },
         ],
-        caption: "Illustrative math on Kickstarter's US rates. Indiegogo's own fee page uses the same $10,000 example and lands on the same $9,180.",
-        source: "Kickstarter fee page and Indiegogo fee page, checked November 26, 2026",
+        caption: "Indiegogo deducts $320 in processing and $500 in platform fees from the same 100 payments, leaving $9,180.",
+        source: "Kickstarter and Indiegogo fee pages, checked December 12, 2026",
       },
-      takeaway: "On a $10,000 raise, Kickstarter and Indiegogo fees both come to $820. Fees should not decide your platform; our [Kickstarter fees guide](/guides/kickstarter-fees) covers country rates and small pledges.",
+      takeaway: "For these 100 payments, Kickstarter deducts $830 and Indiegogo deducts $820. The [Kickstarter fees guide](/guides/kickstarter-fees) covers country rates and small pledges.",
       source: 1,
     },
     {
@@ -77,18 +79,18 @@ export const guide: LaunchGuide = {
       title: "Funding models: all or nothing, fixed funding and Express",
       paragraphs: [
         "Kickstarter has always been all or nothing. Backers' cards are charged when a funded campaign reaches its deadline, and a campaign that misses its goal never charges anyone.",
-        "Indiegogo now calls its regular model fixed funding. Backers pay when they pledge, and if the campaign doesn't reach its goal, everyone gets a refund. The new option is Express Crowdfunding, which has no goal at all.",
+        "Indiegogo charges standard cards after a regular campaign succeeds. Instant payment methods collect at checkout and are refunded if funding fails. Express Crowdfunding is a separate option without a goal.",
         "Express suits products that are ready to ship or very close to fulfillment. Here is how the three models compare on money and timing.",
       ],
       table: {
         headers: ["Model", "Goal", "When backers pay", "When you get money"],
         rows: [
           ["Kickstarter", "Required, all or nothing", "At the deadline, if funded", "One payout starting 14 days after the deadline"],
-          ["Indiegogo fixed funding", "Required", "When they pledge, refunded if the goal is missed", "After the goal is met, on Indiegogo's payout terms"],
-          ["Indiegogo Express", "None", "At checkout, shipping included", "From confirmed orders during the campaign, after verification"],
+          ["Indiegogo fixed funding", "Required", "After success for standard cards, at checkout for instant methods", "After the goal is met, on Indiegogo's payout terms"],
+          ["Indiegogo Express", "None", "At checkout or by installments", "From confirmed orders during the campaign, after verification"],
         ],
       },
-      source: 6,
+      source: 16,
     },
     {
       id: "gamefound",
@@ -238,12 +240,12 @@ export const guide: LaunchGuide = {
     },
   ],
   faqs: [
-    { question: "Is Kickstarter or Indiegogo cheaper in 2026?", answer: "Neither. Both take a 5% platform fee plus payment processing of 3% and 0.20 per pledge in the project currency, so a $10,000 raise from 100 pledges keeps $9,180 on either." },
+    { question: "Is Kickstarter or Indiegogo cheaper in 2026?", answer: "On 100 US payments of $100, platform and processing fees total $830 for Kickstarter and $820 for Indiegogo. A different currency, pledge mix or transaction count changes the comparison." },
     { question: "Does Indiegogo still offer flexible funding?", answer: "No. Indiegogo ended flexible funding for new campaigns on October 16, 2025. Regular campaigns use fixed funding, and Express Crowdfunding is the only option without a goal." },
     { question: "Is Indiegogo owned by Gamefound?", answer: "Yes. Gamefound acquired Indiegogo on July 22, 2025, and the two companies announced it on July 24. Indiegogo kept its brand and moved to an upgraded platform powered by Gamefound technology on October 16, 2025." },
     { question: "What happened to Indiegogo InDemand?", answer: "InDemand became Late Pledge in the October 2025 upgrade. It works in a similar way, and it can move into the new Pledge Manager stage where shipping is collected." },
     { question: "Can I launch on Kickstarter with renders instead of a prototype?", answer: "Not for hardware or product design. Kickstarter requires a working prototype and does not allow photorealistic renderings in those projects." },
-    { question: "When do backers pay on each platform?", answer: "On Kickstarter, cards are charged when a funded campaign reaches its deadline. On Indiegogo, backers pay when they pledge and are refunded if the campaign misses its goal." },
+    { question: "When do backers pay on each platform?", answer: "On Kickstarter, cards are charged when a funded campaign reaches its deadline. Regular Indiegogo campaigns charge standard cards after success. Instant methods collect at checkout. Express has separate terms." },
     { question: "Can I run on Kickstarter and use Indiegogo's pledge manager?", answer: "Yes. Indiegogo says its Late Pledge and Pledge Manager tools are also available for external campaigns, so a Kickstarter project can move there after funding." },
   ],
 };

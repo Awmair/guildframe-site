@@ -25,7 +25,7 @@ Review date:
 Evidence and source links:
 - How to Launch a Product on Kickstarter, Part 1: Creating Your Prototype and Manufacturing Plan (Kickstarter): https://updates.kickstarter.com/how-to-launch-a-product-on-kickstarter-part-1-creating-your-prototype-and-manufacturing-plan/
 - How to set the right funding goal for your Kickstarter campaign (Kickstarter): https://help.kickstarter.com/en-us/articles/16236709-how-to-set-the-right-funding-goal-for-your-kickstarter-campaign
-- What are the fees? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236674-what-are-the-fees
+- Kickstarter US fees (Kickstarter): https://www.kickstarter.com/help/fees?country=US
 - Developing Your Sample and Prototype (LaunchBoom lesson, February 9, 2025) (Kickstarter): https://updates.kickstarter.com/launchboom-lessons/developing-your-sample-prototype/
 - Understanding Your Costs and MOQs (LaunchBoom lesson, February 9, 2025) (Kickstarter): https://updates.kickstarter.com/launchboom-lessons/understanding-your-costs-and-moqs/
 - Partner Case Study: What It Takes to Actually Build What You Promised (April 28, 2026) (Kickstarter): https://updates.kickstarter.com/partner-case-study-what-it-takes-to-actually-build-what-you-promised/

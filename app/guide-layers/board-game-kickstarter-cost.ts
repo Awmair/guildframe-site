@@ -26,11 +26,11 @@ export const layer: GuideLayer = {
       paragraphs: [
         "The second budget is paid from what backers pledge, so it only matters if you fund. It's also the bigger one, and it has far more lines than the printing quote.",
         "Kickstarter's June 2026 guide to why campaigns fail after funding lists the costs that add up fast: shipping, customs, duties, packaging and per order handling. It also warns that you lose a few more percentage points to expired cards, cancellations and the occasional refund.",
-        "Here is what that looks like with real fee rates. In this illustrative example, 750 backers pledge $40 each on a US project, so the campaign raises $30,000. Fees take about $2,550, and a 20% reserve keeps back $6,000.",
-        "That leaves about $21,450 to make, ship and deliver every game. Shipping deserves its own planning, so read our guide to the [shipping and delivery section of your page](/guides/kickstarter-shipping-delivery-page) before you price rewards.",
+        "Here is what that looks like with real fee rates. In this illustrative example, 750 backers pledge $40 each on a US project, so the campaign raises $30,000. Fees take about $2,625, and a 20% reserve keeps back $6,000.",
+        "That leaves about $21,375 to make, ship and deliver every game. Shipping deserves its own planning, so read our guide to the [shipping and delivery section of your page](/guides/kickstarter-shipping-delivery-page) before you price rewards.",
         "If you make the game overseas and ship to US backers, our guide to [board game tariffs and US shipping](/guides/board-game-tariffs-shipping-us) covers import costs. Kickstarter also notes that overseas manufacturing usually takes about twelve months from campaign end to the last delivery, so leave room for a year of change.",
       ],
-      takeaway: "Pledges are not profit. After fees and a reserve, a $30,000 example campaign has about $21,450 left to make, ship and deliver the board game.",
+      takeaway: "Pledges are not profit. After fees and a reserve, a $30,000 example campaign has about $21,375 left to make, ship and deliver the board game.",
     },
     "fees": {
       takeaway: "Kickstarter fees are 5% plus payment processing, about 8 to 10 percent in total. Plan on losing roughly a tenth of every pledge.",

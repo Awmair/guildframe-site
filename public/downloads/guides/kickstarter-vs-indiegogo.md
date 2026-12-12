@@ -2,7 +2,7 @@
 
 Guide: https://guildframe.com/guides/kickstarter-vs-indiegogo
 Author: Umair at Guildframe
-Updated: 2026-11-26
+Updated: 2026-12-12
 
 - [ ] Film your prototype working, or note the date it will be ready, because Kickstarter will not accept renders for hardware.
 - [ ] Write down how much of your stock is ready or close to ready to ship.
@@ -23,10 +23,10 @@ You can explain your platform choice to a friend in two sentences, naming the ru
 Owner:
 Review date:
 Evidence and source links:
-- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees
+- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees?country=US
 - Fees (updated October 13, 2026) (Indiegogo): https://help.indiegogo.com/article/596-fees
 - What changed with the Platform Upgrade? (Indiegogo): https://help.indiegogo.com/article/645-what-changed-with-the-platform-upgrade
-- Indiegogo's acquisition by Gamefound (Indiegogo): https://support.indiegogo.com/hc/en-us/articles/39600950083988-Indiegogo-s-Acquisition-by-Gamefound
+- Indiegogo's acquisition by Gamefound (Gamefound): https://gamefound.com/en/blog/post/gamefound-acquires-indiegogo
 - Express Crowdfunding (updated June 11, 2026) (Indiegogo): https://help.indiegogo.com/article/641-express-crowdfunding
 - Getting started with crowdfunding (updated October 13, 2026) (Indiegogo): https://help.indiegogo.com/article/494-getting-started-with-crowdfunding
 - What are instant payments and how do they work on Indiegogo? (Indiegogo): https://help.indiegogo.com/article/554-what-are-instant-payments-and-how-do-they-work-on-indiegogo
@@ -38,3 +38,4 @@ Evidence and source links:
 - If my project is successfully funded, how do I receive my funds? (Kickstarter): https://help.kickstarter.com/hc/en-us/articles/360010120934-If-my-project-is-successfully-funded-how-do-I-receive-my-funds
 - Can a project be edited after launching? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236599-can-a-project-be-edited-after-launching
 - What is the maximum project duration? (Kickstarter): https://help.kickstarter.com/hc/en-us/articles/115005128434-What-is-the-maximum-project-duration
+- When Indiegogo charges backers (Indiegogo) https://help.indiegogo.com/article/565-when-will-i-be-charged-for-my-pledge

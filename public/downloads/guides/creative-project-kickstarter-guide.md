@@ -28,7 +28,7 @@ Evidence and source links:
 - What is a fiscal sponsor, and should I get one? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236662-what-is-a-fiscal-sponsor-and-should-i-get-one
 - What can be offered as a reward? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236477-what-can-be-offered-as-a-reward
 - Can I send digital rewards to my backers through Kickstarter? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236640-can-i-send-digital-rewards-to-my-backers-through-kickstarter
-- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees
+- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees?country=US
 - Make 100: Dream Big, Make Small (November 24, 2025) (Kickstarter): https://updates.kickstarter.com/make-100-dream-big-make-small/
 - How can I make sure my project is included in an Open Call? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236803-how-can-i-make-sure-my-project-is-included-in-an-open-call
 - Kickstarter Culture Fund (Kickstarter): https://landing.kickstarter.com/culture-fund

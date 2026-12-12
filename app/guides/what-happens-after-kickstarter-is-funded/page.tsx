@@ -81,7 +81,7 @@ export default function WhatHappensAfterKickstarterPage() {
         {
           label: "If my project is successfully funded, how do I receive my funds?",
           publisher: "Kickstarter Support",
-          href: "https://help.kickstarter.com/hc/en-us/articles/360010120934-If-my-project-is-successfully-funded-how-do-I-receive-my-funds",
+          href: "https://help.kickstarter.com/en-us/articles/16236545-if-my-project-is-successfully-funded-how-do-i-receive-my-funds",
         },
         {
           label: "How can I use the downloaded backer report?",
@@ -131,6 +131,12 @@ export default function WhatHappensAfterKickstarterPage() {
         { id: "faq", label: "Quick answers" },
       ]}
     >
+      <ArticleCallout>
+        <strong>Example payout calendar.</strong> If your campaign ends on Monday, February 1, 2027 at noon,{" "}
+        <a href="https://help.kickstarter.com/en-us/articles/16236545-if-my-project-is-successfully-funded-how-do-i-receive-my-funds">Kickstarter initiates the payout</a>{" "}
+        on Monday, February 15 at noon. Your bank may need another 3 to 14 business days. Leave room for bank holidays before scheduling the factory deposit.
+      </ArticleCallout>
+
       <ArticleDefinition term="After Kickstarter funding">
         The period after a successful campaign closes, when the project moves
         from pledges into payment collection, backer operations, production,
@@ -291,6 +297,12 @@ export default function WhatHappensAfterKickstarterPage() {
       </ul>
       <p>
         Use the <Link href="/guides/move-from-kickstarter-to-shopify">Kickstarter to Shopify migration guide</Link> for the complete storefront implementation sequence. Decide whether to build the store yourself or hire a developer after reviewing your catalog and operating requirements.
+      </p>
+
+      <p>
+        For a board game, test the expansion as a separate product. Can a new buyer tell which box they need and when it ships?{" "}
+        <Link href="/shopify-theme-for-board-games#free-section" data-analytics-event="game_facts_preview" data-analytics-label="Try Game facts" data-analytics-location="after funding">Try the free Shopify product section</Link>{" "}
+        with a sample base game and expansion.
       </p>
 
       <h2 id="roadmap">Steps after your Kickstarter is funded</h2>

@@ -163,7 +163,7 @@ export function WorldFx() {
     };
     const onWheel = (event: WheelEvent) => {
       // Anything the easing does not handle goes to the browser, and the easing stops first so nothing fights.
-      if (event.ctrlKey || event.defaultPrevented || Math.abs(event.deltaX) > Math.abs(event.deltaY) || root.classList.contains("w-menu-open") || root.classList.contains("w-gate-up")) { if (running) stop(); return; }
+      if (event.ctrlKey || event.defaultPrevented || Math.abs(event.deltaX) > Math.abs(event.deltaY) || root.classList.contains("w-menu-open")) { if (running) stop(); return; }
       // Trackpads already glide natively; easing on top of their momentum feels like stutter. Mouse wheels get the easing.
       if (event.deltaMode === 0 && (event.deltaX !== 0 || !Number.isInteger(event.deltaY) || Math.abs(event.deltaY) < 16)) trackpad = true;
       if (trackpad) { if (running) stop(); return; }

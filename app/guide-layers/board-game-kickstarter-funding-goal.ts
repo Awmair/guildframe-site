@@ -38,16 +38,16 @@ export const layer: GuideLayer = {
     fees: {
       paragraphs: [
         "Fees are an easy line to add too late. Kickstarter's fee page lists a 5% platform fee on total funds raised.",
-        "US payment processing adds 3% and $0.20 per pledge, with a discounted rate for pledges under $10. Fees apply only when a project funds.",
+        "US payment processing adds 3% and $0.30 per pledge, while pledges under $10 cost 5% plus $0.08 each to process. Fees apply only when a project funds.",
         "Because the fees come off the total raised, we divide the cash need by what remains instead of adding fees as one flat line. If postage is charged inside the pledge, it is part of that total too. So a goal that exactly equals your costs leaves you short.",
       ],
       visuals: [
         {
           kind: "stats",
-          title: "Kickstarter's US fees take 8% plus $0.20 from each funded pledge",
+          title: "Kickstarter's US fees take 8% plus $0.30 on pledges of $10 or more",
           stats: [
             {value: "5%", label: "Platform fee", note: "On total funds raised"},
-            {value: "3% + $0.20", label: "US payment processing", note: "Per pledge, with a discounted rate under $10"},
+            {value: "3% + $0.30", label: "US payment processing", note: "Under $10, processing costs 5% + $0.08"},
             {value: "$0", label: "Fees if the project does not fund", note: "Fees apply only when a project funds"},
           ],
           source: "Kickstarter fees",
@@ -58,8 +58,8 @@ export const layer: GuideLayer = {
     example: {
       paragraphs: [
         "This invented USD example uses one reward and assumes all stated costs are complete. It is not a platform fee quote or an industry benchmark.",
-        "A $60 reward has $30 in variable production and fulfillment costs. Add an assumed 8% payment and platform allowance of $4.80 and $6 in acquisition costs. That leaves $19.20 toward fixed costs and the reserve.",
-        "If the fixed cost and reserve requirement is $9,600, the example needs 500 successfully collected pledges, because $9,600 divided by $19.20 is 500. The matching gross pledge total is $30,000.",
+        "A $60 reward has $30 in variable production and fulfillment costs. Add US payment and platform fees of $5.10 and $6 in acquisition costs. That leaves $18.90 toward fixed costs and the reserve.",
+        "If the fixed cost and reserve requirement is $9,600, the example needs 508 successfully collected pledges. Divide $9,600 by $18.90 and round up to a whole backer. The matching gross pledge total is $30,480.",
         "Replace every input with your quotes, fee schedule and reward mix, then add any minimum order stock the example leaves out. The $6 acquisition line comes from your ad plan, which the [advertising budget guide](/guides/kickstarter-advertising-budget-board-games) walks through.",
       ],
       takeaway: "What each reward leaves after its own costs decides how many backers the goal needs. Divide the fixed requirement by that contribution.",

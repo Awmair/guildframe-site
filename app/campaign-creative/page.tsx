@@ -1,3 +1,4 @@
+import { StudioFilm } from "../components/StudioFilm";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import { Icon, Roll } from "../components/chrome/Icon";
@@ -12,8 +13,8 @@ import { caseStudies } from "../case-studies";
 import { gameCategories } from "../campaign-content";
 import { absoluteUrl, pageMetadata, siteConfig } from "../site-config";
 
-const title = "Kickstarter Campaign Creative: Tabletop Games";
-const description = "Kickstarter campaign creative for tabletop games: scripts, product renders, motion graphics and ad variants from your artwork, quoted per brief.";
+const title = "Kickstarter Videos and Campaign Creative";
+const description = "Plan your Kickstarter video, see an original 3D film and compare scripts, edits, product visuals and ad variants for your first launch.";
 const faqs = [
   { question: "What can creative production include?", answer: "Scripts and storyboards, product renders, motion graphics, short video edits and still or motion ad variants. The brief names the assets, lengths, formats, review rounds and source files included. Product renders depend on the models and reference material available." },
   { question: "How is this different from campaign page design?", answer: "Creative production covers a defined set of assets for your campaign, prelaunch or ads. Campaign page design covers the copy, section layout, graphics and reward comparisons for a complete Kickstarter or Gamefound page. You can book either service or agree a combined scope." },
@@ -31,7 +32,7 @@ const assets = [
 ];
 const visuals: GuideVisualData[] = [
   { kind: "steps", title: "A creative brief runs in five steps, with files agreed up front", steps: [
-    { label: "Send the material", detail: "Game summary, art, photos, models or footage and the target date." },
+    { label: "Send the material", detail: "Project summary, art, photos, models or footage and the target date." },
     { label: "Agree the asset list", detail: "Scripts, renders, edits and ad sizes, with review rounds." },
     { label: "Review the direction", detail: "Script, storyboard or a first frame before full production." },
     { label: "Revise and confirm", detail: "Changes within the agreed rounds, product facts checked by you." },
@@ -54,18 +55,18 @@ const guides = [
 ];
 
 const steps = [
-  { title: "Send the source material", copy: "Your game summary, usable art, photos, models or footage, planned placements and target date. Flag prototypes and details that may change." },
+  { title: "Send the source material", copy: "Your project summary, usable art, photos, models or footage, planned placements and target date. Flag prototypes and details that may change." },
   { title: "Review the direction", copy: "Agree the script or visual plan, asset list, durations and sizes. The brief sets the review rounds and the facts you need to confirm." },
   { title: "Receive the agreed files", copy: "The approved exports, captions and editable sources listed in the brief. We check names, specifications and formats before handoff." },
 ];
 
-export const metadata = pageMetadata({ title, description, path: "/campaign-creative" });
+export const metadata = pageMetadata({ title, description, path: "/campaign-creative", socialImage: { url: "/images/guildframe-studio.webp", width: 1152, height: 648, alt: "Solaris book, game pieces and a coral camera rendered in Blender by Guildframe" } });
 
 export default function CampaignCreativePage() {
   return <>
     <JsonLd data={{ "@context": "https://schema.org", "@graph": [
       { "@type": "WebPage", "@id": absoluteUrl("/campaign-creative"), name: title, description, url: absoluteUrl("/campaign-creative"), dateModified: contentDates.campaignCreative, isPartOf: { "@id": absoluteUrl("/#website") }, mainEntity: { "@id": absoluteUrl("/campaign-creative#service") }, inLanguage: "en" },
-      { "@type": "Service", "@id": absoluteUrl("/campaign-creative#service"), name: "Tabletop campaign creative production", description, url: absoluteUrl("/campaign-creative"), provider: { "@id": absoluteUrl("/#organization") }, serviceType: ["Campaign scripts and storyboards", "Product renders", "Motion graphics", "Advertising creative variants"], areaServed: { "@type": "Place", name: "Worldwide" } },
+      { "@type": "Service", "@id": absoluteUrl("/campaign-creative#service"), name: "Crowdfunding creative production", description, url: absoluteUrl("/campaign-creative"), provider: { "@id": absoluteUrl("/#organization") }, serviceType: ["Campaign scripts and storyboards", "Product renders", "Motion graphics", "Advertising creative variants"], areaServed: { "@type": "Place", name: "Worldwide" } },
       { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") }, { "@type": "ListItem", position: 2, name: "Campaign creative", item: absoluteUrl("/campaign-creative") }] },
       { "@type": "FAQPage", mainEntity: faqs.map(faq => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) },
     ] }} />
@@ -75,9 +76,9 @@ export default function CampaignCreativePage() {
         <div className="cc-hero-inner">
           <div className="cc-hero-copy">
             <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Campaign creative" }]} />
-            <h1 id="creative-title" className="cc-title" data-reveal="lines"><span className="w-line"><span>Kickstarter campaign creative</span></span> <span className="w-line"><span><em>for tabletop games</em></span></span></h1>
+            <h1 id="creative-title" className="cc-title" data-reveal="lines"><span className="w-line"><span>Kickstarter campaign creative</span></span> <span className="w-line"><span><em>for your first launch</em></span></span></h1>
             <div className="cc-hero-side" data-reveal="rise">
-              <p className="cc-lead">Kickstarter campaign creative is the visual material around your page, from scripts and product renders to motion graphics and ad variants. Guildframe produces those assets from your artwork, with Umair working on them directly and the formats, reviews and final files agreed before production starts.</p>
+              <p className="cc-lead">Show backers the moment your project comes to life. That could be a prototype in use, the first turn of a game or a look inside a book. Umair plans the shots with you and edits your footage into a campaign video.</p>
               <div className="cc-actions">
                 <a className="w-btn w-btn--coral" href="#start-project" data-analytics-event="service_interest" data-analytics-label="Discuss creative production" data-analytics-location="campaign-creative"><Roll>Discuss your creative brief</Roll><Icon name="arrow" /></a>
                 <a className="w-link" href="#creative-walkthroughs">See the work explained</a>
@@ -91,8 +92,10 @@ export default function CampaignCreativePage() {
             <figcaption><span className="w-dot">Actual campaign artwork from ScentedRealms</span><Link className="w-link" href="/work/scented-realms" data-title="ScentedRealms">See Umair&apos;s contribution</Link></figcaption>
           </figure>
         </div>
-        <nav className="cc-jump" aria-label="On this page"><a href="#creative-scope">Production scope</a><a href="#creative-walkthroughs">Work walkthroughs</a><a href="#creative-process">The brief and handoff</a><a href="#creative-questions">Questions</a></nav>
+        <nav className="cc-jump" aria-label="On this page"><a href="#studio-film">3D film</a><a href="#creative-scope">Production scope</a><a href="#creative-walkthroughs">Work walkthroughs</a><a href="#creative-process">The brief and handoff</a><a href="#creative-questions">Questions</a></nav>
       </section>
+
+      <StudioFilm />
 
       <section className="cc-scope tone-board" id="creative-scope" aria-labelledby="creative-scope-title">
         <div className="w-wrap-wide">
@@ -157,7 +160,7 @@ export default function CampaignCreativePage() {
       <section className="cc-cases" aria-labelledby="creative-projects-title">
         <div className="w-wrap-wide">
           <div className="cc-head">
-            <h2 id="creative-projects-title" className="w-h2" data-reveal="lines"><span className="w-line"><span>Four projects,</span></span> <span className="w-line"><span><em>each contribution explained</em></span></span></h2>
+            <h2 id="creative-projects-title" className="w-h2" data-reveal="lines"><span className="w-line"><span>Six projects,</span></span> <span className="w-line"><span><em>each contribution explained</em></span></span></h2>
             <p>Campaign artwork and client product photography are credited on their case pages. The cases describe the creative work and design choices.</p>
           </div>
           <div className="cc-case-list">{caseStudies.map(project => <Link className="cc-case" href={`/work/${project.slug}`} key={project.slug} data-title={project.name} data-cursor-label="Read">
@@ -186,10 +189,12 @@ export default function CampaignCreativePage() {
           <div className="cc-faq-side">
             <p>These guides cover the creative questions creators ask before briefing a video, a render or an ad set. Each one links back to the campaign page work it supports.</p>
             <nav className="sv-inline-links" aria-label="Guides for this stage">{guides.map(guide => <Link className="w-link" key={guide.slug} href={`/guides/${guide.slug}`}>{guide.label}</Link>)}</nav>
-            <p>Creative sits inside our <Link className="w-link" href="/kickstarter-launch-services">Kickstarter launch services for tabletop games</Link>.</p>
+            <p>Creative sits inside our <Link className="w-link" href="/kickstarter-launch-services">Kickstarter launch services</Link>.</p>
           </div>
         </div>
       </section>
+      <StudioFilm />
+
       <section className="cc-scope" aria-labelledby="creative-book-title">
         <div className="w-wrap-wide">
           <aside className="cc-note"><div><h3 id="creative-book-title">Tell us what your campaign needs</h3><p>Send your artwork, the assets you have in mind and your launch date through the booking page. We reply with an asset list, a price and a schedule before anything is billed.</p></div><Link className="w-btn w-btn--coral" href="/buy" data-title="Start your project"><Roll>Start your project</Roll><Icon name="arrow" /></Link></aside>

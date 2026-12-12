@@ -29,6 +29,7 @@ export const guide: LaunchGuide = {
       paragraphs: [
         "A good Kickstarter page lets a stranger understand your game, trust you and choose a reward without needing you beside them. That's the whole job, and every design choice on the page either helps it or gets in the way.",
         "Kickstarter's own Help Center says a page should show what you're making, how you plan to make it happen, the progress so far, your budget and your story. For a board game, that becomes four questions a backer asks in order. Treat the page as an explanation first, and let your artwork make it look good.",
+        "See how Cryptic Explorers shows who can play and FutureProof Terrain shows what one kit builds in these [five Kickstarter campaign examples](/guides/kickstarter-campaign-examples).",
         "If you're earlier than the page stage, the whole process is in our guide on [how to launch a board game on Kickstarter](/guides/how-to-launch-a-board-game-on-kickstarter). Come back here once you have art and rules to work with.",
       ],
       source: 0,

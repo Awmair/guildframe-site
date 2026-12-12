@@ -17,11 +17,11 @@ export const layer: GuideLayer = {
       paragraphs: [
         "Kickstarter's built in option arrived in 2025, and it changed quickly through 2026. It opened to all creators on May 8, 2025, with a backer survey, upgrades and add ons, order exports and post campaign shipping.",
         "The launch also covered US sales tax and EU and UK VAT collection, plus a Tariff Manager for extra charges on US backers.",
-        "There is no upfront cost, and Kickstarter takes 5% on all funds collected through it except taxes. Card processing applies on top, which in the US is 3% and $0.20 per pledge, on the full payment with tax included.",
+        "There is no upfront cost, and Kickstarter takes 5% on all funds collected through it except taxes. Card processing applies to the full payment including tax. Check the processing rate for your country and payment size.",
         "The 2026 release notes added much of the flexibility a tabletop campaign needs after funding. Since August 20, backers can change their own orders if you allow it, and since October 28 you can edit a backer's order yourself. Dropped pledges have appeared in Backer Source data on your dashboard since October 13.",
         "For a Kickstarter campaign with straightforward rewards, that makes it the easiest route, because there is no second platform to explain to backers. The limit is that it only serves Kickstarter projects.",
       ],
-      takeaway: "The Kickstarter Pledge Manager has no upfront cost and takes 5% of funds collected through it. It is the simplest choice for Kickstarter projects with straightforward rewards.",
+      takeaway: "The Kickstarter Pledge Manager has no upfront cost and takes 5% of funds collected through it, excluding taxes. It is the simplest choice for Kickstarter projects with straightforward rewards.",
     },
     backerkit: {
       paragraphs: [
@@ -59,7 +59,7 @@ export const layer: GuideLayer = {
             {label: "5% fee on new payments", value: 500, display: "$500", highlight: true},
           ],
           caption: "Example only, before payment processing. Swap in your own expected survey spend for add ons and shipping.",
-          source: "Rates from the Kickstarter, BackerKit, Gamefound and PledgeBox pricing pages, checked November 25, 2026",
+          source: "Rates from the Kickstarter, BackerKit, Gamefound and PledgeBox pricing pages, checked December 12, 2026",
         },
       ],
       takeaway: "Compare pledge manager fees on the base each tool charges on, using your own survey spend. Then weigh export quality, because a stalled shipment costs more than a percentage point.",
@@ -71,7 +71,7 @@ export const layer: GuideLayer = {
           title: "Four questions pick a pledge manager for most tabletop campaigns",
           start: "Your campaign is funded and you need a pledge manager",
           nodes: [
-            {question: "Did you fund on Kickstarter?", yes: "Kickstarter's own Pledge Manager and PledgeBox are both open to you", no: "Gamefound projects use Gamefound's pledge manager. Indiegogo projects compare PledgeBox and BackerKit"},
+            {question: "Did you fund on Kickstarter?", yes: "Kickstarter's own Pledge Manager and PledgeBox are both open to you", no: "Gamefound projects use Gamefound's pledge manager. Indiegogo creators should check required native steps before adding another tool."},
             {question: "Is your catalog simple, with few editions and no ongoing preorders?", yes: "Shortlist Kickstarter's own tool and PledgeBox", no: "Look at BackerKit, which suits complex catalogs and preorders"},
             {question: "Do you want backers to stay on Kickstarter with no second platform?", yes: "Use the Kickstarter Pledge Manager", no: "PledgeBox charges 0% on funds already raised and 3% on survey payments"},
             {question: "Does your test order export cleanly to your warehouse?", yes: "Sign up and prepare the backer survey", no: "Fix the export, or test the next tool on your shortlist"},

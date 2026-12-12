@@ -25,20 +25,20 @@ const micro = resultStat("RaceBox Micro", resultOf("RaceBox Micro"));
 const cryptic = resultStat("Cryptic Explorers", campaignResults["Cryptic Explorers"].total);
 const fraud = resultStat("Fraud", resultOf("Fraud"));
 
-const combined = "Campaigns Umair and his team have worked on raised over $5M on Kickstarter combined. These are our clients' public results, not a promise about yours.";
+const resultCaption = "Umair and his team worked on the campaign pages. Each total is the creator’s public Kickstarter result across all sources of pledges.";
 
 export const designResults: GuideVisualData = {
   kind: "stats",
   title: "Client campaigns Umair and his team designed",
   stats: [painted, micro, cryptic],
-  caption: combined,
+  caption: resultCaption,
 };
 
 export const tabletopResults: GuideVisualData = {
   kind: "stats",
   title: "Tabletop campaigns Umair and his team designed",
   stats: [painted, cryptic, fraud],
-  caption: combined,
+  caption: resultCaption,
 };
 
 export const adPageResults: GuideVisualData = {
@@ -76,7 +76,7 @@ const fitVisual = (good: string[], goodVerdict: string): GuideVisualData => ({
 
 export const designFit = fitVisual([
   "First time creators with a working prototype or finished art",
-  "Products, tabletop games and books",
+  "Products, tabletop games, books and other creative projects",
   "One campaign on Kickstarter, Indiegogo or Gamefound",
   "A modest ad budget, or none yet",
 ], "Creator Launch covers the strategy, the page and the video.");

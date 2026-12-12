@@ -1,28 +1,48 @@
+import { contentDates } from "../content-dates";
 import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: "2026-12-02",
+  updated: contentDates.comparisonGuides,
   slug: "pledge-managers-compared",
-  title: "Pledge Managers Compared: Kickstarter, BackerKit, Gamefound, PledgeBox",
-  seoTitle: "Pledge Managers Compared: BackerKit and More",
-  description: "Compare pledge managers for tabletop campaigns: the Kickstarter Pledge Manager, BackerKit, Gamefound and PledgeBox, with published fees and 2026 features.",
+  title: "Pledge Managers Compared with Three BackerKit Alternatives",
+  seoTitle: "BackerKit Alternatives and Pledge Manager Fees",
+  description: "Compare Kickstarter, Gamefound and PledgeBox as BackerKit alternatives. See what each charges on existing pledges, surveys and $4,000 in new orders.",
   tag: "Pledge management",
   servicePath: "/post-campaign-support",
   serviceLabel: "Post campaign support for funded tabletop games",
-  answer: "A pledge manager turns pledges into shippable orders by collecting addresses and choices, selling add ons and charging shipping. Kickstarter's own is the simplest route after a Kickstarter campaign, and BackerKit suits complex catalogs and RPG digital delivery. Gamefound suits creators who want one system, and PledgeBox charges nothing on funds you already raised.",
+  answer: "Three BackerKit alternatives are Kickstarter Pledge Manager for a native survey, PledgeBox for simple orders and Gamefound for tabletop campaigns with late pledges. Keep BackerKit on the shortlist for complex catalogs or DriveThruRPG delivery. Compare fees on both the original raise and new sales.",
   relatedSlugs: ["board-game-pledge-manager-checklist", "kickstarter-vs-gamefound", "kickstarter-shipping-delivery-page", "kickstarter-live-campaign-updates", "what-happens-after-indiegogo-is-funded", "kickstarter-shipping-physical-products"],
   sources: [
     { label: "Bringing the Kickstarter Pledge Manager to all creators", publisher: "Kickstarter", href: "https://updates.kickstarter.com/bringing-the-kickstarter-pledge-manager-to-all-creators/" },
     { label: "Kickstarter release notes", publisher: "Kickstarter", href: "https://start.kickstarter.com/kickstarter-release-notes" },
     { label: "Kickstarter fees, including Pledge Manager fees", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236674-what-are-the-fees" },
-    { label: "BackerKit pledge manager pricing", publisher: "BackerKit", href: "https://backerkit.com/pricing/pledge_manager" },
+    { label: "BackerKit pledge manager pricing", publisher: "BackerKit", href: "https://www.backerkit.com/pricing/pledge_manager" },
     { label: "DriveThruRPG integration comes to BackerKit Pledge Manager", publisher: "BackerKit", href: "https://blog.backerkit.com/drivethrurpg-integration-backerkit-pledge-manager/" },
     { label: "Pledge manager and Late Pledge for external campaigns", publisher: "Gamefound", href: "https://help.gamefound.com/article/299-getting-started-with-pledge-manager-and-late-pledge-for-imported-projects" },
     { label: "Fees for projects funded on Gamefound", publisher: "Gamefound", href: "https://help.gamefound.com/article/284-fees-for-projects-funded-on-gamefound" },
     { label: "PledgeBox pricing", publisher: "PledgeBox", href: "https://www.pledgebox.com/pricing" },
   ],
   sections: [
+    {
+      id: "backerkit-alternatives",
+      title: "Which BackerKit alternative fits my Kickstarter?",
+      paragraphs: [
+        "If you sold one book, charged shipping up front and only need an address, try the built-in survey first. If you want to sell a signed edition or a matching slipcase, compare what each tool will charge for those purchases.",
+        "For this example, 400 backers pledged $50 each on Kickstarter. They spend another $4,000 on add-ons in the survey. These are estimated pledge manager fees only, excluding the original crowdfunding fees, payment processing, taxes, digital delivery and preorder stores.",
+      ],
+      table: {
+        headers: ["Pledge manager", "Fee calculation", "Estimated fee"],
+        rows: [
+          ["Kickstarter", "5% of $4,000 in new purchases", "$200"],
+          ["PledgeBox", "3% of $4,000 in survey payments", "$120"],
+          ["Gamefound", "5% of $4,000 at its published rate. Confirm the terms for importing your Kickstarter.", "$200 if that rate applies"],
+          ["BackerKit", "2% of the original $20,000 plus 3.5% of the new $4,000", "$540"],
+        ],
+      },
+      takeaway: "BackerKit waives the campaign fee when you crowdfund on BackerKit. For the same $4,000 of extra sales, its transaction fee alone would be $140. Recheck the math for the platform where you actually funded.",
+      source: 3,
+    },
     {
       id: "what-it-does",
       title: "What a pledge manager does after funding",
@@ -45,7 +65,7 @@ export const guide: LaunchGuide = {
       title: "Kickstarter's own Pledge Manager",
       paragraphs: [
         "Kickstarter's built in option arrived in 2025, and it changed quickly through 2026. It opened to all creators on May 8, 2025, with a backer survey, upgrades and add ons, order exports and post campaign shipping.",
-        "The launch also covered US sales tax and EU and UK VAT collection, plus a Tariff Manager for extra charges on US backers. There is no upfront cost. Kickstarter takes 5% on all funds collected through it except taxes, and card processing applies, which in the US is 3% and $0.20 per pledge, to the full payment, tax included.",
+        "The launch also covered US sales tax and EU and UK VAT collection, plus a Tariff Manager for extra charges on US backers. There is no upfront cost. Kickstarter takes 5% on all funds collected through it except taxes, and card processing applies to the full payment including tax. Check the processing rate for your country and payment size.",
         "The 2026 release notes added much of the flexibility a tabletop campaign needs after funding. Since August 20, backers can change their own orders after submitting, if you allow it. Since October 13, dropped pledges appear in the Backer Source data on your dashboard. Since October 28, you can edit a backer's order yourself.",
         "For a Kickstarter campaign with straightforward rewards, that makes it the easiest route, because there is no second platform to explain to backers. The limit is that it only serves Kickstarter projects.",
       ],
@@ -92,7 +112,7 @@ export const guide: LaunchGuide = {
       id: "pledgebox",
       title: "PledgeBox charges nothing on funds you already raised",
       paragraphs: [
-        "PledgeBox is an independent pledge manager for Kickstarter and Indiegogo campaigns, and its pricing is the easiest of the four to read. It takes no fee on funds already collected by those platforms, and surveys with no extra payment cost nothing.",
+        "PledgeBox charges no campaign fee on funds already collected by Kickstarter or Indiegogo. Surveys with no extra payment have no collection fee. If you used Indiegogo, check its [required post-funding steps](/guides/what-happens-after-indiegogo-is-funded) before adding another tool.",
         "Extra money collected in a survey, including add ons, upgrades, shipping and tax, carries a 3% fee. Orders through its preorder store carry 5%. Stripe or PayPal processing is billed separately.",
         "Digital delivery costs 0.20 USD per GB per backer under its newer terms, and the first 500 backers to download each get their first 200MB free.",
         "For a small campaign with simple rewards and few add ons, that structure keeps costs low. Check how its export matches your warehouse before you choose on price alone, because a cheap tool that needs manual fixes for every order stops being cheap.",
@@ -111,13 +131,13 @@ export const guide: LaunchGuide = {
         kind: "compare",
         title: "Each pledge manager charges on a different base",
         columns: [
-          { name: "Kickstarter", points: ["Kickstarter projects only", "No upfront cost", "5% on funds collected through it, except taxes", "US processing: 3% + $0.20 per pledge"] },
+          { name: "Kickstarter", points: ["Kickstarter projects only", "No upfront cost", "5% on funds collected through it, except taxes", "Processing applies to the full payment including tax"] },
           { name: "BackerKit", points: ["Campaigns from other platforms, or its own", "Campaign fee of 2% or less", "3.5% on post campaign sales", "DriveThruRPG delivery since October 2026"] },
           { name: "Gamefound", points: ["Gamefound campaigns, and external ones after review", "No fee for managing pledges on Gamefound projects", "5% on new payments, plus 3% + 0.2 per transaction in project currency", "Optional Late Pledge stage"] },
           { name: "PledgeBox", points: ["Kickstarter and Indiegogo campaigns", "0% on funds already raised", "3% on survey payments, 5% on its preorder store", "Processing billed separately"] },
         ],
         caption: "Fees as each vendor publishes them. Confirm the rate on your own project before you commit.",
-        source: "Kickstarter, BackerKit, Gamefound and PledgeBox pricing pages, checked November 25, 2026",
+        source: "Kickstarter, BackerKit, Gamefound and PledgeBox pricing pages, checked December 12, 2026",
       },
     },
     {
@@ -135,15 +155,16 @@ export const guide: LaunchGuide = {
           { name: "Kickstarter's own fits if", items: ["You funded on Kickstarter and want one place for backers", "Your rewards and add ons are simple to describe", "You want backers to edit their own orders"] },
           { name: "BackerKit fits if", items: ["Your catalog has many add ons, editions or preorders", "You deliver RPG files through DriveThruRPG", "You plan to keep selling preorders after the campaign"] },
           { name: "Gamefound fits if", items: ["You funded on Gamefound", "You want a Late Pledge stage before shipping is set", "Your backers already have Gamefound accounts"] },
-          { name: "PledgeBox fits if", items: ["You funded on Kickstarter or Indiegogo", "You want no fee on money already raised", "Most backers buy few extras"] },
+          { name: "PledgeBox fits if", items: ["Your platform allows an external survey", "You want no fee on money already raised", "Most backers buy few extras"] },
         ],
       },
     },
   ],
   faqs: [
+    { question: "What can I use instead of BackerKit?", answer: "Start with Kickstarter Pledge Manager if you funded there. PledgeBox has no collection fee for surveys without extra payments. Gamefound accepts external projects for review and lets you run a late pledge stage before the survey." },
     { question: "Do I need a pledge manager for a small campaign?", answer: "Not always a separate one. If you have one reward, shipping charged at pledge and no add ons, a simple survey may be enough. Once you sell extras, collect shipping later or offer several editions, a pledge manager saves you from fixing orders by hand." },
     { question: "What is a pledge manager?", answer: "A pledge manager is the system you use after funding to survey backers, sell add ons and upgrades, collect shipping and tax, lock addresses and export orders to fulfillment." },
-    { question: "Is Kickstarter's Pledge Manager free?", answer: "There is no upfront cost. Kickstarter takes 5% on all funds collected through it except taxes, and card processing applies, which in the US is 3% and $0.20 per pledge, to the full payment." },
+    { question: "Is Kickstarter's Pledge Manager free?", answer: "There is no upfront cost. Kickstarter takes 5% on all funds collected through it except taxes, and card processing applies to the full payment including taxes." },
     { question: "How much does BackerKit charge?", answer: "BackerKit publishes a campaign fee of 2% or less, lower as you raise more, plus a 3.5% transaction fee on post campaign sales such as add ons and preorders. The campaign fee is waived if you launched on BackerKit." },
     { question: "Can I use Gamefound's pledge manager after a Kickstarter campaign?", answer: "Yes. Gamefound accepts campaigns funded elsewhere after a review. You enter your funding, backer count and currency, then launch the pledge manager once shipping is set up." },
     { question: "Can backers change their order after the Kickstarter survey?", answer: "Yes, if you allow it. Since August 20, 2026, backers can change their own orders after submitting, and since October 28, 2026, creators can edit backer orders directly." },

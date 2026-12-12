@@ -1,14 +1,15 @@
+import { contentDates } from "../content-dates";
 import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-26",
-  updated: "2026-12-02",
+  updated: contentDates.comparisonGuides,
   slug: "kickstarter-statistics-by-category",
   title: "Kickstarter Statistics by Category: Success Rates and Average Raise (2026)",
   seoTitle: "Kickstarter Statistics: Success Rate by Category",
   description: "Kickstarter statistics by category: success rates, the average and median raise, funding brackets and 2026 dollars per category, each dated and sourced.",
   tag: "Resources",
-  answer: "About 42% of Kickstarter projects reach their goal, according to Kickstarter data published by Statista as of January 2025, and most successful projects raise between $1,000 and $9,999. Success rates vary a lot by category, from 21% in Technology to 62% in Dance across 2009 to 2020.",
+  answer: "Kickstarter reported 5,314 funded tabletop projects out of 6,646 launches in 2024, about 80%. Across all categories, Statista’s January 2025 snapshot put Kickstarter’s cumulative success rate at 41.98%. The figures cover different periods. For books, the widely quoted 85% applies only to publishing projects that attracted at least 25 backers.",
   relatedSlugs: ["why-kickstarter-campaigns-fail", "kickstarter-campaign-cost", "how-to-launch-a-kickstarter-campaign", "kickstarter-fees", "crowdfunding-glossary", "kickstarter-funding-goal", "tech-gadget-kickstarter-launch-guide", "how-to-launch-a-book-on-kickstarter"],
   servicePath: "/kickstarter-launch-services",
   serviceLabel: "Kickstarter launch services",
@@ -27,6 +28,7 @@ export const guide: LaunchGuide = {
     { label: "The Biggest Kickstarter Trends in H1 2026 (September 16, 2026), agency data", publisher: "TCF, crowdfunding agency", href: "https://www.tcf.team/blog/kickstarter-trends-h1-2026" },
     { label: "Kickstarter Q2 2026 by the Numbers (September 4, 2026), agency data", publisher: "TCF, crowdfunding agency", href: "https://www.tcf.team/blog/kickstarter-q2-2026-statistics" },
     { label: "Kickstarter in 2025 and before (November 6, 2025), Narwhal data on video games", publisher: "GameDev Reports", href: "https://gamedevreports.substack.com/p/kickstarter-in-2025-and-before" },
+    { label: "A Creator’s Guide to Launching a Book on Kickstarter (April 9, 2026)", publisher: "Kickstarter", href: "https://updates.kickstarter.com/a-creators-guide-to-launching-a-book-on-kickstarter/" },
   ],
   sections: [
     {
@@ -34,9 +36,9 @@ export const guide: LaunchGuide = {
       title: "Kickstarter statistics at a glance",
       paragraphs: [
         "These are the Kickstarter statistics we use when we plan a launch, each with its date and source. The headline numbers below come from Kickstarter itself, either directly or as published by Statista.",
-        "One change matters before you quote anything. Kickstarter's public stats page at kickstarter.com/help/stats now redirects to its 2025 year in review article, which has no live table, so every figure here is a dated snapshot. We will refresh this page each quarter as new reports come out.",
+        "A useful comparison needs the same time period and the same group of campaigns. The downloadable figures below include dates, original source links and the arithmetic behind each comparison. The historical category table covers 2009 to 2020. The newer reports cover narrower groups.",
       ],
-      source: 0,
+      source: 5,
       visual: {
         kind: "stats",
         title: "Four numbers that frame every Kickstarter launch",
@@ -49,7 +51,37 @@ export const guide: LaunchGuide = {
         caption: "Success rate, projects and dollars from Kickstarter data published by Statista. Backers from Kickstarter's Creative Download, March 6, 2025.",
         source: "Statista using Kickstarter data (January 2025); Kickstarter (March 2025)",
       },
-      takeaway: "Roughly four in ten Kickstarter projects fund, and Kickstarter no longer shows a live stats table, so always quote a Kickstarter statistic with its date.",
+      takeaway: "Quote the period, project group and source with each rate. A lifetime average includes campaigns from very different years.",
+    },
+    {
+      id: "official-comparison",
+      title: "What share of successful funding went to games?",
+      paragraphs: [
+        "Kickstarter reported $706 million pledged to successful projects across the platform in 2024. Its Games report gives the same year and the same measure for tabletop and video games. That makes it possible to compare their shares of the dollars pledged to funded projects.",
+        "Together those two groups account for about 34.8% of that money. The remaining 65.2% includes every other project group. Kickstarter also reported $270 million in Games pledges overall. That broader total has a different scope, so it stays out of this calculation.",
+        "Use the [category data and formulas CSV](/data/kickstarter-category-comparisons.csv) to check the inputs. The [2024 tabletop benchmark](/resources/kickstarter-tabletop-games-benchmark#outside-ten) shows how much the ten largest projects affect the mean.",
+      ],
+      table: {
+        headers: ["Successful projects in 2024", "Reported pledges", "Share of $706 million", "Mean per success"],
+        rows: [
+          ["Tabletop games", "$220 million", "31.2%", "$220 million divided by 5,314, about $41,400"],
+          ["Video games", "$26 million", "3.7%", "$26 million divided by 441, about $58,960"],
+          ["Both groups", "$246 million", "34.8%", "$246 million divided by 5,755, about $42,750"],
+        ],
+      },
+      source: 3,
+      takeaway: "The campaign counts and subgroup totals come from Kickstarter’s February 5, 2025 Games report. The platform total comes from its March 6, 2025 report. Each share is rounded separately, so the displayed percentages can differ by a tenth of a point when added.",
+    },
+    {
+      id: "publishing-backers",
+      title: "Which book projects does the 85% rate cover?",
+      paragraphs: [
+        "Kickstarter’s April 9, 2026 book guide reports that 85% of publishing projects with at least 25 backers succeed. It leaves out every project that never got to 25. The article does not give a sample size or a collection period, so use the publication date when citing it.",
+        "Consider an author aiming for $6,000 with an average pledge of $40. At 25 backers the project would have $1,000 pledged, just one sixth of the goal. It would still need another 125 people at that pledge size. Reaching the threshold describes the audience so far. It cannot guarantee the remaining orders.",
+        "See [how a novel introduces its cover](/guides/kickstarter-campaign-examples#a-world-without-men) and use the [book launch guide](/guides/how-to-launch-a-book-on-kickstarter) to plan the editions and audience you need.",
+      ],
+      source: 14,
+      takeaway: "Kickstarter’s December 23, 2025 review reports more than $45 million raised in Publishing that year. It does not give the number of publishing launches and successes needed for a category wide success rate.",
     },
     {
       id: "product-category-benchmark",
@@ -104,7 +136,7 @@ export const guide: LaunchGuide = {
       table: {
         headers: ["Source", "What it covers", "Date of the data", "Type"],
         rows: [
-          ["Kickstarter blog posts", "Yearly totals, tabletop and video game results, records", "2024 to May 2026", "Official"],
+          ["Kickstarter blog posts", "Yearly totals, tabletop and video game results, publishing figures", "2024 to May 2026", "Official"],
           ["Statista", "All time success rate, dollars and funding brackets", "September 2024 and January 2025", "Kickstarter data, republished"],
           ["ICPSR, University of Michigan", "Success rate for 15 categories", "2009 to 2020", "Academic archive"],
           ["TCF", "Dollars by category, average and median raise", "Q1, Q2 and H1 2026", "Agency data"],
@@ -194,7 +226,7 @@ export const guide: LaunchGuide = {
         caption: "Periods differ, so treat this as a guide to direction, not a ranking. All time figures are as of September 2024, except all projects, as of January 2025.",
         source: "Kickstarter (February 2025); Statista using Kickstarter data (2024 and 2025); GameDev Reports using Narwhal data (November 2025)",
       },
-      takeaway: "Tabletop projects funded 80% of the time in 2024, roughly double the 41.98% all time platform average.",
+      takeaway: "In 2024 about four in five tabletop campaigns funded. The lifetime platform figure covers a wider period and cannot establish a category advantage for the same year.",
     },
     {
       id: "average-kickstarter-raise",
@@ -383,6 +415,7 @@ export const guide: LaunchGuide = {
     },
   ],
   faqs: [
+    { question: "Do 85% of Kickstarter book projects succeed?", answer: "Kickstarter’s April 2026 guide gives that rate for publishing projects that already reached 25 backers. It excludes projects below that threshold. The guide does not report a success rate for every book launch." },
     { question: "What is the Kickstarter success rate?", answer: "Kickstarter data published by Statista shows that 41.98% of projects had reached their goal as of January 2025, out of more than 651,000 launched." },
     { question: "Which Kickstarter category has the highest success rate?", answer: "Across 2009 to 2020, Dance led at 61.7%, followed by Comics at 60.7% and Theater at 60.0%. As of September 2024, Comics led the all time figures at 67.23%. For a single year, tabletop games reached 80% in 2024." },
     { question: "What is the average Kickstarter raise?", answer: "In TCF's Q1 2026 agency data, successful campaigns averaged $64,567, but the median was $7,060. The median is the better guide, because a few very large campaigns pull the average up." },

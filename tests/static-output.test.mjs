@@ -8,23 +8,26 @@ const originPattern = siteOrigin.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 const pages = [
   ["/guides/how-to-launch-a-board-game-on-kickstarter", "How to Launch a Board Game on Kickstarter | Guildframe", "The Complete Guide to Launching a Tabletop Kickstarter"],
-  ["/campaign-creative", "Kickstarter Campaign Creative: Tabletop Games | Guildframe", "Campaign creative"],
+  ["/campaign-creative", "Kickstarter Videos and Campaign Creative | Guildframe", "Kickstarter campaign creative"],
   ["/resources/tabletop-campaign-page-study", "Tabletop Campaign Page Study: 25 Examples | Guildframe", "25"],
   ["/privacy", "Privacy Policy | Guildframe", "Privacy policy"],
   ["/terms", "Website Terms | Guildframe", "Website terms"],
   ["/guides/board-game-kickstarter-funding-goal", "Kickstarter Funding Goal: Board Game Calculator | Guildframe", "How to Set a Kickstarter Funding Goal for a Board Game"],
   ["/guides/board-game-kickstarter-reward-pricing", "Kickstarter Pricing for Board Game Rewards | Guildframe", "How to Price Kickstarter Rewards for a Board Game"],
-  ["/guides/kickstarter-referral-tags-tracking", "Kickstarter Referral Tags: Track Every Pledge | Guildframe", "How to Track Kickstarter Traffic with"],
+  ["/guides/kickstarter-referral-tags-tracking", "Kickstarter Referral Tags and UTM Examples | Guildframe", "How to Track Kickstarter Traffic with Referral Tags and UTMs"],
   ["/guides/board-game-reviewer-outreach", "Board Game Reviewer Outreach Before Kickstarter | Guildframe", "Plan Board Game Reviewer Previews Before Kickstarter"],
   ["/guides/board-game-kickstarter-launch-day-checklist", "Board Game Launch Checklist for Kickstarter | Guildframe", "Board Game Kickstarter Launch Checklist: 90"],
   ["/guides/board-game-pledge-manager-checklist", "Pledge Manager Checklist: How to Choose One | Guildframe", "Choose a Pledge Manager for Your Board Game Campaign"],
-  ["/work", "Tabletop Kickstarter Campaign Design Case Studies | Guildframe", "Campaign design case studies"],
+  ["/work", "Kickstarter Campaign Design Case Studies | Guildframe", "Campaign design case studies"],
+  ["/guides/jellop-alternatives", "5 Jellop Alternatives for Kickstarter Ads | Guildframe", "5 Jellop Alternatives for Kickstarter Advertising"],
+  ["/work/racebox", "RaceBox Kickstarter Page Design Case Study | Guildframe", "RaceBox: campaign design"],
+  ["/work/a-world-without-men", "A World Without Men Kickstarter Book Campaign | Guildframe", "A World Without Men: campaign design"],
   ["/work/scented-realms", "ScentedRealms Kickstarter Campaign Design Case Study | Guildframe", "ScentedRealms: campaign design"],
   ["/work/futureproof-terrain", "FutureProof Terrain Kickstarter Campaign Design Case Study | Guildframe", "FutureProof Terrain: campaign design"],
   ["/work/quiver-time", "Quiver Time CITADEL Kickstarter Campaign Design Case Study | Guildframe", "Quiver Time: campaign design"],
   ["/work/cryptic-explorers", "Cryptic Explorers Kickstarter Campaign Design Case Study | Guildframe", "Cryptic Explorers: campaign design"],
   ["/", "Kickstarter Campaigns for First Time Creators | Guildframe", "Your first Kickstarter"],
-  ["/buy", "Start Your Tabletop Launch Project | Guildframe", "Start your tabletop launch project"],
+  ["/buy", "Plan Your Crowdfunding Launch | Guildframe", "Plan your launch"],
   ["/done-for-you-shopify-store", "Shopify Store Planning After Your Campaign | Guildframe", "Plan a Shopify store after crowdfunding"],
   ["/shopify-theme-for-board-games", "Shopify Theme and Store Setup for Board Games | Guildframe", "Plan your board game"],
   ["/kickstarter-to-shopify", "Shopify Kickstarter App: Order Sync and Setup | Guildframe", "Move from Kickstarter"],
@@ -80,12 +83,12 @@ const pages = [
   ["/guides/card-game-kickstarter-launch-guide", "Card Game Kickstarter Launch Guide | Guildframe", "Card Game Kickstarter Launch Guide"],
   ["/guides/miniatures-stl-kickstarter-launch-guide", "Miniatures and STL Kickstarter Launch Guide | Guildframe", "Miniatures and STL Kickstarter Pages"],
   ["/resources/tabletop-campaign-launch-worksheet", "Tabletop Campaign Launch Worksheet | Guildframe", "Tabletop Campaign Launch Worksheet"],
-  ["/kickstarter-launch-services", "Kickstarter Launch Services for Tabletop Games | Guildframe", "Kickstarter launch services"],
-  ["/kickstarter-prelaunch-marketing", "Kickstarter Prelaunch Marketing: Tabletop Games | Guildframe", "Kickstarter prelaunch marketing"],
-  ["/kickstarter-advertising", "Kickstarter Advertising Agency: Tabletop Games | Guildframe", "Kickstarter advertising"],
-  ["/kickstarter-campaign-management", "Kickstarter Campaign Management: Tabletop Games | Guildframe", "Kickstarter campaign management"],
+  ["/kickstarter-launch-services", "Kickstarter Launch Services for New Creators | Guildframe", "Kickstarter launch services"],
+  ["/kickstarter-prelaunch-marketing", "Kickstarter Prelaunch Marketing for Creators | Guildframe", "Kickstarter prelaunch marketing"],
+  ["/kickstarter-advertising", "Kickstarter Advertising Agency for New Creators | Guildframe", "Kickstarter advertising"],
+  ["/kickstarter-campaign-management", "Kickstarter Campaign Management for Creators | Guildframe", "Kickstarter campaign management"],
   ["/gamefound-launch-services", "Gamefound Launch Services for Tabletop Games | Guildframe", "Gamefound launch services"],
-  ["/post-campaign-support", "Post Campaign Support for Funded Tabletop Games | Guildframe", "Post campaign support"],
+  ["/post-campaign-support", "Post Campaign Support for Kickstarter Creators | Guildframe", "Post campaign support"],
   ["/guides/board-game-kickstarter-marketing-plan", "Board Game Kickstarter Marketing Plan: 5 Phases | Guildframe", "How to Market a Board Game"],
   ["/guides/kickstarter-prelaunch-email-list", "Kickstarter Prelaunch Email List: Board Games | Guildframe", "Kickstarter Prelaunch Email List"],
   ["/guides/kickstarter-advertising-budget-board-games", "Kickstarter Advertising Budget for Board Games | Guildframe", "Kickstarter Advertising Budget"],
@@ -98,16 +101,18 @@ const pages = [
   ["/guides/how-to-get-kickstarter-backers", "How to Get Kickstarter Backers: Your First 100 | Guildframe", "How to Get Your First Kickstarter"],
   ["/guides/how-to-market-a-kickstarter", "How to Market a Kickstarter: Beginner Guide | Guildframe", "How to Market a Kickstarter Campaign"],
   ["/guides/is-my-game-ready-for-kickstarter", "What You Need Before Launching a Kickstarter | Guildframe", "Is My Game Ready for Kickstarter"],
-  ["/guides/kickstarter-agency-cost", "Kickstarter Agency Cost: Real Prices and Models | Guildframe", "How Much Does a Kickstarter Agency"],
+  ["/guides/kickstarter-agency-cost", "Kickstarter Agency Cost by Budget and Scope | Guildframe", "How Much Does a Kickstarter Agency Cost"],
+  ["/guides/launchboom-alternatives", "5 LaunchBoom Alternatives for Kickstarter | Guildframe", "5 LaunchBoom Alternatives for a First Kickstarter"],
+  ["/guides/kickstarter-campaign-examples", "5 Kickstarter Campaign Examples for Beginners | Guildframe", "5 Kickstarter Campaign Examples for Your First Launch"],
   ["/guides/how-to-choose-a-kickstarter-agency", "How to Choose a Kickstarter Agency (Checklist) | Guildframe", "How to Choose a Kickstarter Agency"],
   ["/guides/kickstarter-agency-vs-freelancer-vs-diy", "Kickstarter Agency vs Freelancer vs DIY | Guildframe", "Kickstarter Agency vs Freelancer vs DIY"],
-  ["/guides/what-happens-after-indiegogo-is-funded", "What Happens After an Indiegogo Campaign Funds? | Guildframe", "What Happens After Your Indiegogo Campaign Is Funded"],
-  ["/guides/kickstarter-fees", "Kickstarter Fees 2026: What Kickstarter Takes | Guildframe", "Kickstarter Fees Explained for Tabletop Creators"],
+  ["/guides/what-happens-after-indiegogo-is-funded", "Indiegogo Payouts and Next Steps After Funding | Guildframe", "What Happens After Your Indiegogo Campaign Is Funded"],
+  ["/guides/kickstarter-fees", "Kickstarter Fee Calculator and US Payout Guide | Guildframe", "Kickstarter Fees and Payout Calculator"],
   ["/guides/kickstarter-followers-before-launch", "Kickstarter Followers Before Launch: How Many? | Guildframe", "How Many Kickstarter Followers Do You"],
-  ["/guides/kickstarter-for-beginners", "Kickstarter for Beginners: First Time Creators | Guildframe", "Kickstarter for Beginners: Questions First Time"],
+  ["/guides/kickstarter-for-beginners", "Kickstarter for Beginners: Your First Campaign | Guildframe", "Kickstarter for Beginners: How to Plan Your First Campaign"],
   ["/guides/kickstarter-image-sizes", "Kickstarter Image Sizes & Video Specs for 2026 | Guildframe", "Kickstarter Image Sizes and Video Specs"],
-  ["/guides/kickstarter-vs-gamefound", "Kickstarter vs Gamefound: Which to Use in 2026 | Guildframe", "Kickstarter vs Gamefound for Board Games"],
-  ["/guides/pledge-managers-compared", "Pledge Managers Compared: BackerKit and More | Guildframe", "Pledge Managers Compared: Kickstarter, BackerKit, Gamefound"],
+  ["/guides/kickstarter-vs-gamefound", "Kickstarter vs Gamefound for Board Games | Guildframe", "Kickstarter vs Gamefound for Board Games in 2026"],
+  ["/guides/pledge-managers-compared", "BackerKit Alternatives and Pledge Manager Fees | Guildframe", "Pledge Managers Compared with Three BackerKit Alternatives"],
   ["/guides/tcg-kickstarter-launch-guide", "TCG Kickstarter Guide: Print Runs and Boosters | Guildframe", "Trading Card Game Kickstarter Guide: Print"],
   ["/guides/terrain-and-dice-kickstarter-launch-guide", "Terrain and Dice Kickstarter Launch Guide | Guildframe", "Launching Terrain, Dice and Accessories on"],
   ["/guides/ttrpg-kickstarter-launch-guide", "TTRPG Kickstarter Launch and Marketing Guide | Guildframe", "TTRPG Kickstarter Launch Guide \\(2026\\)"],
@@ -662,6 +667,57 @@ for (const [path, date] of [["/","2026-10-29"],["/about","2026-11-25"],["/author
 for (const path of ["/guides/what-happens-after-kickstarter-is-funded", "/guides/move-from-kickstarter-to-shopify", "/guides/best-shopify-themes-for-board-games", "/guides/backerkit-vs-shopify-vs-gamefound", "/guides/kickstarter-referral-tags-tracking", "/guides/how-to-get-kickstarter-backers", "/guides/kickstarter-agency-cost", "/guides/kickstarter-fees", "/guides/kickstarter-vs-gamefound", "/guides/pledge-managers-compared", "/guides/kickstarter-statistics-by-category", "/guides/how-to-choose-a-kickstarter-agency", "/guides/kickstarter-agency-vs-freelancer-vs-diy", "/guides/what-happens-after-indiegogo-is-funded", "/guides/what-to-send-kickstarter-campaign-designer", "/guides/sell-board-game-expansions-add-ons-shopify", "/resources/board-game-product-page-checklist", "/work/cryptic-explorers", "/shopify-theme-for-board-games"]) datedPages.set(path, "2026-12-02");
 
 
+for (const path of ["/buy", "/guides/when-to-launch-a-kickstarter", "/guides/how-to-get-kickstarter-backers", "/guides/launchboom-alternatives", "/guides/kickstarter-campaign-examples"]) datedPages.set(path, "2026-12-12");
+
+for (const path of [
+  "/",
+  "/work",
+  "/work/racebox",
+  "/work/a-world-without-men",
+  "/campaign-creative",
+  "/done-for-you-shopify-store",
+  "/shopify-theme-for-board-games",
+  "/campaign-design",
+  "/kickstarter-product-campaign-design",
+  "/kickstarter-launch-services",
+  "/kickstarter-prelaunch-marketing",
+  "/kickstarter-advertising",
+  "/kickstarter-campaign-management",
+  "/post-campaign-support",
+  "/resources/kickstarter-tabletop-games-benchmark",
+  "/guides/how-to-launch-a-board-game-on-kickstarter",
+  "/guides/what-happens-after-kickstarter-is-funded",
+  "/guides/best-shopify-themes-for-board-games",
+  "/guides/board-game-kickstarter-funding-goal",
+  "/guides/board-game-kickstarter-reward-pricing",
+  "/guides/kickstarter-referral-tags-tracking",
+  "/guides/board-game-kickstarter-cost",
+  "/guides/creative-project-kickstarter-guide",
+  "/guides/crowdfunding-glossary",
+  "/guides/how-to-launch-a-book-on-kickstarter",
+  "/guides/how-to-launch-a-kickstarter-campaign",
+  "/guides/how-to-launch-a-product-on-kickstarter",
+  "/guides/kickstarter-agency-cost",
+  "/guides/jellop-alternatives",
+  "/guides/kickstarter-agency-vs-freelancer-vs-diy",
+  "/guides/kickstarter-campaign-cost",
+  "/guides/kickstarter-fees",
+  "/guides/kickstarter-for-beginners",
+  "/guides/kickstarter-for-existing-products",
+  "/guides/kickstarter-reward-pricing-physical-products",
+  "/guides/kickstarter-statistics-by-category",
+  "/guides/kickstarter-vs-gamefound",
+  "/guides/kickstarter-vs-indiegogo",
+  "/guides/manufacturing-quotes-before-kickstarter",
+  "/guides/pledge-managers-compared",
+  "/guides/tech-gadget-kickstarter-launch-guide",
+  "/guides/watch-fashion-accessories-kickstarter-guide",
+  "/guides/what-happens-after-indiegogo-is-funded",
+  "/guides/why-kickstarter-campaigns-fail",
+  "/guides/kickstarter-funding-goal",
+  "/guides/what-to-send-kickstarter-campaign-designer",
+]) datedPages.set(path, "2026-12-12");
+
 test("keeps visible review dates, schema dates and sitemap dates identical", async (t) => {
   const sitemap = await readFile(new URL("sitemap.xml", outputRoot), "utf8");
   const contentDates = await readFile(new URL("../app/content-dates.ts", import.meta.url), "utf8");
@@ -897,8 +953,10 @@ test("keeps the package prices consistent and launch services truthful", async (
     const nodes = schemaNodes(html);
     for (const node of nodes.filter(node => node["@type"] === "Service")) {
       if (path === "/campaign-design") {
-        assert.equal(node.offers.price, "2500");
-        assert.equal(node.offers.priceCurrency, "USD");
+        assert.deepEqual(node.offers.map(offer => [offer.name, offer.price, offer.priceCurrency]), [
+          ["Creator Launch", "2500", "USD"],
+          ["Founder Launch", "3500", "USD"],
+        ]);
       } else assert.equal(node.offers, undefined, path);
     }
   }
@@ -1015,4 +1073,51 @@ test("publishes a timezone-qualified profile date and usable guide worksheets", 
  }
  const funding=await readPage('/guides/board-game-kickstarter-funding-goal');
  assert.match(funding,/33,696/);assert.match(funding,/hypothetical example/);
+});
+
+test("keeps the home page immediately usable and offers an optional studio film", async () => {
+  const home = await readPage("/");
+  assert.doesNotMatch(home, /class="(?:gfr-gate|h-gate)|guildframe-studio\.mp4/i);
+  assert.match(home, /href="\/campaign-creative#studio-film"/);
+  for (const name of ["Creator Launch", "Founder Launch"]) {
+    assert.ok(home.includes('data-service-interest="' + name + ' package"'));
+  }
+  assert.ok(home.indexOf('id="pricing-title"') < home.indexOf('id="past-work"'));
+  const creative = await readPage("/campaign-creative");
+  const player = creative.match(/<section id="studio-film"[\s\S]*?<\/video>/)?.[0];
+  assert.ok(player);
+  assert.match(player, /preload="none"/);
+  assert.match(player, /controls/);
+  assert.doesNotMatch(player, /autoplay/i);
+  for (const asset of ["images/guildframe-studio.webp", "videos/guildframe-studio.mp4", "videos/guildframe-studio.vtt"]) {
+    assert.ok(player.includes("/" + asset));
+    await access(new URL(asset, outputRoot));
+  }
+});
+
+test("ships the practical tools, source tables and theme section with their pages", async () => {
+  const assets = [
+    ["/guides/kickstarter-referral-tags-tracking", "downloads/guides/kickstarter-referral-links.csv"],
+    ["/resources/kickstarter-tabletop-games-benchmark", "data/kickstarter-tabletop-calculations-2024.csv"],
+    ["/guides/kickstarter-statistics-by-category", "data/kickstarter-category-comparisons.csv"],
+    ["/shopify-theme-for-board-games", "downloads/shopify/README.md"],
+    ["/shopify-theme-for-board-games", "downloads/shopify/guildframe-game-facts.liquid"],
+  ];
+  for (const [path, asset] of assets) {
+    assert.ok((await readPage(path)).includes('/' + asset), path);
+    await access(new URL(asset, outputRoot));
+  }
+  const liquid = await readFile(new URL(assets.at(-1)[1], outputRoot), "utf8");
+  const schema = JSON.parse(liquid.split("{% schema %}")[1].split("{% endschema %}")[0]);
+  assert.ok(schema.presets.length);
+  assert.match(liquid, /product\.metafields\.tabletop/);
+  const shop = await readPage("/shopify-theme-for-board-games");
+  assert.match(shop, /data-analytics-event="game_facts_download"/);
+  assert.match(shop, /data-project-note="[^"]*\$49/);
+  const fees = await readPage("/guides/kickstarter-fees");
+  assert.match(fees, /role="group" aria-labelledby="fee-calculator"/);
+  assert.match(fees, /\$9,140\.00/);
+  const headers = await readFile(new URL("_headers", outputRoot), "utf8");
+  assert.match(headers, /https:\/\/guildframe\.pages\.dev\/\*\s+X-Robots-Tag: noindex/);
+  assert.doesNotMatch(headers, /https:\/\/guildframe\.com\/\*\s+X-Robots-Tag: noindex/);
 });

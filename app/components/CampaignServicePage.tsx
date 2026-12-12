@@ -158,6 +158,10 @@ export function CampaignServicePage({page}:{page:CampaignPage}){
     <div className="sv-together-copy">
      <p>{page.secondCopy}</p>
      <p>Send your project summary, artwork link, current campaign and target date. We’ll agree the deliverables, fees, review process and schedule before work starts.</p>
+     {isHub || isDesign ? <nav className="sv-inline-links" aria-label="Campaign case studies">
+      <Link className="w-link" href="/work/racebox">How the RaceBox team presented two GPS products</Link>
+      <Link className="w-link" href="/work/a-world-without-men">Inside a novel launch for A World Without Men</Link>
+     </nav> : null}
      {!isLaunch && !isProduct ? <div className="sv-beyond">
       <h3>Need help beyond the page?</h3>
       <p>Guildframe also handles prelaunch setup, email, paid advertising and live campaign support. You can keep an existing team in place and book the work you need.</p>
@@ -165,7 +169,8 @@ export function CampaignServicePage({page}:{page:CampaignPage}){
      </div> : null}
      {page.slug === "kickstarter-prelaunch-marketing" ? <nav className="sv-inline-links" aria-label="Prelaunch planning guides">
       <Link className="w-link" href="/guides/kickstarter-prelaunch-page-vs-landing-page">Platform page or your own landing page?</Link>
-      <Link className="w-link" href="/guides/board-game-kickstarter-marketing-plan">Build your launch marketing plan</Link>
+      <Link className="w-link" href="/guides/launchboom-alternatives">Compare LaunchBoom alternatives for prelaunch</Link>
+      <Link className="w-link" href="/guides/board-game-kickstarter-marketing-plan">Plan a board game launch</Link>
      </nav> : null}
     </div>
    </div>
@@ -177,12 +182,12 @@ export function CampaignServicePage({page}:{page:CampaignPage}){
      <div className="sv-tier-figure">
       <h2 id="design-price-title">{launchReady.name}: the strategy, the page and the video</h2>
       <p className="sv-price"><span className="sv-price-n">{launchReady.priceText}</span> <span className="sv-price-unit">USD per campaign</span></p>
-      <a className="w-btn w-btn--coral" href="#start-project" data-analytics-event="service_interest" data-analytics-label="Creator Launch" data-analytics-location="campaign-design pricing"><Roll>Plan my creator launch</Roll><Icon name="arrow"/></a>
+      <a className="w-btn w-btn--coral" href="#start-project" data-analytics-event="service_interest" data-service-interest={`${launchReady.name} package`} data-analytics-label="Creator Launch" data-analytics-location="campaign-design pricing"><Roll>Plan my creator launch</Roll><Icon name="arrow"/></a>
      </div>
      <div className="sv-tier-body">
       <p>One Kickstarter, Indiegogo or Gamefound campaign, from a locked strategy to a page and video ready to launch. {videoNote}</p>
       {launchReady.groups.map(group => <div className="sv-tier-group" key={group.title}><h3>{group.title}</h3><ul>{group.items.map(item => <li key={item}>{item}</li>)}</ul></div>)}
-      <p className="sv-tier-note">{brandToLaunch.name} is {brandToLaunch.priceText} and adds branding and a professional website. {outsideNote}</p>
+      <p className="sv-tier-note"><a className="w-link" href="#start-project" data-service-interest={`${brandToLaunch.name} package`} data-analytics-event="service_interest" data-analytics-label={brandToLaunch.name} data-analytics-location="campaign-design pricing">{brandToLaunch.name}</a> is {brandToLaunch.priceText} and adds branding and a professional website. {outsideNote}</p>
      </div>
     </article>
    </div>
@@ -212,7 +217,7 @@ export function CampaignServicePage({page}:{page:CampaignPage}){
      <p>{outsideNote}</p>
     </div>
     <div className="sv-package-list">
-     {packages.map((pack, index) => <a key={pack.slug} className={`sv-package${index ? " sv-package--full" : ""}`} href="#start-project" data-analytics-event="service_interest" data-analytics-label={pack.name} data-analytics-location={`${page.slug} packages`}>
+     {packages.map((pack, index) => <a key={pack.slug} className={`sv-package${index ? " sv-package--full" : ""}`} href="#start-project" data-analytics-event="service_interest" data-service-interest={`${pack.name} package`} data-analytics-label={pack.name} data-analytics-location={`${page.slug} packages`}>
       <span className="sv-package-name">{pack.name}</span>
       <span className="sv-package-price">{pack.priceText}</span>
       <span className="sv-package-copy">{pack.summary} Includes {pack.groups.map(group => group.title.toLowerCase()).join(", ").replace(/, ([^,]*)$/, " and $1")}.</span>
@@ -233,7 +238,7 @@ export function CampaignServicePage({page}:{page:CampaignPage}){
       <ResponsiveImage src={`/images/work/${item.image}.webp`} alt={item.alt} width={1400} height={788} loading="lazy" sizes="(max-width: 900px) calc(100vw - 32px), 30vw"/>
      </a>
      <div className="wk-mini-body">
-      <h3>{item.name}</h3>
+      <h3>{item.name === "RaceBox" ? <Link href="/work/racebox">{item.name}</Link> : item.name}</h3>
       <p className="wk-tags"><span className="w-dot">Client work</span></p>
       <p>{item.line}</p>
       {"role" in item ? <p className="wk-mini-role"><span>Umair’s contribution: </span>{item.role}</p> : null}
@@ -254,6 +259,7 @@ export function CampaignServicePage({page}:{page:CampaignPage}){
       <ResponsiveImage src={`/images/work/${booksSection.book.image}.webp`} alt={booksSection.book.alt} width={1400} height={788} loading="lazy" sizes="(max-width: 900px) calc(100vw - 48px), 40vw"/>
       <span className="sv-book-caption"><strong>{booksSection.book.name}</strong><span>{booksSection.book.result}</span><span className="w-link">View on Kickstarter<span className="gf-sr-only">, opens in a new tab</span></span></span>
      </a>
+     <p><Link className="w-link" href="/work/a-world-without-men">Read the A World Without Men case study</Link></p>
      <p>Writing a tabletop RPG book? See <Link className="w-link" href="/ttrpg-kickstarter-campaign-design">TTRPG Kickstarter campaign design</Link>.</p>
     </div>
    </div>

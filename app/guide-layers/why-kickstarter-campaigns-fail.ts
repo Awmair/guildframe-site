@@ -49,7 +49,7 @@ export const layer: GuideLayer = {
         "Numbers sink campaigns quietly, because a goal that looks fine on the page can hide a price backers won't pay or a budget that can't deliver.",
         "Backers pay months before they receive anything, so Stegmaier notes the price has to feel justified by what they get. A first game often feels expensive next to established titles, because a small print run costs more per copy.",
         "The goal has the opposite problem. Set it too low and you fund without enough money to make the game, and set it too high and you scare off people who would otherwise back.",
-        "Work the goal up from your smallest real print run, plus freight, fulfillment, fees and a buffer. Kickstarter takes a 5% fee from a funded project, and its payment processor takes 3% and $0.20 per pledge in the US on top.",
+        "Work the goal up from your smallest real print run, plus freight, fulfillment, fees and a buffer. Kickstarter takes a 5% fee from a funded project, and its payment processor takes 3% and $0.30 per US pledge of $10 or more. Below $10, US processing costs 5% plus $0.08 per pledge.",
         "Our guides to the [board game Kickstarter funding goal](/guides/board-game-kickstarter-funding-goal) and [reward pricing](/guides/board-game-kickstarter-reward-pricing) take you through both.",
       ],
       takeaway: "A Kickstarter funding goal is the least you need to deliver, never a sales target. Build it from the smallest print run plus freight, fulfillment, fees and a buffer.",

@@ -24,7 +24,7 @@ export const guide: LaunchGuide = {
     { label: "If my project is successfully funded, how do I receive my funds?", publisher: "Kickstarter Support", href: "https://help.kickstarter.com/hc/en-us/articles/360010120934-If-my-project-is-successfully-funded-how-do-I-receive-my-funds" },
     { label: "Why Kickstarter campaigns fail after funding, and how to avoid it (June 3, 2026)", publisher: "Kickstarter", href: "https://updates.kickstarter.com/why-kickstarter-campaigns-fail-after-funding-and-how-to-avoid-it/" },
     { label: "How do I add late pledges to my project?", publisher: "Kickstarter Support", href: "https://help.kickstarter.com/en-us/articles/16236699-how-do-i-add-late-pledges-to-my-project" },
-    { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees" },
+    { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees?country=US" },
     { label: "RaceBox: The Ultimate Drag Meter and Lap Timer", publisher: "Kickstarter", href: "https://www.kickstarter.com/projects/racebox/the-ultimate-drag-meter-and-lap-timer" },
     { label: "RaceBox Micro: DIY GPS Data for the Driven", publisher: "Kickstarter", href: "https://www.kickstarter.com/projects/racebox/racebox-micro" },
   ],
@@ -137,7 +137,7 @@ export const guide: LaunchGuide = {
       paragraphs: [
         "Past buyers deserve a thank you, but a public loyalty tier confuses new visitors. Kickstarter's Secret Rewards solve this: each one has its own private link, and only logged in backers with the link can see and pledge to it.",
         "Secret Rewards work for tiers and add ons, but only while the campaign is live. They can't be added to late pledges or the Kickstarter Pledge Manager, so plan the past buyer offer for the campaign itself.",
-        "Example: version one sold at $45 and version two will retail at $69. The table shows one way to tier it, with fees on Kickstarter's US rates of 5% plus 3% and $0.20 a pledge.",
+        "Example: version one sold at $45 and version two will retail at $69. The table shows one way to tier it, with fees on Kickstarter's US rates of 5% plus 3% and $0.30 a pledge.",
       ],
       source: 6,
       visual: {
@@ -154,10 +154,10 @@ export const guide: LaunchGuide = {
         headers: ["Tier", "Who sees it", "Example price", "Fees on a US pledge"],
         rows: [
           ["Retail price after launch", "Your store", "$69", "Not a pledge"],
-          ["Kickstarter price", "Everyone", "$55", "$4.60"],
-          ["Early bird", "Everyone, capped", "$49", "$4.12"],
-          ["Past buyer reward", "Secret link only", "$47", "$3.96"],
-          ["Version one add on", "Everyone", "$25", "$2.20"],
+          ["Kickstarter price", "Everyone", "$55", "$4.70"],
+          ["Early bird", "Everyone, capped", "$49", "$4.22"],
+          ["Past buyer reward", "Secret link only", "$47", "$4.06"],
+          ["Version one add on", "Everyone", "$25", "$2.30"],
         ],
       },
       takeaway: "Price the past buyer offer just below the early bird and send it through a Secret Reward link, so loyalty is rewarded without crowding the public page.",

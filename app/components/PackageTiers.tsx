@@ -21,7 +21,7 @@ export function PackageTiers({ location }: { location: string }) {
           ))}
         </div>
         <div className="h-tier-actions">
-          <a className={`w-btn ${wide ? "w-btn--coral" : "w-btn--ink"}`} href="#start-project" data-analytics-event="service_interest" data-analytics-label={pack.name} data-analytics-location={location}><Roll>{wide ? "Plan my founder launch" : "Plan my creator launch"}</Roll><Icon name="arrow" /></a>
+          <a className={`w-btn ${wide ? "w-btn--coral" : "w-btn--ink"}`} href="#start-project" data-analytics-event="service_interest" data-service-interest={`${pack.name} package`} data-analytics-label={pack.name} data-analytics-location={location}><Roll>{wide ? "Plan my founder launch" : "Plan my creator launch"}</Roll><Icon name="arrow" /></a>
         </div>
       </article>
     );

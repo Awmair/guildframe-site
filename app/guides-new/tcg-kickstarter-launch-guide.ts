@@ -17,7 +17,7 @@ export const guide: LaunchGuide = {
   sources: [
     source("Cyberpunk TCG becomes the most funded game in crowdfunding history (March 31, 2026)", "Kickstarter", "https://updates.kickstarter.com/cyberpunk-tcg-becomes-the-most-funded-game-in-crowdfunding-history/"),
     source("Trading card game and collectible card game FAQ", "PrintNinja", "https://printninja.com/create-your-own-trading-card-game"),
-    source("Card randomization for custom booster packs", "QP Market Network", "https://www.qpmarketnetwork.com/card-randomization"),
+    source("Card randomization for custom booster packs", "QP Market Network", "https://partner.qpmarketnetwork.com/custom-booster-packs-with-randomization/"),
     source("Can I pledge to a single project more than once?", "Kickstarter", "https://help.kickstarter.com/en-us/articles/16236762-can-i-pledge-to-a-single-project-more-than-once"),
     source("How do I add rewards to my project?", "Kickstarter", "https://help.kickstarter.com/en-us/articles/16236688-how-do-i-add-rewards-to-my-project"),
     source("Backer self serve add ons (August 20, 2026)", "Kickstarter", "https://start.kickstarter.com/kickstarter-release-notes/backer-self-serve-add-ons"),

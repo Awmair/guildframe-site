@@ -1,38 +1,40 @@
+import { contentDates } from "../content-dates";
 import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: "2026-12-02",
+  updated: contentDates.comparisonGuides,
   slug: "kickstarter-vs-gamefound",
   title: "Kickstarter vs Gamefound for Board Games in 2026",
-  seoTitle: "Kickstarter vs Gamefound: Which to Use in 2026",
-  description: "Kickstarter vs Gamefound in 2026: both take 5%, so compare audience, pledge managers, Adfound or your own ads, and which platform fits your board game.",
+  seoTitle: "Kickstarter vs Gamefound for Board Games",
+  description: "Compare Kickstarter and Gamefound fees on a $10,000 board game launch, then choose a platform based on your backers, ads and pledge manager.",
   tag: "Platform planning",
   servicePath: "/gamefound-launch-services",
   serviceLabel: "Gamefound launch services for tabletop creators",
-  answer: "Both platforms take a 5% platform fee, so fees rarely decide it. Pick Kickstarter when your audience reaches beyond hobby gaming or you run your own ads. Pick Gamefound when you sell to tabletop regulars and want stretch goals, late pledges, a pledge manager and ads in one system.",
+  answer: "For a first board game with a broad audience, start with Kickstarter. If your players already back tabletop campaigns on Gamefound, its built-in late pledges, ads and pledge manager can simplify a repeat launch. Both charge 5% plus processing on a successful campaign.",
   relatedSlugs: ["kickstarter-vs-gamefound-campaign-page-design", "gamefound-launch-page-checklist", "pledge-managers-compared", "kickstarter-advertising-budget-board-games", "kickstarter-vs-indiegogo", "kickstarter-fees", "board-game-kickstarter-gameplay-rulebook"],
   sources: [
-    { label: "Kickstarter fees and payment processing", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236674-what-are-the-fees" },
+    { label: "Kickstarter fees for US creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees?country=US" },
     { label: "Fees for projects funded on Gamefound", publisher: "Gamefound", href: "https://help.gamefound.com/article/284-fees-for-projects-funded-on-gamefound" },
     { label: "Adfound fees and billing", publisher: "Gamefound", href: "https://help.gamefound.com/article/415-adfound-fees-and-billing" },
     { label: "Kickstarter and Jellop", publisher: "Kickstarter", href: "https://updates.kickstarter.com/kickstarter-and-jellop-2/" },
     { label: "Gamefound acquires Indiegogo", publisher: "PR Newswire", href: "https://www.prnewswire.com/news-releases/gamefound-acquires-indiegogo-a-groundbreaking-leap-forward-for-global-creativity-and-creator-empowerment-302511967.html" },
     { label: "Pledge manager and Late Pledge for external campaigns", publisher: "Gamefound", href: "https://help.gamefound.com/article/299-getting-started-with-pledge-manager-and-late-pledge-for-imported-projects" },
+    { label: "Kickstarter fees and payment processing", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236674-what-are-the-fees" },
   ],
   sections: [
     {
       id: "short-answer",
-      title: "Gamefound vs Kickstarter: the short answer",
+      title: "Gamefound and Kickstarter at a glance",
       paragraphs: [
         "Your own audience matters more than the platform you pick. Kickstarter and Gamefound both take 5% of the money you collect, so the choice rests on who your backers are and how you want to run the months after funding.",
         "Kickstarter is a general crowdfunding site, so your game sits beside books, films and gadgets, and people browsing for those can find it too. Gamefound is built for tabletop. Stretch goals, a Late Pledge stage, a pledge manager and its own ad service all live in one system.",
-        "We build campaign pages, prelaunch email and paid ads for both platforms, so this guide is about fit rather than loyalty. Start from your backers, then let the platform follow.",
+        "Guildframe sells launch services for both platforms. Our recommendations below use published fees and two hypothetical launches.",
       ],
       table: {
         headers: ["Question", "Kickstarter", "Gamefound"],
         rows: [
-          ["Platform fee", "5% plus processing (US: 3% + $0.20 per pledge)", "5% plus processing per transaction"],
+          ["Platform fee", "5% plus US processing of 3% + $0.30 for pledges of $10 or more", "5% plus processing per transaction"],
           ["Who browses it", "A wide site where books, films and gadgets sit beside games", "Tabletop players by design"],
           ["After the campaign", "Late Pledges and Kickstarter's own Pledge Manager", "Late Pledge stage and pledge manager in the same system"],
           ["Paid ads", "Your own Meta ads or an agency such as Jellop", "Adfound, Gamefound's ad service, or your own ads"],
@@ -41,24 +43,39 @@ export const guide: LaunchGuide = {
       },
     },
     {
-      id: "fees",
-      title: "Fees are almost the same, so look at the extras",
+      id: "launch-examples",
+      title: "Where would your players back the game?",
       paragraphs: [
-        "Fees are the first thing most creators compare, and the headline numbers are nearly identical. Kickstarter collects a 5% fee on the funds you raise, and its payment processor charges 3% and $0.20 per pledge on top in the US.",
-        "Gamefound also takes 5% of the collected amount, plus a payment processing fee on each transaction. Its pledge manager charges nothing for managing pledges you already raised. On new payments collected there, it takes 5% plus processing of 3% and 0.2 per transaction in your project currency, which Gamefound gives as $0.2 when the project currency is dollars.",
+        "Ask your playtesters which platform they used for their last pledge. Give them four choices, Kickstarter, Gamefound, another site or no previous pledge. Count replies separately from people who did not respond.",
+        "Use the answers to challenge your first choice. A family game can have an audience of experienced hobby backers. An expansion can attract people who bought the base game in a shop and have never pledged online.",
+      ],
+      table: {
+        headers: ["Example launch", "Starting choice", "What could change it"],
+        rows: [
+          ["First family card game with readers from a parenting newsletter", "Kickstarter, if readers already back books and games there", "If most replies say Gamefound, test the draft with those players before deciding."],
+          ["Expansion with miniatures and several language editions", "Gamefound, if you can reach returning players there", "If most owners backed the original on Kickstarter, try a returning-backer reward there and check the order export."],
+        ],
+      },
+      takeaway: "If most respondents have never backed a project, ask three of them to find their reward, shipping estimate and payment date on a preview. Use the version they understand.",
+    },
+    {
+      id: "fees",
+      title: "How much do you keep from $10,000?",
+      paragraphs: [
+        "Suppose 100 backers each pay $100. On a US Kickstarter, subtract a $500 platform fee and $330 in payment processing to leave $9,170. Each payment costs 3% plus $0.30 to process. For pledges below $10 the rate changes to 5% plus $0.08. Try the [Kickstarter fee calculator](/guides/kickstarter-fees#fee-calculator) with your own rewards.",
+        "Gamefound's published example uses the same $10,000 and 100 transactions. Its $500 platform fee and $320 processing charge leave $9,180. That $10 difference is small enough for one lost $100 pledge to outweigh it. Both examples assume all payments clear, with no refunds or ad costs.",
         "Kickstarter's own Pledge Manager uses the same fees as a successful project. That means 5% on all funds except taxes, with card processing charged on the full payment, tax included.",
-        "So the real money differences sit elsewhere, in ad service fees and in how much you sell after the campaign. Model those with your own reward prices before you call either platform cheaper.",
+        "Gamefound charges nothing to manage existing pledges from a Gamefound campaign. Additional payments in its pledge manager cost 5% plus processing of 3% and 0.2 per transaction in project currency. Compare the fees on extra sales and the cost of running ads before choosing.",
       ],
       visual: {
         kind: "stats",
-        title: "Both platforms take the same 5% platform fee",
+        title: "Payouts on 100 payments of $100",
         stats: [
-          { value: "5%", label: "Kickstarter platform fee", note: "On funds collected, plus US processing of 3% + $0.20 per pledge" },
-          { value: "5%", label: "Gamefound platform fee", note: "On the collected amount, plus processing per transaction" },
-          { value: "5%", label: "Kickstarter Pledge Manager", note: "On all funds except taxes, plus processing" },
-          { value: "5% + 3%", label: "Gamefound pledge manager", note: "On new payments only, plus 0.2 per transaction in project currency" },
+          { value: "$9,170", label: "US Kickstarter payout", note: "$500 platform fee and $330 processing" },
+          { value: "$9,180", label: "Gamefound payout", note: "$500 platform fee and $320 processing" },
+          { value: "$10", label: "Difference", note: "Before advertising, production and delivery" },
         ],
-        source: "Kickstarter and Gamefound fee pages, checked November 25, 2026",
+        source: "Kickstarter US and Gamefound fee pages, checked December 12, 2026",
       },
       source: 0,
     },
@@ -92,6 +109,7 @@ export const guide: LaunchGuide = {
         "Adfound is Gamefound's ad service, and its fee is a share of the revenue attributed to your ads. A dedicated campaign costs nothing in the Upcoming phase and 5% during crowdfunding, Late Pledge and pledge manager. Catalog campaigns cost 15%.",
         "Adfound measures Meta results on a seven day click and one day view window, and it sets the final fee seven days after the campaign ends. That window decides how much revenue counts as ad driven, so read it before you compare percentages.",
         "On Kickstarter, the ad partner is Jellop, an outside agency Kickstarter works with to run digital ad campaigns. Kickstarter says Jellop charges a percentage of revenue directly attributable to its work, with no upfront or setup fees. It also says Jellop suits experienced creators raising over $20,000, with a strong video and an average order of $100 or more.",
+        "For a shortlist of providers, compare [five Jellop alternatives](/guides/jellop-alternatives) and ask each who gets credit if someone clicks an ad and then pledges from your email.",
         "Running your own Meta ads means you pay the ad spend and do the work, but you keep the ad account, the audiences and every lesson from the creative tests. That's the route we run for clients, with spend limits you approve and reporting you can check yourself.",
       ],
       table: {

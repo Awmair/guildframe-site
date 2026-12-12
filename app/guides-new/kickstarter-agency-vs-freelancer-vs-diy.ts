@@ -19,7 +19,7 @@ export const guide: LaunchGuide = {
   servicePath: "/campaign-design",
   serviceLabel: "Kickstarter campaign design for products, games and books",
   sources: [
-    { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees" },
+    { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees?country=US" },
     { label: "Guildframe packages and prices", publisher: "Guildframe", href: "/buy" },
     { label: "Kickstarter consultants for board games", publisher: "Hero Time", href: "https://herotime1.com/academy/marketing/kickstarter-consultants/" },
   ],
@@ -161,7 +161,7 @@ export const guide: LaunchGuide = {
       title: "You can mix the options",
       paragraphs: [
         "Plenty of creators run their own prelaunch emails and hire for the page, or build the page themselves and hire a freelancer for the video. Hero Time's consultant list puts independent crowdfunding consultants at about $20 to $75 an hour, which suits a creator who wants advice while doing the work.",
-        "Whatever you pick, Kickstarter's fee is the same: 5% of the funds raised, plus payment processing of 3% and $0.20 per pledge for a US project, charged only if you fund.",
+        "Whatever you pick, Kickstarter's fee is the same: 5% of the funds raised, plus payment processing of 3% and $0.30 per pledge of $10 or more on a US project, charged only if you fund.",
       ],
       takeaway: "Mix DIY, freelancers and a studio as your budget allows. Kickstarter's 5% fee and processing apply either way.",
       source: 2,

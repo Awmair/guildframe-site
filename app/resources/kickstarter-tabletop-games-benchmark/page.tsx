@@ -14,6 +14,8 @@ import { absoluteUrl, pageMetadata } from "../../site-config";
 const benchmarkPath = "/resources/kickstarter-tabletop-games-benchmark";
 const benchmarkCsvPath = "/data/kickstarter-tabletop-games-benchmark-2024.csv";
 
+const calculationCsvPath = "/data/kickstarter-tabletop-calculations-2024.csv";
+
 export const metadata = pageMetadata({
   title: "Highest Funded Tabletop Kickstarters of 2024",
   description:
@@ -40,7 +42,7 @@ const faqs = [
   {
     question: "How much did the ten highest funded tabletop Kickstarters raise?",
     answer:
-      "At least $41.1 million combined, using Kickstarter's rounded figures. That is at least 18.7% of the $220 million pledged to all successful tabletop campaigns in 2024, from 232,773 backer counts.",
+      "The published funding floors sum to $41.1 million across 232,773 backer counts. That sum is about 18.7% of the reported $220 million pledged to successful tabletop campaigns in 2024.",
   },
   {
     question: "How many tabletop game projects launched on Kickstarter in 2024?",
@@ -51,6 +53,10 @@ const faqs = [
     question: "How much did successful tabletop campaigns raise in 2024?",
     answer:
       "Kickstarter reported $220 million pledged to successful tabletop game campaigns in 2024. Dividing that total by 5,314 successful projects gives a simple mean of approximately $41,400 per successful project, although the distribution is highly uneven.",
+  },
+  {
+    question: "How much did successful tabletop Kickstarters outside the top ten raise on average?",
+    answer: "Holding the reported $220 million total fixed and subtracting the ten funding floors leaves at most $178.9 million across 5,304 projects. That works out to about $33,730 per project at the upper end. The reported total is rounded, so this is a sensitivity check.",
   },
   {
     question: "Can I use this dataset in an article or presentation?",
@@ -89,12 +95,17 @@ export default function KickstarterTabletopGamesBenchmarkPage() {
           "Top campaign backer counts",
         ],
         isBasedOn: "https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/",
-        distribution: {
+        distribution: [{
           "@type": "DataDownload",
           encodingFormat: "text/csv",
           contentUrl: absoluteUrl(benchmarkCsvPath),
           name: "2024 tabletop Kickstarter benchmark CSV",
-        },
+        }, {
+          "@type": "DataDownload",
+          encodingFormat: "text/csv",
+          contentUrl: absoluteUrl(calculationCsvPath),
+          name: "2024 tabletop funding calculations and source inputs",
+        }],
       }}
     />
     <SeoArticlePage
@@ -126,6 +137,7 @@ export default function KickstarterTabletopGamesBenchmarkPage() {
       ]}
       toc={[
         { id: "findings", label: "Top line findings" },
+        { id: "outside-ten", label: "Excluding the top ten" },
         { id: "headline-data", label: "Headline data" },
         { id: "derived", label: "Derived benchmarks" },
         { id: "top-campaigns", label: "Top campaigns" },
@@ -143,16 +155,16 @@ export default function KickstarterTabletopGamesBenchmarkPage() {
         and the ratios are our arithmetic on those published totals.
       </p>
       <ul>
-        <li><strong>One campaign set the pace.</strong> Cosmere RPG raised more than $15.1 million, more than the next three campaigns combined.</li>
-        <li><strong>The top ten took a large share.</strong> The ten highest funded campaigns raised at least $41.1 million, at least 18.7% of all money pledged to successful tabletop projects.</li>
+        <li><strong>One campaign set the pace.</strong> Cosmere RPG had a published funding floor of $15.1 million. The next three floors add up to $13.1 million.</li>
+        <li><strong>The top ten took a large share.</strong> The ten funding floors total $41.1 million, about 18.7% of the reported $220 million pledged to successful tabletop projects.</li>
         <li><strong>Most projects funded.</strong> 5,314 of 6,646 tabletop launches succeeded, an 80% success rate and Kickstarter&apos;s highest in 15 years.</li>
-        <li><strong>Big crowds and big pledges are different routes.</strong> Twisted Cryptids drew the second largest crowd at 33,210 backers, while Altered TCG raised more per backer than any other top ten campaign.</li>
-        <li><strong>The average hides the spread.</strong> The simple mean is about $41,400 per successful project, but Kickstarter did not publish a median, so a typical campaign is likely far smaller.</li>
+        <li><strong>Big crowds and big pledges are different routes.</strong> Twisted Cryptids drew the second largest crowd at 33,210 backers, while Altered TCG had the highest published funding floor per backer.</li>
+        <li><strong>The average hides the spread.</strong> The simple mean is about $41,400 per successful project, but this release gives no median. The ten leaders alone shift the mean by thousands of dollars.</li>
       </ul>
       <GuideVisual
         data={{
           kind: "bars",
-          title: "Cosmere RPG raised more than the next three campaigns combined",
+          title: "Published funding floors for the ten largest tabletop campaigns",
           bars: [
             { label: "Cosmere RPG", value: 15.1, display: "$15.1M+", highlight: true },
             { label: "Altered TCG", value: 6.7, display: "$6.7M+" },
@@ -170,14 +182,44 @@ export default function KickstarterTabletopGamesBenchmarkPage() {
         }}
       />
 
+      <h2 id="outside-ten">What happens to the average without the top ten?</h2>
+      <p>
+        Just ten of the 5,314 funded games made up 0.19% of successful projects.
+        Take their published minimum amounts out of the total and the average
+        drops from about $41,400 to at most about $33,730. Both figures use the
+        same $220 million total from <a href="https://updates.kickstarter.com/kickstarter-biggest-platform-for-games/">Kickstarter’s February 5, 2025 report</a>.
+      </p>
+      <ArticleTable
+        caption="Guildframe calculation with the published 2024 funding total held fixed"
+        headers={["Step", "Calculation", "Result"]}
+        rows={[
+          ["Remove ten campaigns", "5,314 minus 10", "5,304 funded games"],
+          ["Subtract the ten funding floors", "$220 million minus $41.1 million", "At most $178.9 million left"],
+          ["Divide by the remaining count", "$178.9 million divided by 5,304", "About $33,730 at the upper end"],
+        ]}
+      />
+      <p>
+        Kickstarter rounded the category total and marked each leading campaign amount with a plus sign.
+        The actual top ten took more than the figures used here, so holding the total fixed leaves less
+        for the other games. This calculation cannot tell a first creator the median or isolate debut campaigns.
+        <a href={calculationCsvPath} download> Download the numbers and formulas (CSV)</a>.
+      </p>
+      <p>
+        Suppose your game needs $12,000 to ship and each pledge contributes $30 after variable costs.
+        You need 400 pledges. If that contribution falls to $24, you need 500. Use the
+        <Link href="/guides/board-game-kickstarter-funding-goal"> funding goal worksheet</Link> to test your own costs,
+        then study <Link href="/guides/kickstarter-campaign-examples#cryptic-explorers">how Cryptic Explorers explained the game</Link> to potential backers.
+        For books and other projects, see the <Link href="/guides/kickstarter-statistics-by-category">category comparison</Link>.
+      </p>
+
       <ArticleDefinition term="Benchmark scope">
         This reference summarizes Kickstarter&apos;s published 2024 tabletop games
         totals and derives a small set of reproducible ratios. It measures campaign
         funding activity, not fulfillment quality, profitability or store revenue.
       </ArticleDefinition>
 
-      <ArticleCallout><strong>Source review: {formatContentDate(contentDates.kickstarterTabletopBenchmark)}.</strong> These figures cover 2024. Kickstarter published them in February 2025. Its <a href="https://updates.kickstarter.com/a-year-in-review-2025-kickstarter-highlights/">2025 Highlights</a> article does not supply the same annual tabletop totals. We have kept the historical year rather than presenting these numbers as 2025 or 2026 data.</ArticleCallout>
-      <aside className="article-next-step"><h2>Use the benchmark to frame questions, not forecast your funding.</h2><p>The published success rate does not give the probability that your own game will fund. The mean also combines campaigns with very different audiences, rewards and costs. Build your <Link href="/guides/board-game-kickstarter-marketing-plan">launch plan</Link> and <Link href="/guides/kickstarter-advertising-budget-board-games">advertising budget</Link> from your actual offer and economics.</p><p>If you need help preparing those stages, see <Link href="/kickstarter-launch-services">Guildframe&apos;s tabletop launch services</Link> and the <Link href="/work">campaign creative case studies</Link>.</p></aside>
+      <ArticleCallout><strong>Sources checked {formatContentDate(contentDates.kickstarterTabletopBenchmark)}.</strong> These figures cover 2024. Kickstarter published them in February 2025. Its <a href="https://updates.kickstarter.com/a-year-in-review-2025-kickstarter-highlights/">2025 Highlights</a> article does not supply the same annual tabletop totals. We have kept the historical year rather than presenting these numbers as 2025 or 2026 data.</ArticleCallout>
+      <aside className="article-next-step"><h2>How many backers would cover your costs?</h2><p>The published success rate does not give the probability that your own game will fund. The mean also combines campaigns with very different audiences, rewards and costs. Build your <Link href="/guides/board-game-kickstarter-marketing-plan">launch plan</Link> and <Link href="/guides/kickstarter-advertising-budget-board-games">advertising budget</Link> from your actual offer and economics.</p><p>If you need help preparing those stages, see <Link href="/kickstarter-launch-services">Guildframe&apos;s tabletop launch services</Link> and the <Link href="/work">campaign creative case studies</Link>.</p></aside>
       <h2 id="headline-data">Headline tabletop Kickstarter data</h2>
       <ArticleStatGrid
         stats={[
@@ -203,9 +245,9 @@ export default function KickstarterTabletopGamesBenchmarkPage() {
           ["Calculated success rate", "5,314 / 6,646", "79.96%", "Consistent with Kickstarter's rounded 80%"],
           ["Projects not successfully funded", "6,646 - 5,314", "1,332", "About one in five reported launches"],
           ["Simple mean pledged per success", "$220M / 5,314", "About $41,400", "Not a median and strongly affected by large campaigns"],
-          ["Top 10 funding lower bound", "Sum of published rounded figures", "At least $41.1M", "At least 18.7% of the successful tabletop total"],
+          ["Top 10 funding lower bound", "Sum of published rounded figures", "At least $41.1M", "About 18.7% using the published $220 million total"],
           ["Top 10 published backers", "Sum of reported backer counts", "232,773", "Counts are campaign level, not unique people"],
-          ["Top 10 pledged per backer", "$41.1M / 232,773", "At least about $177", "A lower bound because the funding figures are rounded down"],
+          ["Top 10 pledged per backer", "$41.1M / 232,773", "About $177", "Calculated from the ten reported funding floors"],
         ]}
       />
       <ArticleCallout>
@@ -239,20 +281,20 @@ export default function KickstarterTabletopGamesBenchmarkPage() {
       <GuideVisual
         data={{
           kind: "bars",
-          title: "Altered TCG backers pledged the most per person, about $447",
+          title: "Published funding floors per backer, rounded to the nearest dollar",
           bars: [
-            { label: "Altered TCG", value: 447, display: "$447+", highlight: true },
-            { label: "Cosmere RPG", value: 274, display: "$274+" },
-            { label: "Discworld RPG", value: 174, display: "$174+" },
-            { label: "Trench Crusade", value: 164, display: "$164+" },
-            { label: "Terraria: The Board Game", value: 131, display: "$131+" },
-            { label: "Thunder Road Vendetta: Carnival of Chaos", value: 119, display: "$119+" },
-            { label: "Return To The 7th Citadel", value: 112, display: "$112+" },
-            { label: "DC20", value: 106, display: "$106+" },
-            { label: "Twisted Cryptids", value: 93, display: "$93+" },
-            { label: "Root: The Homeland Expansion", value: 87, display: "$87+" },
+            { label: "Altered TCG", value: 447, display: "$447", highlight: true },
+            { label: "Cosmere RPG", value: 274, display: "$274" },
+            { label: "Discworld RPG", value: 174, display: "$174" },
+            { label: "Trench Crusade", value: 164, display: "$164" },
+            { label: "Terraria: The Board Game", value: 131, display: "$131" },
+            { label: "Thunder Road Vendetta: Carnival of Chaos", value: 119, display: "$119" },
+            { label: "Return To The 7th Citadel", value: 112, display: "$112" },
+            { label: "DC20", value: 106, display: "$106" },
+            { label: "Twisted Cryptids", value: 93, display: "$93" },
+            { label: "Root: The Homeland Expansion", value: 87, display: "$87" },
           ],
-          caption: "Our calculation: published funding divided by published backers, rounded to the nearest dollar. Each figure is a lower bound because the funding totals were rounded down.",
+          caption: "Guildframe divided each published minimum by the campaign backer count. The chart rounds to whole dollars, so the displayed numbers are approximations.",
           source: "Kickstarter 2024 games retrospective, Guildframe calculation",
         }}
       />
@@ -299,14 +341,15 @@ export default function KickstarterTabletopGamesBenchmarkPage() {
 
       <h2 id="download">Download the benchmark data</h2>
       <p>
-        The campaign level table is available as a clean CSV for analysis,
-        attribution and reuse. Preserve the original Kickstarter source when
-        publishing derived work.
+        The first file has ten campaign records. The second contains the calculations, assumptions and original source for each figure. Cite Kickstarter for the inputs and Guildframe for the calculations.
       </p>
       <p>
         <a href={benchmarkCsvPath} download>
           Download the 2024 tabletop Kickstarter benchmark CSV
         </a>
+      </p>
+      <p>
+        <a href={calculationCsvPath} download>Download the calculation table (CSV)</a>
       </p>
     </SeoArticlePage>
     </>

@@ -1,8 +1,9 @@
+import { contentDates } from "../content-dates";
 import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-26",
-  updated: "2026-11-26",
+  updated: contentDates.feeReview,
   slug: "crowdfunding-glossary",
   title: "Crowdfunding Glossary: 72 Kickstarter Terms in Plain Words",
   seoTitle: "Crowdfunding Glossary: Kickstarter Terms Explained",
@@ -17,7 +18,7 @@ export const guide: LaunchGuide = {
     { label: "My project is awaiting review. How does this work?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236415-my-project-is-awaiting-review-how-does-this-work" },
     { label: "What is the maximum project duration?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236742-what-is-the-maximum-project-duration" },
     { label: "What are the rules for hardware and product design projects?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236428-what-are-the-rules-for-hardware-and-product-design-projects" },
-    { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees" },
+    { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees?country=US" },
     { label: "Pledge Over Time FAQ", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236386-pledge-over-time-faq" },
     { label: "If my project is successfully funded, how do I receive my funds?", publisher: "Kickstarter", href: "https://help.kickstarter.com/hc/en-us/articles/360010120934-If-my-project-is-successfully-funded-how-do-I-receive-my-funds" },
     { label: "What happens when there is a problem with one of my backer's pledges?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236454-what-happens-when-there-is-a-problem-with-one-of-my-backer-s-pledges" },
@@ -27,7 +28,7 @@ export const guide: LaunchGuide = {
     { label: "What is a Superbacker?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236775-what-is-a-superbacker" },
     { label: "How can my project get featured or selected as a Project We Love?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236466-how-can-my-project-get-featured-or-selected-as-a-project-we-love" },
     { label: "How do I customize my Spotlight page?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236633-how-do-i-customize-my-spotlight-page" },
-    { label: "Indiegogo's acquisition by Gamefound", publisher: "Indiegogo", href: "https://support.indiegogo.com/hc/en-us/articles/39600950083988-Indiegogo-s-Acquisition-by-Gamefound" },
+    { label: "Indiegogo's acquisition by Gamefound", publisher: "Gamefound", href: "https://gamefound.com/en/blog/post/gamefound-acquires-indiegogo" },
     { label: "What changed with the Platform Upgrade?", publisher: "Indiegogo", href: "https://help.indiegogo.com/article/645-what-changed-with-the-platform-upgrade" },
     { label: "Fees for projects funded on Gamefound", publisher: "Gamefound", href: "https://help.gamefound.com/article/284-fees-for-projects-funded-on-gamefound" },
     { label: "The ABCs of Crowdfunding (November 2024)", publisher: "Kickstarter", href: "https://updates.kickstarter.com/the-abcs-of-crowdfunding/" },
@@ -68,7 +69,7 @@ export const guide: LaunchGuide = {
           ["Gamefound", "A crowdfunding platform and pledge manager that started with tabletop projects. It acquired Indiegogo on July 22, 2025."],
           ["Indiegogo", "A crowdfunding platform owned by Gamefound since July 2025. Since its platform upgrade on October 16, 2025, new campaigns run on Gamefound technology."],
           ["All or nothing", "Backers are charged only if your project reaches its goal by the deadline. If it falls short, no money changes hands and no fees are taken."],
-          ["Fixed funding", "Indiegogo's name for a goal you must reach to collect the money. It is now the only option for new Indiegogo campaigns."],
+          ["Fixed funding", "Indiegogo's name for a goal you must reach to collect the money. Express campaigns for ready stock have no funding goal."],
           ["Flexible funding", "An older Indiegogo option that let creators keep pledges without reaching the goal. It is no longer available for new campaigns."],
           ["Creator", "The person or team who runs the project and is responsible for delivering every reward."],
           ["Backer", "A person who pledges money to a project, usually in return for a reward."],
@@ -157,8 +158,8 @@ export const guide: LaunchGuide = {
         rows: [
           ["Pledge", "The amount a backer commits to a project. On Kickstarter it is only charged if the project funds."],
           ["Platform fee", "Kickstarter's share of a funded project: 5% of the total funds raised. Gamefound and Indiegogo also charge 5%."],
-          ["Payment processing fee", "The charge for handling each payment. For a US Kickstarter project it is 3% plus $0.20 per pledge."],
-          ["Micropledge", "A pledge under $10. Kickstarter processes these at a discounted 5% plus $0.05 per pledge."],
+          ["Payment processing fee", "The charge for handling each payment. For a US Kickstarter project it is 3% plus $0.30 per pledge."],
+          ["Micropledge", "A pledge under $10. Kickstarter processes these at a discounted 5% plus $0.08 per pledge."],
           ["Average pledge", "Total pledged divided by the number of backers. It is the number that turns a backer count into a funding total."],
           ["Overfunding", "Raising more than your funding goal. Extra money helps, but every extra reward also costs you to make and ship."],
           ["Pledge Over Time", "A Kickstarter option that lets backers split a pledge into 3 equal payments with no interest. You switch it on before launch, and US dollar pledges must be at least $125."],
@@ -179,11 +180,11 @@ export const guide: LaunchGuide = {
         title: "Example: where a $40 pledge goes on a US Kickstarter project",
         total: "Example: one $40 pledge on a funded US project",
         parts: [
-          { label: "Kept for production and shipping", share: 36.6, display: "$36.60" },
+          { label: "Kept for production and shipping", share: 36.5, display: "$36.50" },
           { label: "Platform fee (5%)", share: 2, display: "$2.00" },
-          { label: "Payment processing (3% plus $0.20)", share: 1.4, display: "$1.40" },
+          { label: "Payment processing (3% plus $0.30)", share: 1.5, display: "$1.50" },
         ],
-        caption: "Illustrative example using Kickstarter's published US fee rates, checked November 26, 2026.",
+        caption: "Illustrative example using Kickstarter's published US fee rates, checked December 12, 2026.",
         source: "Kickstarter fee page",
       },
       takeaway: "Kickstarter fees come to 5% plus payment processing, and the payout lands 14 days after the deadline plus 3 to 14 business days, so plan cash flow around both.",
@@ -324,7 +325,7 @@ export const guide: LaunchGuide = {
           ["What backers receive", "Rewards", "Rewards (formerly perks)", "Rewards"],
           ["Orders after the campaign", "Late pledges", "Late Pledge (formerly InDemand)", "Late pledges"],
           ["Platform fee", "5% of funds raised", "5% flat", "5% of the collected amount"],
-          ["Payment processing", "3% plus $0.20 per pledge (US)", "3% plus 0.20 per transaction", "A fee per transaction; check the Gamefound fee page"],
+          ["Payment processing", "3% plus $0.30 per pledge (US)", "3% plus 0.20 per transaction", "A fee per transaction; check the Gamefound fee page"],
         ],
       },
       list: [

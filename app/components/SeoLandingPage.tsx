@@ -34,7 +34,7 @@ export type LandingPageContent = {
   heroLink?: { label: string; href: string };
 };
 
-export function SeoLandingPage({ content }: { content: LandingPageContent }) {
+export function SeoLandingPage({ content, children }: { content: LandingPageContent; children?: React.ReactNode }) {
   const heading = content.highlight.replace(/\.$/, "");
   const breadcrumbData = {
     "@type": "BreadcrumbList",
@@ -128,6 +128,8 @@ export function SeoLandingPage({ content }: { content: LandingPageContent }) {
             </div>
           </div>
         </section>
+
+        {children}
 
         <section className="sh-board tone-board sh-explain" aria-labelledby="shop-explain-title">
           <div className="w-wrap-wide sh-explain-inner">

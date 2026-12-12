@@ -15,8 +15,8 @@ export function WhoWeWorkWith() {
     <section className="h-wings" id="who-we-work-with" aria-labelledby="wings-title">
       <div className="w-wrap-wide">
         <div className="h-wings-head">
-          <h2 id="wings-title" className="w-h2" data-reveal="lines"><span className="w-line"><span>Who we</span></span> <span className="w-line"><span><em>work with</em></span></span></h2>
-          <p data-reveal="rise">First time creators with a working prototype and a campaign to plan. The services are the same for every project. The examples, the guides and the questions we ask change with what you are making.</p>
+          <h2 id="wings-title" className="w-h2" data-reveal="lines"><span className="w-line"><span>What are you</span></span> <span className="w-line"><span><em>making?</em></span></span></h2>
+          <p data-reveal="rise">I’m Umair. I helped launch a Vespa accessory, a survival horror game and a novel on Kickstarter. Explore those projects below. Planning something different, or launching on Indiegogo or Gamefound? <a className="w-link" href="#start-project">Tell me about it</a>.</p>
         </div>
         <ul className="h-wings-list">{wingLinks.map((wing, index) => {
           const image = art[wing.wing];

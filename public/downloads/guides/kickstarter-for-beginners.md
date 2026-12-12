@@ -25,7 +25,7 @@ Review date:
 Evidence and source links:
 - Why is funding all or nothing? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236582-why-is-funding-all-or-nothing
 - Who can use Kickstarter? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236650-who-can-use-kickstarter
-- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees
+- Kickstarter fees for creators (Kickstarter): https://www.kickstarter.com/help/fees?country=US
 - If my project is successfully funded, how do I receive my funds? (Kickstarter): https://help.kickstarter.com/hc/en-us/articles/360010120934-If-my-project-is-successfully-funded-how-do-I-receive-my-funds
 - What are the tax implications of using Kickstarter? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236614-what-are-the-tax-implications-of-using-kickstarter
 - I'm looking to create a business in the US so that I can launch a project (Kickstarter): https://help.kickstarter.com/en-us/articles/16236380-i-m-looking-to-create-a-business-in-the-us-so-that-i-can-launch-a-project-how-do-i-do-this

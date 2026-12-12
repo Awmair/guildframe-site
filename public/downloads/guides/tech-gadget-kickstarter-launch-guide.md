@@ -36,7 +36,7 @@ Evidence and source links:
 - EU common charger rules: power all your devices with a single charger (European Commission): https://commission.europa.eu/news/eu-common-charger-rules-power-all-your-devices-single-charger-2024-12-28_en
 - General Product Safety Regulation summary (EUR-Lex): https://eur-lex.europa.eu/EN/legal-content/summary/general-product-safety-regulation-2023.html
 - 49 CFR 173.185, lithium cells and batteries (Electronic Code of Federal Regulations): https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185
-- What are the fees? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236674-what-are-the-fees
+- Kickstarter US fees (Kickstarter): https://www.kickstarter.com/help/fees?country=US
 - How to set the right funding goal for your Kickstarter campaign (Kickstarter): https://help.kickstarter.com/en-us/articles/16236709-how-to-set-the-right-funding-goal-for-your-kickstarter-campaign
 - What happens if a project is delayed? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236444-what-happens-if-a-project-is-delayed
 - What does estimated delivery date mean? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236744-what-does-estimated-delivery-date-mean

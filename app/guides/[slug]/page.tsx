@@ -1,7 +1,9 @@
 import Link from "next/link";
+import {KickstarterFeeCalculator} from "../../components/KickstarterFeeCalculator";
 import {FundingCalculator} from "../../components/FundingCalculator";
 import {LaunchEconomicsCalculator} from "../../components/LaunchEconomicsCalculator";
 import {guideWorkbooks} from "../../guide-workbooks";
+import { ResponsiveImage } from "../../components/ResponsiveImage";
 import { GuideProjectExample } from "../../components/GuideProjectExample";
 import { notFound } from "next/navigation";
 import { launchGuides, launchGuideDate } from "../../launch-guides";
@@ -32,7 +34,15 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   return <SeoArticlePage slug={g.slug} title={g.title} description={g.description} category={g.tag} answer={g.answer} published={g.published ?? launchGuideDate} updated={g.updated ?? launchGuideDate} readTime={`${Math.max(1, Math.ceil(words / 200))} min read`} toc={toc} faqs={g.faqs.map(f => ({ question: plainText(f.question), answer: plainText(f.answer) }))} sources={g.sources} related={related.map(guide => ({ href: `/guides/${guide.slug}`, label: guide.title }))}>
     {g.sections.map(s => <section key={s.id}>
       <h2 id={s.id}>{s.title}</h2>
+      {s.artwork && (
+        <figure>
+          <ResponsiveImage src={`/images/work/${s.artwork.image}.webp`} alt={s.artwork.alt} width={1400} height={788}
+            sizes="(max-width: 800px) calc(100vw - 48px), 720px" loading="lazy" decoding="async" />
+        </figure>
+      )}
       {s.paragraphs.map(p => <p key={p}><GuideInlineText text={p} /></p>)}
+      {g.slug === "kickstarter-fees" && s.id === "fee-calculator" && <KickstarterFeeCalculator />}
+      {g.slug === "kickstarter-referral-tags-tracking" && s.id === "link-sheet" && <p><a href="/downloads/guides/kickstarter-referral-links.csv" download>Download the referral tag and UTM spreadsheet (CSV)</a></p>}
       {s.list && <ul>{s.list.map(x => <li key={x}><GuideInlineText text={x} /></li>)}</ul>}
       {s.visual && <GuideVisual data={s.visual} />}
       {s.visuals?.map((v, vi) => <GuideVisual key={vi} data={v} />)}

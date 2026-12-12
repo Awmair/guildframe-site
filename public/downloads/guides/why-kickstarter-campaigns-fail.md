@@ -30,6 +30,7 @@ Evidence and source links:
 - How do I relaunch a project? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236727-how-do-i-relaunch-a-project
 - Why Kickstarter campaigns fail after funding, and how to avoid it (3 June 2026) (Kickstarter): https://updates.kickstarter.com/why-kickstarter-campaigns-fail-after-funding-and-how-to-avoid-it/
 - If I am unable to complete my project as promised, what should I do? (Kickstarter): https://help.kickstarter.com/en-us/articles/16236654-if-i-am-unable-to-complete-my-project-as-promised-what-should-i-do
+- Kickstarter US fees (Kickstarter): https://www.kickstarter.com/help/fees?country=US
 Open decisions:
 Next action:
 
