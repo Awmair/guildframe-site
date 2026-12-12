@@ -8,7 +8,7 @@ export const workPublishedDate = contentDates.workPublished;
 const projectNotes = [
   {
     slug: "scented-realms",
-    updated: contentDates.work,
+    updated: contentDates.campaignCreative,
     imageWidth: 1400,
     imageHeight: 788,
     proofLabel: "Details from the campaign artwork",
@@ -36,7 +36,7 @@ const projectNotes = [
   },
   {
     slug: "futureproof-terrain",
-    updated: contentDates.work,
+    updated: contentDates.campaignCreative,
     imageWidth: 1400,
     imageHeight: 788,
     proofLabel: "Details from the original campaign artwork",

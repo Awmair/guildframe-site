@@ -1,9 +1,8 @@
-import { StudioFilm } from "../components/StudioFilm";
+import { CampaignGraphic, StudioImage } from "../components/CampaignGraphics";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import { Icon, Roll } from "../components/chrome/Icon";
 import { DragStrip } from "../components/DragStrip";
-import { CreativeWalkthrough } from "../components/CreativeWalkthrough";
 import { GuideVisual, type GuideVisualData } from "../components/GuideVisual";
 import { JsonLd } from "../components/JsonLd";
 import { ResponsiveImage } from "../components/ResponsiveImage";
@@ -13,14 +12,14 @@ import { caseStudies } from "../case-studies";
 import { gameCategories } from "../campaign-content";
 import { absoluteUrl, pageMetadata, siteConfig } from "../site-config";
 
-const title = "Kickstarter Videos and Campaign Creative";
-const description = "Plan your Kickstarter video, see an original 3D film and compare scripts, edits, product visuals and ad variants for your first launch.";
+const title = "Kickstarter Campaign Graphics and Creative";
+const description = "See Kickstarter campaign graphics for games, books and products. Explore illustrated examples, 3D product visuals and the artwork behind two real launches.";
 const faqs = [
   { question: "What can creative production include?", answer: "Scripts and storyboards, product renders, motion graphics, short video edits and still or motion ad variants. The brief names the assets, lengths, formats, review rounds and source files included. Product renders depend on the models and reference material available." },
   { question: "How is this different from campaign page design?", answer: "Creative production covers a defined set of assets for your campaign, prelaunch or ads. Campaign page design covers the copy, section layout, graphics and reward comparisons for a complete Kickstarter or Gamefound page. You can book either service or agree a combined scope." },
   { question: "Can the creative match a bright or playful game?", answer: "Yes. The game's artwork and audience set the direction. A party game, family game, card game, RPG book and terrain range can each need a different approach to color, type, pacing and explanation. Share your existing art and a few references with the brief." },
   { question: "How much does creative production cost?", answer: "Creative production is quoted after reviewing the assets and delivery needs. A set of still ad variants needs a different scope from a scripted product video or new renders. The proposal lists production fees, any outside costs and the work you receive. Ad management and media spend are agreed separately." },
-  { question: "Can you make a product render before the game is manufactured?", answer: "Yes, if you have 3D models or clear reference photos and confirmed dimensions. We label renders and prototype images as such on the page, so backers can tell them apart from photos of the finished product." },
+  { question: "When can I use a product render?", answer: "For games and books we can create clearly labelled renders from approved artwork and dimensions. New 3D production is quoted separately. Kickstarter hardware and product design projects require working prototypes and prohibit photorealistic renderings. For those pages, we use real photos and footage." },
   { question: "What should I send to start?", answer: "Send a short project summary, your artwork or product photos, any usable models or footage, the proposed rewards and the places the creative will appear. Include your target date and identify anything still in development. We can then agree the deliverables and review schedule." },
 ];
 
@@ -60,13 +59,13 @@ const steps = [
   { title: "Receive the agreed files", copy: "The approved exports, captions and editable sources listed in the brief. We check names, specifications and formats before handoff." },
 ];
 
-export const metadata = pageMetadata({ title, description, path: "/campaign-creative", socialImage: { url: "/images/guildframe-studio.webp", width: 1152, height: 648, alt: "Solaris book, game pieces and a coral camera rendered in Blender by Guildframe" } });
+export const metadata = pageMetadata({ title, description, path: "/campaign-creative", socialImage: { url: "/images/campaign/solaris.webp", width: 1920, height: 1440, alt: "Solaris book, game pieces and a coral camera rendered in Blender by Guildframe" } });
 
 export default function CampaignCreativePage() {
   return <>
     <JsonLd data={{ "@context": "https://schema.org", "@graph": [
       { "@type": "WebPage", "@id": absoluteUrl("/campaign-creative"), name: title, description, url: absoluteUrl("/campaign-creative"), dateModified: contentDates.campaignCreative, isPartOf: { "@id": absoluteUrl("/#website") }, mainEntity: { "@id": absoluteUrl("/campaign-creative#service") }, inLanguage: "en" },
-      { "@type": "Service", "@id": absoluteUrl("/campaign-creative#service"), name: "Crowdfunding creative production", description, url: absoluteUrl("/campaign-creative"), provider: { "@id": absoluteUrl("/#organization") }, serviceType: ["Campaign scripts and storyboards", "Product renders", "Motion graphics", "Advertising creative variants"], areaServed: { "@type": "Place", name: "Worldwide" } },
+      { "@type": "Service", "@id": absoluteUrl("/campaign-creative#service"), name: "Kickstarter campaign graphics and creative production", description, url: absoluteUrl("/campaign-creative"), provider: { "@id": absoluteUrl("/#organization") }, serviceType: ["Campaign graphics and illustration", "Campaign scripts and storyboards", "Product renders", "Motion graphics", "Advertising creative variants"], areaServed: { "@type": "Place", name: "Worldwide" } },
       { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") }, { "@type": "ListItem", position: 2, name: "Campaign creative", item: absoluteUrl("/campaign-creative") }] },
       { "@type": "FAQPage", mainEntity: faqs.map(faq => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) },
     ] }} />
@@ -78,24 +77,34 @@ export default function CampaignCreativePage() {
             <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Campaign creative" }]} />
             <h1 id="creative-title" className="cc-title" data-reveal="lines"><span className="w-line"><span>Kickstarter campaign creative</span></span> <span className="w-line"><span><em>for your first launch</em></span></span></h1>
             <div className="cc-hero-side" data-reveal="rise">
-              <p className="cc-lead">Show backers the moment your project comes to life. That could be a prototype in use, the first turn of a game or a look inside a book. Umair plans the shots with you and edits your footage into a campaign video.</p>
+              <p className="cc-lead">I’m Umair. I design Kickstarter graphics that show what’s in the box, how the pieces fit together and what changes from one reward to the next.</p>
               <div className="cc-actions">
                 <a className="w-btn w-btn--coral" href="#start-project" data-analytics-event="service_interest" data-analytics-label="Discuss creative production" data-analytics-location="campaign-creative"><Roll>Discuss your creative brief</Roll><Icon name="arrow" /></a>
-                <a className="w-link" href="#creative-walkthroughs">See the work explained</a>
+                <a className="w-link" href="#campaign-graphics">Explore the illustrations</a>
               </div>
               <p className="cc-date">Updated <time dateTime={contentDates.campaignCreative}>{formatContentDate(contentDates.campaignCreative)}</time></p>
             </div>
           </div>
-          <figure className="cc-cover">
-            <div className="cc-cover-frame" data-reveal="media"><ResponsiveImage src="/images/work/scented-realms.webp" alt="ScentedRealms campaign artwork presenting its fantasy scent collection" width={1400} height={788} fetchPriority="high" sizes="(max-width: 900px) calc(100vw - 32px), 54vw" /></div>
-            <img className="cc-lantern" src="/images/world/standee-lantern-v1.webp" width="431" height="419" alt="" aria-hidden="true" draggable={false} />
-            <figcaption><span className="w-dot">Actual campaign artwork from ScentedRealms</span><Link className="w-link" href="/work/scented-realms" data-title="ScentedRealms">See Umair&apos;s contribution</Link></figcaption>
+          <figure className="cc-cover" id="studio-film">
+            <a className="cc-cover-frame" href="/images/campaign/solaris.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the full Solaris illustration in a new tab">
+              <StudioImage art="solaris" alt="A green clothbound field atlas with a foil compass, a coral pocket camera and a die-cut game on felt." />
+            </a>
+            <figcaption><span className="w-dot">Solaris, a 3D study by Guildframe</span><a className="w-link" href="/images/campaign/solaris.webp" target="_blank" rel="noopener noreferrer">Full size<Icon name="arrow-up-right" size={16}/><span className="gf-sr-only"> in a new tab</span></a></figcaption>
           </figure>
         </div>
-        <nav className="cc-jump" aria-label="On this page"><a href="#studio-film">3D film</a><a href="#creative-scope">Production scope</a><a href="#creative-walkthroughs">Work walkthroughs</a><a href="#creative-process">The brief and handoff</a><a href="#creative-questions">Questions</a></nav>
+        <nav className="cc-jump" aria-label="On this page"><a href="#campaign-graphics">Illustrations</a><a href="#creative-scope">Production scope</a><a href="#creative-process">The brief and handoff</a><a href="#creative-questions">Questions</a></nav>
       </section>
 
-      <StudioFilm />
+      <section className="gf-art-gallery" id="campaign-graphics" aria-labelledby="graphics-title">
+        <div className="w-wrap-wide" id="creative-walkthroughs">
+          <div className="cc-head">
+            <h2 id="graphics-title" className="w-h2">An idea in <em>one image</em></h2>
+            <p>These two studio illustrations revisit questions from real campaigns. Each one links to the original client artwork so you can compare the approaches.</p>
+          </div>
+          <CampaignGraphic project="scented-realms" />
+          <CampaignGraphic project="futureproof-terrain" />
+        </div>
+      </section>
 
       <section className="cc-scope tone-board" id="creative-scope" aria-labelledby="creative-scope-title">
         <div className="w-wrap-wide">
@@ -112,16 +121,6 @@ export default function CampaignCreativePage() {
             </div>
           </article>)}</div>
           <aside className="cc-note"><div><h3>Need the complete campaign page?</h3><p>Campaign design covers the page copy, section layout, graphics and reward comparisons. Creative production can supply specific assets for that page or run as a separate brief.</p></div><Link className="w-btn w-btn--ghost" href="/campaign-design" data-title="Campaign page design"><Roll>Explore campaign page design</Roll><Icon name="arrow" /></Link></aside>
-        </div>
-      </section>
-
-      <section className="cc-walks" id="creative-walkthroughs" aria-labelledby="creative-walkthroughs-title">
-        <div className="w-wrap-wide">
-          <div className="cc-head">
-            <h2 id="creative-walkthroughs-title" className="w-h2" data-reveal="lines"><span className="w-line"><span>See the choices</span></span> <span className="w-line"><span><em>inside the creative</em></span></span></h2>
-            <div className="cc-head-side"><p className="w-dot">Real campaign work</p><p>Two short walkthroughs of existing client work. Each explains the product story and Umair&apos;s contribution, with a complete text transcript.</p></div>
-          </div>
-          <div className="cc-walk-list"><CreativeWalkthrough layout="feature" project="scented-realms" video={{ src: "/videos/scented-realms-walkthrough.mp4", captions: "/videos/scented-realms-walkthrough.vtt" }} /><CreativeWalkthrough layout="feature" project="futureproof-terrain" video={{ src: "/videos/futureproof-terrain-walkthrough.mp4", captions: "/videos/futureproof-terrain-walkthrough.vtt" }} /></div>
         </div>
       </section>
 
@@ -193,8 +192,6 @@ export default function CampaignCreativePage() {
           </div>
         </div>
       </section>
-      <StudioFilm />
-
       <section className="cc-scope" aria-labelledby="creative-book-title">
         <div className="w-wrap-wide">
           <aside className="cc-note"><div><h3 id="creative-book-title">Tell us what your campaign needs</h3><p>Send your artwork, the assets you have in mind and your launch date through the booking page. We reply with an asset list, a price and a schedule before anything is billed.</p></div><Link className="w-btn w-btn--coral" href="/buy" data-title="Start your project"><Roll>Start your project</Roll><Icon name="arrow" /></Link></aside>

@@ -197,7 +197,7 @@ export default function GuidesPage() {
             <nav className="gf-service-related gd-tools" aria-label="Tools and real campaign examples">
               <Link href="/guides/kickstarter-advertising-budget-board-games#advertising-calculator" data-title="Ad budget calculator">Try the ad budget calculator<Icon name="arrow-up-right" size={16}/></Link>
               <Link href="/resources/tabletop-campaign-page-study" data-title="Campaign page study">Explore 25 campaign examples<Icon name="arrow-up-right" size={16}/></Link>
-              <Link href="/campaign-creative#creative-walkthroughs" data-title="Creative walkthroughs">Watch the creative walkthroughs<Icon name="arrow-up-right" size={16}/></Link>
+              <Link href="/campaign-creative#campaign-graphics" data-title="Campaign graphics">Explore campaign graphics<Icon name="arrow-up-right" size={16}/></Link>
             </nav>
           </div>
           <nav className="guide-start-here gd-deal" aria-label="Start with the decision you need to make" data-reveal="rise">

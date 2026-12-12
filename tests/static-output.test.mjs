@@ -8,7 +8,7 @@ const originPattern = siteOrigin.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 const pages = [
   ["/guides/how-to-launch-a-board-game-on-kickstarter", "How to Launch a Board Game on Kickstarter | Guildframe", "The Complete Guide to Launching a Tabletop Kickstarter"],
-  ["/campaign-creative", "Kickstarter Videos and Campaign Creative | Guildframe", "Kickstarter campaign creative"],
+  ["/campaign-creative", "Kickstarter Campaign Graphics and Creative | Guildframe", "Kickstarter campaign creative"],
   ["/resources/tabletop-campaign-page-study", "Tabletop Campaign Page Study: 25 Examples | Guildframe", "25"],
   ["/privacy", "Privacy Policy | Guildframe", "Privacy policy"],
   ["/terms", "Website Terms | Guildframe", "Website terms"],
@@ -718,6 +718,10 @@ for (const path of [
   "/guides/what-to-send-kickstarter-campaign-designer",
 ]) datedPages.set(path, "2026-12-12");
 
+for (const path of ["/", "/campaign-creative", "/work/scented-realms", "/work/futureproof-terrain"]) {
+  datedPages.set(path, "2026-12-13");
+}
+
 test("keeps visible review dates, schema dates and sitemap dates identical", async (t) => {
   const sitemap = await readFile(new URL("sitemap.xml", outputRoot), "utf8");
   const contentDates = await readFile(new URL("../app/content-dates.ts", import.meta.url), "utf8");
@@ -1075,24 +1079,49 @@ test("publishes a timezone-qualified profile date and usable guide worksheets", 
  assert.match(funding,/33,696/);assert.match(funding,/hypothetical example/);
 });
 
-test("keeps the home page immediately usable and offers an optional studio film", async () => {
+test("keeps the home page immediately usable and links to the illustrated campaign work", async () => {
   const home = await readPage("/");
-  assert.doesNotMatch(home, /class="(?:gfr-gate|h-gate)|guildframe-studio\.mp4/i);
-  assert.match(home, /href="\/campaign-creative#studio-film"/);
+  assert.doesNotMatch(home, /class="(?:gfr-gate|h-gate)/i);
+  assert.match(home, /href="\/campaign-creative#campaign-graphics"/);
   for (const name of ["Creator Launch", "Founder Launch"]) {
     assert.ok(home.includes('data-service-interest="' + name + ' package"'));
   }
   assert.ok(home.indexOf('id="pricing-title"') < home.indexOf('id="past-work"'));
-  const creative = await readPage("/campaign-creative");
-  const player = creative.match(/<section id="studio-film"[\s\S]*?<\/video>/)?.[0];
-  assert.ok(player);
-  assert.match(player, /preload="none"/);
-  assert.match(player, /controls/);
-  assert.doesNotMatch(player, /autoplay/i);
-  for (const asset of ["images/guildframe-studio.webp", "videos/guildframe-studio.mp4", "videos/guildframe-studio.vtt"]) {
-    assert.ok(player.includes("/" + asset));
-    await access(new URL(asset, outputRoot));
+});
+
+test("ships still graphics without players, media downloads or timed transcripts", async () => {
+  for (const [path] of pages) {
+    const html = await readPage(path);
+    assert.doesNotMatch(html, /<(video|audio|track)\b|\/videos\/|VideoObject|gf-walkthrough-|studio_film_open/i, path);
   }
+  const creative = await readPage("/campaign-creative");
+  assert.match(creative, /id="campaign-graphics"/);
+  assert.match(await readPage("/guides"), /href="\/campaign-creative#campaign-graphics"/);
+  const home = await readPage("/");
+  const redirects = await readFile(new URL("_redirects", outputRoot), "utf8");
+  for (const [art,slug] of [["mountain-scent","scented-realms"], ["modular-terrain","futureproof-terrain"], ["solaris",null]]) {
+    const base = "/images/campaign/" + art;
+    for (const width of ["-160w","-600w","-1200w",""]) {
+      const file = base + width + ".webp";
+      assert.ok((width === "-160w" ? home : creative).includes(file), file);
+      await access(new URL(file.slice(1), outputRoot));
+    }
+    const image = new RegExp('<img [^>]*src="' + base + '\\.webp"[^>]*>', 'g');
+    const rendered = creative.match(image) ?? [];
+    assert.equal(rendered.length, 1, art);
+    assert.match(rendered[0], /alt="[^"]{20,}"/);
+    if (slug) {
+      const page = await readPage("/work/" + slug);
+      assert.match(page, /id="campaign-graphic"/);
+      assert.match(page, /id="original-artwork"/);
+      assert.equal(page.match(image)?.length, 1, art);
+      assert.match(visibleText(page), /Guildframe concept illustration/);
+      assert.ok(creative.includes('/work/' + slug + '#original-artwork'));
+      assert.ok(redirects.includes('/videos/' + slug + '-walkthrough.mp4 /work/' + slug + '#campaign-graphic 301'));
+    }
+  }
+  assert.ok(redirects.includes('/videos/guildframe-studio.mp4 /campaign-creative#studio-film 301'));
+  assert.equal(creative.match(/id="studio-film"/g)?.length, 1);
 });
 
 test("ships the practical tools, source tables and theme section with their pages", async () => {

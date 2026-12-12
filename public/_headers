@@ -22,18 +22,12 @@
 /downloads/guides/*
   X-Robots-Tag: noindex
 
-/videos/*.vtt
-  X-Robots-Tag: noindex
-
 /downloads/shopify/*
   X-Robots-Tag: noindex
 
 /downloads/shopify/guildframe-game-facts.liquid
   Content-Type: text/plain; charset=utf-8
   Content-Disposition: attachment; filename="guildframe-game-facts.liquid"
-
-/videos/guildframe-studio.mp4
-  Cache-Control: public, max-age=604800
 
 https://guildframe.pages.dev/*
   X-Robots-Tag: noindex

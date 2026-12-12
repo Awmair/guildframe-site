@@ -2,7 +2,7 @@ import Link from "next/link";
 import { JsonLd } from "../JsonLd";
 import { Breadcrumbs, SeoFooter, SeoHeader } from "../SeoChrome";
 import { ResponsiveImage } from "../ResponsiveImage";
-import { CreativeWalkthrough } from "../CreativeWalkthrough";
+import { CampaignGraphic } from "../CampaignGraphics";
 import { Icon } from "../chrome/Icon";
 import { WorkFx } from "./WorkFx";
 import { caseTones } from "./tones";
@@ -31,11 +31,11 @@ export function CaseStudyStory({ project: p, path, title, published, readTime: d
   const index = caseStudies.findIndex(other => other.slug === p.slug);
   const next = caseStudies[(index + 1) % caseStudies.length];
   const others = caseStudies.filter(other => other.slug !== p.slug && other.slug !== next.slug);
-  const hasWalkthrough = p.slug === "scented-realms" || p.slug === "futureproof-terrain";
+  const illustration = p.slug === "scented-realms" || p.slug === "futureproof-terrain" ? p.slug : undefined;
   const square = Number(p.imageWidth) === Number(p.imageHeight);
   const designed = "designed" in p ? p.designed : undefined;
   const outcome = "outcome" in p ? p.outcome : undefined;
-  const toc = [{ id: "role", label: "My contribution" }, ...(designed ? [{ id: "designed", label: "What was designed" }] : []), { id: "visual-details", label: "Visual details" }, ...(hasWalkthrough ? [{ id: "walkthrough", label: "Campaign walkthrough" }] : []), { id: "presentation", label: "The campaign presentation" }, ...(outcome ? [{ id: "outcome", label: "Outcome" }] : []), { id: "takeaway", label: "For your own launch" }];
+  const toc = [{ id: "role", label: "My contribution" }, ...(designed ? [{ id: "designed", label: "What was designed" }] : []), { id: "visual-details", label: "Visual details" }, ...(illustration ? [{ id: "campaign-graphic", label: "Concept illustration" }] : []), { id: "presentation", label: "The campaign presentation" }, ...(outcome ? [{ id: "outcome", label: "Outcome" }] : []), { id: "takeaway", label: "For your own launch" }];
   const servicePath = siteConfig.purchasePath;
   const serviceLabel = "Explore launch services";
 
@@ -68,7 +68,7 @@ export function CaseStudyStory({ project: p, path, title, published, readTime: d
         </div>
       </header>
 
-      <figure className="wk-lead-figure wk-wrap" data-format={square ? "square" : "landscape"}>
+      <figure id="original-artwork" className="wk-lead-figure wk-wrap" data-format={square ? "square" : "landscape"}>
         <div className="wk-lead-media" data-reveal="media" data-wk-tilt="">
           <ResponsiveImage src={`/images/work/${p.image}.webp`} alt={p.alt} width={p.imageWidth} height={p.imageHeight} sizes={square ? "(max-width: 900px) calc(100vw - 32px), 720px" : "(max-width: 1360px) calc(100vw - 32px), 1328px"} fetchPriority="high" />
         </div>
@@ -105,12 +105,11 @@ export function CaseStudyStory({ project: p, path, title, published, readTime: d
           <p className="wk-wrap wk-credit">{p.credit}</p>
         </section>
 
-        {hasWalkthrough && <section className="wk-walk" id="walkthrough" aria-labelledby="case-walkthrough-title">
-          <div className="wk-wrap">
-            <h2 className="wk-h2" id="case-walkthrough-title">A short campaign <em>walkthrough</em></h2>
-            <CreativeWalkthrough project={p.slug as "scented-realms" | "futureproof-terrain"} video={{ src: `/videos/${p.slug}-walkthrough.mp4`, captions: `/videos/${p.slug}-walkthrough.vtt` }} />
+        {illustration && <div className="gf-art-case" id="campaign-graphic">
+          <div className="wk-wrap" id="walkthrough">
+            <CampaignGraphic project={illustration} onCase />
           </div>
-        </section>}
+        </div>}
 
         <section className="wk-wrap wk-process" aria-labelledby="presentation">
           <h2 className="wk-h2 wk-process-title" id="presentation">{p.headline}</h2>

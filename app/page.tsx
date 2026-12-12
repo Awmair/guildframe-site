@@ -1,4 +1,4 @@
-import { FilmLink } from "./components/StudioFilm";
+import { GraphicsLink } from "./components/CampaignGraphics";
 import Link from "next/link";
 import { SeoHeader, SeoFooter } from "./components/SeoChrome";
 import { JsonLd } from "./components/JsonLd";
@@ -59,7 +59,7 @@ export default function Home() {
         <a className="h-scroll" href="#past-work" aria-label="Scroll to the work"><span/></a>
       </section>
 
-      <FilmLink />
+      <GraphicsLink />
       <WhoWeWorkWith />
 
       <section className="h-pricing tone-board" id="services" aria-labelledby="pricing-title">

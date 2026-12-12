@@ -14,11 +14,11 @@ export function formatContentDate(value: string) {
 
 export const contentDates = {
   growthReview: "2026-11-06",
-  campaignCreative: "2026-12-12",
+  campaignCreative: "2026-12-13",
   campaignPageStudy: "2026-11-06",
   privacy: "2026-11-25",
   terms: "2026-11-25",
-  home: "2026-12-12",
+  home: "2026-12-13",
   work: "2026-11-25",
   workPublished: "2026-10-17",
   campaignServices: "2026-10-17",
@@ -35,7 +35,7 @@ export const contentDates = {
   kickstarter: "2026-11-25",
   ttrpg: "2026-11-25",
   miniatures: "2026-11-25",
-  guides: "2026-12-12",
+  guides: "2026-12-13",
   whatHappensAfterKickstarter: "2026-12-12",
   moveFromKickstarter: "2026-12-02",
   bestBoardGameThemes: "2026-12-12",

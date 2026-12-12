@@ -218,13 +218,6 @@ html body main:not(.gfr-home):not(.w-page) .gf-creative-hero .gf-creative-review
 html body main:not(.gfr-home):not(.w-page) .gf-creative-cover figcaption{font-size:13px;line-height:1.55}
 html body main:not(.gfr-home):not(.w-page) .gf-creative-jump{font-size:14px;line-height:1.55}
 html body main:not(.gfr-home):not(.w-page) .gf-creative-output{font-size:13px;line-height:1.55}
-html body main:not(.gfr-home):not(.w-page) .gf-walkthrough-step p{font-size:15px;line-height:1.7}
-html body main:not(.gfr-home):not(.w-page) .gf-creative-walkthrough .gf-walkthrough-credit{font-size:13px;line-height:1.55}
-html body main:not(.gfr-home):not(.w-page) .gf-walkthrough-transcript summary{font-size:14px;line-height:1.55}
-html body main:not(.gfr-home):not(.w-page) .gf-walkthrough-transcript li{font-size:14px;line-height:1.55}
-html body main:not(.gfr-home):not(.w-page) .gf-walkthrough-transcript h4{font-size:17px;line-height:1.7}
-html body main:not(.gfr-home):not(.w-page) .gf-walkthrough-transcript p{font-size:14px;line-height:1.55}
-html body main:not(.gfr-home):not(.w-page) .gf-walkthrough-links{font-size:13px;line-height:1.55}
 html body main:not(.gfr-home):not(.w-page) .gf-creative-process li > span{font-size:13px;line-height:1.55}
 html body main:not(.gfr-home):not(.w-page) .gf-creative-proof-links a > span{font-size:14px;line-height:1.55}
 html body main:not(.gfr-home):not(.w-page) .gf-case-facts dt{font-size:12px;line-height:1.55}
@@ -232,8 +225,6 @@ html body main:not(.gfr-home):not(.w-page) .gf-case-facts dd{font-size:16px;line
 html body main:not(.gfr-home):not(.w-page) .gf-case-source-link{font-size:14px;line-height:1.55}
 html body main:not(.gfr-home):not(.w-page) .article-body .gf-case-proof-grid p{font-size:15px;line-height:1.7}
 html body main:not(.gfr-home):not(.w-page) .gf-case-proof-source{font-size:13px;line-height:1.55}
-html body main:not(.gfr-home):not(.w-page) .gf-case-walkthrough .gf-walkthrough-transcript h4{font-size:17px;line-height:1.7}
-html body main:not(.gfr-home):not(.w-page) .gf-case-walkthrough .gf-walkthrough-transcript p{font-size:15px;line-height:1.7}
 html body main:not(.gfr-home):not(.w-page) .gf-work-page .gf-work-note p{font-size:16px;line-height:1.7}
 html body main:not(.gfr-home):not(.w-page) .gf-work-page .gf-work-updated{font-size:13px;line-height:1.55}
 html body main:not(.gfr-home):not(.w-page) .gf-work-project figcaption{font-size:12px;line-height:1.55}
