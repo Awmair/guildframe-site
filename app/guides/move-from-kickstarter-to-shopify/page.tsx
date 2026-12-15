@@ -12,7 +12,7 @@ import { contentDates } from "../../content-dates";
 export const metadata = pageMetadata({
   title: "Kickstarter to Shopify Migration, Step by Step",
   description:
-    "Move from Kickstarter to Shopify: sort what moves and what stays, turn reward tiers into products, keep backer orders apart and tell backers first.",
+    "Move from Kickstarter to Shopify in five steps: sort what moves and stays, turn rewards into products, connect backer orders and tell backers first.",
   path: "/guides/move-from-kickstarter-to-shopify",
   kind: "article",
   publishedTime: "2026-07-16",
@@ -60,7 +60,7 @@ export default function MoveKickstarterToShopifyGuide() {
       category="Kickstarter to Shopify"
       title="Kickstarter to Shopify Migration Guide"
       description="Sort your campaign into what moves to Shopify, what stays on Kickstarter and what you rebuild for new buyers, so backer orders and store orders never get mixed up."
-      answer="To move from Kickstarter to Shopify, sort everything into three groups: what moves into Shopify, what stays on Kickstarter and what you rebuild for new buyers. Then turn each reward tier into a product, variant or bundle, keep backer orders on their own record, and tell backers about the store before anyone else. Backer orders can flow into Shopify through Kickstarter's official app, but the store products have to exist first."
+      answer="You move from Kickstarter to Shopify in five steps: sort the campaign into what moves, what stays and what you rebuild; turn each reward tier into a product, variant or bundle; connect backer orders through Kickstarter's free Shopify app if you want them in Shopify; rewrite campaign copy for new buyers; and tell backers about the store before anyone else. The app only maps rewards to products that already exist, so build the catalog first and keep backer orders on their own record."
       published="2026-07-16"
       updated={contentDates.moveFromKickstarter}
       readTime="8 minute read"

@@ -12,7 +12,7 @@ import { GuideVisual } from "../../components/GuideVisual";
 export const metadata = pageMetadata({
   title: "6 Best Shopify Themes for Board Games in 2026",
   description:
-    "Six Shopify themes for board games compared by price, catalog fit and setup work, with a verdict table, a trial checklist and answers to common questions.",
+    "Horizon or Dawn (free) for one game, Novaplay ($250) for big game catalogs, Playtime ($380) for cards. Six Shopify themes for board games compared.",
   path: "/guides/best-shopify-themes-for-board-games",
   kind: "article",
   publishedTime: "2026-07-16",
@@ -74,7 +74,7 @@ export default function BestThemesGuide() {
       slug="best-shopify-themes-for-board-games"
       category="Board game Shopify themes"
       title="6 Best Shopify Themes for Board Games and Tabletop Stores in 2026"
-      description="Compare six Shopify themes for board game stores by catalog size, product information and the setup work they need."
+      description="Our picks: Horizon or Dawn (free) for one game, Novaplay ($250) for large game catalogs and Playtime ($380) for trading cards, with Sunrise and Boost compared by catalog fit and setup work."
       answer="For one game and a few extras, start with Horizon (free). For a lean build you will shape yourself, use Dawn (free). For many games and expansions, pick Novaplay ($250). For trading cards and collectibles, pick Playtime ($380). Sunrise ($240) suits a bright, simple store and Boost ($380) a promotion led one. Test a real game product in a trial before you buy."
       published="2026-07-16"
       updated={contentDates.bestBoardGameThemes}
@@ -177,6 +177,9 @@ export default function BestThemesGuide() {
         Want the store planned and set up for you instead? See{" "}
         <Link href="/shopify-theme-for-board-games">board game Shopify store setup</Link>, where Umair and his
         team handle the catalog, product pages and theme after your campaign.
+        Coming straight from a crowdfunding campaign? Our guide to{" "}
+        <Link href="/guides/move-from-kickstarter-to-shopify">moving from Kickstarter to Shopify</Link>{" "}
+        covers turning rewards into products, which is worth doing before you pick a theme.
       </p>
 
       <h2 id="method">How we evaluated these Shopify themes</h2>

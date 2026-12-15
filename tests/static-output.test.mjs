@@ -30,11 +30,11 @@ const pages = [
   ["/buy", "Plan Your Crowdfunding Launch | Guildframe", "Plan your launch"],
   ["/done-for-you-shopify-store", "Shopify Store Planning After Your Campaign | Guildframe", "Plan a Shopify store after crowdfunding"],
   ["/shopify-theme-for-board-games", "Shopify Theme and Store Setup for Board Games | Guildframe", "Plan your board game"],
-  ["/kickstarter-to-shopify", "Shopify Kickstarter App: Order Sync and Setup | Guildframe", "Move from Kickstarter"],
-  ["/shopify-theme-for-ttrpg", "Shopify Store and Theme Setup for TTRPG Publishers | Guildframe", "Plan your TTRPG"],
+  ["/kickstarter-to-shopify", "Shopify Kickstarter App: Order Sync and Setup | Guildframe", "The Shopify Kickstarter app"],
+  ["/shopify-theme-for-ttrpg", "TTRPG Shopify Store and Theme Setup | Guildframe", "Plan your TTRPG"],
   ["/shopify-theme-for-miniatures", "Shopify Store and Theme Setup for Miniatures | Guildframe", "Plan your miniatures"],
   ["/guides", "Kickstarter Marketing, Design & Launch Guides | Guildframe", "Kickstarter marketing"],
-  ["/guides/what-happens-after-kickstarter-is-funded", "What Happens After Your Kickstarter Is Funded? | Guildframe", "What Happens After Your Kickstarter Is Funded"],
+  ["/guides/what-happens-after-kickstarter-is-funded", "What Happens After a Kickstarter Is Funded: Payout Timeline | Guildframe", "What Happens After Your Kickstarter Is Funded"],
   ["/guides/move-from-kickstarter-to-shopify", "Kickstarter to Shopify Migration, Step by Step | Guildframe", "Kickstarter to Shopify Migration Guide"],
   ["/guides/best-shopify-themes-for-board-games", "6 Best Shopify Themes for Board Games in 2026 | Guildframe", "6 Best Shopify Themes for Board Games"],
   ["/guides/shopify-developer-vs-diy-theme", "Shopify Developer vs DIY Theme | Guildframe", "Shopify Developer vs DIY Theme"],
@@ -106,7 +106,7 @@ const pages = [
   ["/guides/kickstarter-campaign-examples", "5 Kickstarter Campaign Examples for Beginners | Guildframe", "5 Kickstarter Campaign Examples for Your First Launch"],
   ["/guides/how-to-choose-a-kickstarter-agency", "How to Choose a Kickstarter Agency (Checklist) | Guildframe", "How to Choose a Kickstarter Agency"],
   ["/guides/kickstarter-agency-vs-freelancer-vs-diy", "Kickstarter Agency vs Freelancer vs DIY | Guildframe", "Kickstarter Agency vs Freelancer vs DIY"],
-  ["/guides/what-happens-after-indiegogo-is-funded", "Indiegogo Payouts and Next Steps After Funding | Guildframe", "What Happens After Your Indiegogo Campaign Is Funded"],
+  ["/guides/what-happens-after-indiegogo-is-funded", "When Does Indiegogo Pay Out? Payout Timing After Funding | Guildframe", "What Happens After Your Indiegogo Campaign Is Funded"],
   ["/guides/kickstarter-fees", "Kickstarter Fee Calculator and US Payout Guide | Guildframe", "Kickstarter Fees and Payout Calculator"],
   ["/guides/kickstarter-followers-before-launch", "Kickstarter Followers Before Launch: How Many? | Guildframe", "How Many Kickstarter Followers Do You"],
   ["/guides/kickstarter-for-beginners", "Kickstarter for Beginners: Your First Campaign | Guildframe", "Kickstarter for Beginners: How to Plan Your First Campaign"],
@@ -721,6 +721,9 @@ for (const path of [
 for (const path of ["/", "/campaign-creative", "/work/scented-realms", "/work/futureproof-terrain"]) {
   datedPages.set(path, "2026-12-13");
 }
+
+// seo-fix-2026-12-15 (after funding pages)
+datedPages.set("/guides/what-happens-after-indiegogo-is-funded", "2026-12-15");
 
 test("keeps visible review dates, schema dates and sitemap dates identical", async (t) => {
   const sitemap = await readFile(new URL("sitemap.xml", outputRoot), "utf8");

@@ -145,12 +145,12 @@ export default function KickstarterToShopifyPage() {
             {
               "@type": "WebPage",
               "@id": absoluteUrl("/kickstarter-to-shopify#webpage"),
-              name: "Kickstarter to Shopify: Official App and Store Setup",
+              name: "Shopify Kickstarter App: Order Sync and Setup",
               url: absoluteUrl("/kickstarter-to-shopify"),
               description:
-                "Store planning guidance for tabletop publishers moving from Kickstarter to Shopify.",
+                "What the free Shopify Kickstarter app syncs between the Kickstarter Pledge Manager and a Shopify store, what it leaves out and how to set it up.",
               dateModified: contentDates.kickstarter,
-              about: { "@type": "Thing", name: "Kickstarter to Shopify migration" },
+              about: { "@type": "Thing", name: "Kickstarter app for Shopify" },
               primaryImageOfPage: {
                 "@type": "ImageObject",
                 url: absoluteUrl("/images/campaign/hero.webp"),
@@ -186,15 +186,17 @@ export default function KickstarterToShopifyPage() {
       <main className="w-page sh sh-k2s" id="kickstarter-content" tabIndex={-1}>
         <ShopHero
           crumbs={[{ label: "Home", href: "/" }, { label: "Kickstarter to Shopify" }]}
-          title={<><span className="w-line"><span>Move from Kickstarter</span></span> <span className="w-line"><span><em>to a Shopify store</em></span></span></>}
+          title={<><span className="w-line"><span>The Shopify Kickstarter app</span></span> <span className="w-line"><span><em>and backer order sync</em></span></span></>}
         >
           <p className="sh-lead">
-            Kickstarter now has an official Shopify app. It sends finalized Pledge Manager
-            orders to your Shopify store for fulfillment and syncs tracking back to Kickstarter.
+            The Shopify Kickstarter app is Kickstarter&apos;s free, official app. It sends finalized
+            Pledge Manager orders into your Shopify store, matches rewards to products by SKU and
+            syncs tracking numbers back to Kickstarter.
           </p>
           <p>
-            The app handles backer orders, so you still plan the store itself for late demand,
-            preorders, retail sales and future releases. We walk through both below.
+            It does not build the store or take late pledges, so you still plan products, preorders
+            and retail sales yourself. Moving your game from Kickstarter to Shopify for good? Start with
+            our <Link className="w-link" href="/guides/move-from-kickstarter-to-shopify">step by step guide to moving from Kickstarter to Shopify</Link>.
           </p>
           <div className="sh-actions">
             <Link className="w-btn w-btn--coral" href="/done-for-you-shopify-store" data-title="Shopify store planning" data-analytics-event="service_interest" data-analytics-label="Plan my store handoff" data-analytics-location="Kickstarter to Shopify hero"><Roll>Plan my store handoff</Roll><Icon name="arrow" /></Link>

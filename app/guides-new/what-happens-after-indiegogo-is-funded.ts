@@ -5,13 +5,13 @@ const date = contentDates.seoRefreshDecember;
 
 export const guide: LaunchGuide = {
   published: date,
-  updated: contentDates.comparisonGuides,
+  updated: contentDates.seoFixDecember,
   slug: "what-happens-after-indiegogo-is-funded",
   title: "What Happens After Your Indiegogo Campaign Is Funded?",
-  seoTitle: "Indiegogo Payouts and Next Steps After Funding",
-  description: "When Indiegogo pays creators, how to check transfers, what changes for Express campaigns and when to collect shipping, addresses and final choices.",
+  seoTitle: "When Does Indiegogo Pay Out? Payout Timing After Funding",
+  description: "Indiegogo pays out weekly on Fridays once backer payments settle, 3 to 5 business days after charging. See payout dates, Express rules and next steps.",
   tag: "After funding",
-  answer: "After successful regular Indiegogo crowdfunding, check which payments cleared. Money normally reaches Adyen in three to five business days and eligible balances go out on Fridays. Some payments arrive later. Express campaigns can start paying creators during the campaign. Confirm your next payout before committing to a supplier deposit.",
+  answer: "Indiegogo pays regular campaigns weekly: backer payments reach your Adyen account three to five business days after they are charged, and the payout goes out on the next Friday, landing in your bank that Friday or the following Monday. A campaign that ends on a Thursday usually sees its first payout eight days later. Payments that failed and were retried arrive in later transfers, and Express campaigns can start paying out during the campaign. Check the next payout under Finances before committing to a supplier deposit, then plan the Late Pledge or Pledge Manager stage.",
   relatedSlugs: ["kickstarter-vs-indiegogo", "pledge-managers-compared", "kickstarter-shipping-physical-products", "manufacturing-quotes-before-kickstarter", "kickstarter-fees"],
   servicePath: "/post-campaign-support",
   serviceLabel: "Post campaign support for funded projects",
@@ -127,7 +127,7 @@ export const guide: LaunchGuide = {
       title: "Keep selling after the campaign",
       paragraphs: [
         "Indiegogo's Late Pledge and Pledge Manager stages can keep taking orders after the campaign, so many creators sell there first. A permanent store makes sense once the product, price and delivery timing are stable.",
-        "Keep new store orders separate from backer orders. If you plan a Shopify store, our [Kickstarter to Shopify migration guide](/guides/move-from-kickstarter-to-shopify) explains how to turn rewards into products, and most of it applies to an Indiegogo campaign too.",
+        "Keep new store orders separate from backer orders. If you plan a Shopify store, our [Kickstarter to Shopify migration guide](/guides/move-from-kickstarter-to-shopify) explains how to turn rewards into products, and most of it applies to an Indiegogo campaign too. If you want help with backer updates, the Pledge Manager and the store handoff, see our [post campaign support](/post-campaign-support).",
       ],
     },
   ],

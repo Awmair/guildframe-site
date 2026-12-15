@@ -156,6 +156,8 @@ export default function SellBoardGamePreordersOnShopifyPage() {
         <strong>Compatibility warning:</strong> Shopify currently says product
         bundles are incompatible with purchase options such as preorders. Verify
         current platform and app behavior before promising a preorder bundle.
+        Our guide to <Link href="/guides/sell-board-game-expansions-add-ons-shopify">selling board game expansions, add ons and bundles on Shopify</Link>{" "}
+        shows how to list a preorder expansion beside an in stock core game.
       </ArticleCallout>
 
       <h2 id="inventory">Protect backer and preorder inventory</h2>

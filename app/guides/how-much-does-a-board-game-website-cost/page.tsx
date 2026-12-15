@@ -11,7 +11,7 @@ import { GuideVisual } from "../../components/GuideVisual";
 export const metadata = pageMetadata({
   title: "How Much Does a Board Game Website Cost?",
   description:
-    "Calculate the real cost of a board game ecommerce website, including Shopify, themes, design, development, apps, product entry and ongoing support.",
+    "A board game website costs a Shopify plan plus a build: a free theme you set up, a paid theme or a developer quote. See what else to budget for.",
   path: "/guides/how-much-does-a-board-game-website-cost",
   kind: "article",
   publishedTime: "2026-07-23",
@@ -49,7 +49,7 @@ export default function BoardGameWebsiteCostPage() {
       category="Board game website cost"
       title="How Much Does a Board Game Website Cost?"
       description="Budget for a board game website by separating the Shopify plan, theme or development, product content and ongoing costs."
-      answer="A board game store budget includes the platform, domain, theme or development, product setup, payment processing and any paid apps. A free theme reduces the theme cost, but you still need to prepare the content and test the store. Get a quote based on your catalog and required integrations."
+      answer="A board game website costs a monthly Shopify plan plus a one time build, which runs from no theme purchase if you set up a free theme yourself, to the theme's price for a paid theme, to a written quote for a developer build. Payment processing, the domain and any paid apps come on top. A free theme reduces the theme cost, but you still need to prepare the content and test the store. Get a quote based on your catalog and required integrations."
       published="2026-07-23"
       updated={contentDates.boardGameWebsiteCost}
       readTime="7 minute read"
