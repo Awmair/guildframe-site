@@ -12,7 +12,7 @@ import { GuideVisual } from "../../components/GuideVisual";
 export const metadata = pageMetadata({
   title: "Build a Tabletop Shopify Store With AI",
   description:
-    "What AI coding tools can and cannot do when you build a board game, TTRPG or miniatures Shopify store, and the catalog decisions no model can make for you.",
+    "AI coding tools can draft Shopify sections, product copy and structured data for a tabletop store. They cannot touch checkout or make your catalog decisions.",
   path: "/guides/build-a-tabletop-shopify-store-with-ai",
   kind: "article",
   publishedTime: "2026-10-28",
@@ -56,7 +56,7 @@ export default function BuildWithAiGuidePage() {
       category="AI assisted Shopify builds"
       title="Build a Tabletop Shopify Store With AI"
       description="Use AI coding tools for Shopify theme work, then check the code, editor settings and product data before publishing."
-      answer="AI coding tools can draft Shopify Liquid sections, product copy and structured data. Theme code cannot modify Shopify checkout. You still need to define editions, expansions, compatibility and delivery terms, then verify the generated code against Shopify documentation and test the store."
+      answer="Yes, you can build much of a tabletop Shopify store with AI: coding tools can draft Liquid sections, product copy and structured data, but theme code cannot modify Shopify checkout. You still need to define editions, expansions, compatibility and delivery terms, then verify the generated code against Shopify documentation and test the store."
       published="2026-10-28"
       updated={contentDates.buildWithAi}
       readTime="9 minute read"

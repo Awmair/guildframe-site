@@ -21,6 +21,7 @@ export function GameFacts() {
             <a className="w-link" href="/downloads/shopify/README.md" download="game-facts-install.md" data-analytics-event="game_facts_instructions" data-analytics-location="board game demo">Get setup notes</a>
           </div>
           <p className="game-kit-fine">One Liquid file for themes with a JSON product template. No app or signup required.</p>
+          <p className="game-kit-fine">Still choosing a theme? Our <Link href="/guides/best-shopify-themes-for-board-games" className="w-link">comparison of the best Shopify themes for board games</Link> covers six themes by price and catalog fit.</p>
           <details className="game-kit-install">
             <summary>How do I install it?</summary>
             <ol>

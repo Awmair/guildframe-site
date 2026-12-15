@@ -10,9 +10,9 @@ import {contentDates} from "../../content-dates";
 import { GuideVisual } from "../../components/GuideVisual";
 
 export const metadata = pageMetadata({
-  title: "What Happens After Your Kickstarter Is Funded?",
+  title: "What Happens After a Kickstarter Is Funded: Payout Timeline",
   description:
-    "What happens after a Kickstarter is funded: cards are charged at the deadline, pledges collect for 14 days, payout takes 3 to 14 business days, then surveys.",
+    "Kickstarter starts your payout 14 days after a funded campaign ends, then your bank takes 3 to 14 business days. See the week by week steps to shipping.",
   path: "/guides/what-happens-after-kickstarter-is-funded",
   kind: "article",
   publishedTime: "2026-07-18",
@@ -63,8 +63,8 @@ export default function WhatHappensAfterKickstarterPage() {
       slug="what-happens-after-kickstarter-is-funded"
       category="After Kickstarter funding"
       title="What Happens After Your Kickstarter Is Funded?"
-      description="After Kickstarter funding, collect payments and backer details, prepare production and deliver the rewards. This guide explains the sequence and when to plan new sales."
-      answer="After your Kickstarter is funded, Kickstarter spends 14 calendar days collecting pledges, then starts the payout, which can take another 3 to 14 business days to reach your bank. Next you open a pledge manager to confirm backer choices and addresses, then produce and ship the rewards, keeping any late pledges or store sales on separate records."
+      description="Kickstarter starts your payout 14 days after a funded campaign ends, then your bank takes 3 to 14 business days. See the week by week steps to shipping."
+      answer="Kickstarter collects pledges for 14 calendar days after a funded campaign ends, then starts the payout, which can take another 3 to 14 business days to reach your bank. The next three steps are to reconcile the collected total against fees and costs, open a pledge manager for backer choices and addresses, and lock production quantities with your manufacturer. Keep any late pledges or store sales on separate records from backer orders."
       published="2026-07-18"
       updated={contentDates.whatHappensAfterKickstarter}
       readTime="9 minute read"
@@ -131,6 +131,23 @@ export default function WhatHappensAfterKickstarterPage() {
         { id: "faq", label: "Quick answers" },
       ]}
     >
+      <ArticleTable
+        caption="The first weeks after a funded Kickstarter, week by week"
+        headers={["When", "What Kickstarter does", "What you do"]}
+        rows={[
+          ["Deadline day", "Starts charging backers' cards", "Post a thank you update that says when surveys will come"],
+          ["Weeks 1 and 2", "Retries failed payments for 14 calendar days", "Reconcile collected and dropped pledges, settle rewards, shipping prices and survey questions"],
+          ["End of week 2", "Initiates the payout to one bank account", "Rebuild the budget on the collected total after fees"],
+          ["Weeks 3 and 4", "Funds land within 3 to 14 business days", "Submit the pledge manager, which can take up to 5 business days to review"],
+          ["Weeks 4 to 8", "Pledge manager stays open at least 3 weeks", "Collect addresses and add ons, prepare the store, confirm the factory order"],
+          ["After the pledge manager closes", "Exports final backer orders", "Lock quantities, start production and book freight"],
+        ]}
+      />
+      <p>
+        If nothing reaches your bank two weeks after the payout starts, Kickstarter asks you to check with your bank first, with the payout date and amount, and then contact its Support team.
+        Running this stage with a store launch in the same months? Our <Link href="/post-campaign-support">post campaign support</Link> covers backer updates, the pledge manager and the store handoff.
+      </p>
+
       <ArticleCallout>
         <strong>Example payout calendar.</strong> If your campaign ends on Monday, February 1, 2027 at noon,{" "}
         <a href="https://help.kickstarter.com/en-us/articles/16236545-if-my-project-is-successfully-funded-how-do-i-receive-my-funds">Kickstarter initiates the payout</a>{" "}
@@ -171,7 +188,7 @@ export default function WhatHappensAfterKickstarterPage() {
             { when: "Following months", label: "Production and delivery", detail: "Samples, freight, fulfillment, updates" },
           ],
           caption: "Calendar days after the campaign deadline unless marked. Production timing depends on your suppliers.",
-          source: "Kickstarter Help Center, checked November 25, 2026",
+          source: "Kickstarter Help Center, checked December 15, 2026",
         }}
       />
       <ArticleCallout>
@@ -234,6 +251,7 @@ export default function WhatHappensAfterKickstarterPage() {
         }}
       />
       <p>
+        If you plan to fulfill from Shopify, our page on the <Link href="/kickstarter-to-shopify">Shopify Kickstarter app and order sync</Link> explains what the app sends across and what you still set up by hand.
         Kickstarter&apos;s tool is not the only option. Our <Link href="/guides/backerkit-vs-shopify-vs-gamefound">BackerKit vs Shopify vs Gamefound comparison</Link> shows
         when an outside pledge manager or a store makes more sense. Funded on Indiegogo instead? The steps and payout rules differ, so see <Link href="/guides/what-happens-after-indiegogo-is-funded">what happens after an Indiegogo campaign is funded</Link>.
       </p>
@@ -288,6 +306,9 @@ export default function WhatHappensAfterKickstarterPage() {
         need understandable products and collections rather than a copied pledge
         chart.
       </p>
+      <p>
+        Work through the <Link href="/resources/board-game-shopify-store-checklist">board game Shopify store checklist</Link> before launch, and use the <Link href="/resources/board-game-product-page-checklist">product page checklist</Link> for each game, expansion and bundle.
+      </p>
       <ul>
         <li>Reuse final campaign art, product explanations and creator story.</li>
         <li>Separate campaign only rewards from the permanent catalog.</li>
@@ -296,11 +317,11 @@ export default function WhatHappensAfterKickstarterPage() {
         <li>Tell backers whether the store changes anything about their fulfillment.</li>
       </ul>
       <p>
-        Use the <Link href="/guides/move-from-kickstarter-to-shopify">Kickstarter to Shopify migration guide</Link> for the complete storefront implementation sequence. Decide whether to build the store yourself or hire a developer after reviewing your catalog and operating requirements.
+        Use the <Link href="/guides/move-from-kickstarter-to-shopify">Kickstarter to Shopify migration guide</Link> for the complete storefront implementation sequence. Decide whether to build the store yourself or hire a developer after reviewing your catalog and operating requirements. If you build it yourself, the guide to <Link href="/guides/build-a-tabletop-shopify-store-with-ai">building a tabletop Shopify store with AI</Link> shows which parts AI tools speed up and which still need a person to check.
       </p>
 
       <p>
-        For a board game, test the expansion as a separate product. Can a new buyer tell which box they need and when it ships?{" "}
+        For a board game, test the expansion as a separate product. Can a new buyer tell which box they need and when it ships? Our guide to <Link href="/guides/sell-board-game-expansions-add-ons-shopify">selling expansions and add ons on Shopify</Link> covers how to list them, and the <Link href="/shopify-theme-for-board-games">board game Shopify theme setup</Link> shows how we plan the theme around a catalog like this.{" "}
         <Link href="/shopify-theme-for-board-games#free-section" data-analytics-event="game_facts_preview" data-analytics-label="Try Game facts" data-analytics-location="after funding">Try the free Shopify product section</Link>{" "}
         with a sample base game and expansion.
       </p>

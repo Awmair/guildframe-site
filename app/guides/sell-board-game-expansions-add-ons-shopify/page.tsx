@@ -12,7 +12,7 @@ import { pageMetadata } from "../../site-config";
 export const metadata = pageMetadata({
   title: "Board Game Expansions & Bundles on Shopify",
   description:
-    "Decide whether each board game expansion, edition or add on is a Shopify product, variant or bundle, then turn pledge tiers into a catalog buyers follow.",
+    "Sell each board game expansion as its own Shopify product, editions as variants and fixed sets as bundles. Then turn pledge tiers into a clear catalog.",
   path: "/guides/sell-board-game-expansions-add-ons-shopify",
   kind: "article",
   publishedTime: "2026-07-17",
@@ -65,7 +65,7 @@ export default function SellExpansionsAddonsShopifyPage() {
       slug="sell-board-game-expansions-add-ons-shopify"
       category="Tabletop catalog structure"
       title="How to Sell Board Game Expansions, Add ons and Bundles on Shopify"
-      description="Decide which items are separate products, which are variants and which are bundles, then turn old pledge tiers into a catalog a new buyer can follow."
+      description="Sell each expansion as its own Shopify product, editions of one box as variants and fixed sets as bundles, then turn old pledge tiers into a catalog a new buyer can follow."
       answer="Sell each board game expansion as its own Shopify product with the required base game named beside the price. Use variants only for versions of the same box, such as language or deluxe finish. Use bundles for fixed sets such as core plus expansion. Break each pledge tier into those products instead of copying the tier into the store."
       published="2026-07-17"
       updated={contentDates.expansionsAndAddons}

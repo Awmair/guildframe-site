@@ -3,7 +3,7 @@ import { ttrpgContent } from "../landing-content";
 import { pageMetadata } from "../site-config";
 
 export const metadata = pageMetadata({
-  title: "Shopify Store and Theme Setup for TTRPG Publishers",
+  title: "TTRPG Shopify Store and Theme Setup",
   description:
     "Plan a TTRPG Shopify store for books, PDFs, adventures and supplements. Organize formats, compatibility and product information after your campaign.",
   path: "/shopify-theme-for-ttrpg",
