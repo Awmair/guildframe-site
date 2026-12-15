@@ -368,8 +368,6 @@ const launchExtras: Record<string, Pick<ServiceDelivery, "proofCopy" | "visualsI
       { slug: "kickstarter-stretch-goals-planning", label: "Plan stretch goals before the graphic" },
       { slug: "pledge-managers-compared", label: "Choose a pledge manager" },
       { slug: "what-happens-after-kickstarter-is-funded", label: "What happens after Kickstarter funding" },
-      { slug: "when-does-kickstarter-charge", label: "When Kickstarter charges backers" },
-      { slug: "kickstarter-backer-survey", label: "Plan your backer survey" },
     ] },
   },
   "gamefound-launch-services": {
@@ -416,6 +414,8 @@ const launchExtras: Record<string, Pick<ServiceDelivery, "proofCopy" | "visualsI
     ],
     guides: { intro: "These guides cover the months after funding, from choosing a pledge manager to moving late orders into a store.", links: [
       { slug: "what-happens-after-kickstarter-is-funded", label: "What happens after Kickstarter funding" },
+      { slug: "when-does-kickstarter-charge", label: "When Kickstarter charges backers" },
+      { slug: "kickstarter-backer-survey", label: "Plan your backer survey" },
       { slug: "pledge-managers-compared", label: "Choose a pledge manager" },
       { slug: "kickstarter-late-pledges-vs-shopify", label: "Late pledges or a Shopify store" },
       { slug: "backerkit-vs-shopify-vs-gamefound", label: "BackerKit, Shopify or Gamefound" },

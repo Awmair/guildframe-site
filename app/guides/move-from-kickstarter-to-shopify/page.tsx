@@ -312,6 +312,8 @@ export default function MoveKickstarterToShopifyGuide() {
         <li>The order of the work around campaign close: <Link href="/guides/kickstarter-to-shopify-launch-timeline">launch timeline</Link>.</li>
         <li>A task list you can tick off: <Link href="/resources/kickstarter-to-shopify-migration-checklist">Kickstarter to Shopify migration checklist</Link>.</li>
         <li>Help planning and setting up the store: <Link href="/shopify-theme-for-board-games">board game Shopify store setup</Link>.</li>
+        <li>For a roleplaying book, match the printed edition with the correct PDF in a <Link href="/shopify-theme-for-ttrpg">TTRPG store</Link>.</li>
+        <li>For a <Link href="/shopify-theme-for-miniatures">miniatures store</Link>, show scale and distinguish printed models from downloadable files.</li>
         <li>The final store test: <Link href="/resources/board-game-shopify-store-checklist">board game Shopify store checklist</Link>.</li>
       </ul>
       <p>

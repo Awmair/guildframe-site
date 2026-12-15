@@ -144,3 +144,13 @@ export const guideTopics = [
 export function topicForGuide(slug: string) {
   return guideTopics.find(topic => topic.guides.some(([id]) => slug === id));
 }
+
+export function guideReadingPath(slug: string): ReadonlyArray<readonly [string, string]> {
+  const topic = topicForGuide(slug);
+  if (!topic) return [];
+  const [pillar, ...articles] = topic.guides;
+  if (slug === pillar[0]) return articles;
+  const index = articles.findIndex(([id]) => id === slug);
+  const neighbor = articles[index + 1] ?? articles[index - 1];
+  return neighbor ? [pillar, neighbor] : [pillar];
+}

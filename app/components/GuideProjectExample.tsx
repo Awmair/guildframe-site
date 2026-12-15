@@ -3,8 +3,8 @@ import { caseStudies } from "../case-studies";
 import { ResponsiveImage } from "./ResponsiveImage";
 
 const examples: Record<string, { project: string; note: string }> = {
-  "how-to-launch-a-book-on-kickstarter": { project: "a-world-without-men", note: "See how the cover and interior pages introduce a novel to a reader who has never heard of the author." },
-  "kickstarter-product-photography": { project: "racebox", note: "The RaceBox campaign shows the device in the car. Use the same test for your shot list. Can a buyer tell where the product goes and how it fits?" },
+  "how-to-launch-a-book-on-kickstarter": { project: "a-world-without-men", note: "See how a single photograph shows the cover and binding of a hardcover, then decide what else a reader needs to choose an edition." },
+  "kickstarter-product-photography": { project: "racebox", note: "The RaceBox photograph shows two timing modes on the screen. Can a buyer tell what your own device does from the first photograph?" },
   "kickstarter-backer-survey": { project: "quiver-time", note: "Look at the case and divider options. Which choices would the warehouse need in separate columns to pack the right reward?" },
   "how-to-design-a-kickstarter-page": { project: "futureproof-terrain", note: "The terrain artwork shows separate parts beside an assembled build. Use both views when a single product image leaves the contents unclear." },
   "what-to-send-kickstarter-campaign-designer": { project: "scented-realms", note: "ScentedRealms brought product and fantasy imagery together. A useful brief needs both the product facts and the assets that establish its identity." },

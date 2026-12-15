@@ -9,7 +9,7 @@ import { absoluteUrl, siteConfig } from "../site-config";
 import { authorId } from "../seo-entities";
 import { formatContentDate } from "../content-dates";
 import { Icon, Roll } from "./chrome/Icon";
-import { topicForGuide } from "../guide-topics";
+import { guideReadingPath, topicForGuide } from "../guide-topics";
 
 export type ArticleFaq = { question: string; answer: string };
 export type ArticleSource = {
@@ -60,13 +60,13 @@ export function SeoArticlePage({
 }) {
   const canonicalPath = path ?? `/guides/${slug}`;
   const topic = topicForGuide(slug);
-  const isPillar = topic?.guides[0][0] === slug;
-  const topicLinks = new Set(topic?.guides.map(([id]) => `/guides/${id}`));
-  const relatedLinks = related?.filter(item => !isPillar || !topicLinks.has(item.href));
+  const readingPath = guideReadingPath(slug);
+  const relatedLinks = related?.filter(item => !readingPath.some(([id]) => item.href === `/guides/${id}`));
   const articleToc = collectionHref === "/guides" && guideWorkbooks[slug] ? [...toc.filter(item=>item.id!=="faq"),{id:"put-it-to-work",label:"Put it to work"},...toc.filter(item=>item.id==="faq")] : toc;
-  const isStoreGuide = /shopify|board-game-website-cost|kickstarter-is-funded|selling-miniatures-internationally-vat-ioss|product-page-checklist/.test(slug);
-  const servicePath = isStoreGuide ? "/done-for-you-shopify-store" : siteConfig.purchasePath;
-  const serviceLabel = isStoreGuide ? "Discuss your tabletop store" : "Explore launch services";
+  const isHandoff = topic?.key === "after";
+  const isStoreGuide = topic?.key === "store" || (!topic && /shopify|product-page-checklist/.test(slug));
+  const servicePath = isHandoff ? "/post-campaign-support" : isStoreGuide ? "/done-for-you-shopify-store" : siteConfig.purchasePath;
+  const serviceLabel = isHandoff ? "Explore post campaign support" : isStoreGuide ? "Discuss your tabletop store" : "Explore launch services";
 
   return (
     <>
@@ -205,7 +205,7 @@ export function SeoArticlePage({
                 data-analytics-label={serviceLabel}
                 data-analytics-location="article sidebar"
               >
-                {isStoreGuide ? "Plan your tabletop store" : "Plan your launch"}
+                {isHandoff ? "Plan fulfillment" : isStoreGuide ? "Plan your tabletop store" : "Plan your launch"}
                 <Icon name="arrow" size={16} />
               </Link>
             </aside>
@@ -262,9 +262,11 @@ export function SeoArticlePage({
         </div>
         <section className="article-cta" aria-labelledby="article-cta-title">
           <div className="article-cta-inner">
-            <h2 id="article-cta-title">{isStoreGuide ? "Need help turning the campaign into a store?" : "Need help preparing your launch?"}</h2>
+            <h2 id="article-cta-title">{isHandoff ? "Need help after funding?" : isStoreGuide ? "Need help turning the campaign into a store?" : "Need help preparing your launch?"}</h2>
             <p>
-              {isStoreGuide
+              {isHandoff
+                ? "Share your reward list, delivery plans and the questions backers keep asking. Guildframe can help with survey wording, reward descriptions and updates while your suppliers handle production and shipping."
+                : isStoreGuide
                 ? "Share your campaign, product list and what you need help with. Guildframe can prepare product content and the campaign handoff, with Shopify planning and setup scoped separately. We agree the work and responsibilities before quoting."
                 : "Guildframe handles prelaunch setup, campaign creative, paid advertising and live support for products, tabletop games and books. Share your project and launch plans to agree a scope."}
             </p>
@@ -283,10 +285,10 @@ export function SeoArticlePage({
                 className="w-btn w-btn--ghost"
                 href={isStoreGuide ? "/resources/board-game-shopify-store-checklist" : "#start-project"}
                 data-analytics-event="service_interest"
-                data-analytics-label={isStoreGuide ? "Tabletop store checklist" : "Plan my campaign"}
+                data-analytics-label={isHandoff ? "Discuss my campaign" : isStoreGuide ? "Tabletop store checklist" : "Plan my campaign"}
                 data-analytics-location="article CTA"
               >
-                <Roll>{isStoreGuide ? "Use the store checklist" : "Plan my campaign"}</Roll>
+                <Roll>{isHandoff ? "Discuss my campaign" : isStoreGuide ? "Use the store checklist" : "Plan my campaign"}</Roll>
               </Link>
             </div>
           </div>

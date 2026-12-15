@@ -105,7 +105,7 @@ export const guide: LaunchGuide = {
       id: "indiegogo",
       title: "Indiegogo: for gadgets and products close to shipping",
       paragraphs: [
-        "Indiegogo now runs two modes. A regular campaign has a goal, and backers are not charged if it fails. Express has no campaign goal and suits products that are ready to ship or very close to fulfillment. It collects shipping and payment at checkout, and payouts start only after a stricter onboarding.",
+        "Indiegogo now runs two modes. A regular campaign has a goal. Standard card pledges are collected after success. Some payment methods collect earlier and require a refund if funding fails. Express has no campaign goal and suits products that are ready to ship or very close to fulfillment. It collects shipping and payment at checkout, and payouts start only after a stricter onboarding.",
         "Express is the clearest reason to pick Indiegogo over Kickstarter. If your stock already exists, you can sell it to a crowdfunding audience without pretending it still needs funding. Its post campaign stage, once called InDemand, is now called Late Pledge.",
         "Indiegogo's fees page lists 5% plus processing and does not separate Express pricing, so confirm the fee for Express before you plan on it. Our [Kickstarter vs Indiegogo guide](/guides/kickstarter-vs-indiegogo) compares prototype rules and payment timing in detail.",
       ],

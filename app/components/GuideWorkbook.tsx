@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { guideWorkbooks } from "../guide-workbooks";
-import { topicForGuide } from "../guide-topics";
+import { guideReadingPath, topicForGuide } from "../guide-topics";
 import { Icon } from "./chrome/Icon";
 
 export function GuideWorkbookSection({slug}:{slug:string}) {
@@ -18,9 +18,7 @@ export function GuideWorkbookSection({slug}:{slug:string}) {
 export function GuideReadingPath({ slug }: { slug: string }) {
   const topic = topicForGuide(slug);
   if (!topic) return null;
-  const [pillar, ...articles] = topic.guides;
-  const index = articles.findIndex(([id]) => id === slug);
-  const links = index < 0 ? articles : [pillar, articles[index + 1] ?? articles[index - 1]];
+  const links = guideReadingPath(slug);
   return (
     <nav className="guide-reading-path" aria-label={topic.subject}>
       <h2>{topic.subject}</h2>

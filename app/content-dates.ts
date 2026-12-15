@@ -38,7 +38,7 @@ export const contentDates = {
   guides: "2026-12-16",
   topicGuides: "2026-12-16",
   whatHappensAfterKickstarter: "2026-12-16",
-  moveFromKickstarter: "2026-12-15",
+  moveFromKickstarter: "2026-12-16",
   bestBoardGameThemes: "2026-12-12",
   shopifyDeveloperVsDiyTheme: "2026-11-25",
   latePledgesVsShopify: "2026-11-25",

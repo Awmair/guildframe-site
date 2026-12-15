@@ -140,7 +140,7 @@ export const guide: LaunchGuide = {
         "During the campaign, for backers asking when they'll be charged: \"Thanks for backing! Kickstarter doesn't charge your card until the campaign ends on [date], and only if we reach our goal. If you see a pending amount before then, it's a temporary check by your bank and it should drop off in a few days.\"",
         "On the last day, as a short update: \"We end at [time and time zone] tonight. If we reach our goal, Kickstarter will collect standard pledges and the first installment of each payment plan. If your card has expired or you've changed banks, update it in your pledge before the deadline, because after we end you can only fix it if the charge fails.\"",
         "The day after the deadline, to backers with an errored pledge: \"Kickstarter couldn't collect your pledge for [project name]. Log in to Kickstarter and use the Fix Payment banner at the top of the page by [deadline plus 7 days]. If your card is fine, your bank may have blocked the charge, so ask them to allow it. After that date Kickstarter tries your card once more, and if it fails again your pledge is dropped and we can't add you back to the campaign total.\"",
-        "To Pledge Over Time backers: \"Your next payment of [amount] will be taken on [date]. If it fails, Kickstarter will ask you to fix it within 14 days. Your pledge manager survey opens once all three payments are complete.\"",
+        "To Pledge Over Time backers: \"Your next payment of [amount] will be taken on [date]. If it fails, Kickstarter will ask you to fix it within 14 days. Once you have paid all three installments, you can check out when the pledge manager is open.\"",
       ],
       source: 2,
     },

@@ -758,7 +758,7 @@ for (const path of [
   "/guides/kickstarter-vs-gamefound",
   "/guides/kickstarter-vs-indiegogo",
   "/guides/what-happens-after-kickstarter-is-funded",
-  "/post-campaign-support", "/kickstarter-launch-services",
+  "/post-campaign-support", "/kickstarter-launch-services", "/guides/move-from-kickstarter-to-shopify",
 ]) datedPages.set(path, "2026-12-16");
 
 test("keeps visible review dates, schema dates and sitemap dates identical", async (t) => {
@@ -1199,4 +1199,41 @@ test("ships the practical tools, source tables and theme section with their page
   const headers = await readFile(new URL("_headers", outputRoot), "utf8");
   assert.match(headers, /https:\/\/guildframe\.pages\.dev\/\*\s+X-Robots-Tag: noindex/);
   assert.doesNotMatch(headers, /https:\/\/guildframe\.com\/\*\s+X-Robots-Tag: noindex/);
+});
+
+test("every guide has one topic, a reciprocal pillar link and a matching article ID", async () => {
+  const library = await readPage("/guides");
+  const items = schemaNodes(library).find(node => node["@type"] === "ItemList").itemListElement;
+  const groups = new Map();
+  const guides = new Set(pages.filter(([path]) => path.startsWith("/guides/")).map(([path]) => path));
+  for (const [, path, topic] of library.matchAll(/<a(?=[^>]*href="(\/guides\/[^"]+)")(?=[^>]*data-guide-stage="([^"]+)")[^>]*>/g)) {
+    assert.ok(guides.delete(path), `Unknown or duplicate listing ${path}`);
+    const paths = groups.get(topic) ?? [];
+    groups.set(topic, [...paths, path]);
+  }
+  assert.equal(guides.size, 0, [...guides].join(", "));
+  assert.equal(groups.size, 10);
+  for (const [pillar, ...children] of groups.values()) {
+    const hub = await readPage(pillar);
+    for (const path of [pillar, ...children]) {
+      const html = await readPage(path);
+      const entry = items.find(({ item }) => item.url === siteOrigin + path);
+      assert.equal(entry?.item["@id"], siteOrigin + path + "#article", path);
+      assert.doesNotMatch(visibleText(html), /\]\((?:#|\/guides\/)/, path);
+      if (path === pillar) continue;
+      assert.ok(hub.includes(`href="${path}"`), `${pillar} to ${path}`);
+      assert.ok(html.includes(`href="${pillar}"`), `${path} to ${pillar}`);
+    }
+  }
+});
+
+test("the new guides connect service and article pages to their downloads", async () => {
+  for (const [slug, service] of [["kickstarter-alternatives", "kickstarter-launch-services"], ["kickstarter-backer-survey", "post-campaign-support"], ["when-does-kickstarter-charge", "post-campaign-support"]]) {
+    const page = await readPage("/guides/" + slug);
+    assert.ok((await readPage("/" + service)).includes(`href="/guides/${slug}"`));
+    assert.match(page, /data-analytics-event="guide_download"/);
+    assert.ok((await readPage("/guides/how-to-launch-a-kickstarter-campaign")).includes(`href="/guides/${slug}"`));
+  }
+  assert.match(await readPage("/guides/kickstarter-backer-survey"), /href="\/downloads\/guides\/backer-survey.csv"/);
+  await access(new URL("downloads/guides/backer-survey.csv", outputRoot));
 });
