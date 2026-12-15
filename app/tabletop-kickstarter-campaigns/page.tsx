@@ -11,7 +11,7 @@ import { formatContentDate } from "../content-dates";
 import { absoluteUrl, pageMetadata, siteConfig } from "../site-config";
 import { tabletopHub, tabletopHubDate } from "../tabletop-hub";
 
-export const metadata = pageMetadata({ title: tabletopHub.title, description: tabletopHub.description, path: `/${tabletopHub.slug}` });
+export const metadata = pageMetadata({ title: tabletopHub.seoTitle, description: tabletopHub.description, path: `/${tabletopHub.slug}` });
 
 const path = `/${tabletopHub.slug}`;
 const studies = mixedWork.filter(item => item.wing === "tabletop" && item.caseStudy);
@@ -63,6 +63,8 @@ export default function TabletopHub() {
           <div className="sv-scope-intro">
             <h2 id="tabletop-intro-title" className="w-h2" data-reveal="lines"><span className="w-line"><span>A tabletop page has to teach the game.</span></span></h2>
             {tabletopHub.intro.map(paragraph => <p key={paragraph.slice(0, 24)}>{paragraph}</p>)}
+            <p>To see what the top of the category looks like, our <Link href="/resources/kickstarter-tabletop-games-benchmark">2024 tabletop Kickstarter benchmark</Link> lists the ten highest funded campaigns of that year, led by Cosmere RPG at more than $15.1 million, beside Kickstarter&apos;s 80% success rate across 6,646 tabletop launches.</p>
+            <p>For pages we worked on, read how we introduced the survival horror tactics game <Link href="/work/cryptic-explorers">Cryptic Explorers</Link> (961 backers pledged $55,686, the creator&apos;s result), showed modular wargaming parts beside a finished build for <Link href="/work/futureproof-terrain">FutureProof Terrain</Link>, explained the cover, divider and storage options of <Link href="/work/quiver-time">Quiver Time&apos;s CITADEL Deck Block</Link>, and presented fantasy scents for the RPG table in <Link href="/work/scented-realms">ScentedRealms</Link>.</p>
             <Link className="w-link" href="/campaign-design#pricing">Campaign page scope and price</Link>
           </div>
           <aside className="sv-deliverables" aria-labelledby="tabletop-scope-title">

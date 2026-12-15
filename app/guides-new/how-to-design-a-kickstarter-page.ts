@@ -1,8 +1,9 @@
 import type { LaunchGuide } from "../launch-guides";
+import { contentDates } from "../content-dates";
 
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: "2026-11-25",
+  updated: contentDates.seoFixDecember,
   slug: "how-to-design-a-kickstarter-page",
   title: "How to Design a Good Kickstarter Page for Your Board Game",
   seoTitle: "How to Design a Kickstarter Page: Board Games",
@@ -11,7 +12,7 @@ export const guide: LaunchGuide = {
   servicePath: "/campaign-design",
   serviceLabel: "Kickstarter campaign design for tabletop games",
   answer: "A good Kickstarter page answers four questions in the order a backer asks them. What is this game, how does it play, what do I get, and can I trust you? Put the answer to the first one at the very top, keep each section short, and check that the whole page reads easily on a phone.",
-  relatedSlugs: ["board-game-kickstarter-page-checklist", "board-game-kickstarter-gameplay-rulebook", "kickstarter-reward-tier-graphics", "when-to-hire-kickstarter-campaign-designer"],
+  relatedSlugs: ["board-game-kickstarter-gameplay-rulebook", "kickstarter-shipping-delivery-page", "kickstarter-reward-tier-graphics", "when-to-hire-kickstarter-campaign-designer"],
   sources: [
     { label: "What information should I share on my project page?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236738-what-information-should-i-share-on-my-project-page" },
     { label: "How to tell your campaign story (February 9, 2025)", publisher: "Kickstarter", href: "https://updates.kickstarter.com/kickstarter-lessons/how-to-tell-your-campaign-story/" },
@@ -21,6 +22,8 @@ export const guide: LaunchGuide = {
     { label: "Cryptic Explorers campaign case study", publisher: "Guildframe", href: "https://guildframe.com/work/cryptic-explorers" },
     { label: "FutureProof Terrain campaign case study", publisher: "Guildframe", href: "https://guildframe.com/work/futureproof-terrain" },
     { label: "Quiver Time campaign case study", publisher: "Guildframe", href: "https://guildframe.com/work/quiver-time" },
+    { label: "How do I include images or other media in my project description and updates?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236740-how-do-i-include-images-or-other-media-in-my-project-description-and-updates" },
+    { label: "Setting up your project's prelaunch page", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236379-setting-up-your-project-s-pre-launch-page" },
   ],
   sections: [
     {
@@ -147,9 +150,58 @@ export const guide: LaunchGuide = {
       paragraphs: [
         "You can't judge your own page fairly, because you already know the game. Fresh eyes find the gaps in minutes.",
         "Kickstarter suggests sharing the preview link with a few trusted people and asking for feedback on clarity, pricing and messaging. We go one step further and hand a phone to someone who hasn't played the game, then ask them to explain a turn and pick a reward.",
-        "When you're close, run the full [board game Kickstarter page checklist](/guides/board-game-kickstarter-page-checklist) before you submit. A page that passes a stranger's test is ready for your audience.",
+        "When you're close, run the full [board game page checklist](/guides/how-to-design-a-kickstarter-page#board-game-page-checklist) below before you submit. A page that passes a stranger's test is ready for your audience.",
       ],
       source: 4,
+    },
+    {
+      id: "board-game-page-checklist",
+      title: "What should a board game Kickstarter page checklist cover?",
+      paragraphs: [
+        "A board game page is ready when a new reader can explain a turn, name what comes in the box, compare the rewards and find the shipping plan. This is the checklist we run on every board game page we design, in the order a backer reads it.",
+        "Open with the name, a real product image and one line on what players do. Put the confirmed player count, play time and age guidance near the gameplay section, and mention solo play or a required companion app there too, because those details tell someone whether the game fits their group.",
+        "Explain one turn or round that shows the main decisions, using the actual components, and give the component list its own block so readers can check what is in the box. Add a labeled rules link, a playthrough or an independent preview for anyone who wants more.",
+        "Keep product names the same in the copy, the graphics and the Kickstarter rewards. If base game, core box and standard edition all mean the same item, pick one name. Compare editions and bundles by their contents and label optional extras, because a big component spread can hide the one difference that matters to someone choosing a reward.",
+        "After the last upload, check the assembled campaign in Kickstarter's own preview, not only your exported files. Check the public prelaunch page separately as well, because it serves a different purpose and Kickstarter's website and app may show different details. These five points should pass before the creator approves launch.",
+      ],
+      list: [
+        "Gameplay and rules links work for a new visitor without private sharing access.",
+        "Prototype and render labels are visible beside the images.",
+        "Kickstarter rewards match the contents, prices and optional extras in the graphics.",
+        "Shipping collection timing and delivery estimates agree everywhere they appear.",
+        "The creator has checked the final mobile and desktop views.",
+      ],
+      table: {
+        headers: ["Ask a new reader", "The page should make visible"],
+        rows: [
+          ["What do players do?", "A short premise and a readable turn or play example"],
+          ["What is in the base reward?", "An accurate component or content list"],
+          ["Why would you choose the other edition?", "Differences beside the prices and reward names"],
+          ["What will shipping and delivery involve?", "Collection method, coverage, estimates and uncertainty"],
+          ["Where can you check the game further?", "Rules, sample pages, gameplay or a real preview"],
+        ],
+      },
+      visual: {
+        kind: "checklist",
+        title: "A board game page needs four blocks before any stretch goal art",
+        caption: "Our working order for a board game campaign page. Reviews, stretch goals and risks follow these blocks.",
+        groups: [
+          { name: "Opening", items: ["Name and logo", "Real product image", "One line on what players do"] },
+          { name: "Game facts", items: ["Player count", "Play time", "Age guidance and modes"] },
+          { name: "Gameplay", items: ["Sample turn", "Labeled rules link", "Component list"] },
+          { name: "Rewards and delivery", items: ["Edition comparison", "Optional extras labeled", "Shipping timing"] },
+        ],
+      },
+      source: 9,
+      takeaway: "A board game Kickstarter page is ready when a new reader can explain a turn, name what is in the box, compare the rewards and find the shipping plan.",
+    },
+    {
+      id: "five-minute-review",
+      title: "How do you run the five minute review?",
+      paragraphs: [
+        "Hand the campaign preview to someone who has not played the game, on a phone, and do not narrate it. Ask them the five questions in the table above and note where they scroll back or guess. If they need you to explain an answer, change the page or add the missing fact.",
+        "This is a clarity test, not a conversion forecast. Run it before you spend on ads and again after any major reward or layout change, with a new reader each round. For the rest of a board game launch, from the funding goal to launch day, our [tabletop Kickstarter campaigns](/tabletop-kickstarter-campaigns) hub collects every guide in one place.",
+      ],
     },
     {
       id: "diy-or-help",
@@ -178,6 +230,7 @@ export const guide: LaunchGuide = {
     { question: "How long should a Kickstarter page be?", answer: "There's no set length, and Kickstarter's guides don't give one. A page is long enough when a stranger can say what the game is, how it plays, what they get and why to trust you." },
     { question: "What program do people use to make Kickstarter graphics?", answer: "Use whatever layout or image app you already know. The tool matters less than consistent fonts, colors and labels, and text large enough to read on a phone." },
     { question: "Should the text be in images or typed into the page?", answer: "Both, for the facts that matter. Kickstarter advises that your text carries the key information for people using screen readers, so type prices, contents and player counts into the page and let graphics support them." },
+    { question: "What should a board game Kickstarter page include?", answer: "An opening with the name, a real product image and one line on what players do, then player count, play time and age guidance. Follow with a sample turn, a labeled rules link, the component list, an edition comparison and the shipping plan." },
     { question: "Can I use photos of my prototype on the page?", answer: "Yes. Use real, well lit photos on a plain background and label them as a prototype. Honesty about what's unfinished builds trust with backers." },
     { question: "How much does it cost to have someone design my Kickstarter page?", answer: "Guildframe's Creator Launch package is $2,500 for the strategy, campaign page and video; Founder Launch is $3,500 and adds branding and a website. Ad spend, ad management and platform fees are separate." },
   ],

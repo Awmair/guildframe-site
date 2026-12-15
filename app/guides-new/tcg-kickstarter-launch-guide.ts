@@ -1,10 +1,11 @@
 import type { LaunchGuide } from "../launch-guides";
+import { contentDates } from "../content-dates";
 
 const source = (label: string, publisher: string, href: string) => ({ label, publisher, href });
 
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: "2026-11-25",
+  updated: contentDates.seoFixDecember,
   slug: "tcg-kickstarter-launch-guide",
   title: "Trading Card Game Kickstarter Guide: Print Runs, Boosters and Scalpers",
   seoTitle: "TCG Kickstarter Guide: Print Runs and Boosters",
@@ -12,7 +13,7 @@ export const guide: LaunchGuide = {
   tag: "Card games & TCGs",
   servicePath: "/card-game-kickstarter-campaign-design",
   serviceLabel: "Card game and TCG campaign design",
-  answer: "A trading card game Kickstarter works when one reward lets a backer start playing and the booster randomization matches what your printer can actually do. The reward structure should also put cards in players' hands before resellers. Settle collation, print minimums and reward limits with the printer before you design a single reward graphic.",
+  answer: "To launch a trading card game on Kickstarter, lead with a fixed starter deck or two player box that gets people playing, and sell boosters only in the form your printer can actually collate. PrintNinja, for example, randomizes only on orders above 20,000 units and offers no rarities, while QP Market Network supports rarity tiers from a single pack. Then cap booster box tiers so cards reach players before resellers, plan organized play before the print order, and size the print run from closing pledges.",
   relatedSlugs: ["card-game-kickstarter-launch-guide", "board-game-kickstarter-reward-pricing", "board-game-pledge-manager-checklist"],
   sources: [
     source("Cyberpunk TCG becomes the most funded game in crowdfunding history (March 31, 2026)", "Kickstarter", "https://updates.kickstarter.com/cyberpunk-tcg-becomes-the-most-funded-game-in-crowdfunding-history/"),

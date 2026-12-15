@@ -9,6 +9,7 @@ export const tabletopHubDate = "2026-11-26";
 export const tabletopHub = {
   slug: "tabletop-kickstarter-campaigns",
   title: "Tabletop Kickstarter Campaigns for Board Games & RPGs",
+  seoTitle: "Tabletop Kickstarter Campaigns for Board Games",
   description: "Kickstarter and Gamefound campaigns for board games, card games, TTRPGs, miniatures and accessories: genre pages, case studies and launch guides.",
   lead: "Tabletop is our specialty. Umair and his team plan, write, design and launch Kickstarter and Gamefound campaigns for board games, card games, tabletop RPGs, miniatures and accessories, from the first brief to the backer updates after funding.",
   intro: [
@@ -46,7 +47,7 @@ export const tabletopHub = {
       { href: "/guides/board-game-pledge-manager-checklist", label: "Pledge manager checklist" },
     ] },
     { name: "The campaign page", links: [
-      { href: "/guides/board-game-kickstarter-page-checklist", label: "Board game Kickstarter page checklist" },
+      { href: "/guides/how-to-design-a-kickstarter-page", label: "Designing a board game Kickstarter page" },
       { href: "/guides/board-game-kickstarter-gameplay-rulebook", label: "Explaining gameplay and rulebooks" },
       { href: "/guides/kickstarter-reward-tier-graphics", label: "Reward tier graphics" },
       { href: "/guides/kickstarter-stretch-goals-planning", label: "Stretch goals for card and board games" },

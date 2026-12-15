@@ -5,7 +5,6 @@ import {layer as glBoardGameKickstarterFundingGoal} from "./guide-layers/board-g
 import {layer as glBoardGameKickstarterGameplayRulebook} from "./guide-layers/board-game-kickstarter-gameplay-rulebook";
 import {layer as glBoardGameKickstarterLaunchDayChecklist} from "./guide-layers/board-game-kickstarter-launch-day-checklist";
 import {layer as glBoardGameKickstarterMarketingPlan} from "./guide-layers/board-game-kickstarter-marketing-plan";
-import {layer as glBoardGameKickstarterPageChecklist} from "./guide-layers/board-game-kickstarter-page-checklist";
 import {layer as glBoardGameKickstarterRewardPricing} from "./guide-layers/board-game-kickstarter-reward-pricing";
 import {layer as glBoardGamePledgeManagerChecklist} from "./guide-layers/board-game-pledge-manager-checklist";
 import {layer as glBoardGameReviewerOutreach} from "./guide-layers/board-game-reviewer-outreach";
@@ -59,7 +58,6 @@ export const visualLayers: Record<string, GuideLayer> = {
   "board-game-kickstarter-gameplay-rulebook": glBoardGameKickstarterGameplayRulebook,
   "board-game-kickstarter-launch-day-checklist": glBoardGameKickstarterLaunchDayChecklist,
   "board-game-kickstarter-marketing-plan": glBoardGameKickstarterMarketingPlan,
-  "board-game-kickstarter-page-checklist": glBoardGameKickstarterPageChecklist,
   "board-game-kickstarter-reward-pricing": glBoardGameKickstarterRewardPricing,
   "board-game-pledge-manager-checklist": glBoardGamePledgeManagerChecklist,
   "board-game-reviewer-outreach": glBoardGameReviewerOutreach,

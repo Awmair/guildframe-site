@@ -7,6 +7,7 @@ export const layer: GuideLayer = {
       paragraphs: [
         "We work out a funding goal the same way for every tabletop project. Add up the cash needed to deliver the base promise and add a contingency. Then take away money you already hold and divide by the share of pledges left after fees.",
         "The calculator further down this page uses exactly those steps, so you can swap in your own numbers. The example below uses its default inputs. The goal ends up higher than the cash need because fees come off every pledge, including the ones that only just get you over the line.",
+        "What makes a board game different is the print run. A factory quote comes with a minimum order, so the goal has to cover every copy you must buy, not only the copies backers pledge for. If you are funding a book, a gadget or another product, the same method without the tabletop details is in our [general guide to setting a Kickstarter funding goal](/guides/kickstarter-funding-goal).",
       ],
       takeaway: "Your Kickstarter funding goal is the cash need plus a contingency, minus money you hold, divided by what pledges keep after fees. That is why the goal always lands above the cash need.",
     },
@@ -15,7 +16,7 @@ export const layer: GuideLayer = {
         "Write down what the campaign promises before you enter a target. Keep optional upgrades outside the base promise until their cost is known, then price them with the [reward pricing guide](/guides/board-game-kickstarter-reward-pricing).",
         "Kickstarter says the goal should cover completing the project and its associated costs. You cannot change the goal or deadline after launch. So treat the target as a production decision first.",
         "That is also why there is no universal realistic goal for a first board game. Yours comes from the smallest print run quote you can actually buy, plus shipping, fees and a reserve.",
-        "For every other line in a first launch budget, from art to ads, see [how much it costs to launch a board game on Kickstarter](/guides/board-game-kickstarter-cost).",
+        "For every other line in a first launch budget, from art to ads, see [how much it costs to launch a board game on Kickstarter](/guides/board-game-kickstarter-cost). The rest of our board game, RPG and miniatures guides sit together on the [tabletop Kickstarter campaigns](/tabletop-kickstarter-campaigns) hub.",
       ],
       visuals: [
         {
