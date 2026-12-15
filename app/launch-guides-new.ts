@@ -177,7 +177,7 @@ export const newLaunchGuides: LaunchGuide[] = [
     description: "Show a sample turn, explain player decisions and link your rulebook or playthrough so a new backer can understand your board game.",
     tag: "Gameplay & rules", updated: "2026-11-25", servicePath: "/campaign-design", serviceLabel: "Kickstarter campaign design for tabletop games",
     answer: "Explain a board game on Kickstarter by stating the player's objective, then showing one representative turn with its decision and result, with the confirmed player count and play time nearby. Link a clearly labeled rulebook or playthrough for readers who want every rule, so the page itself never has to teach them all.",
-    relatedSlugs: ["board-game-kickstarter-page-checklist", "kickstarter-campaign-video-planning", "card-game-kickstarter-launch-guide", "kickstarter-campaign-graphics-mobile-readability"],
+    relatedSlugs: ["how-to-design-a-kickstarter-page", "kickstarter-campaign-video-planning", "card-game-kickstarter-launch-guide", "kickstarter-campaign-graphics-mobile-readability"],
     sources: [project, source("How to playtest your board game before launch", "Kickstarter", "https://updates.kickstarter.com/how-to-playtest-your-board-game-before-you-launch-on-kickstarter/"), gamefound],
     sections: [
       { id: "facts", title: "Start with the game your reader will actually play", paragraphs: ["Give the confirmed player count, expected play time and player objective before the setting's history. Mention solo play, cooperative play or a required app if they affect someone's decision to back.", "For an expansion, state the required base game. If the components carry text, name the available languages and say which pieces contain it. Avoid showing an unsupported mode simply because it makes the pitch broader. Then answer these four questions before anything else."], list: ["Who plays, and with how many people?", "What does a player try to achieve?", "What do players choose during a turn or round?", "What ends the game, and how is the result decided?"] },
@@ -628,7 +628,7 @@ export const newLaunchGuides: LaunchGuide[] = [
       "kickstarter-shipping-delivery-page",
       "miniatures-stl-kickstarter-launch-guide",
       "what-to-send-kickstarter-campaign-designer",
-      "board-game-kickstarter-page-checklist"
+      "how-to-design-a-kickstarter-page"
     ],
     "sources": [
       {
@@ -822,7 +822,7 @@ export const newLaunchGuides: LaunchGuide[] = [
     "answer": "Kickstarter takes up to 3 business days to approve a project once it is queued for review, and another 3 business days or longer if its team requests changes. Approval doesn't publish the campaign, because launching is a manual step, so we submit at least 2 weeks before the launch date you announce.",
     "relatedSlugs": [
       "kickstarter-prelaunch-page-guide",
-      "board-game-kickstarter-page-checklist",
+      "how-to-design-a-kickstarter-page",
       "board-game-kickstarter-launch-day-checklist",
       "when-to-hire-kickstarter-campaign-designer"
     ],
@@ -935,7 +935,7 @@ export const newLaunchGuides: LaunchGuide[] = [
         "title": "Review the page after the last edit",
         "paragraphs": [
           "Changes made during review can affect another part of the page. A revised edition name must also change in the graphics, and a delivery adjustment needs to match the reward field, story and FAQ.",
-          "Open the final preview on a phone and a desktop. Test the rules, review and video links without private sharing access, and clear any placeholder labels before the owner approves the launch. The [Kickstarter page checklist](/guides/board-game-kickstarter-page-checklist) covers the rest of that pass."
+          "Open the final preview on a phone and a desktop. Test the rules, review and video links without private sharing access, and clear any placeholder labels before the owner approves the launch. The [Kickstarter page checklist](/guides/how-to-design-a-kickstarter-page#board-game-page-checklist) covers the rest of that pass."
         ],
         "list": [
           "Prices and contents agree in text, graphics and native rewards.",

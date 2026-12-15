@@ -8,7 +8,7 @@ export const guide: LaunchGuide = {
   updated: contentDates.seoFixDecember,
   slug: "what-happens-after-indiegogo-is-funded",
   title: "What Happens After Your Indiegogo Campaign Is Funded?",
-  seoTitle: "When Does Indiegogo Pay Out? Payout Timing After Funding",
+  seoTitle: "When Does Indiegogo Pay Out After Funding?",
   description: "Indiegogo pays out weekly on Fridays once backer payments settle, 3 to 5 business days after charging. See payout dates, Express rules and next steps.",
   tag: "After funding",
   answer: "Indiegogo pays regular campaigns weekly: backer payments reach your Adyen account three to five business days after they are charged, and the payout goes out on the next Friday, landing in your bank that Friday or the following Monday. A campaign that ends on a Thursday usually sees its first payout eight days later. Payments that failed and were retried arrive in later transfers, and Express campaigns can start paying out during the campaign. Check the next payout under Finances before committing to a supplier deposit, then plan the Late Pledge or Pledge Manager stage.",

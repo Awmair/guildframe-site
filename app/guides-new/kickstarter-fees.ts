@@ -6,7 +6,7 @@ export const guide: LaunchGuide = {
   updated: contentDates.seoFixDecember,
   slug: "kickstarter-fees",
   title: "Kickstarter Fees: What Kickstarter Charges and What You Keep",
-  seoTitle: "Kickstarter Fees: What Kickstarter Charges, With Calculator",
+  seoTitle: "Kickstarter Fees: What It Charges, With Calculator",
   description: "Kickstarter takes 5% of funds raised, plus US processing of 3% and $0.30 a pledge (5% and $0.08 under $10). No fees if you miss. Estimate your payout.",
   tag: "Budget planning",
   answer: "Kickstarter takes 5% of collected funds when a project succeeds. US processing adds 3% plus $0.30 per pledge of $10 or more, or 5% plus $0.08 for smaller pledges. If 200 backers each pay $50, the combined fees are $860 and the estimated payout is $9,140. A campaign that misses its goal pays no platform or processing fees.",

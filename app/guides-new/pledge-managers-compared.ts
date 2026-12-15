@@ -6,7 +6,7 @@ export const guide: LaunchGuide = {
   updated: contentDates.seoFixDecember,
   slug: "pledge-managers-compared",
   title: "Which Pledge Manager Should I Use? BackerKit and Alternatives",
-  seoTitle: "Which Pledge Manager Should I Use? BackerKit and Alternatives",
+  seoTitle: "Which Pledge Manager? BackerKit and Alternatives",
   description: "Use Kickstarter's Pledge Manager for simple rewards, BackerKit for complex catalogs, Gamefound if you funded there. Published fees and a test checklist.",
   tag: "Pledge management",
   servicePath: "/post-campaign-support",

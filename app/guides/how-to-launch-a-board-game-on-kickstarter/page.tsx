@@ -296,7 +296,7 @@ const stages: Stage[] = [
         ],
         visual: budget,
         afterVisual: [
-          "What first timers get wrong is leaving out a line, usually shipping, fees or the reserve. Then the campaign funds and still loses money. If you plan to hire help, our [Kickstarter agency cost guide](/guides/kickstarter-agency-cost) and [campaign design cost guide](/guides/board-game-kickstarter-campaign-design-cost) show what outside work costs.",
+          "What first timers get wrong is leaving out a line, usually shipping, fees or the reserve. Then the campaign funds and still loses money. If you plan to hire help, our [Kickstarter agency cost guide](/guides/kickstarter-agency-cost) and [campaign design cost guide](/guides/kickstarter-agency-cost) show what outside work costs.",
           "So build the budget before you set the goal, and let the goal come from the numbers.",
         ],
         nextLead: "For the whole budget line by line, read",
@@ -532,7 +532,7 @@ const stages: Stage[] = [
         nextLead: "To compare the options, read",
         next: [
           { href: "/guides/pledge-managers-compared", label: "pledge managers compared" },
-          { href: "/guides/board-game-pledge-manager-checklist", label: "the pledge manager checklist" },
+          { href: "/guides/pledge-managers-compared", label: "the pledge manager checklist" },
           { href: "/guides/backerkit-vs-shopify-vs-gamefound", label: "BackerKit vs Shopify vs Gamefound" },
         ],
       },

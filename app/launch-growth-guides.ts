@@ -156,7 +156,7 @@ export const growthGuides: LaunchGuide[] = [
         "title": "Give the launch team one approved budget",
         "paragraphs": [
           "Once the goal is set, everyone working on the launch needs the same numbers. Share the same reward names, prices and contents with the designer, advertising lead and production team. Keep a dated budget version with the approved page brief, and recalculate before publishing if a component, box size or shipping promise changes.",
-          "This is where we come in. Our [Kickstarter launch services for tabletop games](/kickstarter-launch-services) turn a confirmed offer into a launch plan, prelaunch and campaign page, and the [campaign design cost guide](/guides/board-game-kickstarter-campaign-design-cost) shows how the creative fee fits your budget. Bring supplier quotes and the decisions still open, because a polished page cannot settle missing manufacturing numbers."
+          "This is where we come in. Our [Kickstarter launch services for tabletop games](/kickstarter-launch-services) turn a confirmed offer into a launch plan, prelaunch and campaign page, and the [campaign design cost guide](/guides/kickstarter-agency-cost) shows how the creative fee fits your budget. Bring supplier quotes and the decisions still open, because a polished page cannot settle missing manufacturing numbers."
         ]
       }
     ],

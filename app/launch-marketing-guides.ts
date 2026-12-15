@@ -480,7 +480,7 @@ export const marketingGuides: LaunchGuide[] = [
   {
     "slug": "kickstarter-advertising-budget-board-games",
     "title": "How Much Should You Spend on Kickstarter Ads? A Board Game Budget",
-    "seoTitle": "How Much to Spend on Kickstarter Ads: Board Game Budget",
+    "seoTitle": "How Much to Spend on Kickstarter Ads for a Game",
     "description": "Cap ad spend per backer at what one reward leaves after costs. Kickstarter says a backer from ads costs $15 to $50. Test small, then scale what works.",
     "tag": "Paid advertising",
     "answer": "Spend no more on Kickstarter ads per backer than one reward leaves after production, delivery, fees, fixed costs and a reserve, multiply that by the backers you need from paid traffic, and start with a small capped test before you scale. Kickstarter's tabletop marketing guide says a backer won through ads can cost $15 to $50, and that many successful campaigns aim for a 2.5x return on ad spend. In our board game example below, a $60 reward leaves only $12 to win a backer. Keep the management fee, media spend and platform fees on separate lines, because ROAS measures attributed revenue, not campaign profit.",
@@ -512,7 +512,7 @@ export const marketingGuides: LaunchGuide[] = [
       "kickstarter-fees",
       "board-game-kickstarter-marketing-plan",
       "kickstarter-prelaunch-email-list",
-      "board-game-kickstarter-campaign-design-cost"
+      "kickstarter-agency-cost"
     ],
     "sections": [
       {
@@ -675,7 +675,7 @@ export const marketingGuides: LaunchGuide[] = [
     ],
     "relatedSlugs": [
       "kickstarter-stretch-goals-planning",
-      "board-game-pledge-manager-checklist",
+      "pledge-managers-compared",
       "board-game-kickstarter-launch-day-checklist",
       "board-game-kickstarter-marketing-plan"
     ],
@@ -812,7 +812,7 @@ export const marketingGuides: LaunchGuide[] = [
         "id": "close",
         "title": "Hand over communication after the campaign",
         "paragraphs": [
-          "The close is where the monthly rhythm begins. Prepare an update explaining what is known and what comes next, and keep manufacturing, surveys, shipping charges and delivery dates tied to the facts confirmed by the creator and suppliers. The [pledge manager checklist](/guides/board-game-pledge-manager-checklist) covers the survey side.",
+          "The close is where the monthly rhythm begins. Prepare an update explaining what is known and what comes next, and keep manufacturing, surveys, shipping charges and delivery dates tied to the facts confirmed by the creator and suppliers. The [pledge manager checklist](/guides/pledge-managers-compared) covers the survey side.",
           "Hand over approved assets, the FAQ record, reports and the next update schedule. We run live updates as part of [Kickstarter campaign management](/kickstarter-campaign-management), and the monthly updates after funding sit with [post campaign support](/post-campaign-support). Either way, backers should know where to find the next message while production details are still being confirmed."
         ]
       }

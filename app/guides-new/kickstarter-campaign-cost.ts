@@ -6,7 +6,7 @@ export const guide: LaunchGuide = {
   updated: contentDates.seoFixDecember,
   slug: "kickstarter-campaign-cost",
   title: "How Much Does a Kickstarter Campaign Cost? A Budget Guide",
-  seoTitle: "How Much Does a Kickstarter Campaign Cost? Budget and Fees",
+  seoTitle: "How Much Does a Kickstarter Campaign Cost?",
   description: "A Kickstarter campaign costs about $1,000 to $31,000 before launch in our examples, plus 8 to 10% in fees if it funds. See every line in three budgets.",
   tag: "Platforms and costs",
   servicePath: "/kickstarter-launch-services",

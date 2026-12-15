@@ -44,7 +44,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/resources/tabletop-campaign-launch-worksheet", modified: "2026-10-03" },
     { path: "/resources/board-game-shopify-store-checklist", modified: contentDates.storeChecklist },
     { path: "/resources/kickstarter-to-shopify-migration-checklist", modified: contentDates.migrationChecklist },
-    { path: "/resources/backerkit-vs-shopify-vs-gamefound-comparison", modified: contentDates.platformMatrix },
     { path: "/resources/board-game-product-page-checklist", modified: contentDates.productPageChecklist },
     { path: "/resources/kickstarter-tabletop-games-benchmark", modified: contentDates.kickstarterTabletopBenchmark },
     { path: "/resources/tabletop-shopify-metafield-schema", modified: contentDates.metafieldSchema },

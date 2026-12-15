@@ -60,7 +60,7 @@ export const launchServices: CampaignPage[] = [
     guide: "kickstarter-live-campaign-updates", guideTitle: "Plan your live campaign updates and support", kind: "launch",
   },
   {
-    slug: "gamefound-launch-services", title: "Gamefound Launch Services: Prelaunch, Ads and Live Support",
+    slug: "gamefound-launch-services", title: "Gamefound Launch Services: Prelaunch and Ads",
     description: "Hire help to launch your tabletop game on Gamefound: launch plan, prelaunch, paid ads and live support. Creator Launch $2,500, Founder Launch $3,500.",
     headline: "Gamefound launch services", accent: "for tabletop games.", image: "miniatures",
     lead: "Gamefound launch services are for creators who want help with the whole launch, not only the page: the launch plan, the prelaunch audience, paid ads, live campaign support and late pledge messages. Guildframe builds the campaign page as part of that work, and your settings stay in your own account. If you only need the page itself, our Gamefound campaign page design service covers that on its own.",

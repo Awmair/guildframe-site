@@ -10,7 +10,7 @@ import {contentDates} from "../../content-dates";
 import { GuideVisual } from "../../components/GuideVisual";
 
 export const metadata = pageMetadata({
-  title: "What Happens After a Kickstarter Is Funded: Payout Timeline",
+  title: "What Happens After a Kickstarter Is Funded: Payouts",
   description:
     "Kickstarter starts your payout 14 days after a funded campaign ends, then your bank takes 3 to 14 business days. See the week by week steps to shipping.",
   path: "/guides/what-happens-after-kickstarter-is-funded",
@@ -340,7 +340,7 @@ export default function WhatHappensAfterKickstarterPage() {
       <p>
         You can prepare the permanent store while fulfillment continues. Open sales when inventory, delivery timing and the process for new orders are ready.
       </p>
-<h2 id="choose-order-owner">Choose who owns the backer order</h2><p>An eligible project can use Kickstarter&apos;s native Pledge Manager for backer selections and applicable shipping and tax payments. An external manager may suit a different fulfillment workflow. A permanent retail store handles ongoing sales, but it does not automatically reconcile your existing backer obligations.</p><p>Before choosing, test an existing backer, an upgrade and a new buyer. Confirm which system records each payment and which exports reach your fulfillment partner. See <a href="https://help.kickstarter.com/en-us/articles/16236383-how-do-i-use-kickstarter-s-pledge-manager">Kickstarter&apos;s eligibility and setup guidance</a> and our <Link href="/guides/board-game-pledge-manager-checklist">pledge manager checklist</Link>.</p>
+<h2 id="choose-order-owner">Choose who owns the backer order</h2><p>An eligible project can use Kickstarter&apos;s native Pledge Manager for backer selections and applicable shipping and tax payments. An external manager may suit a different fulfillment workflow. A permanent retail store handles ongoing sales, but it does not automatically reconcile your existing backer obligations.</p><p>Before choosing, test an existing backer, an upgrade and a new buyer. Confirm which system records each payment and which exports reach your fulfillment partner. See <a href="https://help.kickstarter.com/en-us/articles/16236383-how-do-i-use-kickstarter-s-pledge-manager">Kickstarter&apos;s eligibility and setup guidance</a> and our <Link href="/guides/pledge-managers-compared">pledge manager checklist</Link>.</p>
       <h2 id="help">Get help with the work after funding</h2>
       <p>
         We support funded tabletop creators with backer updates, pledge manager

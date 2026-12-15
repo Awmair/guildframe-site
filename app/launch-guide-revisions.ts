@@ -18,7 +18,6 @@ const revisions: Record<string, LaunchSection[]> = {
   "kickstarter-prelaunch-page-vs-landing-page": [
     { id: "route-example", title: "Choose one first action for each source of traffic", paragraphs: ["A practical route for a game that needs explanation is: ad or community link, your landing page, a useful sample in the welcome email, then a link to the platform follow page. An existing audience that already knows the game may be ready for the platform page immediately. Treat these as options to test.", "Keep a note of the link each email or post uses. Check the public follow page separately from the private preview. When the campaign goes live, verify every active paid destination and launch message rather than assuming the old link behaves the way you expect. Our prelaunch marketing service sets up these routes and tests every link before launch."], table: { headers: ["Visitor", "Possible first destination", "Check"], rows: [["New player who needs the game explained", "Landing page with one signup promise", "The sample and welcome email work"], ["Existing follower ready for a launch notification", "Public platform prelaunch page", "The project and follow action are correct"], ["Reviewer checking a draft", "Private campaign preview", "The reviewer can see the material they need"], ["Player after funding opens", "Live campaign or an intentionally chosen landing page", "The current offer and next action are clear"]] } },
   ],
-  ],
   "kickstarter-campaign-graphics-mobile-readability": [
     { id: "specifications", title: "Kickstarter image sizes at a glance", paragraphs: [
       "Here is the short version of the sizes we export to, because a graphic can only read well if it survives the upload. Kickstarter limits story images to 50 MB, recommends JPEG, PNG or GIF, and suggests scaling them to 700 pixels wide or more. Reward and add on images need a 3:2 ratio and at least 348 × 232 pixels.",
@@ -54,7 +53,7 @@ const revisions: Record<string, LaunchSection[]> = {
     ], source: 0 },
     { id: "review", title: "Ask a fresh reader to find a reward", paragraphs: [
       "We ask someone who hasn't seen the game to find a specific reward, such as the base game with an expansion or the print book with its PDF. Then we watch where they hesitate. If they have to search several graphics, the comparison needs to be easier to find and read.",
-      "Check contrast, heading order, links and essential text in the same pass. The [Kickstarter page checklist](/guides/board-game-kickstarter-page-checklist) lists the facts every page should make visible, so the fresh reader test has something to measure against.",
+      "Check contrast, heading order, links and essential text in the same pass. The [Kickstarter page checklist](/guides/how-to-design-a-kickstarter-page#board-game-page-checklist) lists the facts every page should make visible, so the fresh reader test has something to measure against.",
     ], source: 0 },
     { id: "help", title: "How we build campaign graphics that read on a phone", paragraphs: [
       "Readable graphics come from decisions made before the artwork is laid out: what each image explains, which facts stay in text and which reward differences matter. We make those calls on every page we design, then test the uploaded sections on a phone before the creator approves them.",
@@ -73,7 +72,7 @@ const guideOverrides: Record<string, Partial<Omit<LaunchGuide, "slug" | "section
     seoTitle: "Kickstarter Campaign Graphics: Readable on Mobile",
     description: "Kickstarter campaign graphics should read on a phone first: one job per image, labels you can read without zooming, story images 700 px wide or more.",
     answer: "Design every Kickstarter campaign graphic for a phone first: one job per image, labels a reader can see without zooming, and essential facts repeated in page text. Kickstarter compresses uploads, so we export story images at 700 pixels or wider, stay under its 50 MB limit and check the uploaded section on a real phone before building the rest.",
-    relatedSlugs: ["kickstarter-image-sizes", "kickstarter-reward-tier-graphics", "board-game-kickstarter-page-checklist", "kickstarter-campaign-video-planning"],
+    relatedSlugs: ["kickstarter-image-sizes", "kickstarter-reward-tier-graphics", "how-to-design-a-kickstarter-page", "kickstarter-campaign-video-planning"],
     servicePath: "/campaign-design",
     serviceLabel: "Kickstarter campaign design for tabletop games",
     updated: "2026-11-25",

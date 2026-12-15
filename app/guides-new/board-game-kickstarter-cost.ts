@@ -6,7 +6,7 @@ export const guide: LaunchGuide = {
   updated: contentDates.seoFixDecember,
   slug: "board-game-kickstarter-cost",
   title: "How Much Does It Cost to Launch a Board Game on Kickstarter?",
-  seoTitle: "How Much Does a Board Game Kickstarter Cost? Full Budget",
+  seoTitle: "How Much Does a Board Game Kickstarter Cost?",
   description: "Expect 28 to 40% of what you raise to go on fees and a reserve, plus your own before launch spend on art, prototypes and ads. See every line of the budget.",
   tag: "Budget planning",
   answer: "Plan for 28 to 40 percent of what you raise to go to fees (8 to 10 percent) and a reserve (20 to 30 percent) before a single game is made. In our $30,000 example, about $21,375 is left to manufacture, ship and deliver. On top of that comes your own before launch spend on prototypes, art, reviewer copies, the page and marketing, which runs from very little for a card game with your own art to far more for a miniatures game, plus $15 to $50 for each backer won through ads and $2,500 to $3,500 if you hire us for the strategy, page and video.",

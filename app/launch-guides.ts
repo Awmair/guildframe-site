@@ -1059,7 +1059,7 @@ const originalLaunchGuides:LaunchGuide[]=[
     "relatedSlugs": [
       "kickstarter-campaign-video-planning",
       "kickstarter-reward-tier-graphics",
-      "board-game-kickstarter-page-checklist"
+      "how-to-design-a-kickstarter-page"
     ],
     "servicePath": "/campaign-design",
     "serviceLabel": "Kickstarter campaign copy and graphics",
@@ -1212,8 +1212,7 @@ const originalLaunchGuides:LaunchGuide[]=[
     "relatedSlugs": [
       "kickstarter-agency-cost",
       "what-to-send-kickstarter-campaign-designer",
-      "board-game-kickstarter-campaign-design-cost",
-      "board-game-kickstarter-page-checklist"
+      "how-to-design-a-kickstarter-page"
     ],
     "servicePath": "/campaign-design",
     "serviceLabel": "Kickstarter campaign design for tabletop games",

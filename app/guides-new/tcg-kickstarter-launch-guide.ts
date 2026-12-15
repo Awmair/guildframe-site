@@ -14,7 +14,7 @@ export const guide: LaunchGuide = {
   servicePath: "/card-game-kickstarter-campaign-design",
   serviceLabel: "Card game and TCG campaign design",
   answer: "To launch a trading card game on Kickstarter, lead with a fixed starter deck or two player box that gets people playing, and sell boosters only in the form your printer can actually collate. PrintNinja, for example, randomizes only on orders above 20,000 units and offers no rarities, while QP Market Network supports rarity tiers from a single pack. Then cap booster box tiers so cards reach players before resellers, plan organized play before the print order, and size the print run from closing pledges.",
-  relatedSlugs: ["card-game-kickstarter-launch-guide", "board-game-kickstarter-reward-pricing", "board-game-pledge-manager-checklist"],
+  relatedSlugs: ["card-game-kickstarter-launch-guide", "board-game-kickstarter-reward-pricing", "pledge-managers-compared"],
   sources: [
     source("Cyberpunk TCG becomes the most funded game in crowdfunding history (March 31, 2026)", "Kickstarter", "https://updates.kickstarter.com/cyberpunk-tcg-becomes-the-most-funded-game-in-crowdfunding-history/"),
     source("Trading card game and collectible card game FAQ", "PrintNinja", "https://printninja.com/create-your-own-trading-card-game"),
@@ -106,7 +106,7 @@ export const guide: LaunchGuide = {
       ],
       list: [
         "Put booster boxes in fixed tiers rather than an open add on, so a single pledge carries a known amount of sealed product.",
-        "Check whether your pledge manager can cap add on quantities before you rely on it, using our [pledge manager checklist](/guides/board-game-pledge-manager-checklist), then state the cap on the page.",
+        "Check whether your pledge manager can cap add on quantities before you rely on it, using our [pledge manager checklist](/guides/pledge-managers-compared), then state the cap on the page.",
         "Keep Kickstarter exclusives playable or cosmetic, and say whether promo cards will return through organized play later.",
         "Use a quantity limit on the most sought after tier and say so plainly, instead of hiding scarcity in the copy.",
         "Plan a store tier or retail allocation, so local stores are not competing with resellers for the same boxes.",

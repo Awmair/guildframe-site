@@ -14,7 +14,7 @@ export const guide: LaunchGuide = {
   updated: contentDates.seoFixDecember,
   slug: "kickstarter-agency-cost",
   title: "How Much Does a Kickstarter Agency Cost?",
-  seoTitle: "Kickstarter Agency Cost: Fees, Retainers and Commissions",
+  seoTitle: "Kickstarter Agency Cost: Fees and Retainers",
   description: "Kickstarter agencies charge a flat fee, a monthly retainer, a 5 to 15% commission on pledges or a mix. See published prices and when commission costs more.",
   tag: "Budget planning",
   answer: "Kickstarter agencies charge in one of four ways: a flat project fee, a monthly retainer, a commission on the pledges they bring in, or a base fee plus a smaller commission. BoostYourCampaign's 2026 pricing guide puts smaller flat packages at about $2,000 to $5,000, full service flat fees at $10,000 to $30,000, retainers at about $3,000 to $15,000 or more a month and commissions at 5 to 15% of pledges, with ad spend paid on top in every model. Guildframe charges a flat $2,500 for strategy, page and video, or $3,500 with branding and a website.",

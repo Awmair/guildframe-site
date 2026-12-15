@@ -364,7 +364,7 @@ const launchExtras: Record<string, Pick<ServiceDelivery, "proofCopy" | "visualsI
       { slug: "board-game-kickstarter-launch-day-checklist", label: "The launch day checklist" },
       { slug: "kickstarter-review-launch-timeline", label: "Leave time for Kickstarter review" },
       { slug: "kickstarter-stretch-goals-planning", label: "Plan stretch goals before the graphic" },
-      { slug: "board-game-pledge-manager-checklist", label: "Choose a pledge manager" },
+      { slug: "pledge-managers-compared", label: "Choose a pledge manager" },
       { slug: "what-happens-after-kickstarter-is-funded", label: "What happens after Kickstarter funding" },
     ] },
   },
@@ -412,8 +412,7 @@ const launchExtras: Record<string, Pick<ServiceDelivery, "proofCopy" | "visualsI
     ],
     guides: { intro: "These guides cover the months after funding, from choosing a pledge manager to moving late orders into a store.", links: [
       { slug: "what-happens-after-kickstarter-is-funded", label: "What happens after Kickstarter funding" },
-      { slug: "pledge-managers-compared", label: "Pledge managers compared" },
-      { slug: "board-game-pledge-manager-checklist", label: "Choose a pledge manager for your board game" },
+      { slug: "pledge-managers-compared", label: "Choose a pledge manager" },
       { slug: "kickstarter-late-pledges-vs-shopify", label: "Late pledges or a Shopify store" },
       { slug: "backerkit-vs-shopify-vs-gamefound", label: "BackerKit, Shopify or Gamefound" },
       { slug: "move-from-kickstarter-to-shopify", label: "Move from Kickstarter to Shopify" },

@@ -6,7 +6,7 @@ export const guide: LaunchGuide = {
   updated: contentDates.seoFixDecember,
   slug: "kickstarter-vs-indiegogo",
   title: "Kickstarter vs Indiegogo: Fees, Rules and Which to Choose",
-  seoTitle: "Kickstarter vs Indiegogo: Fees, Rules and Which to Choose",
+  seoTitle: "Kickstarter vs Indiegogo: Fees and Which to Choose",
   description: "Kickstarter fees vs Indiegogo fees: both take 5% plus about 3% processing, so $10,000 leaves $9,170 or $9,180. Then compare funding rules and Express.",
   tag: "Platforms and costs",
   servicePath: "/kickstarter-launch-services",
