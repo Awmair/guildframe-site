@@ -22,10 +22,10 @@ const pages = [
   ["/guides/jellop-alternatives", "5 Jellop Alternatives for Kickstarter Ads | Guildframe", "5 Jellop Alternatives for Kickstarter Advertising"],
   ["/work/racebox", "RaceBox Kickstarter Page Design Case Study | Guildframe", "RaceBox: campaign design"],
   ["/work/a-world-without-men", "A World Without Men Kickstarter Book Campaign | Guildframe", "A World Without Men: campaign design"],
-  ["/work/scented-realms", "ScentedRealms Kickstarter Campaign Design Case Study | Guildframe", "ScentedRealms: campaign design"],
-  ["/work/futureproof-terrain", "FutureProof Terrain Kickstarter Campaign Design Case Study | Guildframe", "FutureProof Terrain: campaign design"],
-  ["/work/quiver-time", "Quiver Time CITADEL Kickstarter Campaign Design Case Study | Guildframe", "Quiver Time: campaign design"],
-  ["/work/cryptic-explorers", "Cryptic Explorers Kickstarter Campaign Design Case Study | Guildframe", "Cryptic Explorers: campaign design"],
+  ["/work/scented-realms", "ScentedRealms Kickstarter Design Case Study | Guildframe", "ScentedRealms: campaign design"],
+  ["/work/futureproof-terrain", "FutureProof Terrain Kickstarter Case Study | Guildframe", "FutureProof Terrain: campaign design"],
+  ["/work/quiver-time", "Quiver Time CITADEL Kickstarter Case Study | Guildframe", "Quiver Time: campaign design"],
+  ["/work/cryptic-explorers", "Cryptic Explorers Kickstarter Design Case Study | Guildframe", "Cryptic Explorers: campaign design"],
   ["/", "Kickstarter Campaigns for First Time Creators | Guildframe", "Your first Kickstarter"],
   ["/buy", "Plan Your Crowdfunding Launch | Guildframe", "Plan your launch"],
   ["/done-for-you-shopify-store", "Shopify Store Planning After Your Campaign | Guildframe", "Plan a Shopify store after crowdfunding"],
@@ -50,7 +50,7 @@ const pages = [
   ["/about", "About Guildframe | Guildframe", "About Guildframe"],
   ["/editorial-policy", "Editorial Policy | Guildframe", "Guildframe editorial policy"],
   ["/authors/guildframe", "Umair: Campaign Designer & Guide Author | Guildframe", "Umair, campaign designer"],
-  ["/resources", "Tabletop Campaign Checklists & Crowdfunding Resources | Guildframe", "Campaign checklists"],
+  ["/resources", "Tabletop Campaign Checklists & Resources | Guildframe", "Campaign checklists"],
   ["/resources/board-game-shopify-store-checklist", "Board Game Shopify Store Checklist | Guildframe", "Board Game Shopify Store Checklist"],
   ["/resources/kickstarter-to-shopify-migration-checklist", "Kickstarter to Shopify Migration Checklist | Guildframe", "Kickstarter to Shopify Migration Checklist"],
   ["/resources/backerkit-vs-shopify-vs-gamefound-comparison", "Tabletop Crowdfunding Platform Role Matrix | Guildframe", "Tabletop Crowdfunding Platform Role Matrix"],
@@ -796,12 +796,23 @@ test("keeps the React payload files out of the search index", async () => {
 
 test("publishes an accurate llms.txt for every canonical route", async () => {
   const llms = await readFile(new URL("llms.txt", outputRoot), "utf8");
+  // These pages are being merged into other guides, so llms.txt leaves them out.
+  const mergingAway = new Set([
+    "/guides/board-game-kickstarter-campaign-design-cost",
+    "/guides/board-game-kickstarter-page-checklist",
+    "/guides/board-game-pledge-manager-checklist",
+    "/resources/backerkit-vs-shopify-vs-gamefound-comparison",
+  ]);
   for (const [path] of pages) {
+    if (mergingAway.has(path)) {
+      assert.ok(!llms.includes(`https://guildframe.com${path})`), `llms.txt must not list ${path}`);
+      continue;
+    }
     const url = `https://guildframe.com${path === "/" ? "/" : path}`;
     assert.ok(llms.includes(url), `llms.txt must list ${url}`);
   }
   assert.match(llms, /campaign-design#pricing/i, "llms.txt must link the current design price");
-  assert.match(llms, /kickstarter-tabletop-games-benchmark-2024\.csv/i, "llms.txt must expose the citable dataset");
+  assert.match(llms, /https:\/\/guildframe\.com\/resources\/kickstarter-tabletop-games-benchmark\)/i, "llms.txt must list the benchmark page that links the dataset");
   assert.doesNotMatch(llms, /[–—]/u, "llms.txt must follow the no visible dash rule");
 });
 

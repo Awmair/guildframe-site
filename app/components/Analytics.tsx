@@ -33,7 +33,7 @@ export function Analytics() {
   const consent = useSyncExternalStore(subscribeAnalyticsConsent, readAnalyticsConsent, () => null);
   const [choicesOpen, setChoicesOpen] = useState(false);
   const [ready, setReady] = useState(false);
-  const titleRef = useRef<HTMLHeadingElement>(null);
+  const titleRef = useRef<HTMLParagraphElement>(null);
   const previousFocus = useRef<HTMLElement | null>(null);
   const measuredAiSources = useRef(new Set<string>());
   const measurementId = siteConfig.analyticsId;
@@ -119,7 +119,7 @@ export function Analytics() {
       {`(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};c[a]('consentv2',{analytics_Storage:'granted',ad_Storage:'denied'});t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","${clarityProjectId}");`}
     </Script> : null}
     {consent === null || choicesOpen ? <section data-nosnippet="" className="analytics-consent" aria-labelledby="analytics-consent-title" aria-describedby="analytics-consent-description">
-      <h2 id="analytics-consent-title" className="gf-sr-only" tabIndex={-1} ref={titleRef}>Your analytics choice</h2>
+      <p id="analytics-consent-title" className="gf-sr-only" tabIndex={-1} ref={titleRef}>Your analytics choice</p>
       <p id="analytics-consent-description">Allow analytics cookies? <Link href="/privacy#analytics">Privacy</Link></p>
       <div className="analytics-consent-actions"><button type="button" onClick={() => chooseConsent("accepted")}>Allow</button><button type="button" onClick={() => chooseConsent("declined")}>No thanks</button></div>
     </section> : null}

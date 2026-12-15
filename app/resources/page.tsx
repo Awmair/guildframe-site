@@ -6,7 +6,7 @@ import { JsonLd } from "../components/JsonLd";
 import { absoluteUrl, pageMetadata } from "../site-config";
 
 export const metadata = pageMetadata({
-  title: "Tabletop Campaign Checklists & Crowdfunding Resources",
+  title: "Tabletop Campaign Checklists & Resources",
   description:
     "Plan tabletop crowdfunding with campaign worksheets, checklists and funding data. Find store and migration references for after funding.",
   path: "/resources",

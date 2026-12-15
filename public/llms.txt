@@ -24,13 +24,6 @@ This supplemental summary does not replace the HTML pages or sitemap.
 - Historical Shopify guides remain useful after funding references at their original URLs.
 - No guarantee of funding, advertising returns or search rankings.
 
-
-
-
-
-
-
-
 ## Start here: first campaigns for products, games and books
 
 - [How to Launch a Kickstarter Campaign: A to Z Guide](https://guildframe.com/guides/how-to-launch-a-kickstarter-campaign) | How to launch a Kickstarter campaign for a product, book or creative project: rules, budget, page, rewards, shipping, prelaunch, launch day and delivery.
@@ -89,8 +82,6 @@ This supplemental summary does not replace the HTML pages or sitemap.
 - [Tabletop Accessories Kickstarter Campaign Design](https://guildframe.com/tabletop-accessories-campaign-design)
 - [Kickstarter Campaign Graphics and Creative](https://guildframe.com/campaign-creative)
 
-Current design price: https://guildframe.com/campaign-design#pricing
-
 ## Launch guides
 
 - [Kickstarter Funding Goal: Board Game Calculator](https://guildframe.com/guides/board-game-kickstarter-funding-goal) | Set a board game Kickstarter funding goal from factory minimums, fees, fulfillment and a reserve. Includes a calculator and a worked example.
@@ -98,9 +89,6 @@ Current design price: https://guildframe.com/campaign-design#pricing
 - [Kickstarter Referral Tags and UTM Examples](https://guildframe.com/guides/kickstarter-referral-tags-tracking) | Create a Kickstarter referral link, tag your landing page with UTMs and download a CSV to compare traffic, collected pledges and dropped payments.
 - [Plan Board Game Reviewer Previews Before Kickstarter](https://guildframe.com/guides/board-game-reviewer-outreach): Prepare board game reviewer outreach with a prototype brief, press kit, dispatch plan and clear permissions before your Kickstarter launch.
 - [Board Game Kickstarter Launch Checklist: 90 Days to Launch Day](https://guildframe.com/guides/board-game-kickstarter-launch-day-checklist): A board game Kickstarter launch checklist from 90 days out to launch day. Lock rewards, open the prelaunch page, test ads, pass review and run the first hour.
-- [Choose a Pledge Manager for Your Board Game Campaign](https://guildframe.com/guides/board-game-pledge-manager-checklist): Compare pledge managers for a board game Kickstarter by upgrades, shipping, fees, order exports and support. Use a practical selection checklist.
-- [How Much Does Board Game Kickstarter Campaign Design Cost?](https://guildframe.com/guides/board-game-kickstarter-campaign-design-cost): Budget your tabletop Kickstarter page by scope: copy, graphics, artwork, video and launch support. Compare quotes and see Guildframe’s fixed page price.
-- [Board Game Kickstarter Page Checklist Before Launch](https://guildframe.com/guides/board-game-kickstarter-page-checklist): Check your board game Kickstarter page before launch: gameplay, box contents, rewards, shipping information and mobile readability.
 - [Kickstarter Reward Tier Graphics for Board Games](https://guildframe.com/guides/kickstarter-reward-tier-graphics): Design Kickstarter reward graphics that show the contents of each tier. Compare board game editions, card decks, RPG books and optional extras.
 - [How to Design a TTRPG Kickstarter Campaign Page](https://guildframe.com/guides/ttrpg-kickstarter-campaign-page-design): Build a TTRPG Kickstarter page that explains the game, shows sample spreads and separates PDF and print rewards. A practical guide for RPG creators.
 - [Kickstarter vs Gamefound: Campaign Page Design Differences](https://guildframe.com/guides/kickstarter-vs-gamefound-campaign-page-design): How campaign page design differs on Kickstarter and Gamefound, from story sections and reward layouts to stages and previews, for creators who have picked one.
@@ -161,7 +149,6 @@ Current design price: https://guildframe.com/campaign-design#pricing
 - [Build a Tabletop Shopify Store With AI](https://guildframe.com/guides/build-a-tabletop-shopify-store-with-ai)
 - [Board Game Shopify Store Checklist](https://guildframe.com/resources/board-game-shopify-store-checklist)
 - [Kickstarter to Shopify Migration Checklist](https://guildframe.com/resources/kickstarter-to-shopify-migration-checklist)
-- [Tabletop Crowdfunding Platform Role Matrix](https://guildframe.com/resources/backerkit-vs-shopify-vs-gamefound-comparison)
 - [Tabletop Shopify Metafield Schema](https://guildframe.com/resources/tabletop-shopify-metafield-schema)
 
 ## Resources and original research
@@ -171,19 +158,15 @@ Current design price: https://guildframe.com/campaign-design#pricing
 - [Highest Funded Tabletop Kickstarters of 2024](https://guildframe.com/resources/kickstarter-tabletop-games-benchmark)
 - [Tabletop Campaign Launch Worksheet](https://guildframe.com/resources/tabletop-campaign-launch-worksheet)
 
-- [2024 tabletop benchmark](https://guildframe.com/data/kickstarter-tabletop-games-benchmark-2024.csv)
-- [Tabletop calculations, assumptions and sources](https://guildframe.com/data/kickstarter-tabletop-calculations-2024.csv)
-- [Category figures, years, denominators and sources](https://guildframe.com/data/kickstarter-category-comparisons.csv)
-
 ## Case studies
 
 - [Kickstarter Campaign Design Case Studies](https://guildframe.com/work)
 - [RaceBox Kickstarter Page Design Case Study](https://guildframe.com/work/racebox)
 - [A World Without Men Kickstarter Book Campaign](https://guildframe.com/work/a-world-without-men)
-- [ScentedRealms Kickstarter Campaign Design Case Study](https://guildframe.com/work/scented-realms)
-- [FutureProof Terrain Kickstarter Campaign Design Case Study](https://guildframe.com/work/futureproof-terrain)
-- [Quiver Time CITADEL Kickstarter Campaign Design Case Study](https://guildframe.com/work/quiver-time)
-- [Cryptic Explorers Kickstarter Campaign Design Case Study](https://guildframe.com/work/cryptic-explorers)
+- [ScentedRealms Kickstarter Design Case Study](https://guildframe.com/work/scented-realms)
+- [FutureProof Terrain Kickstarter Case Study](https://guildframe.com/work/futureproof-terrain)
+- [Quiver Time CITADEL Kickstarter Case Study](https://guildframe.com/work/quiver-time)
+- [Cryptic Explorers Kickstarter Design Case Study](https://guildframe.com/work/cryptic-explorers)
 
 ## Company pages
 
@@ -193,6 +176,6 @@ Current design price: https://guildframe.com/campaign-design#pricing
 - [Editorial Policy](https://guildframe.com/editorial-policy)
 - [Umair: Campaign Designer & Guide Author](https://guildframe.com/authors/guildframe)
 - [Kickstarter Marketing, Design & Launch Guides](https://guildframe.com/guides)
-- [Tabletop Campaign Checklists & Crowdfunding Resources](https://guildframe.com/resources)
+- [Tabletop Campaign Checklists & Resources](https://guildframe.com/resources)
 - [Privacy Policy](https://guildframe.com/privacy)
 - [Website Terms](https://guildframe.com/terms)
