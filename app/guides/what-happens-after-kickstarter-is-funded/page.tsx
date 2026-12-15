@@ -127,6 +127,7 @@ export default function WhatHappensAfterKickstarterPage() {
         { id: "sales", label: "Ways to keep selling" },
         { id: "store", label: "When to build the store" },
         { id: "roadmap", label: "Post funding roadmap" },
+        { id: "choose-order-owner", label: "Who owns the backer order" },
         { id: "help", label: "Get help after funding" },
         { id: "faq", label: "Quick answers" },
       ]}
@@ -195,7 +196,9 @@ export default function WhatHappensAfterKickstarterPage() {
       <ArticleCallout>
         <strong>Do not spend against the headline total too early.</strong> First
         reconcile collected pledges, platform fees, payment processing, tax,
-        production, freight, fulfillment and contingency.
+        production, freight, fulfillment and contingency. The{" "}
+        <Link href="/guides/kickstarter-fees#fee-calculator">Kickstarter fee calculator</Link>{" "}
+        estimates the platform and processing deductions from your collected total.
       </ArticleCallout>
 
       <h2 id="backers">Collect backer choices and delivery details</h2>

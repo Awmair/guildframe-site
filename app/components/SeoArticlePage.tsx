@@ -5,7 +5,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { JsonLd } from "./JsonLd";
 import { Breadcrumbs, SeoFooter, SeoHeader } from "./SeoChrome";
-import { absoluteUrl, siteConfig } from "../site-config";
+import { absoluteUrl, articleImage, siteConfig } from "../site-config";
 import { authorId } from "../seo-entities";
 import { formatContentDate } from "../content-dates";
 import { Icon, Roll } from "./chrome/Icon";
@@ -82,6 +82,7 @@ export function SeoArticlePage({
               url: absoluteUrl(canonicalPath),
               creator: { "@id": absoluteUrl("/#organization") },
               isPartOf: { "@id": absoluteUrl(canonicalPath + "#article") },
+              license: absoluteUrl("/terms#use-the-guides"),
               isAccessibleForFree: true,
               distribution: {
                 "@type": "DataDownload",
@@ -100,7 +101,7 @@ export function SeoArticlePage({
               mainEntity: { "@id": absoluteUrl(`${canonicalPath}#article`) },
               primaryImageOfPage: {
                 "@type": "ImageObject",
-                url: absoluteUrl(siteConfig.socialImage),
+                url: absoluteUrl(articleImage(canonicalPath)),
               },
               datePublished: published,
               dateModified: updated,
@@ -116,7 +117,7 @@ export function SeoArticlePage({
               mainEntityOfPage: {
                 "@id": absoluteUrl(canonicalPath),
               },
-              image: absoluteUrl(siteConfig.socialImage),
+              image: absoluteUrl(articleImage(canonicalPath)),
               articleSection: category,
               isPartOf: { "@id": absoluteUrl(collectionHref) },
               inLanguage: "en",

@@ -803,6 +803,8 @@ for (const path of [
   "/work",
 ]) datedPages.set(path, "2026-12-16");
 
+datedPages.set("/privacy", "2026-12-16");
+datedPages.set("/guides/kickstarter-campaign-video-planning", "2026-12-16");
 datedPages.set("/resources/kickstarter-tabletop-games-benchmark", "2026-12-16");
 datedPages.set("/guides/kickstarter-review-launch-timeline", "2026-12-16");
 
@@ -826,7 +828,7 @@ test("keeps visible review dates, schema dates and sitemap dates identical", asy
       assert.match(html, new RegExp(`"dateModified":"${expected}${path === "/authors/guildframe" ? "T00:00:00Z" : ""}"`), `schema dateModified must be ${expected}`);
 
       const entry = sitemap.match(
-        new RegExp(`<loc>${originPattern}${path}</loc>\\s*<lastmod>([^<]+)</lastmod>`),
+        new RegExp(`<loc>${originPattern}${path}</loc>\\s*(?:<image:image>\\s*<image:loc>[^<]+</image:loc>\\s*</image:image>\\s*)*<lastmod>([^<]+)</lastmod>`),
       );
       assert.ok(entry, `sitemap entry missing: ${path}`);
       assert.equal(entry[1], `${expected}T00:00:00.000Z`, `sitemap lastmod must be ${expected}`);
@@ -1328,4 +1330,30 @@ test("connects visible prices, founder and category data to their sources", asyn
   const dataset = schemaNodes(stats).find(n => n["@type"] === "Dataset");
   assert.equal(dataset.distribution.encodingFormat, "text/csv");
   assert.ok(stats.includes('href="' + new URL(dataset.distribution.contentUrl).pathname + '"'));
+});
+
+test("publishes matching guide previews, licensing terms and campaign images", async () => {
+  const sitemap = await readFile(new URL("sitemap.xml", outputRoot), "utf8");
+  const routes = Array.from(sitemap.matchAll(/<loc>([^<]+)<\/loc>/g), match => new URL(match[1]).pathname);
+  for (const path of routes.filter(route => /^\/(guides|resources)(\/|$)/.test(route))) {
+    const html = await readFile(new URL("." + path + ".html", outputRoot), "utf8");
+    const card = "/share" + path + ".jpg";
+    assert.ok(html.includes('property="og:image" content="' + siteOrigin + card + '"'), path);
+    assert.ok(html.includes('name="twitter:image" content="' + siteOrigin + card + '"'), path);
+    const data = await readFile(new URL("." + card, outputRoot));
+    assert.equal(data.readUInt16BE(0), 0xffd8, path);
+    if (html.includes('"@type":"Dataset"')) assert.ok(html.includes('"license":"' + siteOrigin + '/terms#use-the-guides"'), path);
+    assert.ok(html.includes('"publishingPrinciples":"' + siteOrigin + '/editorial-policy"'), path);
+  }
+  const work = routes.filter(path => path.startsWith("/work/"));
+  const images = Array.from(sitemap.matchAll(/<image:loc>([^<]+)<\/image:loc>/g), match => new URL(match[1]));
+  assert.equal(images.length,work.length);
+  for (const image of images) {
+    assert.equal(image.origin,siteOrigin);
+    await access(new URL("." + image.pathname, outputRoot));
+  }
+  const missing = await readFile(new URL("404.html",outputRoot),"utf8");
+  assert.doesNotMatch(missing,/rel="canonical"/);
+  assert.equal((missing.match(/name="robots"/g) || []).length,1);
+  assert.match(missing,/name="robots" content="noindex/);
 });

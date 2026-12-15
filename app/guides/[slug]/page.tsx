@@ -60,7 +60,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     {g.slug === "board-game-kickstarter-funding-goal" && <FundingCalculator />}
     {showEconomics && <LaunchEconomicsCalculator />}
     {g.slug === "kickstarter-prelaunch-email-list" && <p>Check whether the audience you can afford supports your rewards with the <Link href="/guides/kickstarter-advertising-budget-board-games#advertising-calculator">advertising budget calculator</Link>.</p>}
+    {g.slug === "kickstarter-campaign-cost" && <aside className="article-next-step"><h2>Put your own numbers into this budget</h2><p>Estimate what Kickstarter deducts from your total with the <Link href="/guides/kickstarter-fees#fee-calculator">fee calculator</Link>. Then check how many backers your advertising spend has to reach with the <Link href="/guides/kickstarter-advertising-budget-board-games#advertising-calculator">ad budget calculator</Link>.</p><p>If page design and video are the lines you would rather hand over, <Link href="/kickstarter-launch-services#launch-quote" data-analytics-event="service_interest" data-analytics-label="Launch quote after campaign budget">see what a launch quote covers</Link>.</p></aside>}
     <GuideProjectExample slug={g.slug} />
-    <aside className="article-callout article-callout--service"><strong>Need help with this part of your launch?</strong><p><Link href={g.servicePath}>{g.serviceLabel}</Link>. Share your project and the work you need help with to agree a scope, or book a 30 minute call.</p></aside>
+    <aside className="article-callout article-callout--service"><strong>Need help with this part of your launch?</strong><p><Link href={g.servicePath}>{g.serviceLabel}</Link>. <Link href="/buy#start-project" data-analytics-label={`Project brief from ${g.slug}`}>Share your project and the work you need help with</Link> to agree a scope, or book a 30 minute call from the same page.</p></aside>
   </SeoArticlePage>;
 }

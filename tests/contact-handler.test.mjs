@@ -268,3 +268,40 @@ test("attribution fields retain length and control character limits before verif
   assert.equal(calls.verifications.length, 0);
   assert.equal(calls.length, 0);
 });
+
+test("recover only a verified brief after failed or ambiguous mail delivery", async t => {
+  const writes = [];
+  const env = { ...environment, ENQUIRY_RECOVERY: { put: async (...args) => { writes.push(args); } } };
+  const responses = [accepted, () => Response.json({success:false}), () => { throw new Error("timeout"); }];
+  mockFetch(t, () => responses.shift()());
+  const post = fields => onRequest({request: request(fields), env});
+  const warning = t.mock.method(console, "warn", () => {});
+  await post({...details, _gotcha: "filled"});
+  await post({...details, email:"invalid"});
+  await post({...details, "cf-turnstile-response": ""});
+  assert.deepEqual(warning.mock.calls.map(call => call.arguments[1].reason), ["missing_fields", "missing_token"]);
+  assert.ok(!JSON.stringify(warning.mock.calls).includes(details.email));
+  assert.equal((await post(details)).status, 200);
+  assert.equal(writes.length, 0);
+  for (const status of [502,503]) {
+    const response = await post({...details,first_touch_path:"/private"});
+    assert.equal(response.status,status);
+    const [key,body,options] = writes.at(-1);
+    assert.equal(key,(await response.json()).requestId);
+    assert.equal(options.expirationTtl,259200);
+    assert.equal(JSON.parse(body).email,details.email);
+    assert.equal(JSON.parse(body).message,details.message);
+    assert.doesNotMatch(body,/test-browser-token|first_touch|private|gotcha/);
+  }
+  assert.equal(writes.length,2);
+});
+
+test("recovery failure preserves the delivery error without exposing details", async t => {
+  mockFetch(t, () => Response.json({success:false}));
+  const log = t.mock.method(console,"error", () => {});
+  const env = {...environment, ENQUIRY_RECOVERY: {put: async () => {throw new Error(details.email);}}};
+  const response = await onRequest({request:request(),env});
+  assert.equal(response.status,502);
+  assert.ok(log.mock.calls.some(call => call.arguments[0]==="contact_recovery_failed"));
+  assert.ok(!JSON.stringify(log.mock.calls).includes(details.email));
+});

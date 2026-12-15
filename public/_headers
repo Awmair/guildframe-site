@@ -7,6 +7,9 @@
 /_next/static/*
   Cache-Control: public, max-age=31536000, immutable
 
+/share/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=3600
+
 /images/*
   Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
 
@@ -33,6 +36,9 @@
 /downloads/shopify/guildframe-game-facts.liquid
   Content-Type: text/plain; charset=utf-8
   Content-Disposition: attachment; filename="guildframe-game-facts.liquid"
+
+https://:version.guildframe.pages.dev/*
+  X-Robots-Tag: noindex
 
 https://guildframe.pages.dev/*
   X-Robots-Tag: noindex

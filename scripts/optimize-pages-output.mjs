@@ -1,5 +1,6 @@
 import { readdir, readFile, rm, stat } from "node:fs/promises";
 import path from "node:path";
+import { buildShareCards } from "./share-cards.mjs";
 
 const outputRoot = path.resolve("out");
 const textExtensions = new Set([
@@ -24,6 +25,7 @@ async function walk(directory) {
   return files;
 }
 
+await buildShareCards(outputRoot);
 const files = await walk(outputRoot);
 const textFiles = files.filter((file) => textExtensions.has(path.extname(file)));
 const content = (await Promise.all(textFiles.map((file) => readFile(file, "utf8")))).join("\n");

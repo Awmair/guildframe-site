@@ -100,6 +100,7 @@ export default function TabletopCampaignPageStudyPage() {
           datePublished: reviewDate,
           dateModified: reviewDate,
           temporalCoverage: campaignStudyCaptureDate,
+          license: absoluteUrl("/terms#use-the-guides"),
           isAccessibleForFree: true,
           measurementTechnique:
             "Manual review of retrieved public campaign text, selected native reward lists and one labeled creator source. Coding uses observed, unknown and not applicable. Image contents, linked file permissions and rendered mobile views were not tested. Two campaign bodies were unavailable and remain in the sample.",

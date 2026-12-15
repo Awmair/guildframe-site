@@ -16,7 +16,7 @@ export const contentDates = {
   growthReview: "2026-11-06",
   campaignCreative: "2026-12-13",
   campaignPageStudy: "2026-11-06",
-  privacy: "2026-11-25",
+  privacy: "2026-12-16",
   terms: "2026-11-25",
   home: "2026-12-16",
   work: "2026-11-25",

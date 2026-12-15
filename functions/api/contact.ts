@@ -1,6 +1,9 @@
 import { safeCampaignValue, safePagePath, safeReferrerHost } from "../../app/components/lead-attribution-values.mjs";
 
 type ContactEnv = {
+  ENQUIRY_RECOVERY?: {
+    put(key: string, value: string, options: { expirationTtl: number }): Promise<void>;
+  };
   SENDER_API_KEY?: string;
   SENDER_FROM_EMAIL?: string;
   SENDER_FROM_NAME?: string;
@@ -41,7 +44,12 @@ const LABELS: Record<string, string> = {
 
 class InputError extends Error {
   status: number;
-  constructor(status: number, message: string) { super(message); this.status = status; }
+  reason: string;
+  constructor(status: number, reason: string, message: string) {
+    super(message);
+    this.status = status;
+    this.reason = reason;
+  }
 }
 
 function emailIsValid(value: string) {
@@ -68,20 +76,20 @@ function checkOrigin(request: Request, origins: Set<string>) {
     catch { sourceOrigin = null; }
   }
   if (!origins.has(new URL(request.url).origin) || !sourceOrigin || !origins.has(sourceOrigin) || request.headers.get("Sec-Fetch-Site") === "cross-site") {
-    throw new InputError(403, "Please send your enquiry from the Guildframe website.");
+    throw new InputError(403, "origin", "Please send your enquiry from the Guildframe website.");
   }
 }
 
 async function readFields(request: Request) {
   const type = request.headers.get("Content-Type") || "";
   if (!/^(application\/json|application\/x-www-form-urlencoded|multipart\/form-data)(?:\s*;|$)/i.test(type)) {
-    throw new InputError(415, "This form format is not supported.");
+    throw new InputError(415, "format", "This form format is not supported.");
   }
   const declaredSize = request.headers.get("Content-Length");
   if (declaredSize && (!/^\d+$/.test(declaredSize) || Number(declaredSize) > MAX_BYTES)) {
-    throw new InputError(413, "Please shorten your enquiry and try again.");
+    throw new InputError(413, "too_large", "Please shorten your enquiry and try again.");
   }
-  if (!request.body) throw new InputError(400, "Please complete the enquiry form.");
+  if (!request.body) throw new InputError(400, "missing_body", "Please complete the enquiry form.");
   const reader = request.body.getReader();
   const decoder = new TextDecoder("utf-8", { fatal: true });
   let size = 0;
@@ -91,13 +99,13 @@ async function readFields(request: Request) {
       const { done, value } = await reader.read();
       if (done) break;
       size += value.byteLength;
-      if (size > MAX_BYTES) { await reader.cancel(); throw new InputError(413, "Please shorten your enquiry and try again."); }
+      if (size > MAX_BYTES) { await reader.cancel(); throw new InputError(413, "too_large", "Please shorten your enquiry and try again."); }
       body += decoder.decode(value, { stream: true });
     }
     body += decoder.decode();
   } catch (error) {
     if (error instanceof InputError) throw error;
-    throw new InputError(400, "The form could not be read. Please try again.");
+    throw new InputError(400, "unreadable", "The form could not be read. Please try again.");
   } finally { reader.releaseLock(); }
 
   const fields: Record<string, string> = Object.create(null);
@@ -110,17 +118,17 @@ async function readFields(request: Request) {
     } else {
       entries = [...(await new Response(body, { headers: { "Content-Type": type } }).formData()).entries()];
     }
-  } catch { throw new InputError(400, "The form could not be read. Please try again."); }
-  if (entries.length > 40) throw new InputError(400, "The form contains too many fields.");
+  } catch { throw new InputError(400, "unreadable", "The form could not be read. Please try again."); }
+  if (entries.length > 40) throw new InputError(400, "too_many_fields", "The form contains too many fields.");
   const seen = new Set<string>();
   for (const [key, value] of entries) {
-    if (seen.has(key) || typeof value !== "string") throw new InputError(400, "Please submit each form field once, without attachments.");
+    if (seen.has(key) || typeof value !== "string") throw new InputError(400, "invalid_field", "Please submit each form field once, without attachments.");
     seen.add(key);
     if (!Object.hasOwn(FIELD_LIMITS, key)) continue;
     if (value.length > FIELD_LIMITS[key] || /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/.test(value)) {
-      throw new InputError(422, "A form field is too long or contains unsupported characters.");
+      throw new InputError(422, "bad_chars", "A form field is too long or contains unsupported characters.");
     }
-    if (key !== "message" && /[\r\n]/.test(value)) throw new InputError(422, "Please use one line for each field except your project details.");
+    if (key !== "message" && /[\r\n]/.test(value)) throw new InputError(422, "multiline", "Please use one line for each field except your project details.");
     fields[key] = value.trim();
   }
   return fields;
@@ -128,11 +136,11 @@ async function readFields(request: Request) {
 
 function validateFields(fields: Record<string, string>, origins: Set<string>) {
   if (!fields.name || !emailIsValid(fields.email || "") || !fields.message || !fields.game_category || !fields.service_interest) {
-    throw new InputError(422, "Please include your name, a valid email, project type, service and project details.");
+    throw new InputError(422, "missing_fields", "Please include your name, a valid email, project type, service and project details.");
   }
   if (fields.project_link) {
     try { if (!["https:", "http:"].includes(new URL(fields.project_link).protocol)) throw new Error("Invalid protocol"); }
-    catch { throw new InputError(422, "Please use a complete http or https project link."); }
+    catch { throw new InputError(422, "bad_url", "Please use a complete http or https project link."); }
   }
   if (fields.page_url) {
     try {
@@ -169,14 +177,14 @@ function reply(request: Request, status: number, message: string, requestId: str
 }
 
 async function verifyTurnstile(request: Request, secret: string, token: string, origins: Set<string>) {
-  if (!token) throw new InputError(422, "Please complete the security check and try again.");
+  if (!token) throw new InputError(422, "missing_token", "Please complete the security check and try again.");
   const response = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
     method: "POST", headers: { "Content-Type": "application/json" }, signal: AbortSignal.timeout(8000),
     body: JSON.stringify({ secret, response: token, remoteip: request.headers.get("CF-Connecting-IP") || undefined }),
   });
   const result = await response.json() as { success?: boolean; hostname?: string; action?: string };
   if (!response.ok || !result.success || result.action !== "contact" || !result.hostname || ![...origins].some(origin => new URL(origin).hostname === result.hostname)) {
-    throw new InputError(422, "The security check expired or failed. Please try again.");
+    throw new InputError(422, "turnstile_failed", "The security check expired or failed. Please try again.");
   }
 }
 
@@ -201,10 +209,29 @@ async function markExistingSubscriber(email: string, env: ContactEnv, requestId:
   console.info("contact_existing_lead_updated", { requestId });
 }
 
+// Retain only verified, undelivered briefs. Never store the token, attribution or raw request.
+async function recoverEnquiry(env: ContactEnv, requestId: string, fields: Record<string, string>) {
+  if (!env.ENQUIRY_RECOVERY) {
+    console.error("contact_recovery_unconfigured", { requestId });
+    return;
+  }
+  const { name, email, message, game_category, service_interest, platform, launch_timing, project_link } = fields;
+  try {
+    await env.ENQUIRY_RECOVERY.put(requestId, JSON.stringify({
+      receivedAt: new Date().toISOString(), name, email, message, game_category, service_interest,
+      platform, launch_timing, project_link,
+    }), { expirationTtl: 72 * 3600 });
+    console.info("contact_recovery_saved", { requestId });
+  } catch {
+    console.error("contact_recovery_failed", { requestId });
+  }
+}
+
 export async function onRequest(context: ContactContext): Promise<Response> {
   const { request, env } = context;
   const requestId = crypto.randomUUID();
   if (request.method !== "POST") return reply(request, 405, "Please use the enquiry form to send a project.", requestId);
+  let pendingDelivery: Record<string, string> | undefined;
   try {
     const origins = allowedOrigins(env);
     checkOrigin(request, origins);
@@ -239,6 +266,7 @@ ${rows.map(([key, label]) => `<tr><th scope="row" style="width:34%;text-align:le
 </tbody></table></section>
 <footer style="padding:20px 4px;font-size:12px;color:#58674f;overflow-wrap:anywhere"><p style="margin:0 0 8px">This enquiry does not grant marketing consent.</p><p style="margin:0">Reference: ${requestId}</p></footer>
 </main></body></html>`;
+    pendingDelivery = fields;
     const delivery = await fetch(`${SENDER_API}/message/send`, {
       method: "POST", signal: AbortSignal.timeout(10000),
       headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json", Accept: "application/json" },
@@ -246,9 +274,11 @@ ${rows.map(([key, label]) => `<tr><th scope="row" style="width:34%;text-align:le
     });
     const result = await delivery.json().catch(() => null) as { success?: boolean; emailId?: string } | null;
     if (!delivery.ok || result?.success !== true || !result.emailId) {
+      await recoverEnquiry(env, requestId, fields);
       console.error("contact_delivery_rejected", { requestId, status: delivery.status });
       return reply(request, 502, `Your enquiry could not be sent. Please try again or email ${RECIPIENT}.`, requestId);
     }
+    pendingDelivery = undefined;
     console.info("contact_delivery_accepted", { requestId, emailId: result.emailId });
     if (env.SENDER_LEAD_STATUS_FIELD) {
       const update = markExistingSubscriber(fields.email, env, requestId).catch(() => { console.error("contact_lead_update_failed", { requestId }); });
@@ -256,7 +286,11 @@ ${rows.map(([key, label]) => `<tr><th scope="row" style="width:34%;text-align:le
     }
     return reply(request, 200, "Your enquiry has been sent. Thank you.", requestId);
   } catch (error) {
-    if (error instanceof InputError) return reply(request, error.status, error.message, requestId);
+    if (error instanceof InputError) {
+      console.warn("contact_rejected", { requestId, status: error.status, reason: error.reason });
+      return reply(request, error.status, error.message, requestId);
+    }
+    if (pendingDelivery) await recoverEnquiry(env, requestId, pendingDelivery);
     console.error("contact_delivery_unavailable", { requestId });
     return reply(request, 503, `Your enquiry could not be sent. Please try again or email ${RECIPIENT}.`, requestId);
   }

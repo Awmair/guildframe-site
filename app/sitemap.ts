@@ -50,7 +50,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const allRoutes=[...routes,{path:"/work",modified:workDate},...caseStudies.map(p=>({path:`/work/${p.slug}`,modified:p.updated})),...campaignPages.map(p=>({path:`/${p.slug}`,modified:campaignModifiedDate(p.slug)})),...launchGuides.map(g=>({path:`/guides/${g.slug}`,modified:g.updated ?? launchGuideDate}))];
+  const workImages = new Map<string, string[]>(caseStudies.map(project => [
+    `/work/${project.slug}`, [absoluteUrl(`/images/work/${project.image}.webp`)],
+  ]));
   return allRoutes.map((route) => ({
+    images: workImages.get(route.path),
     url: absoluteUrl(route.path),
     lastModified: new Date(`${route.modified}T00:00:00.000Z`),
   }));

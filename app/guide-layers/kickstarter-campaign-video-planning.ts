@@ -1,7 +1,7 @@
 import type {GuideLayer} from "../guide-visual-layer";
 
 export const layer: GuideLayer = {
-  updated: "2026-11-26",
+  updated: "2026-12-16",
   sections: {
     "jobs": {
       paragraphs: [
@@ -12,9 +12,11 @@ export const layer: GuideLayer = {
     },
     "video-production-options": {
       paragraphs: [
+        "A Kickstarter video costs the sum of filming, editing, sound, captions and any extra versions you need. For a worked example, suppose an editor quotes $600 for a main cut, $100 for captions and $200 for a vertical version. That is $900 with usable footage. Add a $500 shoot and the same brief comes to $1,400. These are illustrative quotes, not market rates or Guildframe prices.",
+        "Ask which costs your page package already covers. Put only the missing work into your [campaign budget](/guides/kickstarter-campaign-cost#photos-video) so you do not pay for the same edit twice.",
         "An edit of supplied footage, a new shoot and a sequence built from 3D assets need different inputs. Send examples of what you already have and ask the provider to identify the missing work. Agree the main video, any gameplay recording and any vertical adaptation as distinct deliverables.",
         "A box rotation may show what the product looks like, but it cannot show a turn by itself. Spend production effort on the evidence a viewer needs, then ask for a quote against that shot list.",
-        "These are scope options, not price bands or a recommended production budget.",
+        "Use the table to check what a quote includes.",
       ],
       visuals: [
         {

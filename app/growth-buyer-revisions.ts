@@ -172,7 +172,7 @@ const buyerRevisions: Record<string, BuyerRevision> = {
         after: "jobs",
         section: {
           id: "video-production-options",
-          title: "Choose the production work before asking for a quote",
+          title: "How much does a Kickstarter video cost?",
           paragraphs: [
             "An edit of supplied footage, a new shoot and a sequence built from 3D assets need different inputs. Send examples of what you already have and ask the provider to identify the missing work. Agree the main video, any gameplay recording and any vertical adaptation as distinct deliverables.",
             "A box rotation may establish what the product looks like. It cannot show a turn by itself. Spend the production effort on the evidence the viewer needs, then ask for a quote against that shot list. These are scope options, not price bands or a recommended production budget.",

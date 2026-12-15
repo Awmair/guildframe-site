@@ -2,13 +2,13 @@ import { absoluteUrl, siteConfig } from "./site-config";
 import { brandToLaunch, launchReady } from "./packages";
 
 export const authorId = () => absoluteUrl("/authors/guildframe#umair");
-const packageOffers = () => [launchReady, brandToLaunch].map(pack => ({
+const packageOffers = (path = "/campaign-design#pricing") => [launchReady, brandToLaunch].map(pack => ({
     "@type": "Offer",
     name: pack.name,
     description: pack.summary,
     price: String(pack.price),
     priceCurrency: "USD",
-    url: absoluteUrl("/campaign-design#pricing"),
+    url: absoluteUrl(path),
   }));
 
 export const campaignService = (includePrice = false) => ({
@@ -24,7 +24,7 @@ export const campaignService = (includePrice = false) => ({
 
 export const launchService = (slug = "kickstarter-launch-services", name = "Kickstarter, Gamefound and Indiegogo launch services", description = siteConfig.description) => ({
   "@type": "Service", "@id": absoluteUrl(`/${slug}#service`), name, description,
-  ...(slug === "kickstarter-launch-services" ? { offers: packageOffers() } : {}),
+  ...(slug === "kickstarter-launch-services" ? { offers: packageOffers("/kickstarter-launch-services#launch-quote") } : {}),
   serviceType: "Crowdfunding launch services", url: absoluteUrl(`/${slug}`),
   provider: { "@id": absoluteUrl("/#organization") },
 });

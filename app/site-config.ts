@@ -25,6 +25,10 @@ export const siteConfig = {
 export const absoluteUrl = (path = "/") =>
   new URL(path, siteConfig.url).toString();
 
+// Guide and resource artwork is produced from the exported titles by scripts/share-cards.mjs.
+export const articleImage = (path: string) =>
+  /^\/(guides|resources)(\/[a-z0-9-]+)?$/.test(path) ? `/share${path}.jpg` : siteConfig.socialImage;
+
 export function pageMetadata({
   title,
   description,
@@ -50,10 +54,10 @@ export function pageMetadata({
     url: path,
     images: [
       socialImage ?? {
-        url: siteConfig.socialImage,
+        url: articleImage(path),
         width: 1200,
         height: 630,
-        alt: "Guildframe crowdfunding launches for everyday products, tabletop games and books",
+        alt: articleImage(path) === siteConfig.socialImage ? "Guildframe crowdfunding launches for everyday products, tabletop games and books" : title,
       },
     ],
   };
@@ -79,7 +83,7 @@ export function pageMetadata({
       card: "summary_large_image",
       title: `${title} | Guildframe`,
       description,
-      images: [socialImage?.url ?? siteConfig.socialImage],
+      images: [socialImage?.url ?? articleImage(path)],
     },
   };
 }

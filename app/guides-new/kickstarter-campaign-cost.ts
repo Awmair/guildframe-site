@@ -86,7 +86,7 @@ export const guide: LaunchGuide = {
       id: "photos-video",
       title: "Photos and video",
       paragraphs: [
-        "Photos and video carry most of the trust on a product page, so this is where a small budget shows first. You can shoot well on a phone with good light, or hire a photographer and a video editor for a day.",
+        "Photos and video carry most of the trust on a product page, so this is where a small budget shows first. You can shoot well on a phone with good light, or hire a photographer and a video editor for a day. Compare the cost of editing what you have with booking a shoot using the [worked video budget](/guides/kickstarter-campaign-video-planning#video-production-options).",
         "Either way, plan the shot list from the page outline, not the other way round. That keeps you from paying for a shoot and then finding the key angle missing.",
       ],
       visual: {

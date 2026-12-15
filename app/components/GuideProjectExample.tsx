@@ -13,6 +13,7 @@ const examples: Record<string, { project: string; note: string }> = {
   "card-game-kickstarter-launch-guide": { project: "quiver-time", note: "For a related card storage example, see how Quiver Time's CITADEL was presented. The case study concerns accessory creative, rather than TCG marketing results." },
   "miniatures-stl-kickstarter-launch-guide": { project: "futureproof-terrain", note: "FutureProof's original terrain campaign pairs assembled scenery with modular parts. That is a useful reference for explaining what a physical set can build." },
   "choose-board-game-kickstarter-marketing-agency": { project: "futureproof-terrain", note: "This case study names the creative contribution and links to the original 2024 campaign. Ask any prospective agency to make its own role just as clear." },
+  "kickstarter-agency-cost": { project: "cryptic-explorers", note: "Umair and his team designed the Cryptic Explorers campaign page. The game, artwork and identity belong to Tempest Tome Games. A quote you compare should split the work the same way, so you know which lines you are paying for." },
   "board-game-kickstarter-marketing-plan": { project: "scented-realms", note: "A campaign starts with a clear product explanation. The ScentedRealms case study describes the creative work; it does not claim an advertising return." },
 };
 

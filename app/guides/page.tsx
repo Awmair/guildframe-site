@@ -41,13 +41,13 @@ const afterFundingGuides = [
     tag: "Migration guide",
   },
   {
-    title: "Best Shopify Themes for Board Games and Tabletop Creators",
+    title: "6 Best Shopify Themes for Board Games and Tabletop Stores in 2026",
     copy: "Compare Shopify themes by catalog fit, features and the work needed to set them up.",
     href: "/guides/best-shopify-themes-for-board-games",
     tag: "Theme comparison",
   },
   {
-    title: "Shopify Developer vs DIY Theme for Tabletop Brands",
+    title: "Shopify Developer vs DIY Theme: Which Is Right for Your Tabletop Store?",
     copy: "Compare cost, time, control and responsibility before choosing who should build your storefront.",
     href: "/guides/shopify-developer-vs-diy-theme",
     tag: "Build comparison",
@@ -59,7 +59,7 @@ const afterFundingGuides = [
     tag: "Platform strategy",
   },
   {
-    title: "BackerKit vs Shopify vs Gamefound: What Each Platform Does After Crowdfunding",
+    title: "BackerKit vs Shopify vs Gamefound: What Each Does After Crowdfunding",
     copy: "Compare the tools for funding, surveys, backer rewards and ongoing retail orders.",
     href: "/guides/backerkit-vs-shopify-vs-gamefound",
     tag: "Platform comparison",
@@ -83,7 +83,7 @@ const afterFundingGuides = [
     tag: "Catalog guide",
   },
   {
-    title: "Selling Miniatures Internationally: VAT, IOSS and Shopify",
+    title: "Selling Miniatures Internationally: VAT, IOSS and Shopify Setup",
     copy: "Plan markets, shipping, customs data, EU VAT, IOSS and customer delivery promises before launch.",
     href: "/guides/selling-miniatures-internationally-vat-ioss",
     tag: "International sales",
@@ -103,7 +103,7 @@ const afterFundingGuides = [
 ];
 
 const catalog = [
-  { title: "How to Launch a Board Game on Kickstarter", copy: "Take a tested prototype through pricing, promotion and launch, then plan delivery.", href: "/guides/how-to-launch-a-board-game-on-kickstarter", tag: "Tabletop" },
+  { title: "How to Launch a Board Game on Kickstarter, From Prototype to Delivery", copy: "Take a tested prototype through pricing, promotion and launch, then plan delivery.", href: "/guides/how-to-launch-a-board-game-on-kickstarter", tag: "Tabletop" },
   ...afterFundingGuides,
   ...launchGuides.map(g => ({title:g.title,copy:g.description,href:`/guides/${g.slug}`,tag:g.tag})),
 ];
@@ -120,6 +120,14 @@ const guides = groups.flatMap(group => group.items);
 if (new Set(guides).size !== byPath.size || guides.length !== byPath.size) {
   throw new Error("Assign each guide to one topic.");
 }
+// One service per topic, only where a guide reader's next step is hiring that work.
+const topicServices: Record<string, { href: string; label: string }> = {
+  audience: { href: "/kickstarter-prelaunch-marketing#pricing", label: "See prelaunch marketing packages" },
+  campaign: { href: "/campaign-design#pricing", label: "See campaign design packages" },
+  hiring: { href: "/kickstarter-launch-services#launch-quote", label: "Get a launch quote" },
+  after: { href: "/post-campaign-support#pricing", label: "See post campaign support packages" },
+  store: { href: "/done-for-you-shopify-store", label: "Plan a Shopify store build" },
+};
 const filtersWithCounts = [
   { value: "all", label: "All guides", count: guides.length },
   ...groups.map(group => ({ value: group.key, label: group.label, count: group.items.length })),
@@ -133,11 +141,11 @@ function guideImage(href: string, index: number) {
   return images[index % images.length];
 }
 type Guide = { title: string; copy: string; href: string; tag: string };
-function GuideRow({ guide, index, stage }: { guide: Guide; index: number; stage: string }) {
+function GuideRow({ guide, index, stage, pillar }: { guide: Guide; index: number; stage: string; pillar: boolean }) {
   const image = guideImage(guide.href, index);
   return <Link href={guide.href} prefetch={false} className="gd-row" data-guide-stage={stage} data-tone={index % 6} data-title={guide.title} data-cursor-label="Read">
     <span className="gd-row-art" aria-hidden="true"><img src={`/images/hero/${image}-320w.webp`} width="320" height="320" alt="" loading="lazy" decoding="async"/></span>
-    <div className="gd-row-copy"><h3 className="gd-row-title">{guide.title}</h3><span className="gd-row-summary">{guide.copy}</span><span className="gd-row-tag">{guide.tag}</span></div>
+    <div className="gd-row-copy"><h3 className="gd-row-title">{guide.title}</h3><span className="gd-row-summary">{guide.copy}</span><span className="gd-row-tag">{pillar ? `Start here · ${guide.tag}` : guide.tag}</span></div>
     <Icon name="arrow" size={20} className="gd-row-arrow"/>
   </Link>;
 }
@@ -210,9 +218,12 @@ export default function GuidesPage() {
               {groups.map(group => (
                 <section key={group.key} className="gd-group" id={group.key === "after" ? "after-funding" : undefined}
                   aria-labelledby={`group-${group.key}`} data-guide-heading={`guides-${group.key}`}>
-                  <h2 className="gd-group-title" id={`group-${group.key}`}>{group.label}</h2>
+                  <div className="gd-group-head">
+                    <h2 className="gd-group-title" id={`group-${group.key}`}>{group.label}</h2>
+                    {topicServices[group.key] && <Link className="gd-group-service" href={topicServices[group.key].href} data-analytics-event="service_interest" data-analytics-label={topicServices[group.key].label} data-analytics-location={`guide library ${group.key}`}>{topicServices[group.key].label}<Icon name="arrow" size={16}/></Link>}
+                  </div>
                   <div className="guides-grid gd-rows" id={`guides-${group.key}`}>
-                    {group.items.map(guide => <GuideRow guide={guide} index={guides.indexOf(guide)} stage={group.key} key={guide.href} />)}
+                    {group.items.map((guide, position) => <GuideRow guide={guide} index={guides.indexOf(guide)} stage={group.key} pillar={position === 0} key={guide.href} />)}
                   </div>
                 </section>
               ))}

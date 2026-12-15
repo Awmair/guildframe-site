@@ -7,7 +7,8 @@ import { Icon, Roll } from "./components/chrome/Icon";
 export const metadata: Metadata = {
   title: "Page Not Found",
   description: "The requested Guildframe page could not be found.",
-  robots: { index: false, follow: true },
+  alternates: { canonical: null },
+  robots: null,
 };
 
 export default function NotFound() {

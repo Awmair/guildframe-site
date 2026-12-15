@@ -83,6 +83,7 @@ export default function KickstarterTabletopGamesBenchmarkPage() {
         temporalCoverage: "2024",
         datePublished: "2026-07-17",
         dateModified: contentDates.kickstarterTabletopBenchmark,
+        license: absoluteUrl("/terms#use-the-guides"),
         isAccessibleForFree: true,
         measurementTechnique:
           "Division and summation of the totals Kickstarter published on February 5, 2025. No campaign level values were estimated.",
@@ -339,6 +340,12 @@ export default function KickstarterTabletopGamesBenchmarkPage() {
         <li>Retain campaign storytelling while shortening the path to a buying decision.</li>
         <li>Measure the store as a long term sales channel, not as another funding total.</li>
       </ul>
+      <p>
+        For the order of work once a campaign closes, from the payout window to the
+        pledge manager, see <Link href="/guides/what-happens-after-kickstarter-is-funded">what happens after a Kickstarter is funded</Link>.
+        The <Link href="/resources/board-game-shopify-store-checklist">board game Shopify store checklist</Link> turns
+        the list above into tasks you can assign.
+      </p>
 
       <h2 id="plan">Use these numbers in your own launch plan</h2>
       <p>
