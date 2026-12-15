@@ -15,6 +15,7 @@ export const layer: GuideLayer = {
         "Kickstarter says there is no platform consequence for starting over, and our guide on [why Kickstarter campaigns fail](/guides/why-kickstarter-campaigns-fail) covers how to relaunch stronger.",
         "What is a pledge, and what does a backer expect? A pledge is a promise to pay for a reward if the project funds, and backers can cancel it at any time before the campaign ends.",
         "After a successful campaign it is collected and can no longer be canceled. Backers then expect the reward you described, and under Kickstarter's rules you are responsible for delivering it.",
+        "If a word like pledge manager, add on or late pledge is new to you, our [crowdfunding glossary](/guides/crowdfunding-glossary) explains each one in a line or two.",
         "How long does a campaign run? You choose a length from 1 to 60 days, and Kickstarter recommends 30 days or less. Our guide to [Kickstarter review and launch timing](/guides/kickstarter-review-launch-timeline) covers the rules around it.",
       ],
       takeaway: "Kickstarter is all or nothing: nobody pays anything unless you fund, and once you fund you owe the rewards. Campaigns run 1 to 60 days, and 30 or less is recommended.",
@@ -82,7 +83,7 @@ export const layer: GuideLayer = {
       paragraphs: [
         "Kickstarter is one route to publishing a game, so it is worth checking it fits before you commit months to it.",
         "Is Kickstarter still worth it for board games? For many creators, yes. Kickstarter reported 6,646 tabletop projects launched in 2024, 5,314 funded and $220 million pledged to successful tabletop campaigns.",
-        "That 80% success rate covers every tabletop project, including experienced publishers, so it is encouraging context rather than a promise.",
+        "That 80% success rate covers every tabletop project, including experienced publishers, so it is encouraging context rather than a promise. Most other categories fund less often, and our [Kickstarter statistics by category](/guides/kickstarter-statistics-by-category) compare them with dates and sources.",
         "Should I pitch a publisher or self publish? Pitching a publisher means they carry the cost and the risk, and you usually earn a smaller share. Self publishing on Kickstarter means you carry the cost, the work and the risk, and keep more control.",
         "If you would rather design games than run a small business, pitching first is a fair choice.",
         "Should I use Kickstarter or Gamefound? Both work for tabletop, and the right one depends on where your players already back games. Our guide to [Kickstarter vs Gamefound](/guides/kickstarter-vs-gamefound) compares them.",

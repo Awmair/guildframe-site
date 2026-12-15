@@ -509,10 +509,10 @@ export const growthGuides: LaunchGuide[] = [
   {
     "slug": "kickstarter-referral-tags-tracking",
     "title": "How to Track Kickstarter Traffic with Referral Tags and UTMs",
-    "seoTitle": "Kickstarter Referral Tags and UTM Examples",
-    "description": "Create a Kickstarter referral link, tag your landing page with UTMs and download a CSV to compare traffic, collected pledges and dropped payments.",
+    "seoTitle": "Kickstarter Referral Tags: How to Track Pledges",
+    "description": "Create Kickstarter referral tags in the Promotion tab, give each placement its own link and read pledges by source. Free CSV with UTM examples included.",
     "tag": "Campaign measurement",
-    "answer": "Use the Promotion tab to create a Kickstarter referral tag before launch, or the creator dashboard once you are live. Copy the generated link for each placement. Use UTMs for traffic to your own page. Kickstarter reports pledges by tag, including dropped amounts after collection. It does not identify each backer’s source.",
+    "answer": "Create a Kickstarter referral tag in the Promotion tab before launch, or in the creator dashboard once you are live, then copy the generated link for each placement. Use UTMs for traffic to your own page. Kickstarter reports pledges by tag, including dropped amounts after collection. It does not identify each backer’s source.",
     "sections": [
       {
         "id": "link-sheet",

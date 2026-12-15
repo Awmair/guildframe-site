@@ -7,7 +7,7 @@ export const layer: GuideLayer = {
       paragraphs: [
         "Most tabletop Kickstarters fund, and the ones that miss usually show the warning signs before launch day. That's good news, because a warning you can see early is one you can fix.",
         "Kickstarter reported 6,646 tabletop projects launched in 2024 and 5,314 funded, an 80% success rate. That still leaves about 1,332 projects that didn't reach their goal, roughly one in five.",
-        "It covers every tabletop project that year, so treat it as context, not as your own odds. Our [Kickstarter tabletop benchmark](/resources/kickstarter-tabletop-games-benchmark) breaks the numbers down further.",
+        "It covers every tabletop project that year, so treat it as context, not as your own odds. Our [Kickstarter tabletop benchmark](/resources/kickstarter-tabletop-games-benchmark) breaks the numbers down further, and our [Kickstarter statistics by category](/guides/kickstarter-statistics-by-category) show how other categories compare.",
         "When we look at campaigns that missed, the same few causes come up. Nobody was waiting on day one, the page didn't explain the project, the price or goal didn't add up, it didn't look ready, or it launched too early.",
         "Jamey Stegmaier of Stonemaier Games puts an even plainer reason at the top of his list, which is that people didn't want the product. So the work that protects a campaign happens before launch, and our guide on [how to launch a board game on Kickstarter](/guides/how-to-launch-a-board-game-on-kickstarter) walks through it in order.",
       ],

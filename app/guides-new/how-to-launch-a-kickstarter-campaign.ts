@@ -3,13 +3,13 @@ import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-26",
-  updated: contentDates.feeReview,
+  updated: contentDates.seoFixDecember,
   slug: "how-to-launch-a-kickstarter-campaign",
-  title: "How to Launch a Kickstarter Campaign: The Complete A to Z Guide for Any Project",
-  seoTitle: "How to Launch a Kickstarter Campaign: A to Z Guide",
-  description: "How to launch a Kickstarter campaign for a product, book or creative project: rules, budget, page, rewards, shipping, prelaunch, launch day and delivery.",
+  title: "How to Plan and Launch a Kickstarter Campaign: The A to Z Guide for Any Project",
+  seoTitle: "How to Plan and Launch a Kickstarter Campaign",
+  description: "Plan about three months to launch a Kickstarter campaign: rules, budget, page, rewards, prelaunch and review, then 30 days live and a year to deliver.",
   tag: "Start here",
-  answer: "To launch a Kickstarter campaign, check that your project fits Kickstarter's rules, set a funding goal from a real budget, build a page with clear rewards and shipping, grow a prelaunch audience, then submit for review and click Launch yourself. Most first time creators need about three months of preparation, and delivering physical rewards after funding often takes about a year.",
+  answer: "To plan and launch a Kickstarter campaign, allow about three months: check that your project fits Kickstarter's rules and set a funding goal from a real budget, build the page, rewards and shipping while a prelaunch audience grows for 6 to 12 weeks, then submit for review and click Launch yourself. After a campaign of about 30 days, delivering physical rewards often takes about a year.",
   relatedSlugs: ["kickstarter-campaign-timeline", "kickstarter-campaign-cost", "kickstarter-review-launch-timeline", "kickstarter-for-beginners", "why-kickstarter-campaigns-fail"],
   servicePath: "/kickstarter-launch-services",
   serviceLabel: "Kickstarter launch services",
@@ -42,7 +42,7 @@ export const guide: LaunchGuide = {
       title: "How to launch a Kickstarter campaign, step by step",
       paragraphs: [
         "How to launch a Kickstarter campaign comes down to ten stages, and they run in the same order for a gadget, a novel, a watch or an art book. Skip one and it usually comes back later as a missed goal or a late delivery.",
-        "This is the guide we send every new client before our first call. Read it once from top to bottom, then treat the stage you are stuck on as your starting point.",
+        "This is the guide we send every new client before our first call. Read it once from top to bottom, then treat the stage you are stuck on as your starting point. If you want the same plan laid out week by week, our [Kickstarter campaign timeline](/guides/kickstarter-campaign-timeline) puts a date on every task from brief to launch.",
       ],
       visual: {
         kind: "steps",
@@ -80,7 +80,7 @@ export const guide: LaunchGuide = {
       title: "Check your idea fits Kickstarter before you build anything",
       paragraphs: [
         "Kickstarter funds new things with a clear end point. Its help centre says projects launch to create something new, with a defined goal and a planned path to reach it.",
-        "That rules out a few common ideas early. Kickstarter doesn't permit something already sold elsewhere as the end goal, and it prohibits any return on investment or monetary reward. Run your idea through the questions below before you pay for design.",
+        "That rules out a few common ideas early. Kickstarter doesn't permit something already sold elsewhere as the end goal, and it prohibits any return on investment or monetary reward. Run your idea through the questions below before you pay for design. Art, music, film and event projects have a few rules of their own, which our [creative project Kickstarter guide](/guides/creative-project-kickstarter-guide) covers.",
       ],
       visual: {
         kind: "flow",
@@ -142,7 +142,7 @@ export const guide: LaunchGuide = {
       id: "validate-demand",
       title: "Validate demand before you spend on the page",
       paragraphs: [
-        "A Kickstarter page doesn't create demand, it collects it. The creators who fund on day one usually had people waiting before the page was finished.",
+        "A Kickstarter page doesn't create demand, it collects it. The creators who fund on day one usually had people waiting before the page was finished. How often a project funds also varies a lot by category, and our [Kickstarter statistics by category](/guides/kickstarter-statistics-by-category) show the success rates side by side.",
         "Kickstarter's own help centre suggests naming at least 10 people who will commit to backing you, which is a floor rather than a target. Our guide to [Kickstarter followers before launch](/guides/kickstarter-followers-before-launch) covers the numbers.",
         "Before you pay for a page, look for these signs that demand is real:",
       ],
@@ -522,6 +522,7 @@ export const guide: LaunchGuide = {
   ],
   faqs: [
     { question: "How do I start a Kickstarter campaign?", answer: "Check that you live in one of Kickstarter's 25 supported countries and can verify ID, a local bank account and a card. Then confirm your project fits the rules, build a budget and goal, finish a prototype, complete the project editor, submit for review and click Launch when you are ready." },
+    { question: "How do I plan a Kickstarter campaign?", answer: "Work back from launch day. For a first campaign we plan about three months: a few weeks for the rules, budget and goal, 3 to 5 weeks for the page and rewards, a prelaunch audience that grows for 6 to 12 weeks alongside them, and a review submission four to six weeks before launch day." },
     { question: "How long does it take to launch a Kickstarter campaign?", answer: "Plan about three months from a working prototype to launch day for a first campaign, and longer if you still need production quotes. Kickstarter review can take up to 3 business days, plus another 3 or more if changes are requested." },
     { question: "How much does it cost to launch a Kickstarter?", answer: "Setting up a project is free, and Kickstarter charges no fees if you don't fund. If you do, it takes 5% plus processing, which is 3% plus $0.30 per pledge in the US. Your own costs, from prototype and page to ads and shipping, depend on the project." },
     { question: "Can I launch a Kickstarter from outside the United States?", answer: "Yes, if you live in one of the 25 countries Kickstarter supports, including the UK, Canada, Australia, Japan, Mexico and much of Europe. You need a government ID and a bank account in that country." },

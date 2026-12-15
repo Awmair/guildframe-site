@@ -1,16 +1,17 @@
 import type { LaunchGuide } from "../launch-guides";
+import { contentDates } from "../content-dates";
 
 export const guide: LaunchGuide = {
   published: "2026-11-26",
-  updated: "2026-11-26",
+  updated: contentDates.seoFixDecember,
   slug: "relaunch-failed-kickstarter",
   title: "How to Relaunch a Failed Kickstarter: What to Do Next",
-  seoTitle: "Relaunch a Failed Kickstarter: What to Do Next",
-  description: "Your Kickstarter failed, so what next? Diagnose traffic, conversion, goal and price, decide when to cancel early, and relaunch without losing your backers.",
+  seoTitle: "How Soon Can You Relaunch a Failed Kickstarter?",
+  description: "You can relaunch a failed Kickstarter as soon as you are ready, because there is no waiting period. Find what failed, keep your backers and fix it first.",
   tag: "Start here",
   servicePath: "/kickstarter-launch-services",
   serviceLabel: "Kickstarter launch services",
-  answer: "To relaunch a failed Kickstarter, first find out whether the problem was traffic, conversion, the goal or the price, then fix that one thing before you build a new draft. Tell your backers in an update, give them a way to follow the relaunch, and launch again only when your list can carry the first days.",
+  answer: "You can relaunch a failed Kickstarter as soon as you are ready, because Kickstarter sets no waiting period: a relaunch is a new draft, and pledges don't carry over. First find out whether the problem was traffic, conversion, the goal or the price, fix that one thing, tell your backers in an update with a way to follow the relaunch, and launch again only when your list can carry the first days.",
   relatedSlugs: ["why-kickstarter-campaigns-fail", "kickstarter-followers-before-launch", "how-to-get-kickstarter-backers", "kickstarter-campaign-timeline", "how-to-launch-a-kickstarter-campaign"],
   sources: [
     { label: "How do I relaunch a project?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236727-how-do-i-relaunch-a-project" },
