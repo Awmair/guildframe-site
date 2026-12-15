@@ -90,7 +90,7 @@ export const layer: GuideLayer = {
         title: "Which pledge manager guide to read",
         paragraphs: [
           "This page compares four pledge managers on published fees and 2026 features, then shows how to test your shortlist. One other guide answers a different question.",
-          "If you are still deciding which system does which job after funding, read [BackerKit vs Shopify vs Gamefound](/guides/backerkit-vs-shopify-vs-gamefound). If you have a shortlist, jump to the [test order checklist](#test-orders).",
+          "If you are still deciding which system does which job after funding, read [BackerKit vs Shopify vs Gamefound](/guides/backerkit-vs-shopify-vs-gamefound). If you have a shortlist, jump to the [test order checklist](/guides/pledge-managers-compared#test-orders).",
         ],
         table: {
           headers: ["Your question", "Read", "What you get"],

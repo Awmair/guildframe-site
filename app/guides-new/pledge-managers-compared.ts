@@ -167,7 +167,7 @@ export const guide: LaunchGuide = {
       title: "Which pledge manager fits your campaign",
       paragraphs: [
         "The right pick follows from where you funded and how complicated your orders are. Use the checklist below with your reward list and your fulfillment partner's import format open.",
-        "Before you sign anything, build one test order with a base game, an expansion and a language choice, then change the destination country. The [test order checklist](#test-orders) further down walks through that test step by step.",
+        "Before you sign anything, build one test order with a base game, an expansion and a language choice, then change the destination country. The [test order checklist](/guides/pledge-managers-compared#test-orders) further down walks through that test step by step.",
         "We prepare the content that goes into whichever tool you choose, including reward names, product descriptions, add on graphics, survey wording and late pledge pages. You keep control of the settings, prices, shipping and tax. That work sits in our [post campaign support](/post-campaign-support) service, so a funded campaign keeps the same clear voice all the way to delivery.",
       ],
       visual: {
