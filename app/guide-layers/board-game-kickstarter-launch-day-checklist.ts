@@ -35,7 +35,7 @@ export const layer: GuideLayer = {
     },
     "page-and-review": {
       paragraphs: [
-        "By now the campaign page should be close to final, so this phase is about proof. We read the page on a phone with someone who has never played the game, using the [Kickstarter page checklist](/guides/board-game-kickstarter-page-checklist). If they cannot say what comes in the box, the page is not finished.",
+        "By now the campaign page should be close to final, so this phase is about proof. We read the page on a phone with someone who has never played the game, using the [board game page checklist](/guides/how-to-design-a-kickstarter-page#board-game-page-checklist). If they cannot say what comes in the box, the page is not finished.",
         "Kickstarter says review can take up to three business days. If the team asks for changes, the next review takes up to three more business days after you reply, and busy periods run longer.",
         "Setting a target launch date does not launch the project. So we submit at least 2 weeks before the launch date and keep that time for change requests.",
         "Ad tests should still run inside a cap in this phase. Use the [advertising budget guide](/guides/kickstarter-advertising-budget-board-games) to set a ceiling your reward margin can carry. Before moving on, these five checks should pass.",

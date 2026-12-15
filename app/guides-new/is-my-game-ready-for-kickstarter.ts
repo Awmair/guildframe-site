@@ -28,7 +28,7 @@ export const guide: LaunchGuide = {
       paragraphs: [
         "Your game is ready for Kickstarter when four things are true at once. The game works, it looks like itself, the numbers add up and people are waiting for it. Miss one and the campaign usually shows it on day one.",
         "We tell creators kindly when they're early, because a campaign page can't hide an unfinished game. Kickstarter's own story guide says backers want to know a project is well planned and achievable, including its current stage of development. That's a high bar for a first game, and it's reachable.",
-        "This page covers readiness of the game itself. For the full journey from prototype to delivery, read our guide on [how to launch a board game on Kickstarter](/guides/how-to-launch-a-board-game-on-kickstarter). Use the checklist below as your starting point, then work through each group.",
+        "This page covers readiness of the game itself. For the full journey from prototype to delivery, read our guide on [how to launch a board game on Kickstarter](/guides/how-to-launch-a-board-game-on-kickstarter). Use the checklist below as your starting point, then work through each group. Every guide for the stages after this one is collected on our [tabletop Kickstarter campaigns](/tabletop-kickstarter-campaigns) hub.",
       ],
       visual: {
         kind: "checklist",

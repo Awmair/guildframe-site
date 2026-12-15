@@ -61,7 +61,7 @@ export const layer: GuideLayer = {
     use: {
       paragraphs: [
         "A paid walkthrough can still help someone understand the game, but it should not be presented as an independent verdict. These four rules keep reviewer content honest on your campaign page.",
-        "We can place approved previews on the campaign page and explain what each one shows, as part of the prelaunch and page work. Bring the live links, permissions and confirmed product details with the rest of the campaign assets.",
+        "We can place approved previews on the campaign page and explain what each one shows, as part of the prelaunch and page work. Bring the live links, permissions and confirmed product details with the rest of the campaign assets. For the rest of the launch plan, from the funding goal to launch day, see the guides on our [tabletop Kickstarter campaigns](/tabletop-kickstarter-campaigns) hub.",
       ],
       visuals: [
         {

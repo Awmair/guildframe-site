@@ -8,7 +8,7 @@ export const layer: GuideLayer = {
         "A board game campaign sells a play experience, but terrain, dice and accessories sell a physical object that has to fit a table, a collection or a carry case. So the first questions a backer asks are practical: how big is it, how does it go together and what exactly arrives in the box.",
         "We have presented both kinds of product. [FutureProof Terrain](/work/futureproof-terrain) is a modular wargaming terrain system from Snot Goblin Gaming. Its campaign had to explain how the pieces connect, what a set can build and how it packs away after play.",
         "[Quiver Time's CITADEL Deck Block](/work/quiver-time) is a storage accessory for cards, dice, tokens and coins. Its campaign centered on the magnetic cover, the flexible divider and the storage options.",
-        "Neither product could be sold with one dramatic image. That's the thread through this guide: every section of the page should answer a size, fit or contents question before it asks for a pledge.",
+        "Neither product could be sold with one dramatic image. That's the thread through this guide: every section of the page should answer a size, fit or contents question before it asks for a pledge. Both case studies, with the rest of our tabletop guides, are collected on the [tabletop Kickstarter campaigns](/tabletop-kickstarter-campaigns) hub.",
       ],
       takeaway: "Terrain, dice and accessory backers judge size, fit and contents first. Answer those three questions before your Kickstarter page asks for a pledge.",
     },

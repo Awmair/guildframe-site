@@ -5,9 +5,9 @@ export const growthGuides: LaunchGuide[] = [
     "slug": "board-game-kickstarter-funding-goal",
     "title": "How to Set a Kickstarter Funding Goal for a Board Game",
     "seoTitle": "Kickstarter Funding Goal: Board Game Calculator",
-    "description": "Set a board game Kickstarter funding goal from factory minimums, fees, fulfillment and a reserve. Includes a calculator and a worked example.",
+    "description": "A board game Kickstarter goal starts from the factory minimum order, not pledged copies. Our calculator turns a $30,000 cash need into a $33,696 goal.",
     "tag": "Funding and production",
-    "answer": "Set your Kickstarter funding goal at the amount you need to deliver the promised game if the campaign ends exactly on target, covering the factory order, fulfillment, fixed work and a reserve, minus money you already hold. Then divide that cash need by the share of pledges left after fees, because Kickstarter takes a 5% platform fee plus US payment processing of 3% and $0.30 per pledge of $10 or more from a funded project.",
+    "answer": "For a board game, set the Kickstarter funding goal at your factory's full minimum order plus freight, fulfillment, fixed work and a contingency, minus cash you already hold, then divide by about 0.92 so Kickstarter's 5% platform fee and roughly 3% processing are covered. With our calculator's default inputs, a $30,000 cash need becomes a goal of about $33,696. In the worked example, a $60 game reward leaves only $18.90 per backer toward fixed costs, so $9,600 of fixed costs and reserve takes 508 backers.",
     "sections": [
       {
         "id": "formula",
@@ -207,7 +207,7 @@ export const growthGuides: LaunchGuide[] = [
     "servicePath": "/kickstarter-launch-services",
     "serviceLabel": "Kickstarter launch services for tabletop games",
     "published": "2026-10-28",
-    "updated": "2026-11-25"
+    "updated": contentDates.seoFixDecember
   },
   {
     "slug": "board-game-kickstarter-reward-pricing",
@@ -986,18 +986,18 @@ export const growthGuides: LaunchGuide[] = [
   },
   {
     "slug": "board-game-kickstarter-launch-day-checklist",
-    "title": "Board Game Kickstarter Launch Checklist: 90 Days to Launch Day",
-    "seoTitle": "Board Game Launch Checklist for Kickstarter",
-    "description": "A board game Kickstarter launch checklist from 90 days out to launch day. Lock rewards, open the prelaunch page, test ads, pass review and run the first hour.",
+    "title": "Board Game Kickstarter Launch Day Checklist, Plus the 90 Days Before",
+    "seoTitle": "Board Game Kickstarter Launch Day Checklist",
+    "description": "On launch day, publish your board game Kickstarter by hand, check the live page on a phone, then send email and switch on ads. Plus the 90 days before.",
     "tag": "Launch checklist",
-    "answer": "A board game Kickstarter launch checklist starts about 90 days out, when you lock the rewards, costs and funding goal. In our planning example the email list starts at least 3 months out, the prelaunch page opens 6 to 12 weeks before launch, and you submit for review at least 2 weeks before the date. On launch day one person publishes, and a second checks the live page before any email or ad goes out.",
+    "answer": "On board game Kickstarter launch day, one person publishes the project by hand, because Kickstarter cannot launch it automatically, and a second person checks the live page on a phone before any email goes out or any ad switches on. Everything that keeps that hour calm happens earlier: lock the rewards, costs and funding goal about 90 days out, open the prelaunch page 6 to 12 weeks before, and submit for review at least 2 weeks ahead.",
     "sections": [
       {
         "id": "at-a-glance",
         "title": "The checklist at a glance, from 90 days out to day three",
         "paragraphs": [
           "We run first board game launches on a schedule of about 90 days, because the offer, the audience and the page all need time to settle. Most of the work happens well before launch day. Launch day itself is short, if the weeks before it went to plan.",
-          "This checklist starts once the game itself is settled. If you are earlier than that, with a prototype that is still changing, our guide on [how to launch a board game on Kickstarter](/guides/how-to-launch-a-board-game-on-kickstarter) covers the whole journey from prototype to delivery.",
+          "This checklist starts once the game itself is settled. If you are earlier than that, with a prototype that is still changing, our guide on [how to launch a board game on Kickstarter](/guides/how-to-launch-a-board-game-on-kickstarter) covers the whole journey from prototype to delivery, and our [tabletop Kickstarter campaigns](/tabletop-kickstarter-campaigns) hub collects the guides for each stage.",
           "Treat the dates as a working order rather than a rule. If your rewards or artwork arrive late, move every later date with them. Skipping a check to hold a date is how a wrong price or a broken link reaches backers.",
           "So the timeline below is the shape of the whole project, and the sections after it explain each phase in turn."
         ],
@@ -1093,7 +1093,7 @@ export const growthGuides: LaunchGuide[] = [
         "id": "page-and-review",
         "title": "30 to 14 days out: finish the page and pass review",
         "paragraphs": [
-          "By now the campaign page should be close to final, so this phase is about proof. We read the page on a phone with someone who has never played the game, using the [Kickstarter page checklist](/guides/board-game-kickstarter-page-checklist). If they cannot say what comes in the box, the page is not finished.",
+          "By now the campaign page should be close to final, so this phase is about proof. We read the page on a phone with someone who has never played the game, using the [Kickstarter page checklist](/guides/how-to-design-a-kickstarter-page#board-game-page-checklist). If they cannot say what comes in the box, the page is not finished.",
           "Kickstarter says review can take up to three business days. If the team asks for changes, the next review takes up to three more business days after you reply, and busy periods run longer. Setting a target launch date does not launch the project, so we submit at least 2 weeks before the launch date and keep that time for change requests.",
           "Ad tests should still run inside a cap in this phase. Use the [advertising budget guide](/guides/kickstarter-advertising-budget-board-games) to set a ceiling your reward margin can carry, before the launch week asks for more. Before moving on, these five checks should pass."
         ],
@@ -1348,13 +1348,13 @@ export const growthGuides: LaunchGuide[] = [
     ],
     "relatedSlugs": [
       "kickstarter-review-launch-timeline",
-      "board-game-kickstarter-page-checklist",
+      "how-to-design-a-kickstarter-page",
       "kickstarter-prelaunch-email-list",
       "board-game-kickstarter-marketing-plan"
     ],
     "servicePath": "/kickstarter-launch-services",
     "serviceLabel": "Kickstarter launch services for tabletop games",
     "published": "2026-10-28",
-    "updated": "2026-11-25"
+    "updated": contentDates.seoFixDecember
   },
 ];

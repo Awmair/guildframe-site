@@ -7,7 +7,7 @@ export const marketingGuides: LaunchGuide[] = [
     "seoTitle": "Board Game Kickstarter Marketing Plan: 5 Phases",
     "description": "How to market a board game on Kickstarter, phase by phase: the pitch, a prelaunch audience, ad tests, reviewer previews, launch week and the live campaign.",
     "tag": "Launch marketing",
-    "answer": "To market a board game on Kickstarter, settle a clear pitch and priced rewards first. Then start an email list at least 3 months before launch, open the Kickstarter prelaunch page 6 to 12 weeks out, test ads on a capped budget and line up reviewer previews. Launch to that warm audience, and keep updates, ads and community posts going until the campaign closes.",
+    "answer": "To market a board game on Kickstarter, work through five phases in order: settle a one sentence pitch and priced rewards, grow an email list from at least 3 months out, then open the Kickstarter prelaunch page 6 to 12 weeks before launch while you test capped ads and line up reviewer previews. Launch to that warm audience first, switch ads on to the checked live page, and keep updates, add ons and community posts going until the campaign closes.",
     "sections": [
       {
         "id": "positioning",
@@ -31,7 +31,7 @@ export const marketingGuides: LaunchGuide[] = [
         "paragraphs": [
           "Tabletop game marketing only pays when the offer underneath it works. So before any money goes into ads, confirm what each reward contains and which countries you can ship to.",
           "Then work out the costs behind each tier, including production, packaging, platform fees, delivery and advertising. Our guides to [pricing Kickstarter rewards](/guides/board-game-kickstarter-reward-pricing) and [setting a funding goal](/guides/board-game-kickstarter-funding-goal) walk through the sums. An attractive pledge total can still leave too little to deliver the game.",
-          "If a core component is still changing, label it clearly as a prototype or settle it before promotion starts."
+          "If a core component is still changing, label it clearly as a prototype or settle it before promotion starts. The other guides you will want at this stage, from reward pricing to launch day, are collected on our [tabletop Kickstarter campaigns](/tabletop-kickstarter-campaigns) hub."
         ]
       },
       {
@@ -314,7 +314,7 @@ export const marketingGuides: LaunchGuide[] = [
     "servicePath": "/kickstarter-launch-services",
     "serviceLabel": "Kickstarter launch services for tabletop games",
     "published": "2026-10-03",
-    "updated": "2026-11-25"
+    "updated": contentDates.seoFixDecember
   },
   {
     "slug": "kickstarter-prelaunch-email-list",

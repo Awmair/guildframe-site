@@ -19,7 +19,7 @@ const calculationCsvPath = "/data/kickstarter-tabletop-calculations-2024.csv";
 export const metadata = pageMetadata({
   title: "Highest Funded Tabletop Kickstarters of 2024",
   description:
-    "The ten highest funded tabletop Kickstarters of 2024 with funding and backers, plus 6,646 launches and an 80% success rate in one sourced table.",
+    "Cosmere RPG led 2024's tabletop Kickstarters at $15.1M+, ahead of Altered TCG and Trench Crusade. See the full top ten, backers and category totals.",
   path: "/resources/kickstarter-tabletop-games-benchmark",
   kind: "article",
   publishedTime: "2026-07-17",
@@ -117,8 +117,8 @@ export default function KickstarterTabletopGamesBenchmarkPage() {
       sidebarTitle="In this benchmark"
       category="Tabletop crowdfunding data"
       title="Highest Funded Tabletop Kickstarters of 2024: Benchmark Data"
-      description="The ten highest funded tabletop Kickstarters of 2024, Kickstarter's published category totals and the ratios we derived from them."
-      answer="The highest funded tabletop Kickstarter of 2024 was Brandon Sanderson's Cosmere RPG at more than $15.1 million from 55,106 backers, followed by Altered TCG and Trench Crusade. Across the category, Kickstarter reported 6,646 tabletop launches, 5,314 funded projects for an 80% success rate, and $220 million pledged to successful campaigns."
+      description="Brandon Sanderson's Cosmere RPG raised more than $15.1 million in 2024, the most of any tabletop Kickstarter. Here are the full top ten, Kickstarter's category totals and the ratios we derived from them."
+      answer="The highest funded tabletop Kickstarters of 2024 were Brandon Sanderson's Cosmere RPG (more than $15.1 million from 55,106 backers), Altered TCG (more than $6.7 million) and Trench Crusade (more than $3.3 million), and the top ten together raised at least $41.1 million. Across the whole 2024 category, Kickstarter reported 6,646 tabletop launches, an 80% success rate and $220 million pledged to successful campaigns."
       published="2026-07-17"
       updated={contentDates.kickstarterTabletopBenchmark}
       readTime="7 minute read"
@@ -209,7 +209,7 @@ export default function KickstarterTabletopGamesBenchmarkPage() {
         You need 400 pledges. If that contribution falls to $24, you need 500. Use the
         <Link href="/guides/board-game-kickstarter-funding-goal"> funding goal worksheet</Link> to test your own costs,
         then study <Link href="/guides/kickstarter-campaign-examples#cryptic-explorers">how Cryptic Explorers explained the game</Link> to potential backers.
-        For books and other projects, see the <Link href="/guides/kickstarter-statistics-by-category">category comparison</Link>.
+        To compare tabletop with books, technology and other categories, see our <Link href="/guides/kickstarter-statistics-by-category">Kickstarter statistics by category</Link>.
       </p>
 
       <ArticleDefinition term="Benchmark scope">
@@ -336,7 +336,9 @@ export default function KickstarterTabletopGamesBenchmarkPage() {
         We plan tabletop launches for a living, from the prelaunch audience to the
         campaign page and paid advertising. If you want that work done with you,
         see our <Link href="/kickstarter-launch-services">Kickstarter launch services for tabletop games</Link> or
-        go straight to <Link href="/buy">booking a project</Link>.
+        go straight to <Link href="/buy">booking a project</Link>. For genre pages, case
+        studies and every tabletop launch guide in one place, start at our{" "}
+        <Link href="/tabletop-kickstarter-campaigns">tabletop Kickstarter campaigns</Link> hub.
       </p>
 
       <h2 id="download">Download the benchmark data</h2>

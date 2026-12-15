@@ -6,14 +6,14 @@ import { pageMetadata } from "../../site-config";
 import { contentDates } from "../../content-dates";
 
 const slug = "how-to-launch-a-board-game-on-kickstarter";
-const title = "The Complete Guide to Launching a Tabletop Kickstarter, A to Z";
+const title = "How to Launch a Board Game on Kickstarter, From Prototype to Delivery";
 const seoTitle = "How to Launch a Board Game on Kickstarter";
 const metaDescription =
   "How to launch a board game on Kickstarter, from prototype and budget to page, marketing, launch day, shipping and delivery. Plain answers for first timers.";
 const heroDescription =
-  "Every stage of a tabletop Kickstarter in the order you meet it, from a tested prototype to the last box delivered. Each chapter gives a plain answer and points to the guide that goes deeper.";
+  "Every stage of a board game Kickstarter in the order you meet it, from a tested prototype to the last box delivered. Each chapter gives a plain answer and points to the guide that goes deeper.";
 const answer =
-  "To launch a tabletop game on Kickstarter, you finish the game far enough to show it, work out what it costs to make and ship, and build a page and an audience before launch day. Then you run the campaign for a few weeks, collect the money, and manufacture and deliver the rewards. Most of the work that decides the result happens before you press launch.";
+  "To launch a board game on Kickstarter, you finish the game far enough to show it, work out what it costs to make and ship, and build a page and an audience before launch day. Then you run the campaign for a few weeks, collect the money, and manufacture and deliver the rewards. Most of the work that decides the result happens before you press launch.";
 
 export const metadata = pageMetadata({
   title: seoTitle,
@@ -231,7 +231,7 @@ const stages: Stage[] = [
           "Kickstarter is all or nothing. You set a funding goal and a deadline, backers pledge, and you only collect the money if the total reaches the goal by the deadline.",
           "If the project doesn't fund, nobody is charged and Kickstarter takes no fees. If it does fund, Kickstarter collects the pledges, takes its fees and starts the payout 14 days after the campaign ends. So the money arrives after the campaign, and you can't use pledges to pay for the campaign itself.",
           "In return you owe every backer the reward they pledged for. That is the part people forget. A funded campaign is a stack of preorders that you now have to make, pack and ship.",
-          "Tabletop does well on the platform. Kickstarter reported 6,646 tabletop projects launched in 2024, with 5,314 funded and $220 million pledged to the ones that succeeded.",
+          "Tabletop does well on the platform. Kickstarter reported 6,646 tabletop projects launched in 2024, with 5,314 funded and $220 million pledged to the ones that succeeded. Our [2024 tabletop Kickstarter benchmark](/resources/kickstarter-tabletop-games-benchmark) lists the ten highest funded campaigns of that year and what they raised.",
         ],
         visual: benchmark,
         afterVisual: [
@@ -260,7 +260,7 @@ const stages: Stage[] = [
           ],
         },
         afterVisual: [
-          "Everything else in this guide applies to all of them, so come back here for the order of work.",
+          "Everything else in this guide applies to all of them, so come back here for the order of work. For genre pages, case studies and every tabletop guide in one place, see our [tabletop Kickstarter campaigns](/tabletop-kickstarter-campaigns) hub.",
         ],
         nextLead: "If you make a board game, the rest of this guide is your route, and the page side is covered in",
         next: [{ href: "/board-game-kickstarter-campaign-design", label: "board game Kickstarter campaign design" }],
@@ -358,7 +358,7 @@ const stages: Stage[] = [
           "The top needs a clear project image, a title and subtitle that say what kind of game it is, and an opening section that shows the game on the table. Below that comes one turn of play rather than the whole rulebook, then everything in the box and a reward comparison.",
           "Most first pages go wrong with walls of text, tiny type inside images that nobody can read on a phone, and prices that sit far from the rewards they describe. Graphics should also be sized for Kickstarter's layout, and our [image sizes guide](/guides/kickstarter-image-sizes) lists the current numbers.",
           "Page design is the work we do most. Umair and his team build the page from your own artwork, and the scope is agreed in writing before you pay anything.",
-          "Before launch, run the finished page against our [board game page checklist](/guides/board-game-kickstarter-page-checklist).",
+          "Before launch, run the finished page against our [board game page checklist](/guides/how-to-design-a-kickstarter-page#board-game-page-checklist).",
         ],
         nextLead: "To build the page section by section, read",
         next: [

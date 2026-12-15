@@ -15,7 +15,7 @@ export const layer: GuideLayer = {
       paragraphs: [
         "A backer's first question about a TCG is whether one reward lets them play. A booster pack on its own usually does not. So we build the reward ladder from a fixed, playable product upward.",
         "Fixed contents and random contents need different wording. A starter deck can list every card, while a booster can only state what your printer has confirmed, such as the pack size and any guaranteed slots.",
-        "Our [card game Kickstarter guide](/guides/card-game-kickstarter-launch-guide) covers readable sample cards and deck counts in more detail.",
+        "Our [card game Kickstarter guide](/guides/card-game-kickstarter-launch-guide) covers readable sample cards and deck counts in more detail, and the [tabletop Kickstarter campaigns](/tabletop-kickstarter-campaigns) hub collects our other card, board game and RPG guides.",
       ],
       visuals: [
         {

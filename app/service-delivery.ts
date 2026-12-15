@@ -154,7 +154,7 @@ const creativeExtras: Record<string, CreativeExtra> = {
       { name: "We show", items: ["A turn a new player can follow", "Component spreads by edition", "Reward comparisons with the same names", "Table facts near the top of the page"] },
     ] },
     guides: { intro: "These guides cover the board game page in more depth, from the gameplay section to the reward table.", links: [
-      { slug: "board-game-kickstarter-page-checklist", label: "Board game page checklist before launch" },
+      { slug: "how-to-design-a-kickstarter-page", label: "Design and check your board game page" },
       { slug: "board-game-kickstarter-gameplay-rulebook", label: "Explain gameplay on the page" },
       { slug: "board-game-kickstarter-reward-pricing", label: "Price your board game rewards" },
       { slug: "kickstarter-stretch-goals-planning", label: "Plan stretch goals before the graphic" },

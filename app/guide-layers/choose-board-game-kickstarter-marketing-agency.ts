@@ -6,7 +6,7 @@ export const layer: GuideLayer = {
     work: {
       paragraphs: [
         "Make a list of the work left before launch. You might already have a strong mailing list and need a campaign designer. Or you might have finished artwork but no landing page, email flow or way to reach players.",
-        "Those are different briefs, and the [board game Kickstarter marketing plan](/guides/board-game-kickstarter-marketing-plan) helps you see which ones are still open.",
+        "Those are different briefs, and the [board game Kickstarter marketing plan](/guides/board-game-kickstarter-marketing-plan) helps you see which ones are still open. If you make something other than a board game, or want the general version of this question, read [how to choose a Kickstarter agency](/guides/how-to-choose-a-kickstarter-agency).",
         "Relevant experience should show up in the decisions, not just the portfolio's theme. Ask the questions below for your format.",
       ],
       visuals: [
@@ -110,7 +110,7 @@ export const layer: GuideLayer = {
         "Send your game summary, platform, current page or project link, usable artwork and possible launch date. Tell Umair what you already have and which work needs an owner. Include a service and media budget if you have set them.",
         "Guildframe quotes prelaunch, creative, paid advertising and live support around that brief. Service fees and ad spend are separate.",
         "Campaign design can also be booked on its own, with its scope and price on the design page. You can talk through the scope on a 30 minute call before booking creative work.",
-        "Everything we offer is listed on our [Kickstarter launch services for tabletop games](/kickstarter-launch-services) page.",
+        "Everything we offer is listed on our [Kickstarter launch services for tabletop games](/kickstarter-launch-services) page. Our tabletop genre pages and case studies are on the [tabletop Kickstarter campaigns](/tabletop-kickstarter-campaigns) hub.",
       ],
       takeaway: "Send your game summary, platform, artwork and launch date, and talk it through on a 30 minute call before you commit to creative work.",
     },

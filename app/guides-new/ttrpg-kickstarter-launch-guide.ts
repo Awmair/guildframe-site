@@ -1,14 +1,15 @@
 import type { LaunchGuide } from "../launch-guides";
+import { contentDates } from "../content-dates";
 
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: "2026-11-25",
+  updated: contentDates.seoFixDecember,
   slug: "ttrpg-kickstarter-launch-guide",
-  title: "TTRPG Kickstarter Launch Guide (2026)",
-  seoTitle: "TTRPG Kickstarter Launch and Marketing Guide",
-  description: "Plan a TTRPG Kickstarter: the new RPG subcategory, Zine Quest or Zinetopia, PDF delivery through DriveThruRPG, audience channels and a launch timeline.",
+  title: "How to Launch a TTRPG on Kickstarter: PDF, Print and Platform Choices",
+  seoTitle: "TTRPG Kickstarter Guide: PDF, Print, Platform",
+  description: "Launch a TTRPG on Kickstarter: keep PDF, print and bundle rewards separate, plan DriveThruRPG delivery, and choose Zine Quest, Zinetopia or your own date.",
   tag: "RPG launches",
-  answer: "To promote an RPG Kickstarter, build an audience of players before launch, pick a launch window or event that suits your book, and make the page show how a session plays. In 2026 that also means choosing Kickstarter's new tabletop roleplaying subcategory, weighing Zine Quest against BackerKit's Zinetopia for a small zine, and planning PDF delivery before you set reward tiers.",
+  answer: "To launch a TTRPG on Kickstarter, settle format and platform first: offer the PDF, the print book and a bundle as separate rewards, and decide how PDFs reach backers (BackerKit's pledge manager can send them to DriveThruRPG libraries) before you design the tiers. Give a core book its own date in Kickstarter's tabletop roleplaying subcategory, and for a small zine weigh February's Zine Quest on Kickstarter against Zinetopia, which runs only on BackerKit. Then build a player audience with a free sample for 3 months or more before launch.",
   servicePath: "/ttrpg-kickstarter-campaign-design",
   serviceLabel: "TTRPG Kickstarter page design",
   relatedSlugs: ["ttrpg-kickstarter-campaign-page-design", "kickstarter-followers-before-launch", "kickstarter-prelaunch-email-list"],
@@ -89,7 +90,7 @@ export const guide: LaunchGuide = {
       title: "What the campaign page needs for an RPG",
       paragraphs: [
         "A roleplaying game page has to answer questions a board game page doesn't. Backers want to know what system it uses, what other books they need and what a session looks like at the table.",
-        "Our guide to [designing a TTRPG Kickstarter campaign page](/guides/ttrpg-kickstarter-campaign-page-design) covers this in depth. In short, we introduce the play experience before the lore, show readable sample pages, and separate PDF, print and bundle rewards so each tier says exactly what arrives. The checklist below is the version we run before every RPG launch.",
+        "Our guide to [designing a TTRPG Kickstarter campaign page](/guides/ttrpg-kickstarter-campaign-page-design) covers this in depth, and our [tabletop Kickstarter campaigns](/tabletop-kickstarter-campaigns) hub links the RPG, board game and miniatures guides together. In short, we introduce the play experience before the lore, show readable sample pages, and separate PDF, print and bundle rewards so each tier says exactly what arrives. The checklist below is the version we run before every RPG launch.",
       ],
       visual: {
         kind: "checklist",
