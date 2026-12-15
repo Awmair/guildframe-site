@@ -14,7 +14,7 @@ export const guide: LaunchGuide = {
   seoTitle: "Kickstarter Agency vs Freelancer vs DIY",
   description: "Kickstarter agency vs freelancer vs DIY: compare cost drivers, control, speed and risk, follow a short decision flow and see which fits your launch.",
   tag: "Budget planning",
-  answer: "Do it yourself if you have more time than money and can write and lay out a clear page. Hire a freelancer when you need one skill, such as graphics or video, and can manage the project. Hire a design studio when you want the strategy, page and video planned and built together for one known price. Hire a full service agency when you need prelaunch, ads and the live campaign run for you and have the budget for it. Kickstarter's 5% fee and payment processing apply whichever you pick.",
+  answer: "Pay for the work you can't do yourself: DIY if you have more time than money, a freelancer for one missing skill, a design studio for the page and video at one known price, and a full service agency if you need ads and the live campaign run for you. Do it yourself only if you can write and lay out a clear page. Hire a freelancer when you need one skill, such as graphics or video, and can manage the project. Hire a design studio when you want the strategy, page and video planned and built together. Hire a full service agency when you need prelaunch, ads and the live campaign run for you and have the budget for it. Kickstarter's 5% fee and payment processing apply whichever you pick.",
   relatedSlugs: ["how-to-choose-a-kickstarter-agency", "kickstarter-agency-cost", "when-to-hire-kickstarter-campaign-designer", "what-to-send-kickstarter-campaign-designer"],
   servicePath: "/campaign-design",
   serviceLabel: "Kickstarter campaign design for products, games and books",

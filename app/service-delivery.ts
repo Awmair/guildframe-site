@@ -283,6 +283,8 @@ const launchExtras: Record<string, Pick<ServiceDelivery, "proofCopy" | "visualsI
       { slug: "kickstarter-fees", label: "Calculate Kickstarter fees" },
       { slug: "kickstarter-funding-goal", label: "Set your first funding goal" },
       { slug: "kickstarter-agency-cost", label: "What a Kickstarter agency costs" },
+      { slug: "kickstarter-agency-vs-freelancer-vs-diy", label: "Agency, freelancer or DIY" },
+      { slug: "how-to-choose-a-kickstarter-agency", label: "Choose a Kickstarter agency" },
       { slug: "launchboom-alternatives", label: "Compare LaunchBoom alternatives" },
       { slug: "how-to-launch-a-product-on-kickstarter", label: "Launch a physical product" },
       { slug: "how-to-launch-a-book-on-kickstarter", label: "Launch a book" },

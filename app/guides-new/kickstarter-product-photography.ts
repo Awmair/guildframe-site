@@ -5,10 +5,10 @@ export const guide: LaunchGuide = {
   updated: "2026-11-26",
   slug: "kickstarter-product-photography",
   title: "Kickstarter Product Photography: Shot List, Renders and GIFs",
-  seoTitle: "Kickstarter Product Photography: Shot List and Brief",
+  seoTitle: "Kickstarter Product Photography: Shot List",
   description: "Kickstarter product photography made simple: photos versus renders, a full shot list, lifestyle and studio shots, GIFs and what to brief a photographer.",
   tag: "Products",
-  answer: "Kickstarter product photography should prove the product is real and show how it works: a clean main image, studio shots of every angle and detail, lifestyle shots in use and short GIFs of key features. Hardware and product design projects cannot use photorealistic renders, so plan the shoot around the real prototype.",
+  answer: "Kickstarter product photography needs four kinds of image that prove the product is real and show how it works: a clean main image, studio shots of every angle and detail, lifestyle shots in use and short GIFs of key features. Hardware and product design projects cannot use photorealistic renders, so plan the shoot around the real prototype.",
   relatedSlugs: ["kickstarter-prototype-rules", "kickstarter-image-sizes", "how-to-design-a-kickstarter-page", "tech-gadget-kickstarter-launch-guide", "how-to-launch-a-product-on-kickstarter"],
   servicePath: "/campaign-design",
   serviceLabel: "Kickstarter campaign page design",
@@ -98,6 +98,7 @@ export const guide: LaunchGuide = {
       paragraphs: [
         "Studio shots answer what it is, and lifestyle shots answer whether it fits your life. A product page needs both, in roughly that order.",
         "We place studio shots where backers make decisions, such as specs and reward tiers. Lifestyle shots go in the opening and between sections, where they keep people scrolling.",
+        "Wearables need more of both. For watches, bags, apparel and jewelry, on wrist and on body shots do the lifestyle work, and close details prove the finish. Our [watch and fashion accessories Kickstarter guide](/guides/watch-fashion-accessories-kickstarter-guide) covers that shot list and the material claims that go with it.",
       ],
       source: 0,
       visual: {

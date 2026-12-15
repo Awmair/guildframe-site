@@ -27,7 +27,7 @@ export const layer: GuideLayer = {
         "On June 24, 2026, CBP published two rules in the Federal Register. The first applies to courier and cargo shipments from that day, and those parcels must now go through formal or informal entry. The second creates a new postal informal entry for mail shipments of $2,500 or less, effective July 24, 2026.",
         "Under the postal process, the filer must be the owner or purchaser of the goods, or a licensed customs broker acting for them. The filer must also hold a customs bond. Duties are paid through Pay.gov and are no longer collected from the backer at delivery.",
         "The One Big Beautiful Bill Act, enacted on July 4, 2025, ends the exemption by law on July 1, 2027.",
-        "This matters most if you ship parcels into the US from a warehouse abroad, such as an EU or UK fulfillment partner. It also matters if you post late pledges and replacement parts yourself. If you sell in the other direction, our guide to [selling miniatures internationally with VAT and IOSS](/guides/selling-miniatures-internationally-vat-ioss) covers what changes for backers in Europe and the UK.",
+        "This matters most if you ship parcels into the US from a warehouse abroad, such as an EU or UK fulfillment partner. It also matters if you post late pledges and replacement parts yourself. For regions, fulfillment centers and duties on rewards beyond games, see our [Kickstarter shipping guide for physical products](/guides/kickstarter-shipping-physical-products). If you sell in the other direction, our guide to [selling miniatures internationally with VAT and IOSS](/guides/selling-miniatures-internationally-vat-ioss) covers what changes for backers in Europe and the UK.",
       ],
       visuals: [
         {

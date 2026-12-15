@@ -5,7 +5,7 @@ export const guide: LaunchGuide = {
   updated: "2026-11-26",
   slug: "kickstarter-for-existing-products",
   title: "Kickstarter for Existing Products: Launching Version Two or a New Edition",
-  seoTitle: "Kickstarter for Existing Products: Version Two Guide",
+  seoTitle: "Kickstarter for Existing Products: Version Two",
   description: "Can you Kickstart an existing product? Yes, if the campaign makes something new. Rules, past backers, upgrade pricing and cash flow for version two.",
   tag: "Products",
   answer: "You can use Kickstarter for an existing product only if the campaign creates something new, such as a real version two or a new edition. Kickstarter doesn't allow a product already on sale to be the end goal, but you can offer it as a reward or add on beside the new one.",

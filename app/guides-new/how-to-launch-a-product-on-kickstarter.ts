@@ -36,7 +36,7 @@ export const guide: LaunchGuide = {
       title: "How to launch a product on Kickstarter, in one view",
       paragraphs: [
         "Learning how to launch a product on Kickstarter is mostly learning the order of the work. Each stage feeds the next, so a missing factory quote shows up later as a wrong price or a goal that can't deliver.",
-        "This guide follows that order for physical everyday products: EDC gear, accessories, home and kitchen items, pet products, outdoor kit and lifestyle goods. If you make tech with batteries or radios, read our [tech gadget Kickstarter launch guide](/guides/tech-gadget-kickstarter-launch-guide) alongside this one.",
+        "This guide follows that order for physical everyday products: EDC gear, accessories, home and kitchen items, pet products, outdoor kit and lifestyle goods. If you make tech with batteries or radios, read our [tech gadget Kickstarter launch guide](/guides/tech-gadget-kickstarter-launch-guide) alongside this one. For watches, bags, jewelry and other fashion pieces, our [watch and fashion accessories Kickstarter guide](/guides/watch-fashion-accessories-kickstarter-guide) covers sizing, finishes and sample photos.",
       ],
       visual: {
         kind: "steps",
