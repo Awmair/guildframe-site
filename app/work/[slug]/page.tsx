@@ -1,3 +1,4 @@
+import "../../world/pages/work.css";
 import { notFound } from "next/navigation";
 import { caseStudies, caseStudyUpdated } from "../../case-studies";
 import { CaseStudyStory } from "../../components/work/CaseStudyStory";

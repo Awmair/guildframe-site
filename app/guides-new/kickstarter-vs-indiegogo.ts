@@ -88,7 +88,7 @@ export const guide: LaunchGuide = {
       id: "funding-models",
       title: "Funding models: all or nothing, fixed funding and Express",
       paragraphs: [
-        "Kickstarter has always been all or nothing. Backers' cards are charged when a funded campaign reaches its deadline, and a campaign that misses its goal never charges anyone.",
+        "Kickstarter has always been all or nothing. Backers' cards are charged when a funded campaign reaches its deadline, and a campaign that misses its goal never charges anyone. Late pledges and Pledge Over Time follow their own schedules, covered in [when Kickstarter charges backers](/guides/when-does-kickstarter-charge).",
         "Indiegogo charges standard cards after a regular campaign succeeds. Instant payment methods collect at checkout and are refunded if funding fails. Express Crowdfunding is a separate option without a goal.",
         "Express suits products that are ready to ship or very close to fulfillment. Here is how the three models compare on money and timing.",
       ],
@@ -129,7 +129,7 @@ export const guide: LaunchGuide = {
       title: "Product rules: prototypes and renders",
       paragraphs: [
         "Kickstarter's hardware and product design rules are the clearest line between the two platforms. Creators must show a working prototype, may not use photorealistic renderings, and must explain how they will produce the product and whether they have made anything like it before.",
-        "For a gadget, a watch or a kitchen tool, that shapes your whole timeline. We plan the photo and video shoot around the prototype, then write the production plan into the page so the review goes smoothly. A few review and timing rules apply on both platforms too.",
+        "For a gadget, a watch or a kitchen tool, that shapes your whole timeline. Our [watch launch guide](/guides/watch-fashion-accessories-kickstarter-guide) shows how samples and photography fit that plan for watches. We plan the photo and video shoot around the prototype, then write the production plan into the page so the review goes smoothly. A few review and timing rules apply on both platforms too.",
       ],
       visual: {
         kind: "checklist",
@@ -192,7 +192,7 @@ export const guide: LaunchGuide = {
       title: "Which is better, Kickstarter or Indiegogo? A verdict by situation",
       paragraphs: [
         "There is no single winner, so we match the platform to the situation. For most first time product creators with a working prototype, Kickstarter is our default, and Indiegogo Express wins when stock is nearly ready.",
-        "Tabletop creators should also weigh [Kickstarter vs Gamefound](/guides/kickstarter-vs-gamefound). For BackerKit or a direct store preorder, see [four alternatives to Kickstarter](/guides/kickstarter-alternatives).",
+        "Tabletop creators should also weigh [Kickstarter vs Gamefound](/guides/kickstarter-vs-gamefound). For BackerKit or a direct store preorder, see [four alternatives to Kickstarter](/guides/kickstarter-alternatives). For an [art, music or film project](/guides/creative-project-kickstarter-guide), start with our creative project guide.",
       ],
       table: {
         headers: ["Your situation", "Our pick", "Why"],

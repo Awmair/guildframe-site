@@ -132,9 +132,9 @@ const timeline: GuideVisualData = {
     { when: "4 to 6 months before", label: "Set the numbers", detail: "Budget, funding goal, reward prices and platform" },
     { when: "3 months or more before", label: "Start the email list", detail: "Email signup live, start showing the game" },
     { when: "2 to 3 months before", label: "Build the page", detail: "Page design, video, prototypes out to reviewers" },
-    { when: "6 to 12 weeks before", label: "Open the Kickstarter prelaunch page", detail: "First time creators need review approval before it goes live" },
-    { when: "4 to 6 weeks before", label: "Test and share", detail: "Small capped ad tests if you use ads, preview link out for feedback" },
-    { when: "2 weeks before at the latest", label: "Submit for review", detail: "Up to 3 business days, plus up to 3 more after changes" },
+    { when: "About 6 weeks before", label: "Submit for review", detail: "Allow for corrections. Submit earlier if you want more time to collect followers" },
+    { when: "After approval", label: "Open the Kickstarter prelaunch page", detail: "Share the page with your email list and test the pitch with potential backers" },
+    { when: "2 weeks before", label: "Check launch readiness", detail: "Confirm approval, test links and check every pledge tier on a phone" },
     { when: "Launch day", label: "Press launch yourself", detail: "Kickstarter emails your prelaunch followers", highlight: true },
     { when: "Live campaign", label: "Run the campaign", detail: "1 to 60 days allowed, 30 days or less recommended" },
     { when: "0 to 2 months after", label: "Collect and confirm", detail: "Payout begins 14 days after the deadline, then late pledges and the pledge manager" },
@@ -235,7 +235,7 @@ const stages: Stage[] = [
         ],
         visual: benchmark,
         afterVisual: [
-          "That 80% covers everything from a small zine to a publisher with a list of thousands, so it tells you the category is healthy, not that your game will fund. Treat Kickstarter as a way to sell a game before you make it, with a deadline that keeps everyone honest.",
+          "That 80% covers everything from a small zine to a publisher with a list of thousands, so it tells you the category is healthy, not that your game will fund. Other categories fund at different rates, as our [success rates by category](/guides/kickstarter-statistics-by-category) show. Treat Kickstarter as a way to sell a game before you make it, with a deadline that keeps everyone honest.",
         ],
         nextLead: "For the platform basics in plain answers, read",
         next: [
@@ -393,7 +393,7 @@ const stages: Stage[] = [
         title: "What is a prelaunch page and how many followers do I need?",
         paragraphs: [
           "A prelaunch page is a Kickstarter page that goes up before the campaign, with a button that lets people follow it. When you launch, Kickstarter sends a launch email to every follower.",
-          "In our planning example it opens 6 to 12 weeks before launch, and first time creators need review approval before it can go live. Send everyone who shows interest to it. Pair it with an email signup you own, started 3 months or more before launch, because Kickstarter's launch email is one message, while your own list can hear from you every week.",
+          "On a first project, allow time for review before opening the Kickstarter prelaunch page. In our example we submit about six weeks before launch and share the page after approval. Send everyone who shows interest to it. Pair it with an email signup you own, started 3 months or more before launch, because Kickstarter's launch email is one message, while your own list can hear from you every week.",
           "Followers are also your best readiness signal. The count, and how fast it grows, tells you whether launch day will start strong or quiet. Our [followers guide](/guides/kickstarter-followers-before-launch) covers the targets and the conversion to expect, so we won't repeat them here.",
           "If the follower count barely moves for weeks, fix the audience before you fix the date.",
         ],
@@ -448,7 +448,7 @@ const stages: Stage[] = [
         title: "When should I launch?",
         paragraphs: [
           "Launch when the audience and the page are both ready, not when you are tired of waiting. A date fixed before the followers and the page are there is one of the most common reasons we see first campaigns start slowly.",
-          "Work backwards from the date. Kickstarter review can take up to three business days, and up to three more if it asks for changes, so we submit at least two weeks before the launch date. Then check the date against conventions, holidays or anything else that would pull your backers away.",
+          "Work backwards from the date. Kickstarter review can take up to three business days, and up to three more if it asks for changes, so we leave at least two weeks for review and corrections. If approval gates your prelaunch page, count back from the day you want to share that page. Then check the date against conventions, holidays or anything else that would pull your backers away.",
           "Kickstarter allows a campaign of 1 to 60 days and recommends 30 days or less. Its own example plan launches at 11 am Eastern.",
           "A short, full campaign reads better to a new visitor than a long, quiet one.",
         ],
@@ -625,7 +625,7 @@ const faqs = [
   {
     question: "How do I launch a board game on Kickstarter step by step?",
     answer:
-      "Finish and test the game, get a manufacturing quote, build a budget, then set the funding goal and reward prices. Start an email list 3 months or more before launch and open the Kickstarter prelaunch page 6 to 12 weeks out. Design the campaign page, submit it for review at least two weeks before launch and press launch yourself. After the campaign, collect payments, run a pledge manager, manufacture and ship.",
+      "Finish and test the game, get a manufacturing quote, build a budget, then set the funding goal and reward prices. Start an email list 3 months or more before launch and build the campaign page. Submit for review about six weeks before launch, share the prelaunch page after approval and press launch yourself. After the campaign, collect payments, run a pledge manager, manufacture and ship.",
   },
   {
     question: "How long does it take to launch a Kickstarter from start to finish?",
@@ -645,7 +645,7 @@ const faqs = [
   {
     question: "Do I need an audience before I launch?",
     answer:
-      "Yes. Kickstarter emails your prelaunch followers when you go live, but you should not count on the platform to bring a crowd to a project nobody knows about. Start your email list 3 months or more before launch, open the prelaunch page 6 to 12 weeks out, and use the follower count to judge whether you are ready.",
+      "Yes. Kickstarter emails your prelaunch followers when you go live, but you should not count on the platform to bring a crowd to a project nobody knows about. Start your email list 3 months or more before launch, share the prelaunch page after approval, and use the follower count to judge whether you are ready.",
   },
   {
     question: "What fees does Kickstarter take from a board game campaign?",
@@ -785,9 +785,8 @@ export default function HowToLaunchABoardGameOnKickstarterPage() {
       <section aria-labelledby="start">
         <h2 id="start">How to launch a board game on Kickstarter, in one place</h2>
         <p>
-          This guide is the conversation we have with first time creators, written down in order. We
-          have designed campaigns for ten years, and the questions arrive in roughly the same sequence
-          every time, from whether the game is ready to what happens after the last box ships.
+          This guide is the conversation we have with first time creators, written down in order.
+          The questions arrive in roughly the same sequence every time, from whether the game is ready to what happens after the last box ships.
         </p>
         <p>
           Each chapter answers one question in a few paragraphs, says what first timers usually get
@@ -860,7 +859,7 @@ export default function HowToLaunchABoardGameOnKickstarterPage() {
           and support desk at once, in the same months you want to spend finishing the game.
         </p>
         <p>
-          We plan, design, advertise and run tabletop launches on Kickstarter and Gamefound. Before
+          We plan, design, advertise and run tabletop launches on Kickstarter, Gamefound and Indiegogo. Before
           Guildframe, Umair spent ten years designing campaigns.
           The table shows what stays with you at each stage and where we can take work off your desk.
         </p>

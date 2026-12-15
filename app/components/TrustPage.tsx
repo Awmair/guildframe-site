@@ -1,3 +1,4 @@
+import "../world/pages/studio.css";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { Breadcrumbs, SeoFooter, SeoHeader } from "./SeoChrome";

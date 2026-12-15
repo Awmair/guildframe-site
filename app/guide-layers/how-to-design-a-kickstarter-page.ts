@@ -73,9 +73,9 @@ export const layer: GuideLayer = {
     "diy-or-help": {
       paragraphs: [
         "Plenty of creators design a good first page themselves using everything above. What usually runs out is time and distance. Layout, copy and reward graphics take weeks, and it's hard to see your own page the way a stranger does.",
-        "This is the work Umair and his team have done for ten years. Our Creator Launch package is $2,500. It covers the launch strategy, the campaign video and your Kickstarter, Indiegogo or Gamefound page from the first line of copy to a campaign ready for you to submit.",
+        "Umair spent ten years designing campaigns before founding Guildframe. Our Creator Launch package is $2,500. It covers the launch strategy, the campaign video and your Kickstarter, Indiegogo or Gamefound page from the first line of copy to a campaign ready for you to submit.",
         "That includes page structure, campaign copy, section graphics and reward setup using your artwork, and a video made from your product images and videos. Founder Launch is $3,500 and adds branding and a professional website.",
-        "Ad spend, ad management, prelaunch emails, live campaign management and platform fees are quoted separately. If you're unsure, our guides on [when to hire a campaign designer](/guides/when-to-hire-kickstarter-campaign-designer) and [what campaign design costs](/guides/kickstarter-agency-cost) help you decide.",
+        "Ad spend, ad management, prelaunch emails, live campaign management and platform fees are quoted separately. If you're unsure, our guides on [when to hire a campaign designer](/guides/when-to-hire-kickstarter-campaign-designer) and [what campaign design costs](/guides/kickstarter-agency-cost) help you decide, and our comparison of [agency, freelancer or DIY](/guides/kickstarter-agency-vs-freelancer-vs-diy) sets the options side by side.",
         "You can also see the four [campaigns in our case studies](/work). When you are ready, share your project through the [enquiry form](/buy) and we will agree the scope in writing before any work starts.",
         "Request it through our [Kickstarter campaign design](/campaign-design) page.",
       ],

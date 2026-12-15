@@ -184,7 +184,7 @@ export const guide: LaunchGuide = {
       paragraphs: [
         "An existing business has a cash problem a first timer doesn't: money already sits in version one stock. Before launch, count that stock and decide whether to sell it down, bundle it or hold it.",
         "Bundling a version one unit as a low priced add on can turn slow stock into cash during the campaign. It also gives backers a cheap way to try a second item from you.",
-        "Kickstarter starts the payout 14 days after the campaign ends. If you turn on Pledge Over Time, pledges from $125 on a US project can be split into three payments, paid out about 14 days, 8 weeks and 12 weeks after the end.",
+        "Kickstarter starts the payout 14 days after the campaign ends. If you turn on Pledge Over Time, pledges from $125 on a project priced in US dollars can be split into three payments, paid out about 14 days, 8 weeks and 12 weeks after the end.",
       ],
       source: 7,
       visual: {
@@ -237,7 +237,7 @@ export const guide: LaunchGuide = {
       ],
       list: [
         "Launching with only a new color and calling it version two, then struggling to explain why anyone should back.",
-        "Using renders of the new version because the old one is already photographed; Kickstarter's product rules don't allow photorealistic renderings.",
+        "Using renders of the new version because the old one is already photographed; [Kickstarter's product rules](/guides/kickstarter-prototype-rules) don't allow photorealistic renderings.",
         "Emailing the whole customer list on launch day with no warm up, so the first day depends on cold readers.",
         "Pricing the campaign above what loyal customers paid for version one, without showing what the extra money buys.",
         "Selling version two in the store before backers receive theirs, without saying so on the page.",

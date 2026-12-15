@@ -37,7 +37,7 @@ export const guide: LaunchGuide = {
       title: "Where to launch instead of Kickstarter",
       paragraphs: [
         "Most creators who look for a Kickstarter alternative want one of three things. They want a crowd that already backs their kind of project, fewer separate tools after funding, or control over their customer list. Each option below answers one of those better than the others.",
-        "The list is not a ranking. Each option fits a different category and audience, so the right pick depends on where your followers already pledge or buy. We run launches on Kickstarter and Gamefound, so read our view with that in mind.",
+        "The list is not a ranking. Each option fits a different category and audience, so the right pick depends on where your followers already pledge or buy. We run launches on Kickstarter, Gamefound and Indiegogo, so read our view with that in mind.",
       ],
       table: {
         headers: ["Alternative", "Best fit", "Main reason to pick it"],
@@ -190,6 +190,6 @@ export const guide: LaunchGuide = {
     { question: "Which countries can use BackerKit Crowdfunding?", answer: "BackerKit lists 34 supported countries, including the United States, United Kingdom, Canada, Australia, New Zealand, Japan, Singapore, Hong Kong and much of Europe. You need a Stripe account and ID from your country." },
     { question: "Is a preorder on my own store a real alternative to crowdfunding?", answer: "Yes, when you already have customers and production is booked. You keep the customer list and payment timing, but there is no goal and no platform crowd. Check your preorder app, payment options and shipping window before opening orders." },
     { question: "How long can a campaign run on these platforms?", answer: "Kickstarter, Gamefound and Indiegogo each allow up to 60 days. Indiegogo lets a campaign end as soon as 24 hours after launch. Confirm your end date with BackerKit during setup." },
-    { question: "Can Guildframe help on a platform other than Kickstarter?", answer: "Yes. We plan launches, design campaign pages, run ads and support live campaigns on Gamefound as well as Kickstarter. You keep control of your project settings, prices and shipping." },
+    { question: "Can Guildframe help on a platform other than Kickstarter?", answer: "Yes. We plan launches, design campaign pages, run ads and support live campaigns on Gamefound and Indiegogo as well as Kickstarter. You keep control of your project settings, prices and shipping." },
   ],
 };

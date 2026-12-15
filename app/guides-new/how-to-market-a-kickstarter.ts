@@ -28,7 +28,7 @@ export const guide: LaunchGuide = {
       title: "What Kickstarter marketing actually means for a first campaign",
       paragraphs: [
         "If the word marketing makes you uneasy, you're in good company, because it's the question we hear most from first time creators. For a Kickstarter it means one plain thing. You help the right people notice your project and follow it before launch, so the first day has people waiting.",
-        "Kickstarter's own tabletop guide says marketing before the campaign matters more than marketing during it. That matches what we see on every launch. Most of the work happens in the months before you press the button, and the live campaign mostly collects what you built.",
+        "Kickstarter's own tabletop guide says marketing before the campaign matters more than marketing during it. That matches what we see on every launch. Most of the work happens in the months before you press the button, and the live campaign mostly collects what you built. Our [week by week launch timeline](/guides/kickstarter-campaign-timeline) lays out those months.",
         "This page covers the marketing part only, and most of our examples come from the tabletop games we work on. If you are launching a board game, our [board game Kickstarter marketing plan](/guides/board-game-kickstarter-marketing-plan) turns these jobs into a week by week schedule with budget lines. For the whole journey from prototype to delivery, start with [how to launch a Kickstarter campaign](/guides/how-to-launch-a-kickstarter-campaign), then come back here when you reach marketing.",
         "So think of marketing as five small jobs done in order, rather than a long list of channels to join.",
       ],

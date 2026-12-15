@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import Link from "next/link";
 import Script from "next/script";
 import { siteConfig } from "../site-config";
-import { type AnalyticsConsent, getLeadAttribution, getObservedAiSource, readAnalyticsConsent, safeCampaignValue, subscribeAnalyticsConsent, writeAnalyticsConsent } from "./lead-attribution";
+import { type AnalyticsConsent, getLeadAttribution, getObservedAiSource, readAnalyticsConsent, safeCampaignValue, safePagePath, subscribeAnalyticsConsent, trackEvent, writeAnalyticsConsent } from "./lead-attribution";
 import "../analytics-consent.css";
 
 declare global {
@@ -14,6 +14,28 @@ declare global {
     gtag?: (...args: unknown[]) => void;
     clarity?: (...args: unknown[]) => void;
   }
+}
+
+const ctaSelector = "[data-analytics-event], a[href^='mailto:'], a[href*='#start-project'], a[href*='cal.com/'], a[href='/buy'], .article-next-links a.w-btn, .article-callout--service a, a[download]";
+const calculatorSelector = ".funding-calculator, [aria-labelledby='fee-calculator']";
+
+// One event name per kind of contact step, so GA4 funnels do not need to merge aliases.
+function classifyCta(target: HTMLElement): { event: string; type: string } {
+  const href = target instanceof HTMLAnchorElement ? target.getAttribute("href") ?? "" : "";
+  const explicit = target.dataset.analyticsEvent;
+  if (href.startsWith("mailto:") || explicit === "email_click") return { event: "email_click", type: "email" };
+  if (/(^|\/\/)(www\.)?cal\.com\//.test(href) || explicit === "call_booking_click") return { event: "call_booking_click", type: "booking" };
+  if (target.hasAttribute("download")) return { event: explicit ?? "guide_download", type: "download" };
+  if (target.dataset.projectNote && target.dataset.analyticsLabel === "Get a launch quote") return { event: "quote_click", type: "quote" };
+  if (target.dataset.serviceInterest || explicit === "service_interest") return { event: explicit ?? "service_interest", type: "service" };
+  if (href.includes("#start-project")) return { event: explicit ?? "quote_click", type: "quote" };
+  return { event: explicit ?? "cta_click", type: "other" };
+}
+
+function calculatorName(element: Element) {
+  if (element.id === "advertising-calculator" || element.classList.contains("launch-economics")) return "launch_economics";
+  if (element.getAttribute("aria-labelledby") === "fee-calculator") return "kickstarter_fee";
+  return "funding";
 }
 
 function clearAnalyticsCookies() {
@@ -36,6 +58,7 @@ export function Analytics() {
   const titleRef = useRef<HTMLParagraphElement>(null);
   const previousFocus = useRef<HTMLElement | null>(null);
   const measuredAiSources = useRef(new Set<string>());
+  const previousPage = useRef<string | undefined>(undefined);
   const measurementId = siteConfig.analyticsId;
   const clarityProjectId = siteConfig.clarityProjectId;
   const accepted = consent === "accepted";
@@ -63,36 +86,62 @@ export function Analytics() {
       const value = safeCampaignValue(params.get(key));
       if (value) location.searchParams.set(key, value);
     }
+    const attribution = getLeadAttribution();
+    // The first view reports the external site only (no path or query); later views report the previous page here.
+    const referrer = previousPage.current ?? (attribution?.first_touch_referrer_host ? `https://${attribution.first_touch_referrer_host}/` : "");
+    const currentPath = safePagePath(pathname);
+    if (previousPage.current === `${window.location.origin}${currentPath}`) return;
     window.gtag("event", "page_view", {
       page_path: pathname,
       page_location: location.toString(),
-      page_referrer: getLeadAttribution()?.first_touch_referrer_host ?? "",
+      page_referrer: referrer,
       page_title: document.title,
     });
-    const attribution = getLeadAttribution();
+    previousPage.current = currentPath ? `${window.location.origin}${currentPath}` : undefined;
     const aiSource = getObservedAiSource(attribution);
     if (aiSource && !measuredAiSources.current.has(aiSource)) {
       measuredAiSources.current.add(aiSource);
-      window.gtag("event", "ai_referral_visit", { ai_source: aiSource, ...attribution });
+      trackEvent("ai_referral_visit", { ai_source: aiSource });
     }
   }, [accepted, ready, measurementId, pathname]);
 
   useEffect(() => {
+    if (!accepted || !ready || !measurementId) return;
     const trackClick = (event: MouseEvent) => {
-      if (!accepted || !ready || !measurementId || !window.gtag || !(event.target instanceof Element)) return;
-      const target = event.target.closest<HTMLElement>("[data-analytics-event], a[href^='mailto:']");
+      if (!(event.target instanceof Element)) return;
+      const target = event.target.closest<HTMLElement>(ctaSelector);
       if (!target) return;
-      const isEmail = target instanceof HTMLAnchorElement && target.protocol === "mailto:";
-      window.gtag("event", target.dataset.analyticsEvent ?? (isEmail ? "contact_email_click" : "cta_click"), {
-        cta_label: isEmail ? "Email Guildframe" : target.dataset.analyticsLabel ?? target.textContent?.trim(),
-        cta_location: target.dataset.analyticsLocation ?? pathname,
-        link_url: target instanceof HTMLAnchorElement && !isEmail ? `${target.origin}${target.pathname}${target.hash}` : undefined,
-        ...getLeadAttribution(),
-        ai_source: getObservedAiSource(),
-      });
+      const { event: name, type } = classifyCta(target);
+      const isLink = target instanceof HTMLAnchorElement && /^https?:$/.test(target.protocol);
+      const location = target.dataset.analyticsLocation ?? pathname;
+      const label = type === "email" ? "Email Guildframe" : target.dataset.analyticsLabel ?? target.textContent ?? "";
+      trackEvent(name, {
+        cta_type: type,
+        cta_label: label,
+        cta_location: location,
+        service_interest: target.dataset.serviceInterest,
+        link_url: isLink ? `${target.origin}${target.pathname}${target.hash}` : undefined,
+      }, { dedupeKey: `${type}|${location}|${label}` });
+    };
+    const usedCalculators = new Set<string>();
+    const trackCalculator = (event: Event) => {
+      if (!(event.target instanceof Element) || !event.isTrusted) return;
+      const calculator = event.target.closest(calculatorSelector);
+      if (!calculator) return;
+      const name = calculatorName(calculator);
+      if (usedCalculators.has(name)) return;
+      usedCalculators.add(name);
+      // Only that a calculator was used is sent; entered figures stay on the page.
+      trackEvent("calculator_use", { calculator: name, cta_location: pathname });
     };
     document.addEventListener("click", trackClick);
-    return () => document.removeEventListener("click", trackClick);
+    document.addEventListener("change", trackCalculator);
+    document.addEventListener("input", trackCalculator);
+    return () => {
+      document.removeEventListener("click", trackClick);
+      document.removeEventListener("change", trackCalculator);
+      document.removeEventListener("input", trackCalculator);
+    };
   }, [accepted, ready, measurementId, pathname]);
 
   function chooseConsent(choice: Exclude<AnalyticsConsent, null>) {

@@ -110,6 +110,7 @@ export default function SellExpansionsAddonsShopifyPage() {
         { id: "pledge-tiers", label: "Break up the pledge tiers" },
         { id: "naming", label: "Titles and SKUs" },
         { id: "compatibility", label: "The compatibility line" },
+        { id: "compatibility-example", label: "Worked compatibility example" },
         { id: "collections", label: "Collections and cross links" },
         { id: "catalog-test", label: "Test the catalog" },
         { id: "faq", label: "Quick answers" },
@@ -286,6 +287,34 @@ export default function SellExpansionsAddonsShopifyPage() {
         <Link href="/resources/tabletop-shopify-metafield-schema">tabletop metafield schema</Link>{" "}
         lists the fields we use. For everything else on the page, follow the{" "}
         <Link href="/resources/board-game-product-page-checklist">board game product page checklist</Link>.
+      </p>
+
+      <h3 id="compatibility-example">Worked example: a compatibility matrix for Hollow Keep</h3>
+      <p>
+        Before writing any compatibility line, fill in one matrix for the whole
+        line. Each row is something a buyer can add to the cart; each column is
+        something they might already own. The line on the product page is then
+        read straight off its row, so no two pages can disagree.
+      </p>
+      <ArticleTable
+        caption="Compatibility matrix for the fictional Hollow Keep line"
+        headers={["Item for sale", "Hollow Keep standard", "Hollow Keep deluxe", "Needs anything else?", "Line shown beside the price"]}
+        rows={[
+          ["Sunken Halls Expansion (HK-EXP-01)", "Works", "Works", "No", "Requires Hollow Keep, standard or deluxe edition."],
+          ["Deluxe miniature upgrade (fictional)", "Works, replaces the standard tokens", "Already included", "No", "For the standard edition. Deluxe owners already have these miniatures."],
+          ["Second expansion (fictional)", "Works", "Works", "Sunken Halls Expansion", "Requires Hollow Keep and the Sunken Halls Expansion."],
+          ["Hollow Keep Playmat (HK-ACC-MAT)", "Works", "Works", "No", "Fits every Hollow Keep edition. Not needed to play."],
+          ["Hollow Keep Starter Bundle", "Includes it", "Not included", "No", "Includes Hollow Keep standard and the Sunken Halls Expansion."],
+        ]}
+      />
+      <p>
+        Two checks come from the matrix. Any row with an entry under &quot;Needs
+        anything else?&quot; must link to that item from its product page and
+        must not be bundled without it. Any row that differs by edition, like the
+        miniature upgrade, must name the edition in its first line, because a
+        deluxe owner who buys it gets nothing new. Store the required base game
+        and edition in the metafields below so the line stays in step with the
+        matrix when you add the next expansion.
       </p>
 
       <h2 id="collections">Collections and cross links</h2>

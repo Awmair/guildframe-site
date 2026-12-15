@@ -82,7 +82,7 @@ export const layer: GuideLayer = {
     "is-it-right": {
       paragraphs: [
         "Kickstarter is one route to publishing a game, so it is worth checking it fits before you commit months to it.",
-        "Is Kickstarter still worth it for board games? For many creators, yes. Kickstarter reported 6,646 tabletop projects launched in 2024, 5,314 funded and $220 million pledged to successful tabletop campaigns.",
+        "Is Kickstarter still worth it for board games? For many creators, yes. Kickstarter reported 6,646 tabletop projects launched in 2024, 5,314 funded and $220 million pledged to successful tabletop campaigns. Our [2024 tabletop benchmark](/resources/kickstarter-tabletop-games-benchmark) lists the ten highest funded campaigns of that year.",
         "That 80% success rate covers every tabletop project, including experienced publishers, so it is encouraging context rather than a promise. Most other categories fund less often, and our [Kickstarter statistics by category](/guides/kickstarter-statistics-by-category) compare them with dates and sources.",
         "Should I pitch a publisher or self publish? Pitching a publisher means they carry the cost and the risk, and you usually earn a smaller share. Self publishing on Kickstarter means you carry the cost, the work and the risk, and keep more control.",
         "If you would rather design games than run a small business, pitching first is a fair choice.",

@@ -67,7 +67,7 @@ export default function EditorialPolicyPage() {
         <section id="commercial-transparency">
           <h2>Commercial transparency</h2>
           <p>
-            Guildframe offers Kickstarter and Gamefound launch services, including campaign creative, prelaunch, paid advertising and live support.
+            Guildframe offers Kickstarter, Gamefound and Indiegogo launch services, including campaign creative, prelaunch, paid advertising and live support.
             Broader projects use a scoped quote. The design only price is listed on its service page.
             Concept mockups are labeled separately from the client campaigns in Past work. Client quotes are short, verbatim excerpts matched to their projects.
             We do not claim funding results or guaranteed search rankings.

@@ -48,9 +48,9 @@ export default function GuildframeAuthorPage() {
     >
       <section id="what-i-work-on">
         <h2>What I work on</h2>
-        <p>I run Guildframe. My work covers campaign planning, copy, graphics and paid advertising for board games, card games, RPGs, miniatures and accessories. Guildframe brings those into a launch scope with prelaunch and campaign support.</p>
+        <p>I spent ten years designing campaigns before founding Guildframe. I now plan launches, write copy, design graphics and manage advertising for products, books and tabletop games on Kickstarter, Gamefound and Indiegogo.</p>
         <p>You can see ScentedRealms, FutureProof Terrain, Quiver Time and Cryptic Explorers in <Link href="/work">my past campaign work</Link>. The guides explain the decisions behind a page: what to show first, how to explain the game and how to make rewards easier to compare.</p>
-        <p><Link href="/kickstarter-launch-services">See Guildframe’s launch services</Link>. <a href="#start-project">Send your game and launch plans</a> to discuss the scope, or book a 30 minute call.</p>
+        <p><Link href="/kickstarter-launch-services">See Guildframe’s launch services</Link>. <a href="#start-project">Share your project and launch plans</a> to discuss the scope, or book a 30 minute call.</p>
       </section>
       <section id="how-i-write">
         <h2>How I write the guides</h2>
@@ -64,7 +64,7 @@ export default function GuildframeAuthorPage() {
       </section>
       <section id="work-with-me">
         <h2>Work with me on your launch</h2>
-        <p>If a guide answered your question and you would like help with the work itself, see how to <Link href="/buy">start your tabletop launch project</Link>. We agree the services, fees and schedule in writing before anything begins.</p>
+        <p>If a guide answered your question and you would like help with the work itself, see how to <Link href="/buy">plan your launch</Link>. We agree the services, fees and schedule in writing before anything begins.</p>
         <div className="st-actions"><a className="w-btn w-btn--coral" href="#start-project" data-analytics-event="service_interest" data-analytics-label="Discuss my project" data-analytics-location="author closing"><Roll>Discuss my project</Roll><Icon name="arrow" /></a></div>
       </section>
     </TrustPage>

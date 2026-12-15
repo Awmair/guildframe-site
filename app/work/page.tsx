@@ -1,3 +1,4 @@
+import "../world/pages/work.css";
 import Link from "next/link";
 import { ResponsiveImage } from "../components/ResponsiveImage";
 import { Breadcrumbs, SeoFooter, SeoHeader } from "../components/SeoChrome";

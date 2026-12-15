@@ -204,6 +204,22 @@ export default function KickstarterTabletopGamesBenchmarkPage() {
         for the other games. This calculation cannot tell a first creator the median or isolate debut campaigns.
         <a href={calculationCsvPath} download> Download the numbers and formulas (CSV)</a>.
       </p>
+      <h3>How much does the biggest campaign change the average?</h3>
+      <p>
+        Removing Cosmere RPG alone takes about $2,834 off the average. That is the effect of
+        one campaign in a group of more than five thousand. We repeated the calculation after
+        removing the largest three, five and ten campaigns by reported funding.
+      </p>
+      <ArticleTable
+        caption="Average funding among the remaining 2024 tabletop projects, holding the reported $220 million total fixed"
+        headers={["Campaigns removed", "Funding floors removed", "Projects left", "Estimated upper mean"]}
+        rows={[
+          ["1", "$15.1 million", "5,313", "$38,566"],
+          ["3", "$25.1 million", "5,311", "$36,697"],
+          ["5", "$31.2 million", "5,309", "$35,562"],
+          ["10", "$41.1 million", "5,304", "$33,729"],
+        ]}
+      />
       <p>
         Suppose your game needs $12,000 to ship and each pledge contributes $30 after variable costs.
         You need 400 pledges. If that contribution falls to $24, you need 500. Use the

@@ -2,7 +2,7 @@ import Link from "next/link";
 import { SeoFooter, SeoHeader } from "../components/SeoChrome";
 import { JsonLd } from "../components/JsonLd";
 import { Icon, Roll } from "../components/chrome/Icon";
-import { ShopFaq, ShopFrame, ShopHero, ShopTrack } from "../components/shopify/ShopWorld";
+import { ShopFaq, ShopFrame, ShopHero, ShopTrack, shopSrcSet } from "../components/shopify/ShopWorld";
 import { absoluteUrl, pageMetadata } from "../site-config";
 import { contentDates, formatContentDate } from "../content-dates";
 import { GuideVisual, type GuideVisualData } from "../components/GuideVisual";
@@ -213,6 +213,7 @@ export default function KickstarterToShopifyPage() {
               height={860}
               alt="A funded tabletop game laid out on a desk with cards, miniatures and shipping boxes, beside a laptop showing the game's new online catalog"
               caption="The game, the boxes and the store that sells it next"
+              sizes="(max-width: 1360px) calc(100vw - 32px), 1328px"
             />
             <div className="sh-split">
               <div className="sh-split-head">
@@ -225,7 +226,7 @@ export default function KickstarterToShopifyPage() {
               <div className="sh-benefits sh-benefits--stack">
                 <article><h3>Choose where late buyers order</h3><p>Choose whether late buyers belong in Kickstarter, a pledge manager or a clearly labeled Shopify preorder.</p></article>
                 <article><h3>Keep backer rewards separate</h3><p>Keep campaign fulfillment separate from new retail orders and repeat delivery expectations wherever customers buy.</p></article>
-                <article><h3>Prepare store products</h3><p>Turn rewards into understandable products, editions, bundles and add ons that can support future releases.</p></article>
+                <article><h3>Prepare store products</h3><p>Use the <Link href="/resources/board-game-product-page-checklist">product page checklist</Link> to show what comes in each edition, which add ons fit and when orders will ship.</p></article>
               </div>
             </div>
           </div>
@@ -296,7 +297,7 @@ export default function KickstarterToShopifyPage() {
         <section className="sh-dusk sh-ops" aria-label="Preorders and shipping">
           <div className="w-wrap-wide sh-ops-inner">
             <figure className="sh-cut sh-cut--wide" data-reveal="media">
-              <img src="/images/pdp-board-game-store-responsive-v2.jpg" width="1586" height="992" alt="Studio concept Shopify product page for a fictional board game on desktop and phone, with an edition choice, stock status and delivery line" loading="lazy" decoding="async" />
+              <img src="/images/pdp-board-game-store-responsive-v2.webp" srcSet={shopSrcSet("/images/pdp-board-game-store-responsive-v2.webp", 1586)} sizes="(max-width: 900px) calc(100vw - 32px), 58vw" width="1586" height="992" alt="Studio concept Shopify product page for a fictional board game on desktop and phone, with an edition choice, stock status and delivery line" loading="lazy" decoding="async" />
               <figcaption><span className="w-dot w-dot--concept">Studio concept, not client work</span></figcaption>
             </figure>
             <div className="sh-ops-copy">

@@ -10,7 +10,7 @@ import {contentDates} from "../../content-dates";
 import { GuideVisual } from "../../components/GuideVisual";
 
 export const metadata = pageMetadata({
-  title: "What Happens After a Kickstarter Is Funded: Payouts",
+  title: "When Does Kickstarter Pay Creators After Funding?",
   description:
     "Kickstarter starts your payout 14 days after a funded campaign ends, then your bank takes 3 to 14 business days. See the week by week steps to shipping.",
   path: "/guides/what-happens-after-kickstarter-is-funded",

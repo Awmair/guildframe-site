@@ -67,7 +67,7 @@ export const boardGameContent = storeContent(
     { title: "Backer reward mapping, if orders sync", copy: "If backer rewards ship through Kickstarter's Shopify app, the products are built first so each reward maps to them, and one backer order is tested item by item." },
     { title: "Testing and handoff", copy: "Real products checked on a phone and desktop through cart, checkout and notifications. The store opens after you approve it, with access, files and notes handed over." },
   ],
-  { src: "/images/pdp-board-game-store-responsive-v2.jpg", width: 1586, height: 992, alt: "Studio concept Shopify product page for a fictional board game on desktop and phone, with an edition choice, stock status and delivery line" },
+  { src: "/images/pdp-board-game-store-responsive-v2.webp", width: 1586, height: 992, alt: "Studio concept Shopify product page for a fictional board game on desktop and phone, with an edition choice, stock status and delivery line" },
   {
     title: "Plan your board game",
     highlight: "Shopify store.",
@@ -124,7 +124,7 @@ export const ttrpgContent = storeContent(
     { title: "Readable samples", copy: "Use interior spreads and an example of play to show what the buyer will use at the table." },
     { title: "Format and delivery", copy: "Confirm binding, page count, file formats and the separate delivery terms for physical and digital items." },
   ],
-  { src: "/images/pdp-ttrpg-store-responsive-v2.jpg", width: 1536, height: 1024, alt: "Studio concept Shopify product page for a fictional dark fantasy tabletop release on desktop and phone, with standard and collector editions" },
+  { src: "/images/pdp-ttrpg-store-responsive-v2.webp", width: 1536, height: 1024, alt: "Studio concept Shopify product page for a fictional dark fantasy tabletop release on desktop and phone, with standard and collector editions" },
   {
     visualHeading: "Print, PDF or both",
     visual: {
@@ -154,7 +154,7 @@ export const miniaturesContent = storeContent(
     { title: "Preparation required", copy: "Explain assembly for physical kits and the supplied support options for printable files." },
     { title: "License and fulfillment", copy: "Use the actual file license terms. State delivery estimates separately for physical stock and preorders." },
   ],
-  { src: "/images/pdp-miniatures-store-responsive-v2.jpg", width: 1536, height: 1024, alt: "Studio concept Shopify product page for a fictional collector set on desktop and phone, with set options, quantity and stock status" },
+  { src: "/images/pdp-miniatures-store-responsive-v2.webp", width: 1536, height: 1024, alt: "Studio concept Shopify product page for a fictional collector set on desktop and phone, with set options, quantity and stock status" },
   {
     visualHeading: "Physical kit or STL file",
     visual: {

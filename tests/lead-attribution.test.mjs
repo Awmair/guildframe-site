@@ -121,3 +121,100 @@ test("server rendering captures no attribution", async () => {
   assert.equal(getLeadAttribution(), undefined);
   assert.equal(hasAnalyticsConsent(), false);
 });
+
+test("known Android app referrers map to a site host and unknown apps stay unknown", async t => {
+  const { document } = browser(t);
+  for (const [referrer, expected, ai] of [
+    ["android-app://com.google.android.googlequicksearchbox/", "google.com", undefined],
+    ["android-app://com.openai.chatgpt/", "chatgpt.com", "chatgpt"],
+    ["android-app://com.example.private.messenger/path?email=private@example.net", undefined, undefined],
+  ]) {
+    document.referrer = referrer;
+    const { getLeadAttribution, getObservedAiSource } = await freshAttribution();
+    const attribution = getLeadAttribution();
+    assert.equal(attribution.first_touch_referrer_host, expected, referrer);
+    assert.equal(attribution.first_touch_evidence, expected ? "external_referrer" : "direct_or_unknown", referrer);
+    assert.equal(getObservedAiSource(), ai, referrer);
+  }
+});
+
+test("the site's own subdomains are internal referrers", async () => {
+  const { externalReferrerHost } = await freshAttribution();
+  assert.equal(externalReferrerHost("https://staging.guildframe.com/buy", "guildframe.com"), undefined);
+  assert.equal(externalReferrerHost("https://guildframe.com/buy", "www.guildframe.com"), undefined);
+  assert.equal(externalReferrerHost("https://news.ycombinator.com/item?id=1", "guildframe.com"), "news.ycombinator.com");
+  assert.equal(externalReferrerHost("https://notguildframe.com/", "guildframe.com"), "notguildframe.com");
+});
+
+function analyticsBrowser(t, { consent = "accepted", url = "https://guildframe.com/buy?utm_source=chatgpt.com", referrer = "" } = {}) {
+  const events = [];
+  const window = {
+    location: new URL(url),
+    localStorage: { getItem: () => consent, setItem() {} },
+    dispatchEvent() {},
+    gtag: (...args) => events.push(args),
+  };
+  for (const [key, value] of Object.entries({ window, document: { referrer } })) {
+    const previous = Object.getOwnPropertyDescriptor(globalThis, key);
+    Object.defineProperty(globalThis, key, { configurable: true, writable: true, value });
+    t.after(() => previous ? Object.defineProperty(globalThis, key, previous) : delete globalThis[key]);
+  }
+  return { window, events };
+}
+
+test("events are not sent without accepted analytics consent", async t => {
+  for (const consent of [null, "declined"]) {
+    const { events } = analyticsBrowser(t, { consent });
+    const { trackEvent } = await freshAttribution();
+    assert.equal(trackEvent("quote_click", { cta_type: "quote" }), false);
+    assert.deepEqual(events, [], String(consent));
+  }
+  const { window, events } = analyticsBrowser(t);
+  delete window.gtag;
+  const { trackEvent } = await freshAttribution();
+  assert.equal(trackEvent("quote_click"), false, "no tag loaded");
+  assert.deepEqual(events, []);
+});
+
+test("events carry attribution but drop personal or query-bearing values", async t => {
+  const { events } = analyticsBrowser(t);
+  const { trackEvent } = await freshAttribution();
+  assert.equal(trackEvent("form_validation_error", {
+    error_fields: "email,message",
+    cta_label: "  Discuss   my project ",
+    cta_location: "person@example.com",
+    form_source: "Call me on +44 7700 900123",
+    service_interest: "https://example.com/?email=private",
+    link_url: "https://guildframe.com/#start-project",
+    status_code: 422,
+    empty: undefined,
+    "Bad-Key": "value",
+  }), true);
+  assert.equal(events.length, 1);
+  const [kind, name, params] = events[0];
+  assert.equal(kind, "event");
+  assert.equal(name, "form_validation_error");
+  assert.deepEqual(params, {
+    first_touch_path: "/buy",
+    first_touch_utm_source: "chatgpt.com",
+    first_touch_evidence: "campaign_tags",
+    ai_source: "chatgpt",
+    error_fields: "email,message",
+    cta_label: "Discuss my project",
+    link_url: "https://guildframe.com/#start-project",
+    status_code: 422,
+  });
+  assert.equal(trackEvent("Bad Event"), false);
+  assert.equal(trackEvent("x".repeat(41)), false);
+  assert.equal(events.length, 1);
+});
+
+test("repeated events with the same dedupe key are sent once", async t => {
+  const { events } = analyticsBrowser(t);
+  const { trackEvent } = await freshAttribution();
+  assert.equal(trackEvent("call_booking_click", { cta_type: "booking" }, { dedupeKey: "menu" }), true);
+  assert.equal(trackEvent("call_booking_click", { cta_type: "booking" }, { dedupeKey: "menu" }), false);
+  assert.equal(trackEvent("call_booking_click", { cta_type: "booking" }, { dedupeKey: "footer" }), true);
+  assert.equal(trackEvent("email_click", { cta_type: "email" }, { dedupeKey: "menu" }), true);
+  assert.equal(events.length, 3);
+});

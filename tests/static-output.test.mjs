@@ -16,8 +16,8 @@ const pages = [
   ["/privacy", "Privacy Policy | Guildframe", "Privacy policy"],
   ["/terms", "Website Terms | Guildframe", "Website terms"],
   ["/guides/board-game-kickstarter-funding-goal", "Kickstarter Funding Goal: Board Game Calculator | Guildframe", "How to Set a Kickstarter Funding Goal for a Board Game"],
-  ["/guides/board-game-kickstarter-reward-pricing", "Kickstarter Pricing for Board Game Rewards | Guildframe", "How to Price Kickstarter Rewards for a Board Game"],
-  ["/guides/kickstarter-referral-tags-tracking", "Kickstarter Referral Tags: How to Track Pledges | Guildframe", "How to Track Kickstarter Traffic with Referral Tags and UTMs"],
+  ["/guides/board-game-kickstarter-reward-pricing", "How to Price Board Game Rewards on Kickstarter | Guildframe", "How to Price Kickstarter Rewards for a Board Game"],
+  ["/guides/kickstarter-referral-tags-tracking", "Kickstarter Referral Tags: Free Tracking Spreadsheet | Guildframe", "How to Track Kickstarter Traffic with Referral Tags and UTMs"],
   ["/guides/board-game-reviewer-outreach", "Board Game Reviewer Outreach Before Kickstarter | Guildframe", "Plan Board Game Reviewer Previews Before Kickstarter"],
   ["/guides/board-game-kickstarter-launch-day-checklist", "Board Game Kickstarter Launch Day Checklist | Guildframe", "Board Game Kickstarter Launch Day Checklist, Plus the 90 Days Before"],
   ["/work", "Kickstarter Campaign Design Case Studies | Guildframe", "Campaign design case studies"],
@@ -30,13 +30,13 @@ const pages = [
   ["/work/cryptic-explorers", "Cryptic Explorers Kickstarter Design Case Study | Guildframe", "Cryptic Explorers: campaign design"],
   ["/", "Kickstarter Campaigns for First Time Creators | Guildframe", "Your first Kickstarter"],
   ["/buy", "Plan Your Crowdfunding Launch | Guildframe", "Plan your launch"],
-  ["/done-for-you-shopify-store", "Shopify Store Planning After Your Campaign | Guildframe", "Plan a Shopify store after crowdfunding"],
+  ["/done-for-you-shopify-store", "Done for You Shopify Store Build After Kickstarter | Guildframe", "Plan a Shopify store after crowdfunding"],
   ["/shopify-theme-for-board-games", "Shopify Theme and Store Setup for Board Games | Guildframe", "Plan your board game"],
   ["/kickstarter-to-shopify", "Shopify Kickstarter App: Order Sync and Setup | Guildframe", "The Shopify Kickstarter app"],
   ["/shopify-theme-for-ttrpg", "TTRPG Shopify Store and Theme Setup | Guildframe", "Plan your TTRPG"],
   ["/shopify-theme-for-miniatures", "Shopify Store and Theme Setup for Miniatures | Guildframe", "Plan your miniatures"],
   ["/guides", "Kickstarter Marketing, Design & Launch Guides | Guildframe", "Kickstarter marketing"],
-  ["/guides/what-happens-after-kickstarter-is-funded", "What Happens After a Kickstarter Is Funded: Payouts | Guildframe", "What Happens After Your Kickstarter Is Funded"],
+  ["/guides/what-happens-after-kickstarter-is-funded", "When Does Kickstarter Pay Creators After Funding? | Guildframe", "What Happens After Your Kickstarter Is Funded"],
   ["/guides/move-from-kickstarter-to-shopify", "Kickstarter to Shopify Migration, Step by Step | Guildframe", "Kickstarter to Shopify Migration Guide"],
   ["/guides/best-shopify-themes-for-board-games", "6 Best Shopify Themes for Board Games in 2026 | Guildframe", "6 Best Shopify Themes for Board Games"],
   ["/guides/shopify-developer-vs-diy-theme", "Shopify Developer vs DIY Theme | Guildframe", "Shopify Developer vs DIY Theme"],
@@ -82,7 +82,7 @@ const pages = [
   ["/guides/card-game-kickstarter-launch-guide", "Card Game Kickstarter Launch Guide | Guildframe", "Card Game Kickstarter Launch Guide"],
   ["/guides/miniatures-stl-kickstarter-launch-guide", "Miniatures and STL Kickstarter Launch Guide | Guildframe", "Miniatures and STL Kickstarter Pages"],
   ["/resources/tabletop-campaign-launch-worksheet", "Tabletop Campaign Launch Worksheet | Guildframe", "Tabletop Campaign Launch Worksheet"],
-  ["/kickstarter-launch-services", "Kickstarter Launch Services for New Creators | Guildframe", "Kickstarter launch services"],
+  ["/kickstarter-launch-services", "Kickstarter Launch Agency for First Time Creators | Guildframe", "Kickstarter launch services"],
   ["/kickstarter-prelaunch-marketing", "Kickstarter Prelaunch Marketing for Creators | Guildframe", "Kickstarter prelaunch marketing"],
   ["/kickstarter-advertising", "Kickstarter Advertising Agency for New Creators | Guildframe", "Kickstarter advertising"],
   ["/kickstarter-campaign-management", "Kickstarter Campaign Management for Creators | Guildframe", "Kickstarter campaign management"],
@@ -378,7 +378,7 @@ test("exports AEO and social metadata", async () => {
   );
   assert.match(
     await readPage("/authors/guildframe"),
-    /"dateModified":"2026-10-28T00:00:00Z"/i,
+    /"dateModified":"2026-12-16T00:00:00Z"/i,
   );
   assert.match(await readPage("/resources"), /"@type":"CollectionPage"/i);
 
@@ -386,7 +386,7 @@ test("exports AEO and social metadata", async () => {
   assert.match(homepage, /og-guildframe-launch\.jpg/i);
   assert.match(homepage, /"@type":"Organization"/i);
   assert.match(homepage, /"@type":"Service"/i);
-  assert.doesNotMatch(homepage, /"price":"(?:975|1800|2500)"/i);
+  assert.doesNotMatch(homepage, /"price":"(?:975|1800|5900)"/i);
   assert.doesNotMatch(homepage, /"@type":"Audience"/i);
   assert.doesNotMatch(homepage, /OutOfStock/i);
   assert.doesNotMatch(homepage, /<script\b[^>]*\bsrc="https:\/\/(?:www\.googletagmanager\.com|www\.clarity\.ms)\//i);
@@ -416,7 +416,7 @@ test("exports AEO and social metadata", async () => {
 test("keeps campaign pricing, recovery and redirects ready",async()=>{
  const home=await readPage("/");const campaign=await readPage("/campaign-design");const buy=await readPage("/buy");
  for(const html of [home,campaign,buy]){assert.doesNotMatch(visibleText(html),/free (?:opening |campaign )?mockup/i);assert.doesNotMatch(html,/\$79|\$99|fiverr|checkout pending|within 72 hours/i);}
- assert.match(home,/mailto:umair@guildframe.com/);assert.doesNotMatch(home,/"price":"(?:975|1800|2500)"/);assert.match(campaign,/"priceCurrency":"USD"/);
+ assert.match(home,/mailto:umair@guildframe.com/);assert.doesNotMatch(home,/"price":"(?:975|1800|5900)"/);assert.match(campaign,/"priceCurrency":"USD"/);
  assert.match(home,/gfr-home/);assert.match(visibleText(home),/\$2,500/);assert.match(visibleText(home),/\$3,500/);assert.match(visibleText(home),/images and videos you provide/);assert.doesNotMatch(visibleText(home),/\$1,800|\$5,900|fixed price/i);
  const missing=await readFile(new URL("404.html",outputRoot),"utf8");assert.match(missing,/This page could not be found/);assert.match(missing,/content="noindex/);
  const redirects=await readFile(new URL("_redirects",outputRoot),"utf8");assert.match(redirects,/^\/pricing \/#pricing 301/m);assert.match(redirects,/^\/customization \/campaign-design 301/m);assert.match(redirects,/^\/guides\/kickstarter-campaign-brief \/guides\/what-to-send-kickstarter-campaign-designer 301$/m);
@@ -761,6 +761,51 @@ for (const path of [
   "/post-campaign-support", "/kickstarter-launch-services", "/guides/move-from-kickstarter-to-shopify",
 ]) datedPages.set(path, "2026-12-16");
 
+for (const path of [
+  "/",
+  "/about",
+  "/authors/guildframe",
+  "/buy",
+  "/campaign-design",
+  "/done-for-you-shopify-store",
+  "/editorial-policy",
+  "/guides/board-game-kickstarter-cost",
+  "/guides/board-game-kickstarter-launch-day-checklist",
+  "/guides/board-game-kickstarter-reward-pricing",
+  "/guides/board-game-tariffs-shipping-us",
+  "/guides/choose-board-game-kickstarter-marketing-agency",
+  "/guides/how-to-choose-a-kickstarter-agency",
+  "/guides/how-to-design-a-kickstarter-page",
+  "/guides/how-to-launch-a-board-game-on-kickstarter",
+  "/guides/how-to-launch-a-kickstarter-campaign",
+  "/guides/how-to-launch-a-product-on-kickstarter",
+  "/guides/how-to-market-a-kickstarter",
+  "/guides/kickstarter-agency-cost",
+  "/guides/kickstarter-agency-vs-freelancer-vs-diy",
+  "/guides/kickstarter-alternatives",
+  "/guides/kickstarter-campaign-cost",
+  "/guides/kickstarter-fees",
+  "/guides/kickstarter-for-beginners",
+  "/guides/kickstarter-for-existing-products",
+  "/guides/kickstarter-funding-goal",
+  "/guides/kickstarter-prototype-risks-disclosure",
+  "/guides/kickstarter-referral-tags-tracking",
+  "/guides/kickstarter-reward-pricing-physical-products",
+  "/guides/kickstarter-shipping-delivery-page",
+  "/guides/kickstarter-shipping-physical-products",
+  "/guides/kickstarter-statistics-by-category",
+  "/guides/kickstarter-vs-indiegogo",
+  "/guides/pledge-managers-compared",
+  "/guides/sell-board-game-expansions-add-ons-shopify",
+  "/kickstarter-to-shopify",
+  "/resources/board-game-product-page-checklist",
+  "/resources/board-game-shopify-store-checklist",
+  "/work",
+]) datedPages.set(path, "2026-12-16");
+
+datedPages.set("/resources/kickstarter-tabletop-games-benchmark", "2026-12-16");
+datedPages.set("/guides/kickstarter-review-launch-timeline", "2026-12-16");
+
 test("keeps visible review dates, schema dates and sitemap dates identical", async (t) => {
   const sitemap = await readFile(new URL("sitemap.xml", outputRoot), "utf8");
   const contentDates = await readFile(new URL("../app/content-dates.ts", import.meta.url), "utf8");
@@ -1006,7 +1051,7 @@ test("keeps the package prices consistent and launch services truthful", async (
     if (path === "/campaign-design") assert.match(text, /\$2,500/, path);
     const nodes = schemaNodes(html);
     for (const node of nodes.filter(node => node["@type"] === "Service")) {
-      if (path === "/campaign-design") {
+      if (["/", "/buy", "/kickstarter-launch-services", "/campaign-design"].includes(path)) {
         assert.deepEqual(node.offers.map(offer => [offer.name, offer.price, offer.priceCurrency]), [
           ["Creator Launch", "2500", "USD"],
           ["Founder Launch", "3500", "USD"],
@@ -1236,4 +1281,51 @@ test("the new guides connect service and article pages to their downloads", asyn
   }
   assert.match(await readPage("/guides/kickstarter-backer-survey"), /href="\/downloads\/guides\/backer-survey.csv"/);
   await access(new URL("downloads/guides/backer-survey.csv", outputRoot));
+});
+
+test("links relevant guides and services from the reviewed source pages", async () => {
+  const pairs = [
+    ["/guides/kickstarter-fees", "/guides/kickstarter-shipping-physical-products"],
+    ["/guides/kickstarter-agency-cost", "/guides/kickstarter-product-photography"],
+    ["/guides/kickstarter-campaign-cost", "/guides/kickstarter-agency-vs-freelancer-vs-diy"],
+    ["/guides/kickstarter-prototype-risks-disclosure", "/guides/kickstarter-prototype-rules"],
+    ["/guides/pledge-managers-compared", "/guides/move-from-kickstarter-to-shopify"],
+    ["/kickstarter-to-shopify", "/resources/board-game-product-page-checklist"],
+    ["/guides/kickstarter-shipping-delivery-page", "/guides/kickstarter-shipping-physical-products"],
+    ["/guides/board-game-kickstarter-cost", "/guides/kickstarter-product-photography"],
+    ["/guides/kickstarter-prototype-risks-disclosure", "/guides/kickstarter-product-photography"],
+    ["/guides/kickstarter-vs-indiegogo", "/guides/watch-fashion-accessories-kickstarter-guide"],
+    ["/guides/kickstarter-vs-indiegogo", "/guides/creative-project-kickstarter-guide"],
+    ["/guides/kickstarter-for-existing-products", "/guides/kickstarter-prototype-rules"],
+    ["/guides/how-to-design-a-kickstarter-page", "/guides/kickstarter-agency-vs-freelancer-vs-diy"],
+    ["/guides/choose-board-game-kickstarter-marketing-agency", "/guides/kickstarter-agency-vs-freelancer-vs-diy"],
+    ["/guides/how-to-market-a-kickstarter", "/guides/kickstarter-campaign-timeline"],
+    ["/guides/board-game-kickstarter-launch-day-checklist", "/guides/kickstarter-campaign-timeline"],
+    ["/guides/kickstarter-for-beginners", "/resources/kickstarter-tabletop-games-benchmark"],
+    ["/guides/kickstarter-funding-goal", "/guides/kickstarter-statistics-by-category"],
+    ["/guides/how-to-launch-a-board-game-on-kickstarter", "/guides/kickstarter-statistics-by-category"],
+  ];
+  for (const [source, target] of pairs) {
+    const main = (await readPage(source)).match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
+    assert.ok(main?.includes('href="' + target + '"'), source + ' should link to ' + target);
+  }
+});
+
+test("connects visible prices, founder and category data to their sources", async () => {
+  for (const path of ["/", "/buy", "/campaign-design", "/kickstarter-launch-services"]) {
+    const html = await readPage(path);
+    const nodes = schemaNodes(html);
+    const service = nodes.find(n => n["@type"] === "Service");
+    assert.equal(service.offers.length, 2);
+    for (const offer of service.offers) {
+      assert.ok(visibleText(html).includes(offer.name), path);
+      assert.ok(visibleText(html).includes("$" + Number(offer.price).toLocaleString("en-US")), path);
+    }
+    const founder = nodes.find(n => n["@type"] === "Organization").founder;
+    assert.ok(nodes.some(n => n["@type"] === "Person" && n["@id"] === founder["@id"]));
+  }
+  const stats = await readPage("/guides/kickstarter-statistics-by-category");
+  const dataset = schemaNodes(stats).find(n => n["@type"] === "Dataset");
+  assert.equal(dataset.distribution.encodingFormat, "text/csv");
+  assert.ok(stats.includes('href="' + new URL(dataset.distribution.contentUrl).pathname + '"'));
 });

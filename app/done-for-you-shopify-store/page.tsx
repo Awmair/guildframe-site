@@ -9,9 +9,9 @@ import { GuideVisual } from "../components/GuideVisual";
 import { storeFaqs } from "../buyer-answers";
 
 export const metadata = pageMetadata({
-  title: "Shopify Store Planning After Your Campaign",
+  title: "Done for You Shopify Store Build After Kickstarter",
   description:
-    "Done for you Shopify store setup after a Kickstarter, Indiegogo or Gamefound campaign. Quoted on its own after we review your products; you keep the store.",
+    "Hire Guildframe to build a Shopify store after Kickstarter, Indiegogo or Gamefound. Get a quote based on your catalog and keep ownership of the store.",
   path: "/done-for-you-shopify-store",
 });
 
@@ -21,7 +21,7 @@ export default function Page() {
       <JsonLd data={{
         "@context": "https://schema.org",
         "@type": "WebPage",
-        name: "Shopify Store Planning After Your Campaign",
+        name: "Done for You Shopify Store Build After Kickstarter",
         url: absoluteUrl("/done-for-you-shopify-store"),
         dateModified: contentDates.doneForYouShopifyStore,
       }} />
@@ -52,6 +52,31 @@ export default function Page() {
         description="Umair and his team plan and set up Shopify stores for creators after a Kickstarter, Indiegogo or Gamefound campaign, so backer rewards and new orders run through one shop. We quote each store on its own once we have seen your products, and it lives in your own Shopify account."
         updated={contentDates.doneForYouShopifyStore}
       >
+        <section>
+          <h2>App, checklist or store build: pick your route</h2>
+          <p>
+            This page is for hiring a store build. If you only need backer orders
+            in Shopify, or want to build the store yourself, one of the other two
+            routes is quicker and free.
+          </p>
+          <GuideVisual
+            data={{
+              kind: "compare",
+              title: "Three routes from a funded campaign to a Shopify store",
+              columns: [
+                { name: "Connect the app", points: ["You already have a store with products", "You want finalized Pledge Manager orders in Shopify", "Free Kickstarter app; you do the setup"], verdict: "Read the Kickstarter Shopify app page" },
+                { name: "Use the checklist", points: ["You are building the store yourself", "You want a list of checks before opening", "Free to use; no brief needed"], verdict: "Use the board game store checklist" },
+                { name: "Hire a store build", points: ["You want the catalog, pages and theme set up for you", "Your catalog has editions, expansions or bundles", "Quoted on its own; the store stays in your account"], verdict: "Send a store brief from this page", highlight: true },
+              ],
+              source: "Guildframe store planning scope",
+            }}
+          />
+          <p>
+            <Link href="/kickstarter-to-shopify">See what the Kickstarter Shopify app syncs</Link>,{" "}
+            <Link href="/resources/board-game-shopify-store-checklist">use the free store checklist</Link>{" "}
+            or <a href="#start-project" data-service-interest="Shopify planning and setup" data-analytics-event="service_interest" data-analytics-label="Discuss my Shopify store" data-analytics-location="store planning routes">discuss a store build</a>.
+          </p>
+        </section>
         <section>
           <h2>Choose the help you need</h2>
           <p>

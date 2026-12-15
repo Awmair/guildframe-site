@@ -2,7 +2,7 @@ import { featuredWork } from "./featured-work";
 import { pastWork, clientTestimonials, campaignResults } from "./past-work";
 
 import { contentDates } from "./content-dates";
-export const workDate = contentDates.featuredWork;
+export const workDate = contentDates.topicGuides;
 export const workPublishedDate = contentDates.workPublished;
 
 const projectNotes = [

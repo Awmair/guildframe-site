@@ -2,7 +2,7 @@ import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-26",
-  updated: "2026-11-26",
+  updated: "2026-12-16",
   slug: "kickstarter-shipping-physical-products",
   title: "Kickstarter Shipping and Fulfillment for Physical Products",
   seoTitle: "Kickstarter Shipping Guide for Physical Products",
@@ -18,12 +18,14 @@ export const guide: LaunchGuide = {
     { label: "How do I use Kickstarter's Pledge Manager?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236383-how-do-i-use-kickstarter-s-pledge-manager" },
     { label: "From funded to delivered: a creator's guide to fulfillment (May 28, 2026, written by a Portless partner)", publisher: "Kickstarter", href: "https://updates.kickstarter.com/from-funded-to-delivered-a-creators-guide-to-fulfillment/" },
     { label: "Why Kickstarter campaigns fail after funding, and how to avoid it (June 3, 2026)", publisher: "Kickstarter", href: "https://updates.kickstarter.com/why-kickstarter-campaigns-fail-after-funding-and-how-to-avoid-it/" },
-    { label: "Indefinite suspension of the de minimis exemption for mail shipments and new postal informal entry", publisher: "Federal Register", href: "https://www.federalregister.gov/documents/2026/06/24/2026-12669/indefinite-suspension-of-the-de-minimis-exemption-for-mail-shipments-and-new-postal-informal-entry" },
-    { label: "De minimis suspension for mail shipments: delayed compliance extension (October 22, 2026)", publisher: "Federal Register", href: "https://public-inspection.federalregister.gov/2026-21600.pdf" },
+    { label: "Indefinite suspension of the de minimis exemption for mail shipments and new postal informal entry", publisher: "U.S. Customs and Border Protection, Federal Register", href: "https://www.federalregister.gov/documents/2026/06/24/2026-12669/indefinite-suspension-of-the-de-minimis-exemption-for-mail-shipments-and-new-postal-informal-entry" },
+    { label: "Postal informal entry: delayed compliance extension to January 20, 2027 (October 22, 2026)", publisher: "U.S. Customs and Border Protection, Federal Register", href: "https://public-inspection.federalregister.gov/2026-21600.pdf" },
     { label: "Can I charge a tariff surcharge through the pledge manager?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236621-can-i-charge-a-tariff-surcharge-through-the-pledge-manager" },
     { label: "VAT Flexibility in Pledge Manager (release note, April 13, 2026)", publisher: "Kickstarter", href: "https://start.kickstarter.com/kickstarter-release-notes/vat-flexibility-in-pledge-manager" },
     { label: "A temporary 3 euro customs duty on low value parcels (June 29, 2026)", publisher: "European Commission", href: "https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en" },
     { label: "Import One Stop Shop (IOSS)", publisher: "Irish Revenue", href: "https://www.revenue.ie/en/vat/vat-ecommerce/import-oss/index.aspx" },
+    { label: "Indefinite suspension of the de minimis exemption for all other modes (91 FR 37789)", publisher: "U.S. Customs and Border Protection, Federal Register", href: "https://www.federalregister.gov/documents/2026/06/24/2026-12670/indefinite-suspension-of-the-de-minimis-exemption-for-merchandise-arriving-through-all-modes-other" },
+    { label: "Test of the new electronic informal entry process for mail (Entry Type 13)", publisher: "U.S. Customs and Border Protection, Federal Register", href: "https://www.federalregister.gov/documents/2026/06/24/2026-12668/test-of-the-new-electronic-informal-entry-process-for-mail" },
   ],
   sections: [
     {
@@ -128,6 +130,7 @@ export const guide: LaunchGuide = {
       paragraphs: [
         "Every international parcel crosses customs, and someone pays the duties. With DDP, you or your fulfillment partner pay upfront and the backer gets the box with no extra charge. With DDU, the backer pays on delivery.",
         "Kickstarter's May 2026 guide says customs clearance usually takes one to two weeks with clean paperwork. First time importers are almost always inspected, which can add days to a month plus exam fees.",
+        "US mail works differently now. Under CBP's postal informal entry, duty is no longer collected from the backer at delivery, so the owner, purchaser or their broker files and pays it. Ask your fulfillment partner how they handle US entry for each carrier before you choose DDU for US backers.",
       ],
       visual: {
         kind: "compare",
@@ -145,20 +148,21 @@ export const guide: LaunchGuide = {
       id: "us-de-minimis",
       title: "US de minimis in 2026: small parcels now pay duty",
       paragraphs: [
-        "De minimis used to let low value parcels enter the US without duty, and many creators outside the US relied on it. It has been suspended since August 29, 2025, and CBP made the suspension indefinite in rules published June 24, 2026.",
-        "For mail, a new postal informal entry covers parcels of $2,500 or less. The filer must be the owner or purchaser, or a licensed broker for them, and duties are paid through Pay.gov.",
+        "De minimis used to let low value parcels enter the US without duty, and many creators outside the US relied on it. It has been suspended since August 29, 2025, and CBP made the suspension indefinite in rules published June 24, 2026. Courier and cargo parcels now need formal or informal entry.",
+        "For mail, a new postal informal entry took effect on July 24, 2026, for parcels of $2,500 or less. The filer must be the owner or purchaser, or a licensed broker for them, with a customs bond, and duties are paid through Pay.gov.",
+        "Some mail needs formal entry instead: goods with other agency requirements, goods subject to Chapter 98 or 99 duties, and goods claiming certain duty free treatment. CBP delayed compliance with those specific formal entry provisions to January 20, 2027. That date does not apply to every parcel, and after it eligible filers can also use CBP's optional Entry Type 13 test. US tariffs such as Section 301 sit in Chapter 99, so ask your broker whether your rewards are in scope.",
       ],
       visual: {
         kind: "timeline",
-        title: "US de minimis status, checked November 26, 2026",
+        title: "US de minimis status, checked December 16, 2026",
         events: [
           { when: "Aug 29, 2025", label: "Suspension begins", detail: "Under Executive Order 14324" },
           { when: "Jun 24, 2026", label: "CBP rules published", detail: "Suspension made indefinite" },
           { when: "Jul 24, 2026", label: "Postal informal entry starts", detail: "Mail parcels of $2,500 or less" },
-          { when: "Jan 20, 2027", label: "Delayed compliance date", detail: "For some formal entry requirements on mail", highlight: true },
+          { when: "Jan 20, 2027", label: "Delayed compliance date", detail: "Only for specific formal entry provisions on mail, not every parcel", highlight: true },
           { when: "Jul 1, 2027", label: "Exemption ends by law", detail: "Under the One Big Beautiful Bill Act" },
         ],
-        source: "Federal Register, checked November 26, 2026",
+        source: "CBP rules in the Federal Register, checked December 16, 2026",
       },
       takeaway: "US de minimis is suspended, so every reward parcel into the US needs an entry and duty plan. Our [US tariffs and shipping guide](/guides/board-game-tariffs-shipping-us) covers rates and the Kickstarter Tariff Manager in depth.",
       source: 5,
@@ -196,7 +200,7 @@ export const guide: LaunchGuide = {
           { label: "IOSS for VAT", text: "Registering for IOSS lets you collect import VAT at sale, so backers avoid extra charges on delivery." },
           { label: "Price it in", text: "Add the duty and VAT to EU shipping, or say clearly on the page that backers pay them." },
         ],
-        source: "European Commission and Irish Revenue, checked November 26, 2026",
+        source: "European Commission and Irish Revenue, checked December 16, 2026",
       },
       takeaway: "EU parcels under €150 now carry a €3 duty per item category, and IOSS keeps VAT off the doorstep. Ask your accountant which VAT route fits before you open the Pledge Manager.",
       source: 8,
@@ -231,8 +235,9 @@ export const guide: LaunchGuide = {
     { question: "Should I charge shipping on Kickstarter now or later?", answer: "Charge at pledge only when your fulfillment quotes are firm. Otherwise charge later through the Pledge Manager and show an estimate range during the campaign." },
     { question: "Does shipping count toward my Kickstarter goal?", answer: "Yes, when you charge it at pledge. Kickstarter says funds pledged toward shipping count toward the goal." },
     { question: "What is the best way to fulfill Kickstarter rewards?", answer: "It depends on where backers live and your cash flow. Self fulfillment suits small runs, a fulfillment center suits one main market, and direct fulfillment suits backers spread across many countries." },
-    { question: "Is US de minimis still suspended?", answer: "Yes, as of November 26, 2026. It has been suspended since August 29, 2025, CBP made the suspension indefinite in June 2026, and the law ends the exemption on July 1, 2027." },
-    { question: "Who pays customs duties on Kickstarter rewards?", answer: "Either you, upfront under DDP, or the backer on delivery under DDU. Kickstarter's fulfillment guide says DDU often frustrates backers, so we default to DDP." },
+    { question: "Is US de minimis still suspended?", answer: "Yes, as of December 16, 2026. It has been suspended since August 29, 2025, CBP made the suspension indefinite in June 2026, and the law ends the exemption on July 1, 2027." },
+    { question: "When did the US postal informal entry start, and what is January 20, 2027?", answer: "Postal informal entry for eligible mail of $2,500 or less started on July 24, 2026. January 20, 2027 is the delayed compliance date only for specific formal entry provisions, covering mail with other agency requirements, Chapter 98 or 99 duties, or certain duty free claims." },
+    { question: "Who pays customs duties on Kickstarter rewards?", answer: "Either you, upfront under DDP, or the backer on delivery under DDU. Kickstarter's fulfillment guide says DDU often frustrates backers, so we default to DDP. For US mail, CBP no longer collects duty from the backer at delivery." },
     { question: "Can Kickstarter collect VAT for me?", answer: "Yes, if you choose. Since April 13, 2026, Kickstarter's Pledge Manager lets you have Kickstarter collect and remit VAT, or handle it yourself." },
   ],
 };

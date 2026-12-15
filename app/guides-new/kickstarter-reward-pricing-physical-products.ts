@@ -165,7 +165,7 @@ export const guide: LaunchGuide = {
         "Use a good, better, best ladder; Kickstarter says most backers gravitate to the middle tier.",
         "Prices ending in 9, such as $49 or $59, read as better deals; round numbers suit premium tiers.",
         "A higher priced premium tier makes the main tier look more reasonable.",
-        "If a bundle or premium set is $125 or more on a US project, Pledge Over Time can split it into three payments.",
+        "If a bundle or premium set is $125 or more on a project priced in US dollars, Pledge Over Time can split it into three payments.",
       ],
       takeaway: "Cap the early bird and make sure it still covers landed cost, fees and the reserve, because it is often your best selling tier.",
     },

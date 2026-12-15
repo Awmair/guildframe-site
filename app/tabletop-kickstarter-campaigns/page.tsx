@@ -1,3 +1,5 @@
+import "../world/pages/services.css";
+import "../world/pages/tabletop.css";
 import Link from "next/link";
 import { Breadcrumbs, SeoFooter, SeoHeader } from "../components/SeoChrome";
 import { JsonLd } from "../components/JsonLd";

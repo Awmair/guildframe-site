@@ -242,7 +242,7 @@ ${rows.map(([key, label]) => `<tr><th scope="row" style="width:34%;text-align:le
     const delivery = await fetch(`${SENDER_API}/message/send`, {
       method: "POST", signal: AbortSignal.timeout(10000),
       headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify({ from: { email: from, name: fromName }, to: { email: RECIPIENT, name: "Umair" }, subject: "Guildframe: tabletop launch enquiry", text, html, headers: { "Reply-To": fields.email, "X-Guildframe-Request-Id": requestId } }),
+      body: JSON.stringify({ from: { email: from, name: fromName }, to: { email: RECIPIENT, name: "Umair" }, subject: "Guildframe: launch enquiry", text, html, headers: { "Reply-To": fields.email, "X-Guildframe-Request-Id": requestId } }),
     });
     const result = await delivery.json().catch(() => null) as { success?: boolean; emailId?: string } | null;
     if (!delivery.ok || result?.success !== true || !result.emailId) {

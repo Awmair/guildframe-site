@@ -38,7 +38,7 @@ export function Board() {
 
   return (
     <div ref={host} className={`w-board${live ? " is-live" : ""}${overview ? " is-overview" : ""}`} data-cursor="drag" data-cursor-label={hovered ? "Open" : "Drag or hold"}>
-      <img className="w-board-still" src={boardArt.src} width={boardArt.width} height={boardArt.height} alt="" fetchPriority="high" />
+      <img className="w-board-still" src={boardArt.src} width={boardArt.width} height={boardArt.height} alt="" loading="lazy" decoding="async" srcSet="/images/world/board-base-v1-480w.webp 480w, /images/world/board-base-v1-960w.webp 960w, /images/world/board-base-v1.webp 1536w" sizes="(max-width: 900px) 100vw, 70vw" />
       <nav className="w-board-labels" aria-label="Launch services on the board">
         {landmarks.map((mark, index) => (
           <Link key={mark.slug} href={mark.href} data-landmark={mark.slug} data-title={mark.label} className={`w-board-label${hovered === mark.slug ? " is-hot" : ""}`} style={{ "--u": mark.u, "--v": mark.v, "--i": index } as React.CSSProperties}>

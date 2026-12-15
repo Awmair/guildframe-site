@@ -74,6 +74,21 @@ export function SeoArticlePage({
         data={{
           "@context": "https://schema.org",
           "@graph": [
+            ...(slug === "kickstarter-statistics-by-category" ? [{
+              "@type": "Dataset",
+              "@id": absoluteUrl(canonicalPath + "#category-data"),
+              name: "Kickstarter category comparisons and calculations",
+              description: "Kickstarter funding totals, success rates and calculated means for games and publishing. Each row gives the population, period, source date and calculation or qualification.",
+              url: absoluteUrl(canonicalPath),
+              creator: { "@id": absoluteUrl("/#organization") },
+              isPartOf: { "@id": absoluteUrl(canonicalPath + "#article") },
+              isAccessibleForFree: true,
+              distribution: {
+                "@type": "DataDownload",
+                contentUrl: absoluteUrl("/data/kickstarter-category-comparisons.csv"),
+                encodingFormat: "text/csv",
+              },
+            }] : []),
             {
               "@type": "WebPage",
               "@id": absoluteUrl(canonicalPath),

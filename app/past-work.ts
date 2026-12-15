@@ -59,6 +59,7 @@ export const beyondTabletop = [
   },
   {
     name: "Bacàn",
+    role: "Creative work for the Kickstarter campaign.",
     line: "An Italian designed watch built around affordability, personal style and sustainability.",
     result: "222 backers pledged €20,410",
     image: "bacan",

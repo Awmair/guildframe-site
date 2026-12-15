@@ -41,7 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/resources", modified: contentDates.resources },
     { path: "/privacy", modified: contentDates.privacy },
     { path: "/terms", modified: contentDates.terms },
-    { path: "/resources/tabletop-campaign-launch-worksheet", modified: "2026-10-03" },
+    { path: "/resources/tabletop-campaign-launch-worksheet", modified: contentDates.launchWorksheet },
     { path: "/resources/board-game-shopify-store-checklist", modified: contentDates.storeChecklist },
     { path: "/resources/kickstarter-to-shopify-migration-checklist", modified: contentDates.migrationChecklist },
     { path: "/resources/board-game-product-page-checklist", modified: contentDates.productPageChecklist },

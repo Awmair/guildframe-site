@@ -1,3 +1,4 @@
+import { preload } from "react-dom";
 import type {Metadata,Viewport} from "next";
 import "./globals.css";
 import "./campaign.css";
@@ -5,33 +6,25 @@ import "./editorial.css";
 import "./launch.css";
 import "./studio.css";
 import "./journey.css";
-import "./hero-gallery.css";
-import "./shaders.css";
 import "./work.css";
 import "./guide-workbook.css";
-import "./launch-economics.css";
 import "./creative-proof.css";
 import "@fontsource-variable/host-grotesk";
 import "./world/world.css";
 import "./world/legacy.css";
 import "./world/legacy-type.css";
-import "./world/pages/services.css";
-import "./world/pages/work.css";
 import "./world/pages/guides.css";
-import "./world/pages/studio.css";
-import "./world/pages/creative.css";
-import "./world/pages/shopify.css";
-import "./world/pages/testimonials.css";
-import "./world/pages/tabletop.css";
 import "./world/home.css";
 import {JsonLd} from "./components/JsonLd";
 import {Analytics} from "./components/Analytics";
 import {CampaignMotion} from "./components/CampaignMotion";
 import {WorldFx} from "./components/chrome/WorldFx";
 import {absoluteUrl,siteConfig} from "./site-config";
-import {authorEntity} from "./seo-entities";
+import {authorEntity,authorId} from "./seo-entities";
 const title="Kickstarter Campaigns for First Time Creators | Guildframe";
 const description="Umair and his team take first time creators from a working prototype to a live Kickstarter, Gamefound or Indiegogo campaign: products, games and books.";
 export const metadata:Metadata={metadataBase:new URL(siteConfig.url),title:{default:title,template:"%s | Guildframe"},description,icons:{icon:[{url:"/favicon.svg",type:"image/svg+xml"},{url:"/favicon.png",type:"image/png",sizes:"64x64"}],shortcut:"/favicon.png",apple:"/favicon-192x192.png"},verification:siteConfig.googleSiteVerification?{google:siteConfig.googleSiteVerification}:undefined,alternates:{canonical:"/"},robots:{index:true,follow:true,googleBot:{index:true,follow:true,"max-image-preview":"large","max-snippet":-1,"max-video-preview":-1}},openGraph:{title,description,type:"website",siteName:"Guildframe",url:"/",images:[{url:siteConfig.socialImage,width:1200,height:630,alt:"Crowdfunding launches for products, games and books by Guildframe"}]},twitter:{card:"summary_large_image",title,description,images:[siteConfig.socialImage]}};
 export const viewport:Viewport={themeColor:"#133033",width:"device-width",initialScale:1};
-export default function RootLayout({children}:Readonly<{children:React.ReactNode}>){return <html lang="en" suppressHydrationWarning><head><link rel="preload" href="/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossOrigin="anonymous"/></head><body><JsonLd data={{"@context":"https://schema.org","@graph":[authorEntity(),{"@type":"Organization","@id":absoluteUrl("/#organization"),name:"Guildframe",url:absoluteUrl("/"),logo:absoluteUrl("/brand/guildframe-campaign-logo-400.webp"),email:siteConfig.contactEmail,description:siteConfig.description,address:{"@type":"PostalAddress",addressLocality:"Edinburgh",addressRegion:"Scotland",addressCountry:"GB"},contactPoint:{"@type":"ContactPoint",contactType:"customer enquiries",email:siteConfig.contactEmail},subjectOf:[{"@id":absoluteUrl("/about")},{"@id":absoluteUrl("/editorial-policy")}],knowsAbout:["Kickstarter campaign design","Gamefound campaign design","Indiegogo campaign design","Product crowdfunding","Book crowdfunding","Board games","Card games","Tabletop RPGs","Miniatures","Tabletop accessories"]},{"@type":"WebSite","@id":absoluteUrl("/#website"),name:"Guildframe",url:absoluteUrl("/"),publisher:{"@id":absoluteUrl("/#organization")},inLanguage:"en"}]}}/><Analytics/><CampaignMotion/>{children}<WorldFx/></body></html>}
+export default function RootLayout({children}:Readonly<{children:React.ReactNode}>){
+  preload("/fonts/instrument-serif-italic.woff2", { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
+  return <html lang="en" suppressHydrationWarning><body><JsonLd data={{"@context":"https://schema.org","@graph":[authorEntity(),{"@type":"Organization","@id":absoluteUrl("/#organization"),name:"Guildframe",founder:{"@id":authorId()},url:absoluteUrl("/"),logo:absoluteUrl("/brand/guildframe-campaign-logo-400.webp"),email:siteConfig.contactEmail,description:siteConfig.description,address:{"@type":"PostalAddress",addressLocality:"Edinburgh",addressRegion:"Scotland",addressCountry:"GB"},contactPoint:{"@type":"ContactPoint",contactType:"customer enquiries",email:siteConfig.contactEmail},subjectOf:[{"@id":absoluteUrl("/about")},{"@id":absoluteUrl("/editorial-policy")}],knowsAbout:["Kickstarter campaign design","Gamefound campaign design","Indiegogo campaign design","Product crowdfunding","Book crowdfunding","Board games","Card games","Tabletop RPGs","Miniatures","Tabletop accessories"]},{"@type":"WebSite","@id":absoluteUrl("/#website"),name:"Guildframe",url:absoluteUrl("/"),publisher:{"@id":absoluteUrl("/#organization")},inLanguage:"en"}]}}/><Analytics/><CampaignMotion/>{children}<WorldFx/></body></html>}

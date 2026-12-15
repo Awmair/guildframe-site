@@ -1,3 +1,4 @@
+import "../../world/pages/shopify.css";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Breadcrumbs } from "../SeoChrome";
@@ -17,7 +18,7 @@ export function ShopHero({ crumbs, title, children }: { crumbs: { label: string;
         <div className="sh-shopfront" aria-hidden="true">
           <span className="sh-shopfront-shadow" />
           <span className="sh-standee">
-            <img src="/images/world/standee-shop-v1.webp" width="490" height="479" alt="" fetchPriority="high" decoding="async" />
+            <img src="/images/world/standee-shop-v1.webp" width="490" height="479" alt="" decoding="async" />
             <span className="sh-sign">Open</span>
           </span>
           <span className="sh-arrival">
@@ -30,12 +31,26 @@ export function ShopHero({ crumbs, title, children }: { crumbs: { label: string;
   );
 }
 
-/** A store mockup in a cut frame that rises out of the hero into the board below. */
-export function ShopFrame({ src, width, height, alt, caption }: { src: string; width: number; height: number; alt: string; caption?: string }) {
+/**
+ * Responsive WebP set for a Shopify mockup: `name.webp` at full width plus
+ * `name-480w.webp` and `name-960w.webp`. Returns undefined for other images.
+ */
+export function shopSrcSet(src: string, width: number) {
+  if (!/^\/images\/[^/]+\.webp$/.test(src)) return undefined;
+  return `${src.replace(".webp", "-480w.webp")} 480w, ${src.replace(".webp", "-960w.webp")} 960w, ${src} ${width}w`;
+}
+
+/**
+ * A store mockup in a cut frame that rises out of the hero into the board below.
+ * It is the largest image near the top of every Shopify page, so it loads with
+ * high priority; the decorative standee in the hero does not.
+ */
+export function ShopFrame({ src, width, height, alt, caption, sizes = "(max-width: 1160px) calc(100vw - 32px), 1120px" }: { src: string; width: number; height: number; alt: string; caption?: string; sizes?: string }) {
+  const srcSet = shopSrcSet(src, width);
   return (
     <figure className="sh-frame">
       <div className="sh-frame-card">
-        <img src={src} width={width} height={height} alt={alt} decoding="async" />
+        <img src={src} srcSet={srcSet} sizes={srcSet ? sizes : undefined} width={width} height={height} alt={alt} fetchPriority="high" decoding="async" />
       </div>
       <figcaption>
         {caption ? <span>{caption}</span> : null}

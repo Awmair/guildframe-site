@@ -1,6 +1,7 @@
 import Link from "next/link";
 import {brandToLaunch,launchReady} from "../packages";
 import {TrustPage} from "../components/TrustPage";
+import {campaignService} from "../seo-entities";
 import {JsonLd} from "../components/JsonLd";
 import {OfferArt} from "../components/studio/OfferArt";
 import {Icon, Roll} from "../components/chrome/Icon";
@@ -8,7 +9,8 @@ import {absoluteUrl,pageMetadata} from "../site-config";
 import {contentDates} from "../content-dates";
 export const metadata=pageMetadata({title:"Plan Your Crowdfunding Launch",description:"Discuss your Kickstarter, Gamefound or Indiegogo project with Guildframe. Choose the work you need and agree on pricing and timing before booking.",path:"/buy"});
 export default function Page(){return <>
-  <JsonLd data={{"@context":"https://schema.org","@type":"WebPage",name:"Plan Your Crowdfunding Launch",url:absoluteUrl("/buy"),dateModified:contentDates.buy}}/>
+  <JsonLd data={{"@context":"https://schema.org",...campaignService(true)}}/>
+  <JsonLd data={{"@context":"https://schema.org",mainEntity:{"@id":absoluteUrl("/campaign-design#service")},"@type":"WebPage",name:"Plan Your Crowdfunding Launch",url:absoluteUrl("/buy"),dateModified:contentDates.buy}}/>
   <JsonLd data={{"@context":"https://schema.org","@type":"BreadcrumbList","@id":absoluteUrl("/buy#breadcrumb"),itemListElement:[{"@type":"ListItem",position:1,name:"Home",item:absoluteUrl("/")},{"@type":"ListItem",position:2,name:"Before you book",item:absoluteUrl("/buy")}]}}/>
   <TrustPage
     variant="offer"

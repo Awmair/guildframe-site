@@ -34,7 +34,7 @@ test("delivers to a fixed inbox, escapes HTML and keeps the credential server-si
   assert.deepEqual(calls[0].body.to, { email: "umair@guildframe.com", name: "Umair" });
   assert.equal(calls[0].body.from.email, "umair@guildframe.com");
   assert.equal(calls[0].body.headers["Reply-To"], "creator@example.com");
-  assert.equal(calls[0].body.subject, "Guildframe: tabletop launch enquiry");
+  assert.equal(calls[0].body.subject, "Guildframe: launch enquiry");
   assert.ok(calls[0].body.html.includes("&lt;script&gt;"));
   assert.ok(!calls[0].body.html.includes("<script>"));
   assert.ok(calls[0].body.text.includes("<script>bad()</script>"));

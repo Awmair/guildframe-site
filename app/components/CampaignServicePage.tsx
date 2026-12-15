@@ -15,7 +15,8 @@ import { landmarks } from "./world/board-data";
 import { Icon, Roll } from "./chrome/Icon";
 import { GuideVisual, type GuideVisualData } from "./GuideVisual";
 import { WorkFx } from "./work/WorkFx";
-import { beyondTabletop } from "../past-work";
+import { LaunchQuote, quoteNote, quoteService } from "./LaunchQuote";
+import { beyondTabletop, campaignResults } from "../past-work";
 import { brandToLaunch, launchReady, outsideNote, packages, videoNote } from "../packages";
 import { booksSection, productCampaignDelivery, productKinds, productProofIntro, productProofStats } from "../product-campaigns";
 
@@ -46,7 +47,7 @@ export function CampaignServicePage({page}:{page:CampaignPage}){
  const pillarHub=isHub||isDesign?null:isLaunch?{href:`/${hubSlug}`,label:"Kickstarter launch services"}:{href:"/campaign-design",label:"Kickstarter campaign design"};
  const productOffers=isProduct?{serviceType:"Kickstarter campaign design and launch support for products"}:{};
  const service=isLaunch?launchService(page.slug,page.title,page.description):{...campaignService(isDesign),"@id":absoluteUrl(`/${page.slug}#service`),name:page.title,url:absoluteUrl(`/${page.slug}`),description:page.description,...productOffers};
- const ctaLabel = isLaunch ? "Discuss my launch" : "Plan my campaign";
+ const ctaLabel = isHub ? "Get a launch quote" : isLaunch ? "Discuss my launch" : "Plan my campaign";
  const [imageWidth, imageHeight] = page.heroImage ? [page.heroImage.width, page.heroImage.height] : imageSize(page.image);
 
  return <><JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":absoluteUrl(`/${page.slug}`),name:page.title,url:absoluteUrl(`/${page.slug}`),description:page.description,dateModified:modified,isPartOf:{"@id":absoluteUrl("/#website")},inLanguage:"en",mainEntity:{"@id":service["@id"]},breadcrumb:{"@id":absoluteUrl(`/${page.slug}#breadcrumb`)}},service,{"@type":"BreadcrumbList","@id":absoluteUrl(`/${page.slug}#breadcrumb`),itemListElement:[{"@type":"ListItem",position:1,name:"Home",item:absoluteUrl("/")},{"@type":"ListItem",position:2,name:page.title,item:absoluteUrl(`/${page.slug}`)}]},{"@type":"FAQPage",mainEntity:faqs.map(f=>({"@type":"Question",name:f.question,acceptedAnswer:{"@type":"Answer",text:f.answer}}))}]}}/>
@@ -63,9 +64,10 @@ export function CampaignServicePage({page}:{page:CampaignPage}){
     <div className="sv-hero-side" data-reveal="rise">
      <p>{page.lead ?? page.description}</p>
      <div className="sv-actions">
-      <a className="w-btn w-btn--coral" href="#start-project" data-analytics-event="service_interest" data-analytics-label={isLaunch?"Discuss my launch":"Plan my campaign"} data-analytics-location={page.slug}><Roll>{ctaLabel}</Roll><Icon name="arrow"/></a>
-      <a className="w-link" href={isHub ? "#track" : "#pricing"}>{isHub ? "See every service" : "See the price"}</a>
+      <a className="w-btn w-btn--coral" href="#start-project" data-analytics-event="service_interest" data-analytics-label={ctaLabel} data-analytics-location={page.slug} {...(isHub ? {"data-service-interest": quoteService, "data-project-note": quoteNote} : {})}><Roll>{ctaLabel}</Roll><Icon name="arrow"/></a>
+      <a className="w-link" href={isHub ? "#launch-quote" : "#pricing"}>{isHub ? "Packages, exclusions and past work" : "See the price"}</a>
      </div>
+     {isHub ? <p className="sv-hero-proof"><span className="w-dot">Client work</span> Umair and his team designed the Kickstarter page for <Link href="/work/cryptic-explorers">Cryptic Explorers</Link>, a tabletop game whose public campaign page shows {campaignResults["Cryptic Explorers"].total}.</p> : null}
     </div>
     {isHub ? null : <figure className="sv-hero-figure">
      {landmark ? <StandeeTile mark={landmark}/> : <div className="sv-cut">
@@ -77,7 +79,10 @@ export function CampaignServicePage({page}:{page:CampaignPage}){
    {isHub ? <BoardDiorama/> : null}
   </section>
 
+  {isHub ? <LaunchQuote location={page.slug}/> : null}
+
   <nav className="sv-jump" aria-label="On this page">
+   {isHub ? <a href="#launch-quote">Get a quote</a> : null}
    {isHub ? <a href="#track">Services</a> : null}
    <a href="#scope">The scope</a>
    {delivery?.visuals ? <a href="#how-it-runs">How it runs</a> : null}
@@ -164,8 +169,8 @@ export function CampaignServicePage({page}:{page:CampaignPage}){
      </nav> : null}
      {!isLaunch && !isProduct ? <div className="sv-beyond">
       <h3>Need help beyond the page?</h3>
-      <p>Guildframe also handles prelaunch setup, email, paid advertising and live campaign support. You can keep an existing team in place and book the work you need.</p>
-      <Link className="w-link" href="/kickstarter-launch-services">Explore the launch service</Link>
+      <p>Guildframe also handles prelaunch setup, email, paid advertising and live campaign support. You can keep an existing team in place and book the work you need. The launch service lists both packages, what sits outside them and the brief we need for a quote.</p>
+      <Link className="w-link" href="/kickstarter-launch-services#launch-quote">See what a launch quote covers</Link>
      </div> : null}
      {page.slug === "kickstarter-prelaunch-marketing" ? <nav className="sv-inline-links" aria-label="Prelaunch planning guides">
       <Link className="w-link" href="/guides/kickstarter-prelaunch-page-vs-landing-page">Platform page or your own landing page?</Link>

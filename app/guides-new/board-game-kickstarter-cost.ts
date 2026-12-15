@@ -46,7 +46,7 @@ export const guide: LaunchGuide = {
         "The first budget decides whether you can try at all, because nobody has pledged yet. These are the lines most board games need:",
       ],
       list: [
-        "Prototypes and playtesting: a rough playable copy early, then a better one to photograph. Kickstarter's own tabletop marketing guide says to make the first one as quickly and sloppily as possible.",
+        "Prototypes and playtesting: a rough playable copy early, then a better one to photograph. Kickstarter's own tabletop marketing guide says to make the first one as quickly and sloppily as possible. Our [photo shot list](/guides/kickstarter-product-photography) covers what to capture once the better copy exists.",
         "Art: enough finished art to show the look, usually the cover and a few key components. Our guide on [whether your game is ready](/guides/is-my-game-ready-for-kickstarter) covers how much is enough.",
         "Reviewer and preview copies, plus the postage to send them. Our [reviewer outreach guide](/guides/board-game-reviewer-outreach) explains who to send them to.",
         "The campaign page and video, whether you make them yourself or hire help.",

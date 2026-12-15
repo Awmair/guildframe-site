@@ -493,7 +493,7 @@ export const guide: LaunchGuide = {
       id: "how-we-help",
       title: "Launching your Kickstarter with us",
       paragraphs: [
-        "We are Umair and a small team, and we have written and designed campaigns for ten years. We charge one price per package, take no commission and don't promise funding results.",
+        "Umair spent ten years designing campaigns before founding Guildframe. He leads the team that writes and designs your campaign. We charge one price per package, take no commission and don't promise funding results.",
         "Our [Kickstarter launch services](/kickstarter-launch-services) start with Creator Launch at $2,500: the launch strategy, the campaign page built on the platform, and the campaign video, made from the product images and videos you provide. Founder Launch is $3,500 and adds branding and a professional website.",
         "Ad spend, ad management, prelaunch email campaigns, live campaign management, software, platform fees and production are quoted or paid separately. To talk through your project first, share your project through the [enquiry form](/buy) or book a 30 minute call.",
       ],

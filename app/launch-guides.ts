@@ -1250,5 +1250,35 @@ const feeReviewedSlugs = new Set([
   "crowdfunding-glossary",
 ]);
 const growthUpdatedSlugs = new Set(["choose-board-game-kickstarter-marketing-agency", "kickstarter-prelaunch-email-list", "kickstarter-campaign-video-planning", "kickstarter-advertising-budget-board-games"]);
+const decemberReview = new Set([
+  "kickstarter-review-launch-timeline",
+  "board-game-kickstarter-cost",
+  "board-game-kickstarter-launch-day-checklist",
+  "board-game-kickstarter-reward-pricing",
+  "board-game-tariffs-shipping-us",
+  "choose-board-game-kickstarter-marketing-agency",
+  "how-to-choose-a-kickstarter-agency",
+  "how-to-design-a-kickstarter-page",
+  "how-to-launch-a-kickstarter-campaign",
+  "how-to-launch-a-product-on-kickstarter",
+  "how-to-market-a-kickstarter",
+  "kickstarter-agency-cost",
+  "kickstarter-agency-vs-freelancer-vs-diy",
+  "kickstarter-alternatives",
+  "kickstarter-campaign-cost",
+  "kickstarter-fees",
+  "kickstarter-for-beginners",
+  "kickstarter-for-existing-products",
+  "kickstarter-funding-goal",
+  "kickstarter-prototype-risks-disclosure",
+  "kickstarter-referral-tags-tracking",
+  "kickstarter-reward-pricing-physical-products",
+  "kickstarter-shipping-delivery-page",
+  "kickstarter-shipping-physical-products",
+  "kickstarter-statistics-by-category",
+  "kickstarter-vs-indiegogo",
+  "pledge-managers-compared",
+]);
 export const launchGuides = originalLaunchGuides.map(reviseLaunchGuide).map(reviseBuyerGuide).map(guide => growthUpdatedSlugs.has(guide.slug) && !(guide.updated && guide.updated > contentDates.growthReview) ? {...guide, updated:contentDates.growthReview} : guide).map(applyVisualLayer)
-  .map(guide => feeReviewedSlugs.has(guide.slug) && !(guide.updated && guide.updated > contentDates.feeReview) ? { ...guide, updated: contentDates.feeReview } : guide);
+  .map(guide => feeReviewedSlugs.has(guide.slug) && !(guide.updated && guide.updated > contentDates.feeReview) ? { ...guide, updated: contentDates.feeReview } : guide)
+  .map(guide => decemberReview.has(guide.slug) ? { ...guide, updated: contentDates.topicGuides } : guide);

@@ -70,6 +70,14 @@ export default function BoardGameShopifyStoreChecklistPage() {
         <Link href="/resources/board-game-product-page-checklist">board game product page checklist</Link>{" "}
         instead.
       </p>
+      <p>
+        <a href="/downloads/shopify/board-game-shopify-store-checklist.csv" download data-analytics-event="guide_download" data-analytics-label="Store checklist CSV">Download the store checklist (CSV)</a>{" "}
+        with every check below, plus owner, status and evidence columns to fill
+        in as a team. Only need backer orders in Shopify? See{" "}
+        <Link href="/kickstarter-to-shopify">what the Kickstarter Shopify app syncs</Link>.
+        Want the store built for you? Send a{" "}
+        <Link href="/done-for-you-shopify-store">done for you store brief</Link>.
+      </p>
       <GuideVisual
         data={{
           kind: "checklist",

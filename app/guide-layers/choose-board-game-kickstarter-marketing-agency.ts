@@ -24,7 +24,7 @@ export const layer: GuideLayer = {
     },
     "agency-or-freelancer": {
       paragraphs: [
-        "A freelancer can be a good fit for a defined task when someone on your team can manage the other launch work. An agency may coordinate several stages, but ask who will actually do them. The business label does not tell you how many people are available or who covers an absence.",
+        "A freelancer can be a good fit for a defined task when someone on your team can manage the other launch work. An agency may coordinate several stages, but ask who will actually do them. The business label does not tell you how many people are available or who covers an absence. Our [agency vs freelancer vs DIY](/guides/kickstarter-agency-vs-freelancer-vs-diy) comparison covers cost, control, speed and risk for each.",
         "Take a hypothetical game with approved artwork and a working email list. The gap might be campaign copy and reward graphics, and a specialist can quote that job.",
         "If the same creator also needs a signup page, email delivery, ads and daily support, the brief needs owners for those jobs and their handoffs. One person can cover several roles only if the scope and schedule allow it.",
       ],

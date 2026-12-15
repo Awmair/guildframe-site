@@ -1,17 +1,37 @@
 "use client";
-import {type FormEvent,useEffect,useRef,useState} from "react";
+import {type FormEvent,useCallback,useEffect,useRef,useState} from "react";
 import Link from "next/link";
 import {siteConfig} from "../site-config";
-import {getLeadAttribution,getObservedAiSource,hasAnalyticsConsent,safePagePath} from "./lead-attribution";
-import {ContactSecurity} from "./ContactSecurity";
+import {getLeadAttribution,safePagePath,trackEvent} from "./lead-attribution";
+import {ContactSecurity,type SecurityState} from "./ContactSecurity";
 import {BrandMark} from "./chrome/Brand";
 import {brandToLaunch,launchReady} from "../packages";
 const nativeFormspree = siteConfig.formEndpoint.startsWith("https://formspree.io/");
+const requestTimeoutMs = 25000;
+type Status = "idle"|"waiting"|"sending"|"sent"|"error";
+type Failure = {message:string;reference?:string;mailto:string};
+// Field names only; never values.
+const trackedFields = new Set(["name","email","game_category","service_interest","message","platform","launch_timing","project_link","heard_about"]);
+function formLocation(){return safePagePath(window.location.pathname);}
+// A prefilled email keeps the visitor's details in their own mail app if the form cannot deliver.
+function fallbackMailto(data:FormData){
+ const field=(key:string)=>{const value=data.get(key);return typeof value==="string"?value.trim():"";};
+ const lines=[["Name",field("name")],["Project",field("game_category")],["Service",field("service_interest")],["Project link",field("project_link")]].filter(([,value])=>value).map(([label,value])=>`${label}: ${value}`);
+ const body=[...lines,"",field("message").slice(0,1200)].join("\n").trim();
+ return `mailto:${siteConfig.contactEmail}?subject=${encodeURIComponent("Guildframe project enquiry")}&body=${encodeURIComponent(body)}`;
+}
 export function ProjectInquiryForm({source}:{source:string}) {
- const [status,setStatus]=useState<"idle"|"sending"|"sent"|"error">("idle");
+ const [status,setStatus]=useState<Status>("idle");
+ const [failure,setFailure]=useState<Failure|null>(null);
  const [securityToken,setSecurityToken]=useState("");
  const [securityReset,setSecurityReset]=useState(0);
+ const [securityActive,setSecurityActive]=useState(nativeFormspree);
+ const [securityState,setSecurityState]=useState<SecurityState>("idle");
  const formRef = useRef<HTMLFormElement>(null);
+ const statusRef = useRef<HTMLParagraphElement>(null);
+ const started = useRef(false);
+ const invalidFields = useRef(new Set<string>());
+ const waiting = useRef(false);
  useEffect(() => {
   // The anchor still scrolls to the form without JavaScript. Only explicit choices set a service.
   let suggestedNote = "";
@@ -43,11 +63,105 @@ export function ProjectInquiryForm({source}:{source:string}) {
    if (service instanceof HTMLSelectElement) service.removeEventListener("change", clearSuggestion);
   };
  }, []);
- async function submitInquiry(event:FormEvent<HTMLFormElement>) {
-  if(status==="sending"){event.preventDefault();return;}const form=event.currentTarget;const data=new FormData(form);const formPath=safePagePath(window.location.pathname);if(formPath)data.set("page_url",`${window.location.origin}${formPath}`);
+ useEffect(() => {
+  // Load the security check only when the form is close to view or in use.
+  const form = formRef.current;
+  if (nativeFormspree || !form) return;
+  const activate = () => setSecurityActive(true);
+  const events = ["focusin","pointerdown","touchstart","keydown"] as const;
+  for (const name of events) form.addEventListener(name, activate, {once:true,passive:true});
+  let observer: IntersectionObserver | undefined;
+  if (typeof IntersectionObserver === "function") {
+   observer = new IntersectionObserver(entries => { if (entries.some(entry => entry.isIntersecting)) { activate(); observer?.disconnect(); } }, {rootMargin:"800px 0px"});
+   observer.observe(form);
+  } else window.setTimeout(activate, 0);
+  return () => { observer?.disconnect(); for (const name of events) form.removeEventListener(name, activate); };
+ }, []);
+ useEffect(() => {
+  // Analytics for the form itself: first real edit and the fields that fail browser validation.
+  const form = formRef.current;
+  if (!form) return;
+  let flush = 0;
+  const startForm = (event: Event) => {
+   if (started.current || !event.isTrusted) return;
+   started.current = true;
+   trackEvent("inquiry_start", {form_location: formLocation(), form_source: source});
+  };
+  const invalid = (event: Event) => {
+   const name = (event.target as HTMLInputElement | null)?.name;
+   if (name && trackedFields.has(name)) invalidFields.current.add(name);
+   window.clearTimeout(flush);
+   flush = window.setTimeout(() => {
+    const fields = Array.from(invalidFields.current).sort().join(",");
+    invalidFields.current.clear();
+    if (fields) trackEvent("form_validation_error", {form_location: formLocation(), form_source: source, error_fields: fields}, {dedupeKey: fields, dedupeMs: 1000});
+   }, 0);
+  };
+  form.addEventListener("input", startForm);
+  form.addEventListener("change", startForm);
+  form.addEventListener("invalid", invalid, true);
+  return () => {
+   window.clearTimeout(flush);
+   form.removeEventListener("input", startForm);
+   form.removeEventListener("change", startForm);
+   form.removeEventListener("invalid", invalid, true);
+  };
+ }, [source]);
+ const fail = useCallback((data:FormData, message:string, errorType:string, statusCode?:number, reference?:string) => {
+  waiting.current=false;
+  setFailure({message, reference, mailto: fallbackMailto(data)});
+  setStatus("error");
+  trackEvent("form_error", {form_location: formLocation(), form_source: source, error_type: errorType, status_code: statusCode});
+  window.requestAnimationFrame(() => statusRef.current?.focus());
+ }, [source]);
+ const send = useCallback(async (form:HTMLFormElement, token:string) => {
+  waiting.current=false;
+  const data=new FormData(form);const formPath=formLocation();if(formPath)data.set("page_url",`${window.location.origin}${formPath}`);
+  // Set the token directly: the hidden field may not have re-rendered yet.
+  data.set("cf-turnstile-response",token);
   const attribution=getLeadAttribution();
   for(const [key,value] of Object.entries(attribution??{}))if(value)data.set(key,value);
+  setStatus("sending");setFailure(null);
+  trackEvent("inquiry_submit", {form_location: formPath, form_source: source});
+  const controller=new AbortController();const timer=window.setTimeout(()=>controller.abort(),requestTimeoutMs);
+  try {
+   const response=await fetch(siteConfig.formEndpoint,{method:"POST",body:data,headers:{Accept:"application/json"},signal:controller.signal});
+   let reply:{ok?:boolean;message?:unknown;requestId?:unknown}={};
+   try {reply=await response.json();} catch { /* A proxy or outage page may not be JSON. */ }
+   const reference=typeof reply?.requestId==="string"&&/^[a-zA-Z0-9-]{1,64}$/.test(reply.requestId)?reply.requestId:undefined;
+   if(!response.ok || reply?.ok !== true){
+    const serverMessage=typeof reply?.message==="string"&&reply.message.length<=300?reply.message:"";
+    const message=serverMessage||(response.status>=500?"The form is not responding right now.":"Your enquiry could not be sent.");
+    fail(data,message,/security check/i.test(serverMessage)?"security_check":response.status>=500?"server":"rejected",response.status,reference);
+    return;
+   }
+   setStatus("sent");
+   const text=(key:string)=>{const value=data.get(key);return typeof value==="string"?value:undefined;};
+   trackEvent("generate_lead",{lead_type:text("service_interest"),launch_timing:text("launch_timing"),game_category:text("game_category"),platform:text("platform"),form_location:formPath,form_source:source,self_reported_source:text("heard_about")||undefined},{dedupeKey:reference??"lead",dedupeMs:10000});
+   form.reset();started.current=false;
+  } catch (error) {
+   const timedOut=error instanceof DOMException&&error.name==="AbortError";
+   fail(data,timedOut?"The form took too long to respond.":"Your connection dropped before the enquiry was sent.",timedOut?"timeout":"network");
+  } finally {window.clearTimeout(timer);setSecurityToken("");setSecurityReset(value=>value+1);}
+ }, [source, fail]);
+ // A visitor who pressed send before the check finished is sent on as soon as it does.
+ const onToken = useCallback((token:string) => {
+  setSecurityToken(token);
+  if (token && waiting.current && formRef.current) {
+   if (formRef.current.reportValidity()) void send(formRef.current, token);
+   else { waiting.current=false;setStatus("idle"); }
+  }
+ }, [send]);
+ const onSecurityState = useCallback((state:SecurityState) => {
+  setSecurityState(state);
+  if (state === "error" && waiting.current && formRef.current) fail(new FormData(formRef.current), "The security check could not load.", "security_check");
+ }, [fail]);
+ function submitInquiry(event:FormEvent<HTMLFormElement>) {
+  if(status==="sending"||status==="waiting"){event.preventDefault();return;}
+  const form=event.currentTarget;
   if(nativeFormspree){
+   const data=new FormData(form);const formPath=formLocation();if(formPath)data.set("page_url",`${window.location.origin}${formPath}`);
+   for(const [key,value] of Object.entries(getLeadAttribution()??{}))if(value)data.set(key,value);
    // Preserve added attribution in the browser's ordinary POST and security check.
    for(const [key,value] of data.entries()){
     if(typeof value!=="string")continue;
@@ -55,15 +169,20 @@ export function ProjectInquiryForm({source}:{source:string}) {
     if(control instanceof HTMLInputElement&&control.type==="hidden")control.value=value;
     else if(!control){const hidden=document.createElement("input");hidden.type="hidden";hidden.name=key;hidden.value=value;form.append(hidden);}
    }
+   trackEvent("inquiry_submit",{form_location:formPath,form_source:source});
    return;
   }
-  event.preventDefault();if(!securityToken)return;setStatus("sending");
-  try {const response=await fetch(siteConfig.formEndpoint,{method:"POST",body:data,headers:{Accept:"application/json"}});if(!response.ok)throw new Error("Request failed");setStatus("sent");
-   try {
-    if(hasAnalyticsConsent())window.gtag?.("event","generate_lead",{lead_type:data.get("service_interest"),launch_timing:data.get("launch_timing"),game_category:data.get("game_category"),platform:data.get("platform"),form_location:window.location.pathname,self_reported_source:data.get("heard_about")||undefined,ai_source:getObservedAiSource(attribution),...attribution});
-   } catch { /* Form success does not depend on analytics or storage. */ }
-   form.reset();}catch{setStatus("error");}finally{setSecurityToken("");setSecurityReset(value=>value+1);}
+  event.preventDefault();
+  if(securityState==="error"){fail(new FormData(form),"The security check could not load.","security_check");return;}
+  if(!securityToken){waiting.current=true;setSecurityActive(true);setFailure(null);setStatus("waiting");return;}
+  void send(form,securityToken);
  }
+ const securityPending=!nativeFormspree&&!securityToken&&securityState!=="error";
+ const statusText=status==="sent"?<>Thanks for sending your project. We will reply by email. You can also <a href="https://cal.com/guildframe/30min" target="_blank" rel="noopener noreferrer">book a 30 minute call</a>.</>
+  :status==="waiting"?"Finishing a quick security check. If a checkbox appears above, tick it. Your enquiry will send as soon as the check is done."
+  :status==="sending"?"Sending your enquiry…"
+  :status==="error"&&failure?<>{failure.message} Your details are still in the form. Press send to try again, or <a href={failure.mailto}>email your enquiry to {siteConfig.contactEmail}</a>.{failure.reference&&<> Reference: {failure.reference}.</>}</>
+  :<>{nativeFormspree&&<>Next, complete the security check to send your enquiry. </>}{securityPending&&<>A quick automatic security check runs before your enquiry sends. </>}We use your details only to reply about this project. This does not subscribe you to marketing emails. <Link href="/privacy">Privacy notice</Link>.</>;
  return <section className={`w-contact${status==="sent"?" is-sent":""}`} id="start-project" aria-labelledby="contact-title"><div className="w-contact-inner"><div className="w-contact-copy"><h2 id="contact-title" data-reveal="lines"><span className="w-line"><span>Let’s plan</span></span><span className="w-line"><span><em>your launch</em></span></span></h2><p>A few lines about your project are enough. I’ll review your enquiry and reply with the next steps.</p><div className="w-contact-points"><span>No payment to request</span><span>No obligation to book</span></div><a className="w-contact-mail" href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a><p className="w-small">{launchReady.name} starts at {launchReady.priceText}. {brandToLaunch.name} is {brandToLaunch.priceText}. I’ll confirm the scope and schedule before work starts.</p><BrandMark className="w-contact-mark"/></div>
  <form ref={formRef} action={siteConfig.formEndpoint} method="POST" onSubmit={submitInquiry} className="w-form" data-clarity-mask="true">
  <input type="hidden" name="source" value={source}/><input type="hidden" name="_subject" value="Guildframe: project enquiry"/>
@@ -82,8 +201,8 @@ export function ProjectInquiryForm({source}:{source:string}) {
   </div>
  </details>
  <label className="project-inquiry-honeypot" aria-hidden="true">Leave this empty<input name="_gotcha" tabIndex={-1} autoComplete="off" /></label>
- {!nativeFormspree&&<><input type="hidden" name="cf-turnstile-response" value={securityToken}/><ContactSecurity onToken={setSecurityToken} resetKey={securityReset}/></>}
- <button className="w-btn w-btn--coral gf-form-wide" type="submit" disabled={status==="sending"||status==="sent"||(!nativeFormspree&&!securityToken)}>{status==="sending"?"Sending…":status==="sent"?"Request received":nativeFormspree?"Continue to send":"Send my project"}</button>
- <p className="gf-form-wide gf-form-status" role="status" aria-live="polite">{status==="sent"?"Thanks for sending your project. We will reply to your email.":status==="error"?<>Your request could not be sent. Please try again or <a href={`mailto:${siteConfig.contactEmail}`}>email {siteConfig.contactEmail}</a>.</>:<>{nativeFormspree&&<>Next, complete the security check to send your enquiry. </>}We use your details only to reply about this project. This does not subscribe you to marketing emails. <Link href="/privacy">Privacy notice</Link>.</>}</p>
+ {!nativeFormspree&&<><input type="hidden" name="cf-turnstile-response" value={securityToken}/><ContactSecurity onToken={onToken} resetKey={securityReset} active={securityActive} onStateChange={onSecurityState}/></>}
+ <button className="w-btn w-btn--coral gf-form-wide" type="submit" disabled={status==="sending"||status==="sent"} aria-busy={status==="waiting"||status==="sending"}>{status==="sending"?"Sending…":status==="waiting"?"Checking…":status==="sent"?"Request received":nativeFormspree?"Continue to send":"Send my project"}</button>
+ <p ref={statusRef} tabIndex={-1} className="gf-form-wide gf-form-status" role="status" aria-live="polite">{statusText}</p>
  </form></div></section>;
 }

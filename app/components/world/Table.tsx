@@ -56,7 +56,7 @@ export function Table() {
 
   return (
     <div ref={host} className={`w-board w-table${live ? " is-live" : ""}${overview ? " is-overview" : ""}${calm ? " is-calm" : ""}${status.slug ? " has-piece" : ""}`} data-cursor="drag" data-cursor-label={cursorLabel}>
-      <img className="w-board-still" src={tableArt.still.src} width={tableArt.still.width} height={tableArt.still.height} alt="" loading="lazy" decoding="async" />
+      <img className="w-board-still" src={tableArt.still.src} width={tableArt.still.width} height={tableArt.still.height} alt="" loading="eager" fetchPriority="high" decoding="async" />
       <nav className="w-board-labels" aria-label="What we launch">
         {wings.map((wing, index) => (
           <Link
@@ -102,7 +102,7 @@ function TablePhone() {
       <Link className="w-table-card" href={wing.href} data-title={wing.label} aria-label={`${wing.label}: how we launch them`}>
         <i className="w-table-corner" aria-hidden="true" /><i className="w-table-corner" aria-hidden="true" /><i className="w-table-corner" aria-hidden="true" /><i className="w-table-corner" aria-hidden="true" />
         <span key={wing.slug} className={`w-table-flip${swapped ? " is-swap" : ""}`} aria-hidden="true">
-          <img className="w-table-face" src={wing.phoneProto} width={wing.w} height={wing.h} alt="" loading="lazy" fetchPriority="high" decoding="async" />
+          <img className="w-table-face" src={wing.phoneProto} width={wing.w} height={wing.h} alt="" loading="lazy" decoding="async" />
           <img className="w-table-face w-table-face--final" src={wing.phoneFinal} width={wing.w} height={wing.h} alt="" loading="lazy" decoding="async" />
         </span>
         <span className="w-table-card-tag"><i aria-hidden="true" />Studio concept</span>

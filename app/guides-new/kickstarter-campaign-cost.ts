@@ -46,7 +46,7 @@ export const guide: LaunchGuide = {
     },
     {
       id: "fees",
-      title: "Kickstarter costs you can calculate: platform and payment fees",
+      title: "Payment processing in your budget",
       paragraphs: [
         "Fees are the one Kickstarter cost you can work out exactly. Kickstarter takes 5% of the total raised, US payment processing adds 3% plus $0.30 per pledge of $10 or more, and nothing is charged if the project misses its goal.",
         "Kickstarter's own June 2026 guidance puts platform and payment fees together at 8 to 10 percent of funds. Fees also apply to late pledges and to payments in Kickstarter's Pledge Manager.",
@@ -104,9 +104,9 @@ export const guide: LaunchGuide = {
     },
     {
       id: "page-design",
-      title: "Kickstarter pricing for page design: four ways to pay",
+      title: "Campaign page design costs",
       paragraphs: [
-        "Page design is where Kickstarter pricing varies most, because the same job can be bought four different ways. You can build it yourself, hire a freelancer, buy a package from a studio like us, or sign with an agency that takes a commission.",
+        "Page design is where Kickstarter pricing varies most, because the same job can be bought four different ways. You can build it yourself, hire a freelancer, buy a package from a studio like us, or sign with an agency that takes a commission. Our comparison of [agency, freelancer or DIY](/guides/kickstarter-agency-vs-freelancer-vs-diy) weighs control, speed and risk for each.",
         "Our Creator Launch package is $2,500 for the strategy, campaign page and video; Founder Launch is $3,500 and adds branding and a website. Ad spend, ad management, prelaunch emails, live campaign management, software, platform fees and production stay separate, and other providers price their own scope, so compare the full list of work.",
       ],
       visual: {

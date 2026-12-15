@@ -29,28 +29,9 @@ export const guide: LaunchGuide = {
       id: "fee-calculator",
       title: "How much will you receive after fees?",
       paragraphs: [
-        "Select the country where you are launching. Enter the full amount collected from each backer, including any shipping paid with the pledge. Add another tier for a different amount, especially if you offer a low cost digital reward.",
+        "Select the country where you are launching. Enter the full amount collected from each backer, including any shipping paid with the pledge. Our guide to [shipping for physical products](/guides/kickstarter-shipping-physical-products) explains whether to charge it now or later. Add another tier for a different amount, especially if you offer a low cost digital reward.",
         "The example starts with a US campaign that collects $10,000. Try changing 200 pledges of $50 to 1,000 pledges of $10. You raise the same total, but the extra 800 transactions cost $240 more.",
       ],
-      source: 0,
-    },
-    {
-      id: "fee-table",
-      title: "What does Kickstarter charge in the US?",
-      paragraphs: [
-        "Kickstarter takes 5% of the total you raise, plus a payment processing fee on every pledge. For a US project, processing is 3% plus $0.30 per pledge, and pledges under $10 use a micropledge rate of 5% plus $0.08. If the project does not reach its goal, nobody is charged and Kickstarter takes nothing.",
-        "On pledges of $10 or more, plan on about 8% of the money plus 30 cents a backer. The table shows each charge, then a $10,000 example. A UK project pays the same structure in pounds: 5% platform fee, 3% plus £0.30 per pledge, and 5% plus £0.08 on pledges under £10. Rates in other countries differ, so check yours on Kickstarter's fee page before you set a goal.",
-      ],
-      table: {
-        headers: ["Kickstarter charge", "US rate", "When it applies"],
-        rows: [
-          ["Platform fee", "5% of funds raised", "Only if the project reaches its goal"],
-          ["Payment processing", "3% plus $0.30 per pledge", "Each pledge of $10 or more"],
-          ["Micropledge processing", "5% plus $0.08 per pledge", "Each pledge under $10"],
-          ["Late pledges and Kickstarter's pledge manager", "Same 5% plus processing", "Money collected after the campaign through Kickstarter"],
-          ["Unfunded project", "Nothing", "Backers are never charged"],
-        ],
-      },
       source: 0,
     },
     {
@@ -69,6 +50,25 @@ export const guide: LaunchGuide = {
           ["Processing ($0.30 per pledge)", "$60", "$300"],
           ["Total Kickstarter fees", "$860", "$1,100"],
           ["Paid out before your costs", "$9,140", "$8,900"],
+        ],
+      },
+      source: 0,
+    },
+    {
+      id: "fee-table",
+      title: "What does Kickstarter charge in the US?",
+      paragraphs: [
+        "Kickstarter takes 5% of the total you raise, plus a payment processing fee on every pledge. For a US project, processing is 3% plus $0.30 per pledge, and pledges under $10 use a micropledge rate of 5% plus $0.08. If the project does not reach its goal, nobody is charged and Kickstarter takes nothing.",
+        "On pledges of $10 or more, plan on about 8% of the money plus 30 cents a backer. The table shows each charge behind the $10,000 example above. A UK project pays the same structure in pounds: 5% platform fee, 3% plus £0.30 per pledge, and 5% plus £0.08 on pledges under £10. Rates in other countries differ, so check yours on Kickstarter's fee page before you set a goal.",
+      ],
+      table: {
+        headers: ["Kickstarter charge", "US rate", "When it applies"],
+        rows: [
+          ["Platform fee", "5% of funds raised", "Only if the project reaches its goal"],
+          ["Payment processing", "3% plus $0.30 per pledge", "Each pledge of $10 or more"],
+          ["Micropledge processing", "5% plus $0.08 per pledge", "Each pledge under $10"],
+          ["Late pledges and Kickstarter's pledge manager", "Same 5% plus processing", "Money collected after the campaign through Kickstarter"],
+          ["Unfunded project", "Nothing", "Backers are never charged"],
         ],
       },
       source: 0,

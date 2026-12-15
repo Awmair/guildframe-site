@@ -79,6 +79,7 @@ export default function BoardGameProductPageChecklistPage() {
       ]}
       toc={[
         { id: "zones", label: "The seven zones" },
+        { id: "audit", label: "Audit a live product page" },
         { id: "from-campaign", label: "From campaign page to product page" },
         { id: "first-screen", label: "Zone 1: first screen" },
         { id: "gallery", label: "Zone 2: gallery" },
@@ -119,6 +120,34 @@ export default function BoardGameProductPageChecklistPage() {
         If a page skips a zone, the buyer usually goes looking for the answer
         somewhere else, often on the old campaign page. That&apos;s the leak this
         checklist closes.
+      </p>
+
+      <h2 id="audit">Audit a product page that is already live</h2>
+      <p>
+        Already selling? Score the page you have before rewriting anything. Open
+        it on a phone, logged out, and give each zone 0, 1 or 2 using the test
+        in the table. Fix the lowest scores first, starting from the top of the
+        page, because a buyer who stalls in zone 1 never sees zone 4.
+      </p>
+      <ArticleTable
+        caption="Board game product page audit: score each zone 0, 1 or 2"
+        headers={["Zone", "2 points when", "Common reason for a 0", "First fix"]}
+        rows={[
+          ["1. First screen", "Price, edition choice, status and delivery timing are visible without scrolling", "Delivery timing only appears in the FAQ or a policy page", "Put one status and delivery line beside the button"],
+          ["2. Gallery", "Box, components, table setup and a close detail each have their own image", "Every image is a render of the box from a different angle", "Add a component spread and a table scene"],
+          ["3. Fit facts", "Players, play time and age appear together near the top", "The facts sit inside a paragraph of story copy", "Move them into one scannable line or block"],
+          ["4. Box contents", "Every component and quantity is listed, by edition", "The list still uses stretch goal names and unlock amounts", "Rewrite it as plain contents per edition"],
+          ["5. Proof", "Reviews or the campaign result are stated exactly and attributed", "Generic badges or an unlinked funding claim", "Quote one named source and link the campaign"],
+          ["6. Delivery and returns", "Regions, timing and the damaged item policy are on the page or one click away", "Shipping answers only exist on the old campaign page", "Add a short delivery block that links the policy"],
+          ["7. Related products", "Expansions and accessories are linked below the contents", "Cross sells sit above the price or are missing", "Move them below zone 4 and link both ways"],
+        ]}
+      />
+      <p>
+        A page scoring 12 to 14 needs polish, not a rewrite. Between 7 and 11,
+        fix zones 1 and 4 first, because they decide the click and the refund
+        risk. Below 7, rebuild the page from the first screen template further
+        down. Record the score with the date, change one zone at a time, and
+        score again after the change so you know which fix helped.
       </p>
 
       <h2 id="from-campaign">Move each campaign section into its zone</h2>

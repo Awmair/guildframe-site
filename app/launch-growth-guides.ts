@@ -212,7 +212,7 @@ export const growthGuides: LaunchGuide[] = [
   {
     "slug": "board-game-kickstarter-reward-pricing",
     "title": "How to Price Kickstarter Rewards for a Board Game",
-    "seoTitle": "Kickstarter Pricing for Board Game Rewards",
+    "seoTitle": "How to Price Board Game Rewards on Kickstarter",
     "description": "Price each board game reward at costs plus margin plus $0.30, divided by 0.92 on US fees, then round up. See where a $40 pledge goes and test your tiers.",
     "tag": "Reward pricing",
     "answer": "Price each board game reward from its own costs up: add manufacturing, freight and fulfillment, an advertising allowance, a share of fixed work and the margin you want, then on a US project add $0.30 and divide by 0.92 to cover Kickstarter's fees, and round up to a real price. In our example, $62 of costs and margin gives a floor of about $67.72, so the reward goes on sale at $69. Kickstarter takes 5% and payment processing takes 3% plus $0.30 per pledge, so a $40 pledge loses $3.50 to fees before any production cost.",
@@ -509,7 +509,7 @@ export const growthGuides: LaunchGuide[] = [
   {
     "slug": "kickstarter-referral-tags-tracking",
     "title": "How to Track Kickstarter Traffic with Referral Tags and UTMs",
-    "seoTitle": "Kickstarter Referral Tags: How to Track Pledges",
+    "seoTitle": "Kickstarter Referral Tags: Free Tracking Spreadsheet",
     "description": "Create Kickstarter referral tags in the Promotion tab, give each placement its own link and read pledges by source. Free CSV with UTM examples included.",
     "tag": "Campaign measurement",
     "answer": "Create a Kickstarter referral tag in the Promotion tab before launch, or in the creator dashboard once you are live, then copy the generated link for each placement. Use UTMs for traffic to your own page. Kickstarter reports pledges by tag, including dropped amounts after collection. It does not identify each backer’s source.",
@@ -999,7 +999,7 @@ export const growthGuides: LaunchGuide[] = [
           "We run first board game launches on a schedule of about 90 days, because the offer, the audience and the page all need time to settle. Most of the work happens well before launch day. Launch day itself is short, if the weeks before it went to plan.",
           "This checklist starts once the game itself is settled. If you are earlier than that, with a prototype that is still changing, our guide on [how to launch a board game on Kickstarter](/guides/how-to-launch-a-board-game-on-kickstarter) covers the whole journey from prototype to delivery, and our [tabletop Kickstarter campaigns](/tabletop-kickstarter-campaigns) hub collects the guides for each stage.",
           "Treat the dates as a working order rather than a rule. If your rewards or artwork arrive late, move every later date with them. Skipping a check to hold a date is how a wrong price or a broken link reaches backers.",
-          "So the timeline below is the shape of the whole project, and the sections after it explain each phase in turn."
+          "So the timeline below is the shape of the whole project, and the sections after it explain each phase in turn. For the wider Kickstarter schedule from brief to delivery, our [12 week campaign timeline](/guides/kickstarter-campaign-timeline) lays it out week by week."
         ],
         "visual": {
           "kind": "timeline",

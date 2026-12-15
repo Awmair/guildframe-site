@@ -9,7 +9,7 @@ export const guide: LaunchGuide = {
   seoTitle: "Kickstarter Statistics: Success Rate by Category",
   description: "Kickstarter statistics by category: success rates, the average and median raise, funding brackets and 2026 dollars per category, each dated and sourced.",
   tag: "Resources",
-  answer: "About 42% of Kickstarter projects reach their funding goal: Statista’s January 2025 snapshot of Kickstarter data puts the all time success rate at 41.98%. Rates vary widely by category. Tabletop games did best, with 5,314 of 6,646 projects funded in 2024 (about 80%), and for books the widely quoted 85% applies only to publishing projects that attracted at least 25 backers.",
+  answer: "About 42% of Kickstarter projects reach their funding goal: Statista’s January 2025 snapshot of Kickstarter data puts the all time success rate at 41.98%. Rates vary widely by category. For tabletop games, Kickstarter reported 5,314 of 6,646 projects funded in 2024 (about 80%), and for books the widely quoted 85% applies only to publishing projects that attracted at least 25 backers.",
   relatedSlugs: ["why-kickstarter-campaigns-fail", "kickstarter-campaign-cost", "how-to-launch-a-kickstarter-campaign", "kickstarter-fees", "crowdfunding-glossary", "kickstarter-funding-goal", "tech-gadget-kickstarter-launch-guide", "how-to-launch-a-book-on-kickstarter"],
   servicePath: "/kickstarter-launch-services",
   serviceLabel: "Kickstarter launch services",
@@ -197,7 +197,7 @@ export const guide: LaunchGuide = {
       title: "Newer success rates for games, comics and creative projects",
       paragraphs: [
         "More recent category success rates exist for a few categories only. They cover different periods, so read each one with its date rather than ranking them against each other.",
-        "Tabletop games stand out. Kickstarter reported an 80% success rate for tabletop projects in 2024, the highest in its history, while an analysis of video game campaigns since 2009 found an average of 32%. Our [Kickstarter tabletop games benchmark](/resources/kickstarter-tabletop-games-benchmark) lists the highest funded tabletop campaigns of 2024 and what they raised.",
+        "Tabletop games stand out. Kickstarter reported an 80% success rate for tabletop projects in 2024, the highest in its first 15 years, while an analysis of video game campaigns since 2009 found an average of 32%. Our [Kickstarter tabletop games benchmark](/resources/kickstarter-tabletop-games-benchmark) lists the highest funded tabletop campaigns of 2024 and what they raised.",
       ],
       table: {
         headers: ["Category", "Success rate", "Period", "Source"],

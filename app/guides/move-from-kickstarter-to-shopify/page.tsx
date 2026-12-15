@@ -96,6 +96,7 @@ export default function MoveKickstarterToShopifyGuide() {
       ]}
       toc={[
         { id: "steps", label: "Five steps" },
+        { id: "sequence", label: "Migration sequence with gates" },
         { id: "three-groups", label: "What moves, stays or gets rebuilt" },
         { id: "kickstarter-app", label: "Kickstarter's Shopify app" },
         { id: "backer-data", label: "Backer data and permission" },
@@ -150,6 +151,34 @@ export default function MoveKickstarterToShopifyGuide() {
           ["Kickstarter exclusive items", "Leave out of the store, or label as limited", "Backers were told how exclusives would be handled"],
         ]}
       />
+
+      <h2 id="sequence">The migration sequence: what has to be true before each move</h2>
+      <p>
+        The five steps above say what to do. The sequence below says when each
+        one is allowed to start. Each move waits for a gate, and skipping a gate
+        is how backer orders and store orders get mixed up. The launch timeline
+        puts dates on the work; this sequence only fixes the order.
+      </p>
+      <ArticleTable
+        caption="Kickstarter to Shopify migration sequence, in dependency order"
+        headers={["Order", "Move", "Gate: start only when", "Output that unlocks the next move"]}
+        rows={[
+          ["1", "Sort the campaign into moves, stays and rebuilds", "The campaign has closed and the reward list is final", "One sheet listing every reward, add on and asset by group"],
+          ["2", "Create Shopify products, variants and SKUs", "Product names, editions and prices are approved", "Every reward item exists in Shopify with a SKU"],
+          ["3", "Map rewards in Kickstarter's app", "Step 2 is complete for every item a reward contains", "Each reward points at existing products and variants"],
+          ["4", "Sync a small test segment of backer orders", "Backers in that segment have finalized in the Pledge Manager", "One order checked item by item and its tracking seen on Kickstarter"],
+          ["5", "Sync the remaining backer orders", "The test order matched its reward with no manual fixes", "All finalized backer orders queued for fulfillment"],
+          ["6", "Publish rewritten product and policy pages", "Delivery wording for new buyers is confirmed by your fulfillment team", "Store pages a stranger can buy from, still hidden"],
+          ["7", "Send the backer update about the store", "Backer orders are synced or their shipping plan is unchanged", "Backers know the store does not change their rewards"],
+          ["8", "Open the store to new buyers", "The store checklist passes on a phone and desktop", "Public store with its own support route"],
+        ]}
+      />
+      <p>
+        If your pledge manager is BackerKit or Gamefound, steps 3 to 5 follow
+        that tool&apos;s own export or connection instead, but the gates stay the
+        same: products before mapping, one test order before the rest, and
+        backers told before the public.
+      </p>
 
       <h2 id="three-groups">What moves, what stays and what you rebuild</h2>
       <p>

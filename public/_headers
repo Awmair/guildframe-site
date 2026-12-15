@@ -24,6 +24,7 @@
   X-Robots-Tag: noindex
 
 /fonts/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
   X-Robots-Tag: noindex
 
 /manifest.webmanifest

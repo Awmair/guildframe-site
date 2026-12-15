@@ -2,6 +2,15 @@ import { absoluteUrl, siteConfig } from "./site-config";
 import { brandToLaunch, launchReady } from "./packages";
 
 export const authorId = () => absoluteUrl("/authors/guildframe#umair");
+const packageOffers = () => [launchReady, brandToLaunch].map(pack => ({
+    "@type": "Offer",
+    name: pack.name,
+    description: pack.summary,
+    price: String(pack.price),
+    priceCurrency: "USD",
+    url: absoluteUrl("/campaign-design#pricing"),
+  }));
+
 export const campaignService = (includePrice = false) => ({
   "@type": "Service",
   "@id": absoluteUrl("/campaign-design#service"),
@@ -10,18 +19,12 @@ export const campaignService = (includePrice = false) => ({
   description: "A locked launch strategy, campaign copy, page graphics, platform setup and a campaign video made from the creator’s own product images and videos.",
   provider: { "@id": absoluteUrl("/#organization") },
   url: absoluteUrl("/campaign-design"),
-  ...(includePrice ? { offers: [launchReady, brandToLaunch].map(pack => ({
-    "@type": "Offer",
-    name: pack.name,
-    description: pack.summary,
-    price: String(pack.price),
-    priceCurrency: "USD",
-    url: absoluteUrl("/campaign-design#pricing"),
-  })) } : {}),
+  ...(includePrice ? { offers: packageOffers() } : {}),
 });
 
 export const launchService = (slug = "kickstarter-launch-services", name = "Kickstarter, Gamefound and Indiegogo launch services", description = siteConfig.description) => ({
   "@type": "Service", "@id": absoluteUrl(`/${slug}#service`), name, description,
+  ...(slug === "kickstarter-launch-services" ? { offers: packageOffers() } : {}),
   serviceType: "Crowdfunding launch services", url: absoluteUrl(`/${slug}`),
   provider: { "@id": absoluteUrl("/#organization") },
 });

@@ -445,7 +445,7 @@ export const guide: LaunchGuide = {
       title: "Doing it yourself or with a studio",
       paragraphs: [
         "You can launch a product on Kickstarter yourself with the steps above. The honest cost is time: quotes, pricing sheets, page design, prelaunch and a month of live management add up.",
-        "We're Umair and his team, with ten years of campaign design. We charge one price per package, take no commission and don't promise funding.",
+        "Umair spent ten years designing campaigns before founding Guildframe. We charge one price per package, take no commission and don't promise funding.",
         "For a product launch, you bring the prototype, the product images and the numbers from your quotes. We turn them into the launch strategy, the page and the campaign video, made from your product images and videos. Prelaunch, ads and live campaign management are quoted separately if you want them.",
       ],
       visual: {

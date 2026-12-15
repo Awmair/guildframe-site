@@ -6,7 +6,7 @@ export const layer: GuideLayer = {
     "rules": {
       paragraphs: [
         "Kickstarter funding is all or nothing. If the campaign ends short of the goal, backers are not charged and you receive nothing. If it succeeds, pledges are collected and you have to deliver every reward, whatever the total.",
-        "Once you launch, you cannot change the funding goal or the deadline. Kickstarter's own guidance is that the goal should cover what you need to complete the project, including its fees, not what you hope to raise. It also notes that the larger the goal, the lower the success rate.",
+        "Once you launch, you cannot change the funding goal or the deadline. Kickstarter's own guidance is that the goal should cover what you need to complete the project, including its fees, not what you hope to raise. It also notes that the larger the goal, the lower the success rate. Rates also differ by category, as our [success rate by category](/guides/kickstarter-statistics-by-category) table shows.",
         "Put together, those rules point one way. The goal is the smallest amount that lets you deliver, worked out before launch and checked against the audience you have. Our guide on [how to launch a Kickstarter campaign](/guides/how-to-launch-a-kickstarter-campaign) shows where the goal sits in the full plan.",
       ],
       visuals: [

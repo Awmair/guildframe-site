@@ -120,7 +120,7 @@ export const guide: LaunchGuide = {
       id: "studio-or-agency",
       title: "When a studio or a full service agency is the right call",
       paragraphs: [
-        "A design studio suits a first launch where the page and video need to tell one clear story. At Guildframe, Umair and his team plan the strategy, then build the campaign page and video together. Creator Launch is $2,500; Founder Launch is $3,500 and adds branding and a website. Ad management, prelaunch emails and live campaign management are quoted as extras.",
+        "A design studio suits a first launch where the page and video need to tell one clear story. At Guildframe, Umair and his team plan the strategy, then build the campaign page and video together. Creator Launch is $2,500; Founder Launch is $3,500 and adds branding and a website. Ad management, prelaunch emails and live campaign management are quoted as extras. Both packages are set out on our [Kickstarter launch services](/kickstarter-launch-services) page.",
         "A full service agency suits a launch where paid ads will bring most of the backers and you have budget for them. Expect a retainer, a commission on pledges or both, with ad spend on top. Our [Kickstarter agency cost guide](/guides/kickstarter-agency-cost) shows the published ranges.",
       ],
       visual: {

@@ -206,7 +206,7 @@ export const guide: LaunchGuide = {
       paragraphs: [
         "The stage matters as much as the tool. On Kickstarter, Late Pledges must end before its Pledge Manager opens, and the Pledge Manager only becomes available after your campaign launches. New buyers can still be allowed in through the manager if you set it up that way.",
         "Gamefound separates an optional Late Pledge stage from its pledge manager. Late Pledge extends the offer before shipping is collected, and the pledge manager handles shipping details and fees. If you go straight to the pledge manager after crowdfunding, you cannot open Late Pledge later.",
-        "A Shopify store is a third thing with a different job: retail orders and an ongoing catalog. It can run alongside campaign fulfillment, but decide which system owns each order, and remember that opening a store checkout does not move any campaign promise to it.",
+        "A Shopify store is a third thing with a different job: retail orders and an ongoing catalog. It can run alongside campaign fulfillment, but decide which system owns each order, and remember that opening a store checkout does not move any campaign promise to it. When you are ready for that step, see how to [move from Kickstarter to Shopify](/guides/move-from-kickstarter-to-shopify).",
       ],
       visual: {
         kind: "timeline",

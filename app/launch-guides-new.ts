@@ -534,7 +534,7 @@ export const newLaunchGuides: LaunchGuide[] = [
         "id": "dates",
         "title": "Separate production from delivery",
         "paragraphs": [
-          "Backers read your timeline as a promise, so we split it into stages. File approval, manufacturing, freight, warehouse intake and final dispatch each get their own line, and the factory finish date is never labeled as the day a backer receives the game.",
+          "Backers read your timeline as a promise, so we split it into stages. File approval, manufacturing, freight, warehouse intake and final dispatch each get their own line, and the factory finish date is never labeled as the day a backer receives the game. Our guide to the [fulfillment plan for physical products](/guides/kickstarter-shipping-physical-products) covers the pledge manager, timing and delivery dates in more detail.",
           "Kickstarter requires an estimated delivery date on each reward tier. For a bundle, it says the estimate should reflect when all the contents are expected to arrive. Match the tier field to the timeline and explain the known uncertainties."
         ],
         "visual": {
@@ -693,7 +693,7 @@ export const newLaunchGuides: LaunchGuide[] = [
         "id": "inventory",
         "title": "Record what each image actually shows",
         "paragraphs": [
-          "Before we place a single image, we sort the supplied files by what they show. A render, a hand built prototype and a factory sample support different claims, so each file gets a status and a note of any planned changes.",
+          "Before we place a single image, we sort the supplied files by what they show. A render, a hand built prototype and a factory sample support different claims under [Kickstarter's prototype and render rules](/guides/kickstarter-prototype-rules), so each file gets a status and a note of any planned changes.",
           "For a card game, note whether the art, layout and card stock are final. For miniatures, identify renders, test prints and painted samples. For an RPG book, tell a sample spread apart from an approved print proof."
         ],
         "table": {
@@ -779,7 +779,7 @@ export const newLaunchGuides: LaunchGuide[] = [
         "id": "signoff",
         "title": "Check captions and claims before launch",
         "paragraphs": [
-          "Status labels belong where readers see the images, not in a distant footer. We check the same labels in component spreads, reward graphics and video captions.",
+          "Status labels belong where readers see the images, not in a distant footer. We check the same labels in component spreads, reward graphics and video captions. Our [product photography shot list](/guides/kickstarter-product-photography) shows how to plan and label each image.",
           "You approve the final factual claims, and we keep the approved asset list with the design brief, so a replacement image can't quietly change what the page implies. When we design a campaign page, this labeling pass is part of the work, and these four checks close it out."
         ],
         "list": [
@@ -969,7 +969,7 @@ export const newLaunchGuides: LaunchGuide[] = [
       },
       {
         "question": "How far ahead should I submit my project for review?",
-        "answer": "We submit at least 2 weeks before the date you announce. That covers two review rounds at Kickstarter's published estimates, plus time for your own final checks."
+        "answer": "We allow at least two weeks for review and corrections. For first time creators who need approval before sharing a prelaunch page, we aim to submit about six weeks before launch. These are planning buffers."
       },
       {
         "question": "How long should a Kickstarter campaign run?",

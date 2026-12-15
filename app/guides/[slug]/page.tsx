@@ -1,3 +1,4 @@
+import "../../launch-economics.css";
 import Link from "next/link";
 import {KickstarterFeeCalculator} from "../../components/KickstarterFeeCalculator";
 import {FundingCalculator} from "../../components/FundingCalculator";
@@ -41,8 +42,11 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         </figure>
       )}
       {s.paragraphs.map(p => <p key={p}><GuideInlineText text={p} /></p>)}
-      {g.slug === "kickstarter-fees" && s.id === "fee-calculator" && <KickstarterFeeCalculator />}
-      {g.slug === "kickstarter-referral-tags-tracking" && s.id === "link-sheet" && <p><a href="/downloads/guides/kickstarter-referral-links.csv" download>Download the referral tag and UTM spreadsheet (CSV)</a></p>}
+      {g.slug === "kickstarter-fees" && s.id === "fee-calculator" && <>
+        <KickstarterFeeCalculator />
+        <p>Compare the payout with your <Link href="/guides/kickstarter-campaign-cost">full campaign budget</Link>. If you want a quote for the page and video, <Link href="/kickstarter-launch-services#launch-quote" data-analytics-event="service_interest" data-analytics-label="Launch quote after fee estimate">see what a launch quote covers</Link>.</p>
+      </>}
+      {g.slug === "kickstarter-referral-tags-tracking" && s.id === "link-sheet" && <p><a href="/downloads/guides/kickstarter-referral-links.csv" download data-analytics-event="guide_download" data-analytics-label="Referral links CSV">Download the referral tag and UTM spreadsheet (CSV)</a></p>}
       {g.slug === "kickstarter-backer-survey" && s.id === "field-worksheet" && (
         <p><a href="/downloads/guides/backer-survey.csv" download data-analytics-event="guide_download" data-analytics-label="Backer survey CSV">Download the backer survey worksheet (CSV)</a></p>
       )}

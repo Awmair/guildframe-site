@@ -175,7 +175,7 @@ export const guide: LaunchGuide = {
       title: "Where Guildframe fits",
       paragraphs: [
         "Guildframe is a campaign design studio. Umair and his team plan the launch and build the campaign page and video for products, games and books. We are not the right choice for a large launch that needs a team running ads every day.",
-        "Creator Launch is $2,500 for the strategy, the campaign page and the video, made from the product images and videos you provide. Founder Launch is $3,500 and adds branding and a website of up to five pages. Ad management, prelaunch emails and live campaign management are quoted as extras if you want them.",
+        "Creator Launch is $2,500 for the strategy, the campaign page and the video, made from the product images and videos you provide. Founder Launch is $3,500 and adds branding and a website of up to five pages. Ad management, prelaunch emails and live campaign management are quoted as extras if you want them. Both packages are listed on our [Kickstarter launch services](/kickstarter-launch-services) page, and [campaign design](/campaign-design) covers the page on its own.",
       ],
       visual: {
         kind: "compare",

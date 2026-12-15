@@ -74,7 +74,7 @@ export const guide: LaunchGuide = {
       id: "what-drives-cost",
       title: "What drives the cost of a Kickstarter agency",
       paragraphs: [
-        "Five things move an agency quote more than anything else. If two quotes are far apart, one of these is usually the reason.",
+        "Five things move an agency quote more than anything else. If two quotes are far apart, one of these is usually the reason. Check who supplies the assets first, because a shoot or new [product photography](/guides/kickstarter-product-photography) costs more than editing what you already have.",
       ],
       visual: {
         kind: "tips",
@@ -188,7 +188,7 @@ export const guide: LaunchGuide = {
       title: "What Guildframe charges, and what is extra",
       paragraphs: [
         "We publish our prices so you know the cost before the first call. Guildframe is a campaign design studio: Umair and his team plan and build the campaign page and video. We are not a full service ad agency.",
-        "Creator Launch is $2,500 for the launch strategy, the campaign page on Kickstarter, Indiegogo or Gamefound, and the campaign video, made from the product images and videos you provide. Founder Launch is $3,500 and adds branding and a professional website of up to five pages. The price does not change with your pledge total.",
+        "Creator Launch is $2,500 for the launch strategy, the campaign page on Kickstarter, Indiegogo or Gamefound, and the campaign video, made from the product images and videos you provide. Founder Launch is $3,500 and adds branding and a professional website of up to five pages. The price does not change with your pledge total. Both packages, and the work quoted on top, are on our [Kickstarter launch services](/kickstarter-launch-services) page. If you only need the page designed, see [campaign design](/campaign-design).",
       ],
       visual: {
         kind: "compare",
