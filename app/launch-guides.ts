@@ -1001,8 +1001,8 @@ const originalLaunchGuides:LaunchGuide[]=[
   },
   {
     "slug": "kickstarter-vs-gamefound-campaign-page-design",
-    "title": "Kickstarter vs Gamefound: Campaign Page Design Differences",
-    "description": "How campaign page design differs on Kickstarter and Gamefound, from story sections and reward layouts to stages and previews, for creators who have picked one.",
+    "title": "Campaign Page Design on Gamefound and Kickstarter: What Changes",
+    "description": "Designing a campaign page for Gamefound or Kickstarter? Same content, different editors: story sections, reward layouts, stage visibility and previews.",
     "tag": "Platform planning",
     "answer": "Kickstarter and Gamefound pages need the same core content, a clear game introduction, product images and reward comparisons, but each platform builds the page differently. Gamefound splits the page into story and reward sections with visibility by stage, while on Kickstarter you check the prelaunch page and the campaign preview separately.",
     "sources": [
@@ -1160,7 +1160,7 @@ const originalLaunchGuides:LaunchGuide[]=[
         "answer": "Both packages cover setup on Kickstarter, Indiegogo or Gamefound: Creator Launch is $2,500 and Founder Launch is $3,500. The chosen platform, files and scope are confirmed in the brief. Ads, prelaunch emails and live campaign management are quoted separately."
       }
     ],
-    "seoTitle": "Campaign Page Design: Kickstarter vs Gamefound",
+    "seoTitle": "Campaign Page Design on Gamefound and Kickstarter",
     "relatedSlugs": [
       "kickstarter-vs-gamefound",
       "gamefound-launch-page-checklist",

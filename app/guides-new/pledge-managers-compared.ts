@@ -3,16 +3,16 @@ import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: contentDates.comparisonGuides,
+  updated: contentDates.seoFixDecember,
   slug: "pledge-managers-compared",
-  title: "Pledge Managers Compared with Three BackerKit Alternatives",
-  seoTitle: "BackerKit Alternatives and Pledge Manager Fees",
-  description: "Compare Kickstarter, Gamefound and PledgeBox as BackerKit alternatives. See what each charges on existing pledges, surveys and $4,000 in new orders.",
+  title: "Which Pledge Manager Should I Use? BackerKit and Alternatives",
+  seoTitle: "Which Pledge Manager Should I Use? BackerKit and Alternatives",
+  description: "Use Kickstarter's Pledge Manager for simple rewards, BackerKit for complex catalogs, Gamefound if you funded there. Published fees and a test checklist.",
   tag: "Pledge management",
   servicePath: "/post-campaign-support",
   serviceLabel: "Post campaign support for funded tabletop games",
-  answer: "Three BackerKit alternatives are Kickstarter Pledge Manager for a native survey, PledgeBox for simple orders and Gamefound for tabletop campaigns with late pledges. Keep BackerKit on the shortlist for complex catalogs or DriveThruRPG delivery. Compare fees on both the original raise and new sales.",
-  relatedSlugs: ["board-game-pledge-manager-checklist", "kickstarter-vs-gamefound", "kickstarter-shipping-delivery-page", "kickstarter-live-campaign-updates", "what-happens-after-indiegogo-is-funded", "kickstarter-shipping-physical-products"],
+  answer: "Use Kickstarter's own Pledge Manager if you funded on Kickstarter and your rewards are simple, BackerKit for a complex catalog, ongoing preorders or DriveThruRPG delivery, Gamefound's pledge manager if you funded on Gamefound, and PledgeBox when you want no fee on money already raised. BackerKit charges a campaign fee of 2% or less plus 3.5% on post campaign sales. Then test your messiest order before you sign.",
+  relatedSlugs: ["backerkit-vs-shopify-vs-gamefound", "kickstarter-vs-gamefound", "kickstarter-shipping-delivery-page", "kickstarter-live-campaign-updates", "what-happens-after-indiegogo-is-funded", "kickstarter-shipping-physical-products"],
   sources: [
     { label: "Bringing the Kickstarter Pledge Manager to all creators", publisher: "Kickstarter", href: "https://updates.kickstarter.com/bringing-the-kickstarter-pledge-manager-to-all-creators/" },
     { label: "Kickstarter release notes", publisher: "Kickstarter", href: "https://start.kickstarter.com/kickstarter-release-notes" },
@@ -22,8 +22,30 @@ export const guide: LaunchGuide = {
     { label: "Pledge manager and Late Pledge for external campaigns", publisher: "Gamefound", href: "https://help.gamefound.com/article/299-getting-started-with-pledge-manager-and-late-pledge-for-imported-projects" },
     { label: "Fees for projects funded on Gamefound", publisher: "Gamefound", href: "https://help.gamefound.com/article/284-fees-for-projects-funded-on-gamefound" },
     { label: "PledgeBox pricing", publisher: "PledgeBox", href: "https://www.pledgebox.com/pricing" },
+    { label: "How do I use Kickstarter's Pledge Manager?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236383-how-do-i-use-kickstarter-s-pledge-manager" },
+    { label: "Launching Late Pledge and Pledge Manager", publisher: "Gamefound", href: "https://help.gamefound.com/article/270-preparing-late-pledge-and-pledge-manager-for-launch" },
+    { label: "Gamefound project types and lifecycle", publisher: "Gamefound", href: "https://help.gamefound.com/article/285-getting-started-with-crowdfunding" },
   ],
   sections: [
+    {
+      id: "backerkit-basics",
+      title: "What is BackerKit, and what does it cost?",
+      paragraphs: [
+        "BackerKit is a pledge manager and crowdfunding platform. After a campaign funds on Kickstarter or elsewhere, creators use it to survey backers, sell add ons and upgrades, collect shipping and export orders to fulfillment. It also runs its own crowdfunding campaigns.",
+        "Its published pledge manager pricing has two parts. The campaign fee is charged on money you already raised, at 2% up to $50,000 and lower rates on each band above that, down to 1.10% above $2.5 million. For campaigns with average pledges over $250 it is capped at $5 per backer. A 3.5% transaction fee applies to post campaign sales such as add ons and preorders. The campaign fee is waived if you launched on BackerKit.",
+        "The main alternatives are Kickstarter's own Pledge Manager, Gamefound's pledge manager and PledgeBox. They differ mostly in what they charge on, which the table below works out on one example.",
+      ],
+      table: {
+        headers: ["If this sounds like you", "Use"],
+        rows: [
+          ["Funded on Kickstarter, simple rewards, want backers to stay on Kickstarter", "Kickstarter Pledge Manager"],
+          ["Many editions or add ons, ongoing preorders, RPG files on DriveThruRPG", "BackerKit"],
+          ["Funded on Gamefound, or want a Late Pledge stage before shipping is set", "Gamefound"],
+          ["Few extras and no fee wanted on money already raised", "PledgeBox"],
+        ],
+      },
+      source: 3,
+    },
     {
       id: "backerkit-alternatives",
       title: "Which BackerKit alternative fits my Kickstarter?",
@@ -145,7 +167,7 @@ export const guide: LaunchGuide = {
       title: "Which pledge manager fits your campaign",
       paragraphs: [
         "The right pick follows from where you funded and how complicated your orders are. Use the checklist below with your reward list and your fulfillment partner's import format open.",
-        "Before you sign anything, build one test order with a base game, an expansion and a language choice, then change the destination country. Our [board game pledge manager checklist](/guides/board-game-pledge-manager-checklist) walks through that test step by step.",
+        "Before you sign anything, build one test order with a base game, an expansion and a language choice, then change the destination country. The [test order checklist](#test-orders) further down walks through that test step by step.",
         "We prepare the content that goes into whichever tool you choose, including reward names, product descriptions, add on graphics, survey wording and late pledge pages. You keep control of the settings, prices, shipping and tax. That work sits in our [post campaign support](/post-campaign-support) service, so a funded campaign keeps the same clear voice all the way to delivery.",
       ],
       visual: {
@@ -159,14 +181,102 @@ export const guide: LaunchGuide = {
         ],
       },
     },
+    {
+      id: "requirements",
+      title: "Which orders does your pledge manager need to handle?",
+      paragraphs: [
+        "A campaign with one book and a PDF has different needs from a game with three languages, optional miniatures and regional warehouses. List the choices backers must make and the information your fulfillment partner needs, then ask which tool handles that work without manual fixes.",
+        "Separate must haves from preferences. A polished survey is nice, but a missing language code or a wrong paid status can stop a shipment. Ask your fulfillment partner to review a sample export before you choose.",
+      ],
+      table: {
+        headers: ["Requirement", "Question to answer"],
+        rows: [
+          ["Choices", "Which edition, language, size or other option must be recorded?"],
+          ["Changes", "Can backers upgrade or add items, and until when?"],
+          ["Payments", "Which money was already collected and which charges remain?"],
+          ["Shipping", "Which origins, destinations and rate rules must be supported?"],
+          ["Data", "Can the fulfillment team use the exported fields?"],
+          ["Support", "Who resolves an incomplete survey or unusual order?"],
+        ],
+      },
+    },
+    {
+      id: "stages",
+      title: "Late pledges or pledge manager: which stage comes first?",
+      paragraphs: [
+        "The stage matters as much as the tool. On Kickstarter, Late Pledges must end before its Pledge Manager opens, and the Pledge Manager only becomes available after your campaign launches. New buyers can still be allowed in through the manager if you set it up that way.",
+        "Gamefound separates an optional Late Pledge stage from its pledge manager. Late Pledge extends the offer before shipping is collected, and the pledge manager handles shipping details and fees. If you go straight to the pledge manager after crowdfunding, you cannot open Late Pledge later.",
+        "A Shopify store is a third thing with a different job: retail orders and an ongoing catalog. It can run alongside campaign fulfillment, but decide which system owns each order, and remember that opening a store checkout does not move any campaign promise to it.",
+      ],
+      visual: {
+        kind: "timeline",
+        title: "Each stage after funding has one job, and the order matters",
+        caption: "Platform rules differ. On Kickstarter, Late Pledges end before its Pledge Manager opens; on Gamefound, skipping Late Pledge means you cannot open it later.",
+        source: "Kickstarter Help Center and Gamefound Knowledge Base",
+        events: [
+          { when: "Campaign closes", label: "Pledges are collected", detail: "Rewards and add ons chosen during the campaign" },
+          { when: "Optional", label: "Late pledges", detail: "Extends the offer before shipping collection" },
+          { when: "Pledge manager", label: "Surveys and upgrades", detail: "Choices, shipping charges and remaining payments", highlight: true },
+          { when: "Order lock", label: "Addresses and choices freeze", detail: "Announced deadline, tested before it arrives" },
+          { when: "Fulfillment", label: "Export to the warehouse", detail: "Fields the partner has already accepted" },
+        ],
+      },
+      source: 9,
+    },
+    {
+      id: "quote",
+      title: "What should each provider quote you?",
+      paragraphs: [
+        "A headline percentage means little until you know what it applies to: money already raised, new money, shipping or tax. Ask each provider to price the same scenario, with the same original pledges, expected upgrades and shipping collections in every column. Leave unknown charges blank until they confirm them.",
+      ],
+      table: {
+        headers: ["Quote line", "What to confirm"],
+        rows: [
+          ["Already raised funds", "Whether an import or platform charge applies"],
+          ["New payments", "Which upgrades, late buyers or charges enter the fee base"],
+          ["Payment processing", "Percentage, fixed charge and currency treatment"],
+          ["Refunds", "Which charges are returned or retained"],
+          ["Service period", "Support, renewal and closure terms"],
+          ["Exit", "Export access and what happens after the agreement ends"],
+        ],
+      },
+    },
+    {
+      id: "test-orders",
+      title: "How do you test a pledge manager before backers see it?",
+      paragraphs: [
+        "We start every pledge manager setup with test orders that match real fulfillment problems: a base game, a deluxe upgrade, an extra expansion, a language change, a new buyer, a changed country and an incomplete survey. Add a reward that mixes physical and digital items if you offer one. These are test cases, not live customer records.",
+        "For each case, compare the selected items with the exported identifiers and quantities, and check what is paid, what is still due and whether the address is ready to ship. Send the test export to the person who will import it, because a clean download does not prove their system can use it.",
+        "Before you open the manager, agree who answers backer questions and what the message asks backers to do. Explain the choices, any remaining payment and the deadline, and send one link for each task.",
+      ],
+      visual: {
+        kind: "checklist",
+        title: "Seven test orders catch export problems before any backer sees the survey",
+        caption: "Test cases, not live customer records. Send the export to whoever imports it.",
+        groups: [
+          { name: "Test orders", items: ["Base game only", "Deluxe upgrade", "Extra expansion", "Language change", "New buyer", "Changed country", "Incomplete survey"] },
+          { name: "Check in the export", items: ["Item identifiers", "Quantities after upgrades", "Paid and due amounts", "Address ready to ship"] },
+        ],
+      },
+      list: [
+        "Confirm item and reward identifiers stay distinct.",
+        "Check options and quantities after an upgrade.",
+        "Verify shipping and payment states.",
+        "Test address changes before the lock deadline.",
+        "Record how unanswered surveys are handled.",
+        "Keep the accepted export format with the handoff notes.",
+      ],
+    },
   ],
   faqs: [
+    { question: "What is BackerKit?", answer: "BackerKit is a pledge manager and crowdfunding platform. Creators use it after funding to survey backers, sell add ons and upgrades, collect shipping and export orders, and it also runs its own crowdfunding campaigns." },
     { question: "What can I use instead of BackerKit?", answer: "Start with Kickstarter Pledge Manager if you funded there. PledgeBox has no collection fee for surveys without extra payments. Gamefound accepts external projects for review and lets you run a late pledge stage before the survey." },
     { question: "Do I need a pledge manager for a small campaign?", answer: "Not always a separate one. If you have one reward, shipping charged at pledge and no add ons, a simple survey may be enough. Once you sell extras, collect shipping later or offer several editions, a pledge manager saves you from fixing orders by hand." },
     { question: "What is a pledge manager?", answer: "A pledge manager is the system you use after funding to survey backers, sell add ons and upgrades, collect shipping and tax, lock addresses and export orders to fulfillment." },
     { question: "Is Kickstarter's Pledge Manager free?", answer: "There is no upfront cost. Kickstarter takes 5% on all funds collected through it except taxes, and card processing applies to the full payment including taxes." },
     { question: "How much does BackerKit charge?", answer: "BackerKit publishes a campaign fee of 2% or less, lower as you raise more, plus a 3.5% transaction fee on post campaign sales such as add ons and preorders. The campaign fee is waived if you launched on BackerKit." },
     { question: "Can I use Gamefound's pledge manager after a Kickstarter campaign?", answer: "Yes. Gamefound accepts campaigns funded elsewhere after a review. You enter your funding, backer count and currency, then launch the pledge manager once shipping is set up." },
+    { question: "Is Late Pledge the same as Pledge Manager?", answer: "No. Late pledges take new orders after the campaign, and the pledge manager collects choices, shipping and remaining payments. On Kickstarter, Late Pledges end before the Pledge Manager opens. On Gamefound, going straight to the pledge manager means you cannot open Late Pledge later." },
     { question: "Can backers change their order after the Kickstarter survey?", answer: "Yes, if you allow it. Since August 20, 2026, backers can change their own orders after submitting, and since October 28, 2026, creators can edit backer orders directly." },
     { question: "Does Guildframe set up the pledge manager for me?", answer: "We prepare the reward names, product descriptions, graphics, survey wording and late pledge presentation for the tool you choose. You or your team keep control of settings, prices, shipping and tax." },
   ],

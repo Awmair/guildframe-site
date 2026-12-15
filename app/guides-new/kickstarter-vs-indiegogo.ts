@@ -3,15 +3,15 @@ import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-26",
-  updated: contentDates.feeReview,
+  updated: contentDates.seoFixDecember,
   slug: "kickstarter-vs-indiegogo",
-  title: "Kickstarter vs Indiegogo in 2026: Fees, Rules and Which to Choose",
-  seoTitle: "Kickstarter vs Indiegogo in 2026: Which to Choose",
-  description: "Kickstarter vs Indiegogo in 2026: the same 5% fee, all or nothing on both, Indiegogo now runs on Gamefound, plus Express mode and a verdict by situation.",
+  title: "Kickstarter vs Indiegogo: Fees, Rules and Which to Choose",
+  seoTitle: "Kickstarter vs Indiegogo: Fees, Rules and Which to Choose",
+  description: "Kickstarter fees vs Indiegogo fees: both take 5% plus about 3% processing, so $10,000 leaves $9,170 or $9,180. Then compare funding rules and Express.",
   tag: "Platforms and costs",
   servicePath: "/kickstarter-launch-services",
   serviceLabel: "Kickstarter launch services",
-  answer: "Kickstarter and Indiegogo both charge 5% on regular funded campaigns. On 100 payments of $100 in the US, Kickstarter leaves $9,170 and Indiegogo leaves $9,180 before other costs. Choose by audience and project readiness. Kickstarter requires a working prototype for hardware. Indiegogo Express suits stock close to shipping.",
+  answer: "Kickstarter and Indiegogo fees are almost identical: both take 5% of the money raised, plus 3% processing and a small fixed fee per payment ($0.30 per US Kickstarter pledge, 0.20 per Indiegogo transaction). On 100 payments of $100, Kickstarter leaves $9,170 and Indiegogo leaves $9,180 before other costs. Choose by audience and project readiness. Kickstarter requires a working prototype for hardware. Indiegogo Express suits stock close to shipping.",
   relatedSlugs: ["kickstarter-fees", "kickstarter-vs-gamefound", "kickstarter-campaign-cost", "how-to-launch-a-product-on-kickstarter", "pledge-managers-compared"],
   sources: [
     { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees?country=US" },
@@ -40,6 +40,16 @@ export const guide: LaunchGuide = {
         "Kickstarter vs Indiegogo used to be a choice between all or nothing and flexible funding. That gap closed in October 2025, when Indiegogo ended flexible funding for new campaigns and moved to a flat 5% fee.",
         "So the two platforms now look alike on money and funding rules. The real differences sit in the product rules, the payment options for backers, and what each one offers when stock is close to ready.",
       ],
+      table: {
+        headers: ["Fee", "Kickstarter (US)", "Indiegogo"],
+        rows: [
+          ["Platform fee", "5% of funds raised", "5% of the collected amount"],
+          ["Payment processing", "3% + $0.30 per pledge", "3% + 0.20 per transaction in the project currency"],
+          ["Pledges under $10", "5% + $0.08 per pledge", "3% + 0.20, no separate small pledge rate listed"],
+          ["Goal missed", "No fee", "No fee"],
+          ["Left from 100 payments of $100", "$9,170", "$9,180"],
+        ],
+      },
       visual: {
         kind: "compare",
         title: "Fees and funding now match, so tools and rules decide",

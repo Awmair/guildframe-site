@@ -3,13 +3,13 @@ import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-26",
-  updated: contentDates.feeReview,
+  updated: contentDates.seoFixDecember,
   slug: "crowdfunding-glossary",
   title: "Crowdfunding Glossary: 72 Kickstarter Terms in Plain Words",
   seoTitle: "Crowdfunding Glossary: Kickstarter Terms Explained",
   description: "A crowdfunding glossary of 72 Kickstarter terms in plain words, grouped by platform, page, money, marketing, after funding and shipping, with guide links.",
   tag: "Resources",
-  answer: "A crowdfunding glossary explains the words you meet on Kickstarter, Gamefound and Indiegogo, from all or nothing funding to pledge managers and landed cost. This one defines 72 Kickstarter terms in plain words, grouped by the stage of a campaign where you first need them.",
+  answer: "Crowdfunding terms describe how a campaign takes money and delivers rewards. A pledge is a backer's promise to pay for a reward, all or nothing means cards are charged only if the goal is met, the platform fee is the share the site keeps (5% on Kickstarter, plus payment processing), and a pledge manager collects choices, add ons and shipping after funding. This glossary defines 72 Kickstarter terms like these in plain words, grouped by the campaign stage where you first need them.",
   relatedSlugs: ["kickstarter-for-beginners", "how-to-launch-a-kickstarter-campaign", "kickstarter-statistics-by-category", "kickstarter-fees", "kickstarter-vs-indiegogo"],
   servicePath: "/kickstarter-launch-services",
   serviceLabel: "Kickstarter launch services",

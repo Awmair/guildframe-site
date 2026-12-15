@@ -36,12 +36,6 @@ const resources = [
     tag: "Migration",
   },
   {
-    title: "Tabletop Crowdfunding Platform Role Matrix",
-    copy: "Compare which platform handles funding, surveys, delivery details and ongoing store orders.",
-    href: "/resources/backerkit-vs-shopify-vs-gamefound-comparison",
-    tag: "Platform matrix",
-  },
-  {
     title: "Board Game Product Page Checklist",
     copy: "Check game details, editions, components, delivery information and the purchase buttons.",
     href: "/resources/board-game-product-page-checklist",
@@ -98,7 +92,7 @@ export default function ResourcesPage() {
             <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Resources" }]} />
             <h1 className="gd-title" data-reveal="lines"><span className="w-line"><span>Campaign checklists &amp;</span></span> <span className="w-line"><span><em>useful references.</em></span></span></h1>
             <p className="gd-lead">
-              Use the campaign worksheet to collect your game facts, rewards and launch checks. Compare platform roles and funding data, then plan your store when you reach the after funding stage.
+              Use the campaign worksheet to collect your game facts, rewards and launch checks. Check the funding data, then plan your store when you reach the after funding stage.
             </p>
           </div>
         </header>
