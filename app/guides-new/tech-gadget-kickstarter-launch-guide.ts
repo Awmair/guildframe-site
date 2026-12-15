@@ -8,7 +8,7 @@ export const guide: LaunchGuide = {
   seoTitle: "Tech Kickstarter Launch: How to Launch a Gadget",
   description: "A tech Kickstarter launch from prototype to delivery: hardware rules, FCC and CE basics, battery shipping, factory test stages and an honest delivery plan.",
   tag: "Products",
-  answer: "A tech Kickstarter launch needs a working prototype on video, factory quotes and a clear path to FCC and CE compliance before you set a goal. Then you grow an audience, launch with a page that shows the real device working, and set a delivery date with room for certification and first production.",
+  answer: "To launch a gadget on Kickstarter, you need a working prototype on video, factory quotes and a clear path to FCC and CE compliance before you set a goal. Then you grow an audience, launch with a page that shows the real device working, and set a delivery date with room for certification and first production.",
   relatedSlugs: ["kickstarter-prototype-rules", "manufacturing-quotes-before-kickstarter", "kickstarter-product-photography", "how-to-launch-a-product-on-kickstarter", "kickstarter-shipping-physical-products"],
   servicePath: "/kickstarter-product-campaign-design",
   serviceLabel: "Kickstarter campaign design for products",

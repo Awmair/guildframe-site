@@ -125,21 +125,21 @@ const pages = [
   ["/tabletop-kickstarter-campaigns", "Tabletop Kickstarter Campaigns for Board Games & RPGs | Guildframe", "Tabletop Kickstarter campaigns"],
   ["/guides/creative-project-kickstarter-guide", "Creative Project Kickstarter Guide: Art, Music, Film | Guildframe", "Creative Project Kickstarter Guide: Art, Music"],
   ["/guides/crowdfunding-glossary", "Crowdfunding Glossary: Kickstarter Terms Explained | Guildframe", "Crowdfunding Glossary: 72 Kickstarter Terms in"],
-  ["/guides/how-to-launch-a-book-on-kickstarter", "How to Launch a Book on Kickstarter: A to Z Guide | Guildframe", "How to Launch a Book on"],
+  ["/guides/how-to-launch-a-book-on-kickstarter", "How to Launch a Book on Kickstarter | Guildframe", "How to Launch a Book on"],
   ["/guides/how-to-launch-a-kickstarter-campaign", "How to Launch a Kickstarter Campaign: A to Z Guide | Guildframe", "How to Launch a Kickstarter Campaign"],
   ["/guides/how-to-launch-a-product-on-kickstarter", "How to Launch a Product on Kickstarter: A to Z Guide | Guildframe", "How to Launch a Product on"],
   ["/guides/kickstarter-campaign-cost", "How Much Does a Kickstarter Campaign Cost? (2026) | Guildframe", "How Much Does a Kickstarter Campaign"],
   ["/guides/kickstarter-campaign-timeline", "Kickstarter Campaign Timeline: 12 Week Plan to Launch | Guildframe", "Kickstarter Campaign Timeline: A 12 Week"],
-  ["/guides/kickstarter-for-existing-products", "Kickstarter for Existing Products: Version Two Guide | Guildframe", "Kickstarter for Existing Products: Launching Version"],
-  ["/guides/kickstarter-product-photography", "Kickstarter Product Photography: Shot List and Brief | Guildframe", "Kickstarter Product Photography: Shot List, Renders"],
-  ["/guides/kickstarter-prototype-rules", "Kickstarter Prototype Requirements and Render Rules | Guildframe", "Kickstarter Prototype Requirements and Rules for"],
+  ["/guides/kickstarter-for-existing-products", "Kickstarter for Existing Products: Version Two | Guildframe", "Kickstarter for Existing Products: Launching Version"],
+  ["/guides/kickstarter-product-photography", "Kickstarter Product Photography: Shot List | Guildframe", "Kickstarter Product Photography: Shot List, Renders"],
+  ["/guides/kickstarter-prototype-rules", "Kickstarter Prototype Requirements and Rules | Guildframe", "Kickstarter Prototype Requirements and Rules for"],
   ["/guides/kickstarter-reward-pricing-physical-products", "How to Price Kickstarter Rewards for Products | Guildframe", "How to Price Kickstarter Rewards for"],
-  ["/guides/kickstarter-shipping-physical-products", "Kickstarter Shipping and Fulfillment Guide (2026) | Guildframe", "Kickstarter Shipping and Fulfillment for Physical"],
+  ["/guides/kickstarter-shipping-physical-products", "Kickstarter Shipping Guide for Physical Products | Guildframe", "Kickstarter Shipping and Fulfillment for Physical"],
   ["/guides/kickstarter-statistics-by-category", "Kickstarter Statistics: Success Rate by Category | Guildframe", "Kickstarter Statistics by Category: Success Rates"],
-  ["/guides/manufacturing-quotes-before-kickstarter", "Manufacturing Quotes Before Kickstarter: A Guide | Guildframe", "Manufacturing Quotes Before Kickstarter: MOQ, Samples"],
+  ["/guides/manufacturing-quotes-before-kickstarter", "Manufacturing Quotes Before Kickstarter | Guildframe", "Manufacturing Quotes Before Kickstarter: MOQ, Samples"],
   ["/guides/relaunch-failed-kickstarter", "Relaunch a Failed Kickstarter: What to Do Next | Guildframe", "How to Relaunch a Failed Kickstarter"],
   ["/guides/tech-gadget-kickstarter-launch-guide", "Tech Kickstarter Launch: How to Launch a Gadget | Guildframe", "Tech Kickstarter Launch Guide: How to"],
-  ["/guides/watch-fashion-accessories-kickstarter-guide", "Watch Kickstarter Campaign and Fashion Launch Guide | Guildframe", "Watch Kickstarter Campaign and Fashion Launch"],
+  ["/guides/watch-fashion-accessories-kickstarter-guide", "Watch and Fashion Kickstarter Launch Guide | Guildframe", "Watch Kickstarter Campaign and Fashion Launch"],
 ];
 
 const afterFundingPaths = new Set(['/guides/what-happens-after-kickstarter-is-funded', '/guides/move-from-kickstarter-to-shopify', '/guides/best-shopify-themes-for-board-games', '/guides/shopify-developer-vs-diy-theme', '/guides/kickstarter-late-pledges-vs-shopify', '/guides/backerkit-vs-shopify-vs-gamefound', '/guides/kickstarter-to-shopify-launch-timeline', '/guides/sell-board-game-preorders-on-shopify', '/guides/sell-board-game-expansions-add-ons-shopify', '/guides/selling-miniatures-internationally-vat-ioss', '/guides/how-much-does-a-board-game-website-cost', '/guides/shopify-vs-etsy-for-selling-miniatures', '/guides/build-a-tabletop-shopify-store-with-ai']);
@@ -721,6 +721,9 @@ for (const path of [
 for (const path of ["/", "/campaign-creative", "/work/scented-realms", "/work/futureproof-terrain"]) {
   datedPages.set(path, "2026-12-13");
 }
+
+// December 15 SEO fix: new vetting section.
+datedPages.set("/guides/how-to-choose-a-kickstarter-agency", "2026-12-15");
 
 test("keeps visible review dates, schema dates and sitemap dates identical", async (t) => {
   const sitemap = await readFile(new URL("sitemap.xml", outputRoot), "utf8");

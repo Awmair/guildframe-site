@@ -1,3 +1,4 @@
+import { contentDates } from "../content-dates";
 import type { LaunchGuide } from "../launch-guides";
 
 /*
@@ -8,7 +9,7 @@ import type { LaunchGuide } from "../launch-guides";
  */
 export const guide: LaunchGuide = {
   published: "2026-12-02",
-  updated: "2026-12-02",
+  updated: contentDates.seoFixDecember,
   slug: "how-to-choose-a-kickstarter-agency",
   title: "How to Choose a Kickstarter Agency: Checklist, Questions and Red Flags",
   seoTitle: "How to Choose a Kickstarter Agency (Checklist)",
@@ -23,6 +24,7 @@ export const guide: LaunchGuide = {
     { label: "Guildframe packages and prices", publisher: "Guildframe", href: "/buy" },
     { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees" },
     { label: "Crowdfunding marketing agency cost: an honest buyer's guide (January 2026)", publisher: "BoostYourCampaign", href: "https://www.boostyourcampaign.com/kickstarter-marketing/kickstarter-marketing-agency-pricing-2026" },
+    { label: "Introducing Kickstarter's new Partner Program (February 24, 2026)", publisher: "Kickstarter", href: "https://updates.kickstarter.com/introducing-kickstarters-new-partner-program/" },
   ],
   sections: [
     {
@@ -91,6 +93,24 @@ export const guide: LaunchGuide = {
       },
       takeaway: "A Kickstarter total is the creator's result. Ask what the agency did to help it, and check it on the live page.",
       source: 0,
+    },
+    {
+      id: "vetting",
+      title: "How do you vet a Kickstarter agency before you sign?",
+      paragraphs: [
+        "Vetting takes an afternoon. Do it after the call and before any payment, with the written proposal in front of you.",
+        "Kickstarter now runs a Partner Program with a Partner Directory of approved agencies, consultants, studios and fulfillment companies. Kickstarter describes it as a curated network that recognizes partners with proven track records of supporting successful campaigns. A listing is a useful signal, but it doesn't guarantee results, and capable freelancers and studios may not be listed, so weigh it with the other checks.",
+        "If you're still deciding between hiring help and doing it yourself, our [agency vs freelancer vs DIY guide](/guides/kickstarter-agency-vs-freelancer-vs-diy) sets out who each option suits.",
+      ],
+      list: [
+        "Match the portfolio to live pages: open each campaign on Kickstarter and check the backers, total and category against the deck.",
+        "Ask for named campaigns, not lifetime totals: a combined figure across all clients can't be checked, but two or three named campaigns like yours can.",
+        "Read the contract terms: scope, revision rounds, payment dates, what happens if the launch moves, and how either side can end the work.",
+        "Confirm who owns the accounts and files: the Kickstarter project, ad accounts, email list, source files and video should be in your name, with the agency added as a user.",
+        "Check the Partner Directory: see whether the agency is listed and for which services.",
+      ],
+      takeaway: "Vet a Kickstarter agency against live campaign pages, named results, a written contract and clear ownership of accounts and files. A Partner Directory listing helps, but it is one check among several.",
+      source: 4,
     },
     {
       id: "questions",

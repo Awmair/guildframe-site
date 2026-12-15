@@ -5,7 +5,7 @@ export const guide: LaunchGuide = {
   updated: "2026-11-26",
   slug: "how-to-launch-a-book-on-kickstarter",
   title: "How to Launch a Book on Kickstarter: The A to Z Guide for Authors",
-  seoTitle: "How to Launch a Book on Kickstarter: A to Z Guide",
+  seoTitle: "How to Launch a Book on Kickstarter",
   description: "How to launch a book on Kickstarter, from print quotes, ISBNs and ebook rewards to media mail, signed editions and the Publishing and Comics categories.",
   tag: "Books",
   answer: "To launch a book on Kickstarter, finish the manuscript and cover, price printing and shipping, then build a page with clear format tiers and a prelaunch list of readers. The goal should cover print, postage, fees and a reserve, because Kickstarter is all or nothing.",

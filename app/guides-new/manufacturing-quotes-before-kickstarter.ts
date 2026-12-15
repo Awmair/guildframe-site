@@ -5,7 +5,7 @@ export const guide: LaunchGuide = {
   updated: "2026-11-26",
   slug: "manufacturing-quotes-before-kickstarter",
   title: "Manufacturing Quotes Before Kickstarter: MOQ, Samples and Landed Cost",
-  seoTitle: "Manufacturing Quotes Before Kickstarter: A Guide",
+  seoTitle: "Manufacturing Quotes Before Kickstarter",
   description: "Get a manufacturing quote before Kickstarter: what to send a factory, quotes at several quantities, MOQ, samples, landed cost and how it sets your goal.",
   tag: "Products",
   answer: "Get a manufacturing quote before Kickstarter at three or more quantities, with tooling, samples and packaging on separate lines and a clear note of where the price ends. Then add freight, duty, fulfillment and fees to reach landed cost, and set a funding goal that covers the minimum order even if fewer backers pledge.",

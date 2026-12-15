@@ -6,7 +6,7 @@ export const launchServices: CampaignPage[] = [
     slug: "kickstarter-launch-services", title: "Kickstarter Launch Services for New Creators",
     description: "Plan your first Kickstarter with Umair. Get a launch strategy, campaign page and video from $2,500. Prelaunch marketing, ads and live support cost extra.",
     headline: "Kickstarter launch services", accent: "for first-time creators.", image: "launch-studio",
-    lead: "Planning your first Kickstarter? Bring a working prototype, playable game, sample chapter or creative brief. Umair and his team plan your launch, design your page and edit your video. Packages start at $2,500. Prelaunch, ads and live support are priced separately.",
+    lead: "Planning your first Kickstarter? Guildframe is a done for you launch service with two packages: Creator Launch at $2,500 and Founder Launch at $3,500. Bring a working prototype, playable game, sample chapter or creative brief, and Umair and his team plan your launch, design your page and edit your video. Prelaunch, ads and live support are priced separately.",
     price: "Creator Launch is $2,500 and covers the launch strategy, the campaign page and the campaign video. Founder Launch is $3,500 and adds branding and a professional website. Prelaunch, paid advertising and live campaign management are quoted on top of either package. Ad spend, software and platform fees are separate.",
     alt: "Concept board game, party cards, botanical trading cards, RPG books and miniatures on a petrol tabletop",
     introTitle: "Get the launch work in one place.",
