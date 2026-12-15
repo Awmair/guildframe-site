@@ -89,15 +89,15 @@ export const layer: GuideLayer = {
         id: "which-guide",
         title: "Which pledge manager guide to read",
         paragraphs: [
-          "This page compares four pledge managers on published fees and 2026 features, so you can shortlist one. Two other guides answer different questions.",
-          "If you are still deciding which system does which job after funding, read [BackerKit vs Shopify vs Gamefound](/guides/backerkit-vs-shopify-vs-gamefound). If you have a shortlist and want to test it with your own orders, use the [pledge manager checklist](/guides/board-game-pledge-manager-checklist).",
+          "This page compares four pledge managers on published fees and 2026 features, then shows how to test your shortlist. One other guide answers a different question.",
+          "If you are still deciding which system does which job after funding, read [BackerKit vs Shopify vs Gamefound](/guides/backerkit-vs-shopify-vs-gamefound). If you have a shortlist, jump to the [test order checklist](#test-orders).",
         ],
         table: {
           headers: ["Your question", "Read", "What you get"],
           rows: [
             ["Which pledge manager costs what, and what does each do?", "This guide", "Fees and features for Kickstarter, BackerKit, Gamefound and PledgeBox"],
             ["Do I need a pledge manager, a store or both?", "BackerKit vs Shopify vs Gamefound", "The job each platform does after funding"],
-            ["How do I test the tools on my shortlist?", "Pledge manager checklist", "Test orders and exports to run before you sign"],
+            ["How do I test the tools on my shortlist?", "The test order checklist on this page", "Test orders and exports to run before you sign"],
           ],
         },
       },

@@ -12,12 +12,12 @@ import { GuideVisual } from "../../components/GuideVisual";
 export const metadata = pageMetadata({
   title: "BackerKit vs Shopify vs Gamefound After Funding",
   description:
-    "BackerKit vs Shopify vs Gamefound in 2026, plus the Kickstarter Pledge Manager: what BackerKit does, what each handles after funding and how to choose.",
+    "Use a pledge manager (Kickstarter's own, BackerKit or Gamefound) for backer orders and Shopify for your permanent store. See who owns what after funding.",
   path: "/guides/backerkit-vs-shopify-vs-gamefound",
   kind: "article",
   publishedTime: "2026-07-16",
   modifiedTime: contentDates.backerkitVsShopifyVsGamefound,
-  keywords: ["BackerKit vs Shopify vs Gamefound", "BackerKit", "Kickstarter Pledge Manager vs BackerKit", "pledge manager vs Shopify", "tabletop crowdfunding platforms"],
+  keywords: ["BackerKit vs Shopify vs Gamefound", "BackerKit", "tabletop crowdfunding platform roles", "pledge manager ecommerce workflow", "Kickstarter Pledge Manager vs BackerKit", "pledge manager vs Shopify", "tabletop crowdfunding platforms"],
 });
 
 const faqs = [
@@ -47,6 +47,16 @@ const faqs = [
       "Not generally. BackerKit is closely associated with crowdfunding and post campaign workflows such as surveys, add ons and order management. Shopify is designed as a permanent ecommerce store. Some creators connect the systems rather than choosing only one.",
   },
   {
+    question: "Can a creator use BackerKit and Shopify together?",
+    answer:
+      "Yes. BackerKit can manage campaign and pledge workflows while Shopify runs the permanent public store. Decide which system owns backer fulfillment data and which owns new retail orders before you connect them.",
+  },
+  {
+    question: "Can Gamefound and Shopify be used together?",
+    answer:
+      "Yes. Gamefound can handle crowdfunding and pledge management while Shopify runs ongoing direct sales. Keep product names, availability and customer messaging consistent across both.",
+  },
+  {
     question: "Is Gamefound a pledge manager or a crowdfunding platform?",
     answer:
       "Gamefound supports crowdfunding and post campaign pledge management workflows. The exact features and terms can change, so review the current official platform documentation for your project and region.",
@@ -68,19 +78,18 @@ export default function BackerkitShopifyGamefoundGuide() {
     <SeoArticlePage
       slug="backerkit-vs-shopify-vs-gamefound"
       category="Platform comparison"
-      title="BackerKit vs Shopify vs Gamefound in 2026: What Each Does After Crowdfunding"
+      title="BackerKit vs Shopify vs Gamefound: What Each Does After Crowdfunding"
       description="Compare BackerKit, Shopify, Gamefound and Kickstarter's own Pledge Manager for funding, backer orders and ongoing retail sales."
-      answer="BackerKit is a crowdfunding platform and pledge manager, Gamefound combines tabletop crowdfunding with its own pledge manager, and Shopify runs your permanent store. Kickstarter has also offered its own Pledge Manager to all creators since May 2025, so in 2026 a Kickstarter project should check that native tool before adding BackerKit, then use Shopify for retail."
+      answer="Use a pledge manager for backer surveys, add ons and shipping, and Shopify for the store that keeps selling after delivery. They do different jobs, so most tabletop creators end up with one of each. BackerKit is a crowdfunding platform and pledge manager, Gamefound combines tabletop crowdfunding with its own pledge manager, and Kickstarter has offered its own Pledge Manager to all creators since May 2025, so a Kickstarter project should check that native tool before adding BackerKit."
       published="2026-07-16"
       updated={contentDates.backerkitVsShopifyVsGamefound}
       readTime="9 minute read"
       faqs={faqs}
       related={[
         { href: "/guides/pledge-managers-compared", label: "Pledge managers compared, with published fees" },
-        { href: "/guides/board-game-pledge-manager-checklist", label: "Pledge manager checklist for board games" },
         { href: "/guides/kickstarter-vs-gamefound", label: "Kickstarter vs Gamefound" },
         { href: "/guides/what-happens-after-indiegogo-is-funded", label: "What happens after Indiegogo funding" },
-        { href: "/resources/backerkit-vs-shopify-vs-gamefound-comparison", label: "Platform role matrix" },
+        { href: "/resources/kickstarter-to-shopify-migration-checklist", label: "Kickstarter to Shopify migration checklist" },
       ]}
       sources={[
         {
@@ -132,6 +141,7 @@ export default function BackerkitShopifyGamefoundGuide() {
         { id: "shopify", label: "Where Shopify fits" },
         { id: "gamefound", label: "Where Gamefound fits" },
         { id: "stack", label: "Choose the right stack" },
+        { id: "stacks", label: "Common stacks and owners" },
         { id: "handoff", label: "Plan the handoff" },
         { id: "help", label: "Get help choosing" },
         { id: "faq", label: "Quick answers" },
@@ -233,8 +243,8 @@ export default function BackerkitShopifyGamefoundGuide() {
         That doesn&apos;t make BackerKit or Gamefound redundant. It means the first
         question for a Kickstarter project is whether the native tool covers your
         rewards, shipping and tax, and only then whether another system earns its
-        place. Our <Link href="/guides/board-game-pledge-manager-checklist">pledge manager checklist</Link> helps
-        you test that.
+        place. Our <Link href="/guides/pledge-managers-compared">pledge manager comparison</Link> includes
+        a checklist to test that.
       </p>
 
       <ArticleDefinition term="Post campaign platform stack">
@@ -254,6 +264,23 @@ export default function BackerkitShopifyGamefoundGuide() {
           ["BackerKit", "Crowdfunding and backer management", "Surveys, add ons, order data and campaign workflows"],
           ["Shopify", "Permanent ecommerce", "Public catalog, checkout, content and ongoing customer operations"],
           ["Gamefound", "Tabletop crowdfunding and pledge management", "Campaign continuation and backer pledge workflows"],
+        ]}
+      />
+      <p>
+        Broken down by task, the split looks like this. Shopify is not a pledge
+        manager: it has no native idea of a reward tier, a backer survey or a
+        campaign promise, so it takes over once those jobs are done.
+      </p>
+      <ArticleTable
+        caption="Which platform handles each job"
+        headers={["Job", "BackerKit", "Shopify", "Gamefound"]}
+        rows={[
+          ["Crowdfunding campaign", "Yes, through its crowdfunding offering", "No", "Yes"],
+          ["Pledge surveys and upgrades", "Core role", "Not a native pledge manager role", "Core role within supported campaign flows"],
+          ["Backer add ons", "Designed for campaign workflows", "Handled as retail products or apps", "Designed for campaign workflows"],
+          ["Permanent product catalog", "Secondary to campaign workflows", "Core role", "Secondary to crowdfunding workflows"],
+          ["Inventory for ongoing sales", "Not its primary long term job", "Core role", "Not its primary long term job"],
+          ["Repeat customer commerce", "Possible, but not the primary storefront model", "Core role", "Possible within platform context"],
         ]}
       />
       <ArticleCallout>
@@ -345,14 +372,40 @@ export default function BackerkitShopifyGamefoundGuide() {
         ]}
       />
       <p>
-        Once the platform roles are clear, record the ownership boundaries in the <Link href="/resources/backerkit-vs-shopify-vs-gamefound-comparison">tabletop crowdfunding platform role matrix</Link>.
-      </p>
-      <p>
         More platforms create more data boundaries, customer support paths and
         chances for inconsistent inventory. Add a system only when it solves a
         specific operational need. Write down which platform owns each order type,
         customer message and fulfillment status.
       </p>
+
+      <h2 id="stacks">Which stack fits your situation, and who owns each order?</h2>
+      <p>
+        Most creators run two systems at once for a while. The rule that keeps
+        them apart is simple to say and easy to forget: one system owns backer
+        records, another owns new retail orders, and nothing sits in both.
+      </p>
+      <ArticleTable
+        caption="Common platform stacks and ownership rules"
+        headers={["Creator situation", "Practical stack", "Ownership rule"]}
+        rows={[
+          ["Kickstarter campaign using Kickstarter's Pledge Manager", "Kickstarter plus Shopify through Kickstarter's app", "The Pledge Manager owns backer choices; finalized orders sync to Shopify for fulfillment and tracking syncs back"],
+          ["BackerKit campaign with ongoing retail", "BackerKit plus Shopify", "BackerKit owns campaign and backer workflows; Shopify owns new retail orders"],
+          ["Gamefound campaign with permanent brand store", "Gamefound plus Shopify", "Gamefound owns campaign pledges; Shopify owns the long term catalog"],
+          ["Campaign fulfilled and no pledge manager needed", "Shopify", "Shopify becomes the single commerce source of truth"],
+          ["New campaign while an older catalog keeps selling", "Campaign platform plus Shopify", "Separate current backer promises from existing retail inventory"],
+        ]}
+      />
+      <p>
+        Before data starts moving, answer these in writing:
+      </p>
+      <ul className="article-checklist">
+        <li>Are you funding a project, managing existing backers or selling ongoing inventory?</li>
+        <li>Which system owns backer surveys, upgrades, addresses and fulfillment status?</li>
+        <li>Which system owns new products, retail orders, inventory and repeat customers?</li>
+        <li>How will product names, SKUs, prices and availability stay consistent?</li>
+        <li>What changes when a campaign ends or fulfillment completes?</li>
+        <li>Which support channel handles backers and which handles retail customers?</li>
+      </ul>
 
       <h2 id="handoff">Plan the handoff between campaign and store</h2>
       <p>
@@ -369,7 +422,7 @@ export default function BackerkitShopifyGamefoundGuide() {
       <ArticleCallout>
         Choose which system will handle each stage. Then check how orders, addresses and fulfillment information move between them.
       </ArticleCallout>
-<h2 id="native-platform-stages">Check the native options and the project stage</h2><p>If you are still deciding what happens next, <Link href="/guides/what-happens-after-kickstarter-is-funded">what happens after a Kickstarter is funded</Link> lays out the sequence, and the <Link href="/guides/kickstarter-late-pledges-vs-shopify">late pledges vs Shopify guide</Link> covers selling to people who missed the campaign.</p><p>An eligible Kickstarter project may also use Kickstarter&apos;s own Pledge Manager. Compare that route before choosing an external system. Gamefound distinguishes Late Pledge from Pledge Manager: Late Pledge does not collect shipping details or shipping fees, while Pledge Manager handles that stage and can allow new buyers.</p><p>Test the route your project will actually use. The <Link href="/guides/board-game-pledge-manager-checklist">requirements checklist</Link> covers rewards, shipping, payments and exports. Sources: <a href="https://help.kickstarter.com/en-us/articles/16236383-how-do-i-use-kickstarter-s-pledge-manager">Kickstarter Pledge Manager</a> and <a href="https://help.gamefound.com/article/285-getting-started-with-crowdfunding">Gamefound project stages</a>.</p>
+<h2 id="native-platform-stages">Check the native options and the project stage</h2><p>If you are still deciding what happens next, <Link href="/guides/what-happens-after-kickstarter-is-funded">what happens after a Kickstarter is funded</Link> lays out the sequence, and the <Link href="/guides/kickstarter-late-pledges-vs-shopify">late pledges vs Shopify guide</Link> covers selling to people who missed the campaign.</p><p>An eligible Kickstarter project may also use Kickstarter&apos;s own Pledge Manager. Compare that route before choosing an external system. Gamefound distinguishes Late Pledge from Pledge Manager: Late Pledge does not collect shipping details or shipping fees, while Pledge Manager handles that stage and can allow new buyers.</p><p>Test the route your project will actually use. The checklist in our <Link href="/guides/pledge-managers-compared">pledge manager comparison</Link> covers rewards, shipping, payments and exports. Sources: <a href="https://help.kickstarter.com/en-us/articles/16236383-how-do-i-use-kickstarter-s-pledge-manager">Kickstarter Pledge Manager</a> and <a href="https://help.gamefound.com/article/285-getting-started-with-crowdfunding">Gamefound project stages</a>.</p>
       <h2 id="help">Get help choosing your platform stack</h2>
       <p>
         We set up pledge managers, campaign pages and store handoffs for tabletop
