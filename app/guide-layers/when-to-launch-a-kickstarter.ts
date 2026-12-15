@@ -77,6 +77,7 @@ export const layer: GuideLayer = {
       paragraphs: [
         "Once the signals look close, a backward plan turns a hoped for date into a real one. Take the timeline above, put your launch day at the end and write a real date next to each step.",
         "If any step lands in the past, the date is too early, and it's cheaper to move it now than to launch thin. If every step fits with a week to spare, you have a date you can keep.",
+        "For a general version you can adapt to any project, our [Kickstarter campaign timeline](/guides/kickstarter-campaign-timeline) lays out 12 weeks of preparation week by week, with review in week 6.",
         "The full schedule for the weeks around launch lives in our [board game Kickstarter marketing plan](/guides/board-game-kickstarter-marketing-plan). The day itself has its own [launch day checklist](/guides/board-game-kickstarter-launch-day-checklist).",
       ],
       takeaway: "Write a real date next to every prep step. If one lands in the past, move the launch now rather than launching thin.",

@@ -322,7 +322,7 @@ export const marketingGuides: LaunchGuide[] = [
     "seoTitle": "Kickstarter Prelaunch Email List: Board Games",
     "description": "Plan a tabletop Kickstarter email signup page, welcome email and prelaunch sequence. Test delivery and explain how your list differs from platform followers.",
     "tag": "Email & prelaunch",
-    "answer": "Build a Kickstarter prelaunch email list with a signup page that explains the game and says exactly what subscribers will receive, then test the form, welcome email and unsubscribe link before you promote it. Kickstarter followers only get platform notifications, so your own list needs its own consent and software, and you should count the two audiences separately.",
+    "answer": "Build a Kickstarter prelaunch email list from one signup page that explains the game and says exactly what subscribers will receive, a welcome email that delivers it, and a short sequence that ends with the launch email. Test the form, welcome email and unsubscribe link before you promote it. Kickstarter followers only get platform notifications, so your own list needs its own consent and software, and you should count the two audiences separately.",
     "servicePath": "/kickstarter-prelaunch-marketing",
     "serviceLabel": "Kickstarter prelaunch marketing for board games",
     "sources": [

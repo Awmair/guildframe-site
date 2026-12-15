@@ -4,7 +4,7 @@ export const layer: GuideLayer = {
   updated: "2026-11-26",
   sections: {
     "what-it-means": {
-      takeaway: "Marketing a Kickstarter means helping the right players notice your game and follow it before launch. Most of the work happens before the campaign goes live.",
+      takeaway: "Marketing a Kickstarter means helping the right people notice your project and follow it before launch. Most of the work happens before the campaign goes live.",
     },
     "who-its-for": {
       takeaway: "Describe your player in one sentence and name three games they own. That sentence picks your communities, reviewers and conventions for you.",

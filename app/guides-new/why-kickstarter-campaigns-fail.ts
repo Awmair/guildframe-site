@@ -1,14 +1,15 @@
 import type { LaunchGuide } from "../launch-guides";
+import { contentDates } from "../content-dates";
 
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: "2026-11-25",
+  updated: contentDates.seoFixDecember,
   slug: "why-kickstarter-campaigns-fail",
   title: "What Makes a Kickstarter Fail, and How to Avoid It",
   seoTitle: "Why Kickstarter Campaigns Fail: How to Avoid It",
   description: "Why board game Kickstarters fail and how to avoid it. The common reasons first time creators miss their goal, and what to do if a campaign is slow.",
   tag: "Launch risks",
-  answer: "Most tabletop Kickstarters fund. Kickstarter reported an 80% success rate for tabletop projects in 2024. The ones that miss usually launched with nobody waiting, a page that didn't explain the game, or a price and goal the numbers didn't support, and each of those shows before launch day.",
+  answer: "Kickstarter campaigns usually fail because nobody was waiting on launch day, the page didn't explain the project, or the price and goal didn't add up. Each of those shows before launch day, and most tabletop projects still fund: Kickstarter reported an 80% success rate for tabletop in 2024.",
   relatedSlugs: ["kickstarter-followers-before-launch", "board-game-kickstarter-funding-goal", "kickstarter-live-campaign-updates"],
   servicePath: "/kickstarter-launch-services",
   serviceLabel: "Kickstarter launch services for tabletop games",

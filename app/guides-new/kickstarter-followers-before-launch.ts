@@ -1,14 +1,15 @@
 import type { LaunchGuide } from "../launch-guides";
+import { contentDates } from "../content-dates";
 
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: "2026-11-25",
+  updated: contentDates.seoFixDecember,
   slug: "kickstarter-followers-before-launch",
   title: "How Many Kickstarter Followers Do You Need Before Launch?",
-  seoTitle: "Kickstarter Followers Before Launch: How Many?",
-  description: "How many Kickstarter followers you need before launch, using published conversion figures, three scenarios and a worked funding goal example.",
+  seoTitle: "How Many Kickstarter Followers Do You Need?",
+  description: "Plan on 3 to 10 Kickstarter followers for every backer you need. Example: a $15,000 goal at a $50 pledge needs about 940 to 3,000 followers.",
   tag: "Prelaunch",
-  answer: "You need enough prelaunch followers that a cautious share of them covers your funding goal, so the right number depends on your goal and average pledge. Kickstarter reports that 32% of prelaunch followers pledge on average and BackerKit found 20 to 25%, so we plan on a lower rate and treat anything above it as a bonus.",
+  answer: "Plan on about 3 to 10 prelaunch followers for every backer you need: divide your funding goal by your average pledge, then divide by a conversion rate between 10% and 32%. In our worked example, a $15,000 goal at a $50 average pledge needs 300 backers, so about 940 to 3,000 followers. Kickstarter reports that 32% of prelaunch followers pledge on average and BackerKit found 20 to 25%, so we plan on the lower case and treat anything above it as a bonus.",
   servicePath: "/kickstarter-prelaunch-marketing",
   serviceLabel: "Kickstarter prelaunch marketing",
   relatedSlugs: ["kickstarter-prelaunch-email-list", "kickstarter-prelaunch-page-guide", "board-game-kickstarter-funding-goal"],

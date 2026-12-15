@@ -20,7 +20,7 @@ export const newLaunchGuides: LaunchGuide[] = [
     "updated": "2026-11-25",
     "servicePath": "/kickstarter-prelaunch-marketing",
     "serviceLabel": "Kickstarter prelaunch marketing for tabletop games",
-    "answer": "A Kickstarter prelaunch page is the public page where people tap Notify me on launch and get an email when your campaign goes live. Its title, subtitle and image have to explain the game on their own, because the Kickstarter app leaves out the longer prelaunch description.",
+    "answer": "A Kickstarter prelaunch page is the public page where people tap Notify me on launch and get an email when your campaign goes live, and Kickstarter suggests sharing it at least a week before launch (we plan 6 to 12 weeks). Its title, subtitle and image have to explain the game on their own, because the Kickstarter app leaves out the longer prelaunch description.",
     "relatedSlugs": [
       "kickstarter-followers-before-launch",
       "kickstarter-prelaunch-page-vs-landing-page",
@@ -141,7 +141,8 @@ export const newLaunchGuides: LaunchGuide[] = [
         "title": "Keep followers informed, then send them to launch",
         "paragraphs": [
           "Followers are an audience you reach only through the platform. Kickstarter doesn't let you message them directly, but a prelaunch update notifies current followers and stays visible on the page. Use updates for real news, such as the confirmed date, a playable preview or what comes in the box.",
-          "If the schedule moves, update the public message, because an honest date beats a countdown you can't meet. Our prelaunch marketing service covers this whole stretch for tabletop games: the prelaunch page, your own landing page, the email route and the updates in between."
+          "If the schedule moves, update the public message, because an honest date beats a countdown you can't meet. Our prelaunch marketing service covers this whole stretch for tabletop games: the prelaunch page, your own landing page, the email route and the updates in between.",
+          "Followers live on the platform, so pair the prelaunch page with a route you control. Which link to send each visitor to, the Kickstarter page or your own landing page, is covered in our guide to the [Kickstarter prelaunch page vs a landing page](/guides/kickstarter-prelaunch-page-vs-landing-page)."
         ],
         "source": 0
       }
@@ -616,13 +617,13 @@ export const newLaunchGuides: LaunchGuide[] = [
   guide({
     "slug": "kickstarter-prototype-risks-disclosure",
     "title": "Kickstarter Risks and Challenges: Show What Is Ready",
-    "seoTitle": "Kickstarter Risks and Challenges Section Guide",
-    "description": "Write the Kickstarter risks and challenges section for a tabletop game, label prototypes and renders honestly and check the rules for your category.",
+    "seoTitle": "Kickstarter Risks and Challenges: What to Write",
+    "description": "The Kickstarter risks and challenges section names what could delay delivery and your plan for each. What to include, plus how to label prototypes.",
     "tag": "Prototypes & risks",
     "updated": "2026-11-25",
     "servicePath": "/campaign-design",
     "serviceLabel": "Kickstarter campaign design for tabletop games",
-    "answer": "The Kickstarter risks and challenges section should name the real obstacles between today and delivery, such as factory samples, final editing or freight, and say what you will do about each one. Pair it with honest image labels, so a backer can tell a prototype or render from a production sample.",
+    "answer": "In the Kickstarter risks and challenges section, name the real obstacles between today and delivery, such as factory samples, final editing or freight, and say what you will do about each one. Pair it with honest image labels, so a backer can tell a prototype or render from a production sample.",
     "relatedSlugs": [
       "kickstarter-shipping-delivery-page",
       "miniatures-stl-kickstarter-launch-guide",
@@ -814,11 +815,11 @@ export const newLaunchGuides: LaunchGuide[] = [
   }),
   guide({
     "slug": "kickstarter-review-launch-timeline",
-    "title": "Kickstarter Review Time and Your Launch Timeline",
+    "title": "How Long Does Kickstarter Take to Approve a Project?",
     "seoTitle": "How Long Does Kickstarter Take to Approve?",
     "description": "Kickstarter review takes up to 3 business days, plus 3 more if changes are requested. Plan review, revisions and the manual launch with a buffer.",
     "tag": "Review & launch",
-    "answer": "Kickstarter says project review can take up to 3 business days once your project is queued, and if its team requests changes it can take another 3 business days or longer. Approval doesn't publish the campaign, because launching is a manual step, so we submit at least 2 weeks before the launch date you announce.",
+    "answer": "Kickstarter takes up to 3 business days to approve a project once it is queued for review, and another 3 business days or longer if its team requests changes. Approval doesn't publish the campaign, because launching is a manual step, so we submit at least 2 weeks before the launch date you announce.",
     "relatedSlugs": [
       "kickstarter-prelaunch-page-guide",
       "board-game-kickstarter-page-checklist",

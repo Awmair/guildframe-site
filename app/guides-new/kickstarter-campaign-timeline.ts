@@ -1,14 +1,15 @@
 import type { LaunchGuide } from "../launch-guides";
+import { contentDates } from "../content-dates";
 
 export const guide: LaunchGuide = {
   published: "2026-11-26",
-  updated: "2026-11-26",
+  updated: contentDates.seoFixDecember,
   slug: "kickstarter-campaign-timeline",
   title: "Kickstarter Campaign Timeline: A 12 Week Plan From Brief to Launch and Delivery",
-  seoTitle: "Kickstarter Campaign Timeline: 12 Week Plan to Launch",
-  description: "A Kickstarter campaign timeline, week by week: 12 weeks from brief to launch, 30 days live, then payout and about a year to deliver physical rewards.",
+  seoTitle: "Kickstarter Campaign Timeline: 12 Weeks to Launch",
+  description: "Start about 12 weeks before launch day. A Kickstarter campaign timeline, week by week, from brief to launch, then 30 days live and a year of delivery.",
   tag: "Start here",
-  answer: "A realistic Kickstarter campaign timeline is about 12 weeks from brief to launch once you have a working prototype and production quotes, then around 30 days live, 14 days of pledge collection and about a year to deliver physical rewards. We send the project to review in week 6, so approval and the Kickstarter prelaunch page land well before launch day.",
+  answer: "Start about 12 weeks before launch day, once you have a working prototype and production quotes, and send the project to review in week 6 so approval and the Kickstarter prelaunch page land well before launch. After that comes around 30 days live, 14 days of pledge collection and about a year to deliver physical rewards.",
   relatedSlugs: ["how-to-launch-a-kickstarter-campaign", "kickstarter-review-launch-timeline", "when-to-launch-a-kickstarter", "kickstarter-followers-before-launch", "kickstarter-campaign-cost"],
   servicePath: "/kickstarter-launch-services",
   serviceLabel: "Kickstarter launch services",
