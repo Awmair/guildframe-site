@@ -82,3 +82,13 @@ Full plan: docs/seo-pass-2026-11-25/ (BRIEF, beginner-plan, manifests). Existing
 | /guides/terrain-and-dice-kickstarter-launch-guide | Terrain, dice and accessory launches |
 | /guides/tcg-kickstarter-launch-guide | TCG print runs, boosters and scalpers |
 | /kickstarter-product-campaign-design | Campaigns outside tabletop (one separate service page, option B) |
+
+## Creator decisions, December 16, 2026
+
+The ten groups in `app/guide-topics.ts` each start with a pillar. Every guide has one primary topic. Contextual links can connect other topics.
+
+| Canonical guide | Search intent | Related page with a separate job |
+|---|---|---|
+| /guides/kickstarter-alternatives | Where to launch instead, including store preorders | /guides/kickstarter-vs-gamefound compares two specific platforms |
+| /guides/when-does-kickstarter-charge | When a backer pays, payment plans and failed charges | /guides/what-happens-after-kickstarter-is-funded covers creator payouts and delivery |
+| /guides/kickstarter-backer-survey | Which questions to ask and how to export reward choices | /guides/pledge-managers-compared covers tool selection |

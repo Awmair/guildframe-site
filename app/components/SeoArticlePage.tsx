@@ -9,7 +9,7 @@ import { absoluteUrl, siteConfig } from "../site-config";
 import { authorId } from "../seo-entities";
 import { formatContentDate } from "../content-dates";
 import { Icon, Roll } from "./chrome/Icon";
-import { generalGuideSlugs } from "../launch-guides-general";
+import { topicForGuide } from "../guide-topics";
 
 export type ArticleFaq = { question: string; answer: string };
 export type ArticleSource = {
@@ -59,6 +59,10 @@ export function SeoArticlePage({
   children: ReactNode;
 }) {
   const canonicalPath = path ?? `/guides/${slug}`;
+  const topic = topicForGuide(slug);
+  const isPillar = topic?.guides[0][0] === slug;
+  const topicLinks = new Set(topic?.guides.map(([id]) => `/guides/${id}`));
+  const relatedLinks = related?.filter(item => !isPillar || !topicLinks.has(item.href));
   const articleToc = collectionHref === "/guides" && guideWorkbooks[slug] ? [...toc.filter(item=>item.id!=="faq"),{id:"put-it-to-work",label:"Put it to work"},...toc.filter(item=>item.id==="faq")] : toc;
   const isStoreGuide = /shopify|board-game-website-cost|kickstarter-is-funded|selling-miniatures-internationally-vat-ioss|product-page-checklist/.test(slug);
   const servicePath = isStoreGuide ? "/done-for-you-shopify-store" : siteConfig.purchasePath;
@@ -78,6 +82,7 @@ export function SeoArticlePage({
               description,
               isPartOf: { "@id": absoluteUrl("/#website") },
               breadcrumb: { "@id": absoluteUrl(`${canonicalPath}#breadcrumb`) },
+              mainEntity: { "@id": absoluteUrl(`${canonicalPath}#article`) },
               primaryImageOfPage: {
                 "@type": "ImageObject",
                 url: absoluteUrl(siteConfig.socialImage),
@@ -98,6 +103,7 @@ export function SeoArticlePage({
               },
               image: absoluteUrl(siteConfig.socialImage),
               articleSection: category,
+              isPartOf: { "@id": absoluteUrl(collectionHref) },
               inLanguage: "en",
               isAccessibleForFree: true,
               author: { "@id": authorId() },
@@ -109,7 +115,7 @@ export function SeoArticlePage({
                 publisher: { "@type": "Organization", name: source.publisher },
               })),
               about: [
-                generalGuideSlugs.has(slug) ? "Crowdfunding campaigns" : "Tabletop games",
+                topic?.subject ?? "Tabletop games",
                 category,
               ],
             },
@@ -246,9 +252,9 @@ export function SeoArticlePage({
               <div className="gd-end">
                 <ArticleNextStep slug={slug} />
                 {collectionHref === "/guides" && <GuideReadingPath slug={slug} />}
-                {related && related.length > 0 && <nav className="gf-service-related gd-related" aria-label="Related launch guides">
+                {relatedLinks && relatedLinks.length > 0 && <nav className="gf-service-related gd-related" aria-label="Related launch guides">
                   <h2>Related guides</h2>
-                  <div>{related.map((item) => <Link key={item.href} href={item.href} data-title={item.label}><strong>{item.label}</strong><Icon name="arrow" size={18} /></Link>)}</div>
+                  <div>{relatedLinks.map((item) => <Link key={item.href} href={item.href} data-title={item.label}><strong>{item.label}</strong><Icon name="arrow" size={18} /></Link>)}</div>
                 </nav>}
               </div>
             </article>

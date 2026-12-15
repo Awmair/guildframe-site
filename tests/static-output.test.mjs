@@ -7,6 +7,9 @@ const siteOrigin = (process.env.STATIC_SITE_ORIGIN || "http://localhost:3000").r
 const originPattern = siteOrigin.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 const pages = [
+  ["/guides/kickstarter-alternatives", "4 Kickstarter Alternatives for Creators | Guildframe", "Kickstarter Alternatives"],
+  ["/guides/kickstarter-backer-survey", "Kickstarter Backer Survey Guide and Worksheet | Guildframe", "How to Plan and Send a Kickstarter Backer Survey"],
+  ["/guides/when-does-kickstarter-charge", "When Does Kickstarter Charge Backers? | Guildframe", "When Does Kickstarter Charge Backers"],
   ["/guides/how-to-launch-a-board-game-on-kickstarter", "How to Launch a Board Game on Kickstarter | Guildframe", "How to Launch a Board Game on Kickstarter, From Prototype to Delivery"],
   ["/campaign-creative", "Kickstarter Campaign Graphics and Creative | Guildframe", "Kickstarter campaign creative"],
   ["/resources/tabletop-campaign-page-study", "Tabletop Campaign Page Study: 25 Examples | Guildframe", "25"],
@@ -744,6 +747,19 @@ for (const path of [
   "/guides/tcg-kickstarter-launch-guide",
   "/guides/ttrpg-kickstarter-launch-guide",
 ]) datedPages.set(path, "2026-12-15");
+
+for (const path of [
+  "/guides/kickstarter-alternatives",
+  "/guides/kickstarter-backer-survey",
+  "/guides/when-does-kickstarter-charge",
+  "/guides/how-to-launch-a-kickstarter-campaign",
+  "/guides/kickstarter-fees",
+  "/guides/pledge-managers-compared",
+  "/guides/kickstarter-vs-gamefound",
+  "/guides/kickstarter-vs-indiegogo",
+  "/guides/what-happens-after-kickstarter-is-funded",
+  "/post-campaign-support", "/kickstarter-launch-services",
+]) datedPages.set(path, "2026-12-16");
 
 test("keeps visible review dates, schema dates and sitemap dates identical", async (t) => {
   const sitemap = await readFile(new URL("sitemap.xml", outputRoot), "utf8");

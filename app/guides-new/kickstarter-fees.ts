@@ -3,7 +3,7 @@ import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: contentDates.seoFixDecember,
+  updated: contentDates.topicGuides,
   slug: "kickstarter-fees",
   title: "Kickstarter Fees: What Kickstarter Charges and What You Keep",
   seoTitle: "Kickstarter Fees: What It Charges, With Calculator",
@@ -77,8 +77,8 @@ export const guide: LaunchGuide = {
       id: "when-charged",
       title: "When does Kickstarter charge backers, and when are you paid?",
       paragraphs: [
-        "Backers' cards are charged when a funded campaign reaches its deadline, not when they pledge. A campaign that misses its goal never charges anyone.",
-        "Kickstarter then spends 14 calendar days collecting pledges, including retrying cards that fail, and starts the payout after that window. Kickstarter says the money can take another 3 to 14 business days to reach your bank, depending on the bank. The fees are taken out before the payout, so the amount that lands is already net of them. Our guide to [what happens after a Kickstarter is funded](/guides/what-happens-after-kickstarter-is-funded) covers the weeks that follow.",
+        "Standard pledges are charged at the deadline if the campaign funds. Late pledges and payment plans follow different schedules. Check [when Kickstarter charges backers](/guides/when-does-kickstarter-charge) before you estimate how much cash will arrive in the first payout.",
+        "Kickstarter then spends 14 calendar days collecting pledges, including a seven day window for backers to fix failed standard payments, and starts the payout after that window. Kickstarter says the money can take another 3 to 14 business days to reach your bank, depending on the bank. The fees are taken out before the payout, so the amount that lands is already net of them. Our guide to [what happens after a Kickstarter is funded](/guides/what-happens-after-kickstarter-is-funded) covers the weeks that follow.",
       ],
       source: 6,
     },

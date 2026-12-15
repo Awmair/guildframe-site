@@ -3,7 +3,7 @@ import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: contentDates.seoFixDecember,
+  updated: contentDates.topicGuides,
   slug: "kickstarter-vs-gamefound",
   title: "Kickstarter vs Gamefound for Board Games",
   seoTitle: "Kickstarter vs Gamefound: Fees, Audience and Verdict",
@@ -62,7 +62,7 @@ export const guide: LaunchGuide = {
       id: "launch-examples",
       title: "Where would your players back the game?",
       paragraphs: [
-        "Ask your playtesters which platform they used for their last pledge. Give them four choices, Kickstarter, Gamefound, another site or no previous pledge. Count replies separately from people who did not respond.",
+        "Ask your playtesters which platform they used for their last pledge. Give them four choices, Kickstarter, Gamefound, another site or no previous pledge. Count replies separately from people who did not respond. If several name BackerKit or prefer a shop, use the [four platform alternatives](/guides/kickstarter-alternatives#worked-example) to compare the cost of the same pledges.",
         "Use the answers to challenge your first choice. A family game can have an audience of experienced hobby backers. An expansion can attract people who bought the base game in a shop and have never pledged online.",
       ],
       table: {

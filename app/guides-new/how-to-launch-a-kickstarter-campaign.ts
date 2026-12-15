@@ -3,7 +3,7 @@ import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-26",
-  updated: contentDates.seoFixDecember,
+  updated: contentDates.topicGuides,
   slug: "how-to-launch-a-kickstarter-campaign",
   title: "How to Plan and Launch a Kickstarter Campaign: The A to Z Guide for Any Project",
   seoTitle: "How to Plan and Launch a Kickstarter Campaign",
@@ -247,7 +247,7 @@ export const guide: LaunchGuide = {
       id: "platform",
       title: "Kickstarter, Indiegogo or Gamefound: choose the platform",
       paragraphs: [
-        "Most creators we talk to start on Kickstarter, and it is worth checking the alternatives once. The fees are now close, so the real difference is where your backers already browse.",
+        "Ask ten likely backers where they last supported a project. If they name several sites, compare [four alternatives to Kickstarter](/guides/kickstarter-alternatives) before you commit to a launch date.",
         "Gamefound acquired Indiegogo in July 2025, and Indiegogo moved to a new platform in October 2025. Its regular campaigns use fixed funding, with a 5% platform fee plus 3% and $0.20 per transaction for processing. The table and the decision flow below sum up a first launch.",
       ],
       visual: {
@@ -445,8 +445,8 @@ export const guide: LaunchGuide = {
       id: "after-funding",
       title: "After funding: payout, pledge manager and fulfillment",
       paragraphs: [
-        "Funding is the halfway point. Kickstarter spends 14 calendar days collecting pledges after the deadline, then starts the payout, and your bank can take another 3 to 14 business days.",
-        "Kickstarter's pledge manager has no upfront cost, though its usual fees apply to payments made inside it. Kickstarter's own blog puts fulfillment at about a year from the campaign end, and longer for complex products. Our guide to [what happens after a Kickstarter is funded](/guides/what-happens-after-kickstarter-is-funded) covers each step, and these come first:",
+        "Separate [when backers are charged](/guides/when-does-kickstarter-charge) from the day you can pay your factory. Kickstarter starts the standard payout 14 calendar days after the deadline. Your bank may need another 3 to 14 business days.",
+        "Kickstarter's pledge manager has no upfront cost, though its usual fees apply to payments made inside it. Kickstarter's own blog puts fulfillment at about a year from the campaign end, and longer for complex products. Draft your [backer survey](/guides/kickstarter-backer-survey) while reward details are fresh. Our guide to [what happens after a Kickstarter is funded](/guides/what-happens-after-kickstarter-is-funded) covers each step, and these come first:",
       ],
       list: [
         "Thank backers in an update within a day of the deadline",

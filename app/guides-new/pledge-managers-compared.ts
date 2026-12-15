@@ -3,7 +3,7 @@ import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: contentDates.seoFixDecember,
+  updated: contentDates.topicGuides,
   slug: "pledge-managers-compared",
   title: "Which Pledge Manager Should I Use? BackerKit and Alternatives",
   seoTitle: "Which Pledge Manager? BackerKit and Alternatives",
@@ -186,7 +186,7 @@ export const guide: LaunchGuide = {
       title: "Which orders does your pledge manager need to handle?",
       paragraphs: [
         "A campaign with one book and a PDF has different needs from a game with three languages, optional miniatures and regional warehouses. List the choices backers must make and the information your fulfillment partner needs, then ask which tool handles that work without manual fixes.",
-        "Separate must haves from preferences. A polished survey is nice, but a missing language code or a wrong paid status can stop a shipment. Ask your fulfillment partner to review a sample export before you choose.",
+        "Use the [backer survey worksheet](/guides/kickstarter-backer-survey#field-worksheet) to match each choice to a column in the warehouse file. A polished survey is nice, but a missing language code or a wrong paid status can stop a shipment. Ask your fulfillment partner to review a sample export before you choose.",
       ],
       table: {
         headers: ["Requirement", "Question to answer"],

@@ -15,43 +15,6 @@ import { contentDates } from "./content-dates";
 
 const date = contentDates.generalGuides;
 
-/** Where each general guide sits in the guide library filters. */
-export const generalGuideStages: Record<string, "start" | "products"> = {
-  // The old kickstarter-campaign-brief guide was merged into this one on 2 Dec 2026 and its URL redirects here
-  "what-to-send-kickstarter-campaign-designer": "start",
-  "kickstarter-funding-goal": "start",
-  "product-kickstarter-page": "products",
-  // 26 Nov multi-niche guides pass (files in app/guides-new)
-  "how-to-launch-a-kickstarter-campaign": "start",
-  "kickstarter-campaign-timeline": "start",
-  "kickstarter-campaign-cost": "start",
-  "kickstarter-vs-indiegogo": "start",
-  "relaunch-failed-kickstarter": "start",
-  "kickstarter-statistics-by-category": "start",
-  "crowdfunding-glossary": "start",
-  "creative-project-kickstarter-guide": "start",
-  "how-to-launch-a-product-on-kickstarter": "products",
-  "tech-gadget-kickstarter-launch-guide": "products",
-  "how-to-launch-a-book-on-kickstarter": "products",
-  "watch-fashion-accessories-kickstarter-guide": "products",
-  "kickstarter-for-existing-products": "products",
-  "kickstarter-reward-pricing-physical-products": "products",
-  "kickstarter-prototype-rules": "products",
-  "kickstarter-product-photography": "products",
-  "manufacturing-quotes-before-kickstarter": "products",
-  "kickstarter-shipping-physical-products": "products",
-  // 2 Dec 2026 buyer intent guides (files in app/guides-new)
-  "jellop-alternatives": "start",
-  "launchboom-alternatives": "start",
-  "kickstarter-campaign-examples": "start",
-  "how-to-choose-a-kickstarter-agency": "start",
-  "kickstarter-agency-vs-freelancer-vs-diy": "start",
-  // 2 Dec 2026 SEO pass; listed under After funding on /guides
-  "what-happens-after-indiegogo-is-funded": "products",
-};
-
-export const generalGuideSlugs = new Set(Object.keys(generalGuideStages));
-
 const kickstarterFees = { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees?country=US" };
 const hardwareRules = { label: "What are the rules for hardware and product design projects?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236428-what-are-the-rules-for-hardware-and-product-design-projects" };
 const pageInformation = { label: "What information should I share on my project page?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236738-what-information-should-i-share-on-my-project-page" };

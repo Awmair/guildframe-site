@@ -3,7 +3,7 @@ import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-26",
-  updated: contentDates.seoFixDecember,
+  updated: contentDates.topicGuides,
   slug: "kickstarter-vs-indiegogo",
   title: "Kickstarter vs Indiegogo: Fees, Rules and Which to Choose",
   seoTitle: "Kickstarter vs Indiegogo: Fees and Which to Choose",
@@ -192,7 +192,7 @@ export const guide: LaunchGuide = {
       title: "Which is better, Kickstarter or Indiegogo? A verdict by situation",
       paragraphs: [
         "There is no single winner, so we match the platform to the situation. For most first time product creators with a working prototype, Kickstarter is our default, and Indiegogo Express wins when stock is nearly ready.",
-        "Tabletop creators should also weigh [Kickstarter vs Gamefound](/guides/kickstarter-vs-gamefound). Start with the four questions, then find your situation in the table.",
+        "Tabletop creators should also weigh [Kickstarter vs Gamefound](/guides/kickstarter-vs-gamefound). For BackerKit or a direct store preorder, see [four alternatives to Kickstarter](/guides/kickstarter-alternatives).",
       ],
       table: {
         headers: ["Your situation", "Our pick", "Why"],

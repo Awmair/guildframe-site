@@ -84,6 +84,8 @@ This supplemental summary does not replace the HTML pages or sitemap.
 
 ## Launch guides
 
+- [Kickstarter alternatives](https://guildframe.com/guides/kickstarter-alternatives) | Compare Gamefound, BackerKit Crowdfunding, Indiegogo and store preorders for a new project.
+
 - [Kickstarter Funding Goal: Board Game Calculator](https://guildframe.com/guides/board-game-kickstarter-funding-goal) | Set a board game Kickstarter funding goal from factory minimums, fees, fulfillment and a reserve. Includes a calculator and a worked example.
 - [Kickstarter Pricing for Board Game Rewards](https://guildframe.com/guides/board-game-kickstarter-reward-pricing) | Kickstarter pricing for board games: build each reward price from its real costs, fees and margin. See where a $40 pledge goes and test core and deluxe tiers.
 - [Kickstarter Referral Tags and UTM Examples](https://guildframe.com/guides/kickstarter-referral-tags-tracking) | Create a Kickstarter referral link, tag your landing page with UTMs and download a CSV to compare traffic, collected pledges and dropped payments.
@@ -127,6 +129,9 @@ This supplemental summary does not replace the HTML pages or sitemap.
 - [TTRPG Kickstarter Launch Guide (2026)](https://guildframe.com/guides/ttrpg-kickstarter-launch-guide): Plan a TTRPG Kickstarter: the new RPG subcategory, Zine Quest or Zinetopia, PDF delivery through DriveThruRPG, audience channels and a launch timeline.
 
 ## After funding and Shopify
+
+- [When Kickstarter charges backers](https://guildframe.com/guides/when-does-kickstarter-charge) | Standard pledges, installments, declined cards and late pledges.
+- [Kickstarter backer survey](https://guildframe.com/guides/kickstarter-backer-survey) | Plan survey questions by reward and download the field worksheet.
 
 - [Shopify Store Planning After Your Campaign](https://guildframe.com/done-for-you-shopify-store)
 - [Shopify Theme and Store Setup for Board Games](https://guildframe.com/shopify-theme-for-board-games)

@@ -279,6 +279,8 @@ const launchExtras: Record<string, Pick<ServiceDelivery, "proofCopy" | "visualsI
       ], caption: "Creator Launch is $2,500 and covers the launch strategy, the campaign page and the campaign video. Founder Launch is $3,500 and adds branding and a professional website." },
     ],
     guides: { intro: "Start with an example close to your project. Work out what you need to raise, then decide which parts of the launch to hire out.", links: [
+      { slug: "how-to-launch-a-kickstarter-campaign", label: "Plan your first Kickstarter from start to delivery" },
+      { slug: "kickstarter-alternatives", label: "Compare four alternatives to Kickstarter" },
       { slug: "kickstarter-campaign-examples", label: "Compare Kickstarter campaign examples" },
       { slug: "kickstarter-fees", label: "Calculate Kickstarter fees" },
       { slug: "kickstarter-funding-goal", label: "Set your first funding goal" },
@@ -366,6 +368,8 @@ const launchExtras: Record<string, Pick<ServiceDelivery, "proofCopy" | "visualsI
       { slug: "kickstarter-stretch-goals-planning", label: "Plan stretch goals before the graphic" },
       { slug: "pledge-managers-compared", label: "Choose a pledge manager" },
       { slug: "what-happens-after-kickstarter-is-funded", label: "What happens after Kickstarter funding" },
+      { slug: "when-does-kickstarter-charge", label: "When Kickstarter charges backers" },
+      { slug: "kickstarter-backer-survey", label: "Plan your backer survey" },
     ] },
   },
   "gamefound-launch-services": {

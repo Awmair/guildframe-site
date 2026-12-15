@@ -1,3 +1,6 @@
+import { guide as platformAlternatives } from "./guides-new/kickstarter-alternatives";
+import { guide as backerSurvey } from "./guides-new/kickstarter-backer-survey";
+import { guide as backerPayments } from "./guides-new/when-does-kickstarter-charge";
 import type {GuideVisualData} from "./components/GuideVisual";
 import {jellopAlternatives} from "./guides-new/jellop-alternatives";
 import {launchboomAlternatives} from "./guides-new/launchboom-alternatives";
@@ -54,6 +57,9 @@ export type LaunchSection={artwork?:{image:string;alt:string};id:string;title:st
 export type LaunchGuide={published?:string;updated?:string;slug:string;title:string;seoTitle?:string;relatedSlugs:string[];servicePath:string;serviceLabel:string;description:string;tag:string;answer:string;sections:LaunchSection[];faqs:{question:string;answer:string}[];sources:{label:string;publisher:string;href:string}[]};
 export const launchGuideDate="2026-09-30";
 const originalLaunchGuides:LaunchGuide[]=[
+  platformAlternatives,
+  backerSurvey,
+  backerPayments,
   ...growthGuides,
   ...decisionGuides,
   ...marketingGuides,

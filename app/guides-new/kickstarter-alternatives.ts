@@ -1,0 +1,195 @@
+import { contentDates } from "../content-dates";
+import type { LaunchGuide } from "../launch-guides";
+
+export const guide: LaunchGuide = {
+  published: contentDates.topicGuides,
+  updated: contentDates.topicGuides,
+  slug: "kickstarter-alternatives",
+  title: "Kickstarter Alternatives: Where to Launch Instead, by Category",
+  seoTitle: "4 Kickstarter Alternatives for Creators",
+  description: "Compare Gamefound, BackerKit Crowdfunding, Indiegogo and a preorder on your own store by category, audience, fees and published limits.",
+  tag: "Platform planning",
+  servicePath: "/gamefound-launch-services",
+  serviceLabel: "Launch services for Gamefound and other crowdfunding platforms",
+  answer: "For a tabletop game, check Gamefound first. For a comic or a game that needs a pledge manager, compare BackerKit Crowdfunding. For a product close to shipping, look at Indiegogo Express. If customers already buy from your store and you can afford the production run, consider taking preorders there.",
+  relatedSlugs: ["kickstarter-vs-gamefound", "kickstarter-vs-indiegogo", "pledge-managers-compared", "kickstarter-fees", "how-to-launch-a-kickstarter-campaign", "kickstarter-followers-before-launch"],
+  sources: [
+    { label: "Kickstarter fees for US creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees?country=US" },
+    { label: "What is the maximum project duration?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236742-what-is-the-maximum-project-duration" },
+    { label: "Fees for projects funded on Gamefound", publisher: "Gamefound", href: "https://help.gamefound.com/article/284-fees-for-projects-funded-on-gamefound" },
+    { label: "Who can run a campaign on Gamefound?", publisher: "Gamefound", href: "https://help.gamefound.com/article/210-who-can-run-a-campaign" },
+    { label: "What happens if a project fails?", publisher: "Gamefound", href: "https://help.gamefound.com/article/39-project-fail" },
+    { label: "How to create your marketing campaign with Adfound", publisher: "Gamefound", href: "https://help.gamefound.com/article/411-how-to-create-your-marketing-campaign-with-adfound" },
+    { label: "Fees", publisher: "Indiegogo", href: "https://help.indiegogo.com/article/596-fees" },
+    { label: "What changed with the Platform Upgrade?", publisher: "Indiegogo", href: "https://help.indiegogo.com/article/645-what-changed-with-the-platform-upgrade" },
+    { label: "Express crowdfunding", publisher: "Indiegogo", href: "https://help.indiegogo.com/article/641-express-crowdfunding" },
+    { label: "General project settings", publisher: "Indiegogo", href: "https://help.indiegogo.com/article/485-general-project-settings" },
+    { label: "Crowdfunding 101", publisher: "BackerKit", href: "https://help.backerkit.com/article/977-crowdfunding-101" },
+    { label: "Available countries for Crowdfunding by BackerKit", publisher: "BackerKit", href: "https://help.backerkit.com/article/719-available-countries" },
+    { label: "BackerKit Crowdfunding rules", publisher: "BackerKit", href: "https://help.backerkit.com/article/819-backerkit-crowdfunding-rules" },
+    { label: "How to use your prelaunch page", publisher: "BackerKit", href: "https://help.backerkit.com/article/971-how-to-use-your-pre-launch-page" },
+    { label: "Preorders on Shopify", publisher: "Shopify", href: "https://help.shopify.com/en/manual/products/purchase-options/pre-orders" },
+    { label: "Publishing a crowdfunding campaign", publisher: "Gamefound", href: "https://help.gamefound.com/article/242-publishing-crowdfunding-campaign" },
+  ],
+  sections: [
+    {
+      id: "short-answer",
+      title: "Where to launch instead of Kickstarter",
+      paragraphs: [
+        "Most creators who look for a Kickstarter alternative want one of three things. They want a crowd that already backs their kind of project, fewer separate tools after funding, or control over their customer list. Each option below answers one of those better than the others.",
+        "The list is not a ranking. Each option fits a different category and audience, so the right pick depends on where your followers already pledge or buy. We run launches on Kickstarter and Gamefound, so read our view with that in mind.",
+      ],
+      table: {
+        headers: ["Alternative", "Best fit", "Main reason to pick it"],
+        rows: [
+          ["Gamefound", "Board games, tabletop RPGs, miniatures and gaming accessories", "A crowd of tabletop backers, with Late Pledge and a pledge manager in the same system"],
+          ["BackerKit Crowdfunding", "Games, comics, gadgets, art and crafts from its 34 supported countries", "Campaign, prelaunch page and pledge manager under one BackerKit account"],
+          ["Indiegogo", "Gadgets and products that are ready or close to shipping", "Express mode sells stock with no campaign goal"],
+          ["Preorder on your own store", "Second print runs, expansions and creators with existing customers", "You keep the customer list and set your own payment timing"],
+        ],
+      },
+    },
+    {
+      id: "methodology",
+      title: "How we chose these four",
+      paragraphs: [
+        "We included an option only if it takes orders or pledges for physical rewards, publishes its creator fees or rules on its own help pages, and suits at least one category we see in tabletop and product launches. We checked the published terms in December 2026. Confirm your account eligibility and processing rate before you set prices.",
+        "We left out equity platforms, which sell shares in a company, donation sites with no rewards, and membership sites that charge monthly. They answer different questions from \"where should my campaign live\".",
+        "We did not rank by funds raised. Platform totals mostly reflect the biggest publishers and their own mailing lists, which a first campaign does not inherit. Our [tabletop Kickstarter benchmark](/resources/kickstarter-tabletop-games-benchmark) shows how concentrated those totals are on Kickstarter itself.",
+      ],
+    },
+    {
+      id: "limits",
+      title: "Fees and limits each platform publishes",
+      paragraphs: [
+        "The money side is closer than most creators expect. Kickstarter, Gamefound and Indiegogo all take 5% plus card processing. BackerKit takes 5% plus processing that it says varies by currency and card type, so ask for the rate on your currency before comparing.",
+        "The real differences are in what each one accepts, where creators can be based and how funding works. Kickstarter caps a campaign at 60 days. Gamefound's Adfound setup article and Indiegogo's project settings both say the same 60 day limit, and Indiegogo allows an end date as early as 24 hours after launch.",
+        "Indiegogo ended flexible funding for new campaigns in its 2025 platform upgrade, so a regular campaign there now works like Kickstarter. Gamefound charges nothing if the goal is missed, and BackerKit charges backers only if the campaign reaches its goal.",
+      ],
+      table: {
+        headers: ["Limit", "Gamefound", "BackerKit Crowdfunding", "Indiegogo", "Your own store"],
+        rows: [
+          ["Platform fee", "5% of the collected amount", "5%, only if you reach your goal", "5% of the collected amount", "Store plan, app costs and any transaction charges"],
+          ["Payment processing", "Example implies 3% + $0.20 in USD", "Varies by currency and card type", "3% + 0.20 per transaction in project currency", "Your payment provider's rate"],
+          ["Funding model", "Goal must be reached", "Backers charged only if the goal is reached", "Regular campaigns need the goal, Express has none", "Every order is a sale"],
+          ["Longest campaign", "60 days", "Confirm with BackerKit", "60 days", "No campaign, open as long as you like"],
+          ["What it accepts", "Board games, tabletop RPGs, miniatures, gaming gear, comics and books", "Games, gadgets, comics, art, crafts, events and experiences", "Physical products, Express for items near shipping", "Products your store and payment provider permit"],
+          ["Where creators can be based", "Countries supported by its payment partner Adyen", "34 listed countries, including the US, UK, Canada, Australia and much of Europe", "Countries supported by Adyen and Stripe", "Wherever your store and payments work"],
+        ],
+      },
+      source: 2,
+    },
+    {
+      id: "gamefound",
+      title: "Gamefound: for games and geek culture projects",
+      paragraphs: [
+        "Gamefound accepts board games of all kinds, tabletop RPGs, collectible miniatures, gaming peripherals from tables to dice, comic books and books, and gadgets or apparel connected to gaming. It does not accept charity projects or projects offering equity or earnings. If your project sits outside gaming, its help center says to ask first.",
+        "The draw is the crowd and the flow after funding. Backers there already have accounts for tabletop campaigns, and the Late Pledge stage and pledge manager run in the same system. Gamefound has also owned Indiegogo since 2025, which our [Kickstarter vs Gamefound comparison](/guides/kickstarter-vs-gamefound) covers along with Adfound, its ad service.",
+        "Plan for the review. Gamefound asks for a launch date at least 7 days after you request review, so book that week into your timeline.",
+      ],
+      takeaway: "Pick Gamefound when your playtesters and followers say they last pledged there.",
+      source: 15,
+    },
+    {
+      id: "backerkit",
+      title: "BackerKit Crowdfunding: campaign and pledge manager in one account",
+      paragraphs: [
+        "Many creators know BackerKit as a pledge manager used after Kickstarter. It also runs its own crowdfunding platform, open to creators in 34 countries. Its rules welcome games, gadgets, comics, art, crafts, events and experiences, and they exclude equity offers, returns on investment and weapons.",
+        "BackerKit suggests publishing a prelaunch page up to eight weeks before launch so people can follow the project. The pledge manager and late pledges then sit in the same account, so backers deal with one company from first click to shipping.",
+        "Check two things early. Confirm your country is on the supported list, because payouts go through a Stripe account and ID from that country. Then ask BackerKit for the processing rate on your currency, since its help center gives the 5% platform fee but not one processing figure.",
+      ],
+      takeaway: "Pick BackerKit Crowdfunding when you want fewer handoffs and your backers already know the name.",
+      source: 10,
+    },
+    {
+      id: "indiegogo",
+      title: "Indiegogo: for gadgets and products close to shipping",
+      paragraphs: [
+        "Indiegogo now runs two modes. A regular campaign has a goal, and backers are not charged if it fails. Express has no campaign goal and suits products that are ready to ship or very close to fulfillment. It collects shipping and payment at checkout, and payouts start only after a stricter onboarding.",
+        "Express is the clearest reason to pick Indiegogo over Kickstarter. If your stock already exists, you can sell it to a crowdfunding audience without pretending it still needs funding. Its post campaign stage, once called InDemand, is now called Late Pledge.",
+        "Indiegogo's fees page lists 5% plus processing and does not separate Express pricing, so confirm the fee for Express before you plan on it. Our [Kickstarter vs Indiegogo guide](/guides/kickstarter-vs-indiegogo) compares prototype rules and payment timing in detail.",
+      ],
+      takeaway: "Pick Indiegogo when the product is close to shipping and your buyers are gadget or tech shoppers.",
+      source: 8,
+    },
+    {
+      id: "own-store",
+      title: "A preorder on your own store: when you already have customers",
+      paragraphs: [
+        "A preorder skips the platform crowd completely. That is a weakness for a first project and a strength for a second print run, an expansion or a product whose customers already know your store. You set the price and choose among the payment options your store supports.",
+        "On Shopify, preorders need a preorder app and work with Shopify Payments or PayPal Express. You can collect full, partial or no payment when the order is placed. There is no goal, so every order is a promise to ship, and there is no crowd browsing a category page.",
+        "Before you open orders, publish a realistic shipping window and explain how buyers can request a cancellation or refund. Test the confirmation email with a sample order.",
+        "Our guide on [selling board game preorders on Shopify](/guides/sell-board-game-preorders-on-shopify) covers the store setup, including stock you reserve for existing backers.",
+      ],
+      takeaway: "Pick your own store when your list already buys from you and production is booked.",
+      source: 14,
+    },
+    {
+      id: "decision-table",
+      title: "Which alternative fits your category and audience",
+      paragraphs: [
+        "Start from your category, then check it against your audience. The audience column matters more, because a platform's crowd only helps when your project matches what they browse for.",
+        "This table is our working view from planning tabletop and product launches, not platform data. When the audience column disagrees with the category column, follow the audience.",
+      ],
+      table: {
+        headers: ["Your project", "Your audience", "Start with", "Switch if"],
+        rows: [
+          ["Hobby board game or miniatures", "Followers who back tabletop campaigns", "Gamefound", "Most of them say they last backed on Kickstarter"],
+          ["Party, family or card game with wide appeal", "People outside hobby gaming", "Kickstarter", "Your list already pledges on Gamefound or BackerKit"],
+          ["Tabletop RPG book or comic", "Readers and players from social or newsletter channels", "BackerKit Crowdfunding or Gamefound", "Your country is not on BackerKit's list"],
+          ["Gadget or tech product with stock nearly ready", "Product buyers, not hobby backers", "Indiegogo Express", "You still need the goal to pay for tooling, then use a regular campaign"],
+          ["Expansion or reprint of a game you already sell", "Existing customers on your list", "Preorder on your own store", "You need new backers more than margin, then crowdfund again"],
+          ["Accessory such as dice, sleeves or terrain", "Tabletop players", "Gamefound or BackerKit Crowdfunding", "The accessory has crossover appeal outside gaming"],
+        ],
+      },
+    },
+    {
+      id: "worked-example",
+      title: "Worked example: a miniatures expansion",
+      paragraphs: [
+        "This example is made up to show the method. A small studio has a skirmish game in shops and wants to fund a miniatures expansion. It has 900 email subscribers and asks them one question: where did you last back a project?",
+        "Suppose 120 people reply. 61 say Gamefound, 28 say Kickstarter, 6 say BackerKit and 25 have never backed a project. The studio counts replies only and ignores the 780 who did not answer.",
+        "Half the replies point to Gamefound, so it starts there. The studio asks the 25 newcomers whether they would prefer a store preorder. Those 120 replies describe the respondents, not all 900 subscribers.",
+        "In this example, the two platforms produce similar payouts. On 150 pledges of $100, Kickstarter's US rate leaves $13,755 after $750 platform fee and $495 processing. Using the processing rate implied by Gamefound's published example leaves $13,770 after $750 and $480 in a USD project. That $15 gap is smaller than one lost pledge.",
+      ],
+      visual: {
+        kind: "stats",
+        title: "Payouts on 150 pledges of $100",
+        stats: [
+          { value: "$13,755", label: "US Kickstarter payout", note: "$750 platform fee and $495 processing" },
+          { value: "$13,770", label: "Gamefound payout", note: "$750 platform fee and $480 processing" },
+          { value: "$15", label: "Difference", note: "Before ads, production and shipping" },
+        ],
+        source: "Kickstarter US and Gamefound fee pages, checked December 2026",
+      },
+      takeaway: "Ask your list where they last pledged before you compare fees. Check how many people responded before you commit.",
+    },
+    {
+      id: "stay-on-kickstarter",
+      title: "When Kickstarter is still the better choice",
+      paragraphs: [
+        "Kickstarter remains the wider general site, where books, films, games and gadgets sit side by side. That helps crossover projects whose fans are not hobby backers. If your replies point there, the switch costs you more than it saves. Our step by step guide on [how to launch a Kickstarter campaign](/guides/how-to-launch-a-kickstarter-campaign) covers that route.",
+        "On any platform, launch day depends on the people you bring. For [Cryptic Explorers](/work/cryptic-explorers), a survival horror game whose Kickstarter page we designed, 961 backers pledged $55,686. That total is the publisher's result, built on its own audience. If you want one team to plan the launch, design the page and run ads on Gamefound or Kickstarter, see our [Gamefound launch services](/gamefound-launch-services).",
+      ],
+      visual: {
+        kind: "checklist",
+        title: "Check these before you leave Kickstarter",
+        groups: [
+          { name: "Audience", items: ["Where did your followers last pledge or buy?", "Does your project appeal beyond hobby gaming?", "How many people will see launch day from your own list?"] },
+          { name: "Eligibility", items: ["Does the platform accept your category?", "Is your country supported for payouts?", "Do you need a goal, or is your stock nearly ready?"] },
+          { name: "Money", items: ["Have you asked for processing rates in your currency?", "Can your fulfillment partner work with the platform's order export?", "Will you sell more after funding, and where?"] },
+        ],
+      },
+    },
+  ],
+  faqs: [
+    { question: "What is the best alternative to Kickstarter?", answer: "There is no single best one. Gamefound suits games and tabletop projects, BackerKit Crowdfunding suits creators who want the campaign and pledge manager together, Indiegogo suits products close to shipping, and your own store suits creators with existing customers. Pick the one where your followers already pledge or buy." },
+    { question: "Are Kickstarter alternatives cheaper?", answer: "Compare written quotes for the same number and size of pledges. Gamefound and Indiegogo take 5% plus 3% and 0.20 per transaction, close to Kickstarter's 5% plus 3% and $0.30 in the US. BackerKit takes 5% plus processing that varies by currency. A store preorder can carry software and transaction fees." },
+    { question: "Can I launch a non game project on Gamefound?", answer: "Gamefound accepts games, tabletop, miniatures, gaming gear, comics, books, and gaming media and apparel. It does not accept charity or equity projects. For anything outside gaming, its help center says to ask before you start." },
+    { question: "Does Indiegogo still offer flexible funding?", answer: "No. Indiegogo says flexible funding is no longer available for new campaigns. Regular campaigns need to reach their goal. Express campaigns have no goal and suit products that are ready or very close to shipping." },
+    { question: "Which countries can use BackerKit Crowdfunding?", answer: "BackerKit lists 34 supported countries, including the United States, United Kingdom, Canada, Australia, New Zealand, Japan, Singapore, Hong Kong and much of Europe. You need a Stripe account and ID from your country." },
+    { question: "Is a preorder on my own store a real alternative to crowdfunding?", answer: "Yes, when you already have customers and production is booked. You keep the customer list and payment timing, but there is no goal and no platform crowd. Check your preorder app, payment options and shipping window before opening orders." },
+    { question: "How long can a campaign run on these platforms?", answer: "Kickstarter, Gamefound and Indiegogo each allow up to 60 days. Indiegogo lets a campaign end as soon as 24 hours after launch. Confirm your end date with BackerKit during setup." },
+    { question: "Can Guildframe help on a platform other than Kickstarter?", answer: "Yes. We plan launches, design campaign pages, run ads and support live campaigns on Gamefound as well as Kickstarter. You keep control of your project settings, prices and shipping." },
+  ],
+};

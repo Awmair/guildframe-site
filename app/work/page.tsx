@@ -36,8 +36,8 @@ const nextLinks = [
 export default function WorkPage() {
   return <>
     <JsonLd data={{ "@context": "https://schema.org", "@graph": [
-      { "@type": "CollectionPage", "@id": absoluteUrl("/work"), name: "Guildframe campaign case studies", url: absoluteUrl("/work"), dateModified: workDate, isPartOf: { "@id": absoluteUrl("/#website") } },
-      { "@type": "ItemList", itemListElement: caseStudies.map((project, i) => ({ "@type": "ListItem", position: i + 1, name: project.name, url: absoluteUrl(`/work/${project.slug}`) })) },
+      { "@type": "CollectionPage", "@id": absoluteUrl("/work"), name: "Guildframe campaign case studies", mainEntity: { "@id": absoluteUrl("/work#case-studies") }, url: absoluteUrl("/work"), dateModified: workDate, isPartOf: { "@id": absoluteUrl("/#website") } },
+      { "@type": "ItemList", "@id": absoluteUrl("/work#case-studies"), name: "Campaign design case studies", itemListElement: caseStudies.map((project, i) => ({ "@type": "ListItem", position: i + 1, item: { "@id": absoluteUrl(`/work/${project.slug}#article`) }, name: project.name, url: absoluteUrl(`/work/${project.slug}`) })) },
       { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") }, { "@type": "ListItem", position: 2, name: "Past work", item: absoluteUrl("/work") }] },
     ] }} />
     <a className="skip-link" href="#work-content">Skip to content</a><SeoHeader />

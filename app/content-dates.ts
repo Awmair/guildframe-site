@@ -35,8 +35,9 @@ export const contentDates = {
   kickstarter: "2026-11-25",
   ttrpg: "2026-11-25",
   miniatures: "2026-11-25",
-  guides: "2026-12-13",
-  whatHappensAfterKickstarter: "2026-12-15",
+  guides: "2026-12-16",
+  topicGuides: "2026-12-16",
+  whatHappensAfterKickstarter: "2026-12-16",
   moveFromKickstarter: "2026-12-15",
   bestBoardGameThemes: "2026-12-12",
   shopifyDeveloperVsDiyTheme: "2026-11-25",
@@ -70,6 +71,7 @@ export const contentDates = {
 } as const;
 
 export function campaignModifiedDate(slug: string) {
+  if (slug === "post-campaign-support" || slug === "kickstarter-launch-services") return contentDates.topicGuides;
   if (slug === "campaign-design") return contentDates.campaignDesign;
   if (slug === "kickstarter-product-campaign-design") return contentDates.productCampaigns;
   if (["kickstarter-launch-services", "kickstarter-prelaunch-marketing", "kickstarter-advertising", "kickstarter-campaign-management", "post-campaign-support"].includes(slug)) return contentDates.featuredWork;

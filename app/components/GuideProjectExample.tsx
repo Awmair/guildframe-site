@@ -3,7 +3,10 @@ import { caseStudies } from "../case-studies";
 import { ResponsiveImage } from "./ResponsiveImage";
 
 const examples: Record<string, { project: string; note: string }> = {
-  "board-game-kickstarter-page-checklist": { project: "futureproof-terrain", note: "The terrain artwork shows separate parts beside an assembled build. Use both views when a single product image leaves the contents unclear." },
+  "how-to-launch-a-book-on-kickstarter": { project: "a-world-without-men", note: "See how the cover and interior pages introduce a novel to a reader who has never heard of the author." },
+  "kickstarter-product-photography": { project: "racebox", note: "The RaceBox campaign shows the device in the car. Use the same test for your shot list. Can a buyer tell where the product goes and how it fits?" },
+  "kickstarter-backer-survey": { project: "quiver-time", note: "Look at the case and divider options. Which choices would the warehouse need in separate columns to pack the right reward?" },
+  "how-to-design-a-kickstarter-page": { project: "futureproof-terrain", note: "The terrain artwork shows separate parts beside an assembled build. Use both views when a single product image leaves the contents unclear." },
   "what-to-send-kickstarter-campaign-designer": { project: "scented-realms", note: "ScentedRealms brought product and fantasy imagery together. A useful brief needs both the product facts and the assets that establish its identity." },
   "ttrpg-kickstarter-campaign-page-design": { project: "scented-realms", note: "This is an RPG accessory campaign, rather than a rulebook. See how the presentation introduces an unfamiliar product to a tabletop audience." },
   "kickstarter-reward-tier-graphics": { project: "quiver-time", note: "Quiver Time is a card storage accessory, rather than a card game. Its campaign explanation focused on the cover, divider and storage choices." },

@@ -43,6 +43,9 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       {s.paragraphs.map(p => <p key={p}><GuideInlineText text={p} /></p>)}
       {g.slug === "kickstarter-fees" && s.id === "fee-calculator" && <KickstarterFeeCalculator />}
       {g.slug === "kickstarter-referral-tags-tracking" && s.id === "link-sheet" && <p><a href="/downloads/guides/kickstarter-referral-links.csv" download>Download the referral tag and UTM spreadsheet (CSV)</a></p>}
+      {g.slug === "kickstarter-backer-survey" && s.id === "field-worksheet" && (
+        <p><a href="/downloads/guides/backer-survey.csv" download data-analytics-event="guide_download" data-analytics-label="Backer survey CSV">Download the backer survey worksheet (CSV)</a></p>
+      )}
       {s.list && <ul>{s.list.map(x => <li key={x}><GuideInlineText text={x} /></li>)}</ul>}
       {s.visual && <GuideVisual data={s.visual} />}
       {s.visuals?.map((v, vi) => <GuideVisual key={vi} data={v} />)}

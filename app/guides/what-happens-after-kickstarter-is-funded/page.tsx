@@ -136,7 +136,7 @@ export default function WhatHappensAfterKickstarterPage() {
         headers={["When", "What Kickstarter does", "What you do"]}
         rows={[
           ["Deadline day", "Starts charging backers' cards", "Post a thank you update that says when surveys will come"],
-          ["Weeks 1 and 2", "Retries failed payments for 14 calendar days", "Reconcile collected and dropped pledges, settle rewards, shipping prices and survey questions"],
+          ["Weeks 1 and 2", "Gives backers 7 days to fix a failed standard pledge", "Reconcile collected and dropped pledges, settle rewards, shipping prices and survey questions"],
           ["End of week 2", "Initiates the payout to one bank account", "Rebuild the budget on the collected total after fees"],
           ["Weeks 3 and 4", "Funds land within 3 to 14 business days", "Submit the pledge manager, which can take up to 5 business days to review"],
           ["Weeks 4 to 8", "Pledge manager stays open at least 3 weeks", "Collect addresses and add ons, prepare the store, confirm the factory order"],
@@ -165,7 +165,8 @@ export default function WhatHappensAfterKickstarterPage() {
         Kickstarter begins collecting the pledged amounts when a successfully
         funded campaign ends. Some payments can fail, so the backer report and
         collected total may change while Kickstarter asks affected backers to
-        resolve payment problems.
+        resolve payment problems. For installment dates and a reminder you can send, see{" "}
+        <Link href="/guides/when-does-kickstarter-charge">when Kickstarter charges backers</Link>.
       </p>
       <p>
         Kickstarter says it spends a 14 calendar day window after the deadline
@@ -203,7 +204,8 @@ export default function WhatHappensAfterKickstarterPage() {
         report and the selected survey or pledge manager workflow to organize
         reward choices, add ons, shipping destinations and fulfillment status.
         Kickstarter notes that report data can continue changing as backers
-        complete surveys, update addresses or receive refunds.
+        complete surveys, update addresses or receive refunds. Use the{" "}
+        <Link href="/guides/kickstarter-backer-survey">backer survey worksheet</Link> to check which editions need a size, language or delivery address.
       </p>
       <ol>
         <li><strong>Confirm the final pledge records.</strong> Separate collected and dropped pledges before ordering inventory.</li>

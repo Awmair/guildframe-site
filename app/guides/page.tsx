@@ -2,7 +2,7 @@ import { LibrarySearch } from "../components/LibrarySearch";
 import Link from "next/link";
 import { Icon } from "../components/chrome/Icon";
 import {launchGuides} from "../launch-guides";
-import {generalGuideStages} from "../launch-guides-general";
+import { guideTopics } from "../guide-topics";
 import { Breadcrumbs, SeoFooter, SeoHeader } from "../components/SeoChrome";
 import { JsonLd } from "../components/JsonLd";
 import { absoluteUrl, pageMetadata } from "../site-config";
@@ -102,30 +102,29 @@ const afterFundingGuides = [
   },
 ];
 
-// The A to Z guide is pinned first as the starting point for new creators.
-const startHere = { title: "The Complete Guide to Launching a Tabletop Kickstarter, A to Z", copy: "Every stage of a tabletop Kickstarter in order, from a tested prototype to delivery, with a plain answer for each and the guide that goes deeper.", href: "/guides/how-to-launch-a-board-game-on-kickstarter", tag: "Start here" };
-const campaignGuides = [startHere, ...launchGuides.filter(g=>!afterFundingGuides.some(a=>a.href===`/guides/${g.slug}`)).map(g=>({title:g.title,copy:g.description,href:`/guides/${g.slug}`,tag:g.tag}))];
-const guides=[...campaignGuides,...afterFundingGuides];
-
-const guideFilters = [
-  { value: "all", label: "All guides" },
-  { value: "start", label: "Start here" },
-  { value: "products", label: "Products" },
-  { value: "planning", label: "Launch planning" },
-  { value: "audience", label: "Audience & ads" },
-  { value: "campaign", label: "The campaign page" },
-  { value: "formats", label: "Your game format" },
-  { value: "after", label: "After funding" },
+const catalog = [
+  { title: "How to Launch a Board Game on Kickstarter", copy: "Take a tested prototype through pricing, promotion and launch, then plan delivery.", href: "/guides/how-to-launch-a-board-game-on-kickstarter", tag: "Tabletop" },
+  ...afterFundingGuides,
+  ...launchGuides.map(g => ({title:g.title,copy:g.description,href:`/guides/${g.slug}`,tag:g.tag})),
 ];
-function guideStage(href: string) {
-  const general = generalGuideStages[href.replace("/guides/", "")];
-  if (general) return general;
-  if (/marketing-plan|launch-timeline|funding-goal|cash-flow|manufactur/.test(href)) return "planning";
-  if (/email|prelaunch|advertis|meta-ads|roas|cpa|landing|community|facebook|conversion/.test(href)) return "audience";
-  if (/launch-guide|ttrpg|miniatures|card-game|gamefound/.test(href) && !/page|reward/.test(href)) return "formats";
-  if (/page|graphic|reward|video|stretch|story|gameplay|component|shipping|budget/.test(href)) return "campaign";
-  return "planning";
+const byPath = new Map(catalog.map(guide => [guide.href, guide]));
+const groups = guideTopics.map(topic => ({
+  ...topic,
+  items: topic.guides.map(([slug]) => {
+    const guide = byPath.get(`/guides/${slug}`);
+    if (!guide) throw new Error(`Unknown topic guide: ${slug}`);
+    return guide;
+  }),
+}));
+const guides = groups.flatMap(group => group.items);
+if (new Set(guides).size !== byPath.size || guides.length !== byPath.size) {
+  throw new Error("Assign each guide to one topic.");
 }
+const filtersWithCounts = [
+  { value: "all", label: "All guides", count: guides.length },
+  ...groups.map(group => ({ value: group.key, label: group.label, count: group.items.length })),
+];
+
 function guideImage(href: string, index: number) {
   if (/miniature|terrain/.test(href)) return "miniature-terrain";
   if (/ttrpg|rpg/.test(href)) return "rpg-book";
@@ -134,13 +133,9 @@ function guideImage(href: string, index: number) {
   return images[index % images.length];
 }
 type Guide = { title: string; copy: string; href: string; tag: string };
-const stagedGuides = campaignGuides.map((guide, index) => ({ guide, index, stage: guideStage(guide.href) }));
-const campaignGroups = guideFilters.filter(option => option.value !== "all" && option.value !== "after").map(option => ({ ...option, items: stagedGuides.filter(item => item.stage === option.value) })).filter(group => group.items.length > 0);
-const filtersWithCounts = guideFilters.map(option => ({ ...option, count: option.value === "all" ? guides.length : option.value === "after" ? afterFundingGuides.length : stagedGuides.filter(item => item.stage === option.value).length }));
-
 function GuideRow({ guide, index, stage }: { guide: Guide; index: number; stage: string }) {
   const image = guideImage(guide.href, index);
-  return <Link href={guide.href} className="gd-row" data-guide-stage={stage} data-tone={index % 6} data-title={guide.title} data-cursor-label="Read">
+  return <Link href={guide.href} prefetch={false} className="gd-row" data-guide-stage={stage} data-tone={index % 6} data-title={guide.title} data-cursor-label="Read">
     <span className="gd-row-art" aria-hidden="true"><img src={`/images/hero/${image}-320w.webp`} width="320" height="320" alt="" loading="lazy" decoding="async"/></span>
     <div className="gd-row-copy"><h3 className="gd-row-title">{guide.title}</h3><span className="gd-row-summary">{guide.copy}</span><span className="gd-row-tag">{guide.tag}</span></div>
     <Icon name="arrow" size={20} className="gd-row-arrow"/>
@@ -172,6 +167,7 @@ export default function GuidesPage() {
               position: index + 1,
               item: {
                 "@type": "Article",
+                "@id": absoluteUrl(`${guide.href}#article`),
                 name: guide.title,
                 url: absoluteUrl(guide.href),
               },
@@ -201,8 +197,8 @@ export default function GuidesPage() {
             </nav>
           </div>
           <nav className="guide-start-here gd-deal" aria-label="Start with the decision you need to make" data-reveal="rise">
-            <Link href="/guides/board-game-kickstarter-marketing-plan" data-title="Marketing plan"><span>Make the plan</span><strong>What needs to happen before launch?</strong><p>Put the product, audience and campaign in a practical order.</p><Icon name="arrow" size={20}/></Link>
-            <Link href="/guides/choose-board-game-kickstarter-marketing-agency" data-title="Compare campaign help"><span>Compare campaign help</span><strong>Which work should you hire for?</strong><p>Compare deliverables, fees and responsibilities before choosing an agency.</p><Icon name="arrow" size={20}/></Link>
+            <Link href="/guides/how-to-launch-a-kickstarter-campaign" data-title="First Kickstarter"><span>Make the plan</span><strong>What needs to happen before launch?</strong><p>Put the product, audience and campaign in a practical order.</p><Icon name="arrow" size={20}/></Link>
+            <Link href="/guides/how-to-choose-a-kickstarter-agency" data-title="Compare campaign help"><span>Compare campaign help</span><strong>Which work should you hire for?</strong><p>Compare deliverables, fees and responsibilities before choosing an agency.</p><Icon name="arrow" size={20}/></Link>
             <Link href="/guides/best-shopify-themes-for-board-games" data-title="Shopify themes"><span>Plan your store</span><strong>Which Shopify theme fits your games?</strong><p>Compare themes against your catalog, budget and setup work.</p><Icon name="arrow" size={20}/></Link>
           </nav>
         </header>
@@ -211,17 +207,16 @@ export default function GuidesPage() {
           <div className="gd-library-inner">
             <LibrarySearch count={guides.length} noun="guides" filters={filtersWithCounts}/>
             <div id="launch-guides">
-              {campaignGroups.map(group => <section className="gd-group" key={group.value} aria-labelledby={`group-${group.value}`} data-guide-heading={`guides-${group.value}`}>
-                <h2 className="gd-group-title" id={`group-${group.value}`}>{group.label}</h2>
-                <div className="guides-grid gd-rows" id={`guides-${group.value}`}>
-                  {group.items.map(item => <GuideRow guide={item.guide} index={item.index} stage={item.stage} key={item.guide.href}/>)}
-                </div>
-              </section>)}
+              {groups.map(group => (
+                <section key={group.key} className="gd-group" id={group.key === "after" ? "after-funding" : undefined}
+                  aria-labelledby={`group-${group.key}`} data-guide-heading={`guides-${group.key}`}>
+                  <h2 className="gd-group-title" id={`group-${group.key}`}>{group.label}</h2>
+                  <div className="guides-grid gd-rows" id={`guides-${group.key}`}>
+                    {group.items.map(guide => <GuideRow guide={guide} index={guides.indexOf(guide)} stage={group.key} key={guide.href} />)}
+                  </div>
+                </section>
+              ))}
             </div>
-            <section className="gd-group gd-group--after" id="after-funding" aria-labelledby="after-funding-title" data-guide-heading="after-funding-guides">
-              <div className="gd-group-head"><h2 className="gd-group-title" id="after-funding-title">After funding</h2><p>Plan fulfillment, ongoing orders and a permanent home for the game.</p></div>
-              <div className="guides-grid gd-rows" id="after-funding-guides" aria-label="After funding guides">{afterFundingGuides.map((guide, index) => <GuideRow guide={guide} index={index + campaignGuides.length} stage="after" key={guide.href}/>)}</div>
-            </section>
             <p className="gf-library-art-note">Guide illustrations show original fictional game concepts.</p>
           </div>
         </section>
