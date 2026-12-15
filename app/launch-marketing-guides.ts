@@ -1,4 +1,5 @@
 import type { LaunchGuide } from "./launch-guides";
+import { contentDates } from "./content-dates";
 export const marketingGuides: LaunchGuide[] = [
   {
     "slug": "board-game-kickstarter-marketing-plan",
@@ -478,11 +479,11 @@ export const marketingGuides: LaunchGuide[] = [
   },
   {
     "slug": "kickstarter-advertising-budget-board-games",
-    "title": "Kickstarter Advertising Budget for Board Games: Testing, Costs and Reporting",
-    "seoTitle": "Kickstarter Advertising Budget for Board Games",
-    "description": "Set a board game Kickstarter ad budget using campaign costs, a capped test and clear reporting. Understand lead cost, attribution and why ROAS is not profit.",
+    "title": "How Much Should You Spend on Kickstarter Ads? A Board Game Budget",
+    "seoTitle": "How Much to Spend on Kickstarter Ads: Board Game Budget",
+    "description": "Cap ad spend per backer at what one reward leaves after costs. Kickstarter says a backer from ads costs $15 to $50. Test small, then scale what works.",
     "tag": "Paid advertising",
-    "answer": "Set a Kickstarter ad budget from what one reward leaves after production, delivery and fees, then cap a small test and decide in advance what would make you stop or scale it. Keep the management fee, media spend and platform fees on separate lines, because ROAS measures attributed revenue, not campaign profit.",
+    "answer": "Spend no more on Kickstarter ads per backer than one reward leaves after production, delivery, fees, fixed costs and a reserve, multiply that by the backers you need from paid traffic, and start with a small capped test before you scale. Kickstarter's tabletop marketing guide says a backer won through ads can cost $15 to $50, and that many successful campaigns aim for a 2.5x return on ad spend. In our board game example below, a $60 reward leaves only $12 to win a backer. Keep the management fee, media spend and platform fees on separate lines, because ROAS measures attributed revenue, not campaign profit.",
     "servicePath": "/kickstarter-advertising",
     "serviceLabel": "Kickstarter advertising for board games and TTRPGs",
     "sources": [
@@ -500,6 +501,11 @@ export const marketingGuides: LaunchGuide[] = [
         "label": "Kickstarter fee information by creator country",
         "publisher": "Kickstarter",
         "href": "https://www.kickstarter.com/help/fees"
+      },
+      {
+        "label": "How to market a tabletop game in 7 steps (February 20, 2025)",
+        "publisher": "Kickstarter",
+        "href": "https://updates.kickstarter.com/how-to-market-a-tabletop-game-in-7-steps/"
       }
     ],
     "relatedSlugs": [
@@ -629,7 +635,7 @@ export const marketingGuides: LaunchGuide[] = [
       }
     ],
     "published": "2026-10-03",
-    "updated": "2026-11-25"
+    "updated": contentDates.seoFixDecember
   },
   {
     "slug": "kickstarter-live-campaign-updates",
