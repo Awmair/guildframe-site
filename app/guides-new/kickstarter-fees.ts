@@ -3,11 +3,11 @@ import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: contentDates.comparisonGuides,
+  updated: contentDates.seoFixDecember,
   slug: "kickstarter-fees",
-  title: "Kickstarter Fees and Payout Calculator",
-  seoTitle: "Kickstarter Fee Calculator and US Payout Guide",
-  description: "Calculate Kickstarter fees by country, pledge amount and backer count. See your estimated payout, including the different rate for small pledges.",
+  title: "Kickstarter Fees: What Kickstarter Charges and What You Keep",
+  seoTitle: "Kickstarter Fees: What Kickstarter Charges, With Calculator",
+  description: "Kickstarter takes 5% of funds raised, plus US processing of 3% and $0.30 a pledge (5% and $0.08 under $10). No fees if you miss. Estimate your payout.",
   tag: "Budget planning",
   answer: "Kickstarter takes 5% of collected funds when a project succeeds. US processing adds 3% plus $0.30 per pledge of $10 or more, or 5% plus $0.08 for smaller pledges. If 200 backers each pay $50, the combined fees are $860 and the estimated payout is $9,140. A campaign that misses its goal pays no platform or processing fees.",
   relatedSlugs: ["kickstarter-funding-goal", "kickstarter-campaign-cost", "kickstarter-reward-pricing-physical-products", "board-game-kickstarter-funding-goal", "kickstarter-vs-indiegogo", "kickstarter-advertising-budget-board-games"],
@@ -22,6 +22,7 @@ export const guide: LaunchGuide = {
     { label: "Options for charging shipping costs", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236769-what-options-do-i-have-for-charging-shipping-costs" },
     { label: "When is my card charged?", publisher: "Kickstarter", href: "https://help.kickstarter.com/en-us/articles/16236544-when-is-my-card-charged" },
     { label: "If my project is successfully funded, how do I receive my funds?", publisher: "Kickstarter", href: "https://help.kickstarter.com/hc/en-us/articles/360010120934-If-my-project-is-successfully-funded-how-do-I-receive-my-funds" },
+    { label: "Kickstarter fees for UK creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees?country=GB" },
   ],
   sections: [
     {
@@ -38,7 +39,7 @@ export const guide: LaunchGuide = {
       title: "What does Kickstarter charge in the US?",
       paragraphs: [
         "Kickstarter takes 5% of the total you raise, plus a payment processing fee on every pledge. For a US project, processing is 3% plus $0.30 per pledge, and pledges under $10 use a micropledge rate of 5% plus $0.08. If the project does not reach its goal, nobody is charged and Kickstarter takes nothing.",
-        "On pledges of $10 or more, plan on about 8% of the money plus 30 cents a backer. The table shows each charge, then a $10,000 example. Rates outside the US differ, so check your country on Kickstarter's fee page before you set a goal.",
+        "On pledges of $10 or more, plan on about 8% of the money plus 30 cents a backer. The table shows each charge, then a $10,000 example. A UK project pays the same structure in pounds: 5% platform fee, 3% plus £0.30 per pledge, and 5% plus £0.08 on pledges under £10. Rates in other countries differ, so check yours on Kickstarter's fee page before you set a goal.",
       ],
       table: {
         headers: ["Kickstarter charge", "US rate", "When it applies"],

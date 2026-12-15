@@ -1,14 +1,15 @@
+import { contentDates } from "../content-dates";
 import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: "2026-11-25",
+  updated: contentDates.seoFixDecember,
   slug: "board-game-kickstarter-cost",
   title: "How Much Does It Cost to Launch a Board Game on Kickstarter?",
-  seoTitle: "Board Game Kickstarter Cost: What You Pay",
-  description: "How much it costs to launch a board game on Kickstarter, line by line. What you pay before launch, what comes out of the funding and where to save.",
+  seoTitle: "How Much Does a Board Game Kickstarter Cost? Full Budget",
+  description: "Expect 28 to 40% of what you raise to go on fees and a reserve, plus your own before launch spend on art, prototypes and ads. See every line of the budget.",
   tag: "Budget planning",
-  answer: "Launching a board game on Kickstarter costs money in two stages. Before launch you pay for prototypes, art, reviewer copies, the page and early marketing yourself, and after funding the pledges pay for manufacturing, shipping, fulfillment, fees of 8 to 10 percent and a reserve that Kickstarter suggests starting at 20 to 30 percent.",
+  answer: "Plan for 28 to 40 percent of what you raise to go to fees (8 to 10 percent) and a reserve (20 to 30 percent) before a single game is made. In our $30,000 example, about $21,375 is left to manufacture, ship and deliver. On top of that comes your own before launch spend on prototypes, art, reviewer copies, the page and marketing, which runs from very little for a card game with your own art to far more for a miniatures game, plus $15 to $50 for each backer won through ads and $2,500 to $3,500 if you hire us for the strategy, page and video.",
   relatedSlugs: ["kickstarter-fees", "board-game-kickstarter-funding-goal", "kickstarter-advertising-budget-board-games", "kickstarter-agency-cost"],
   servicePath: "/kickstarter-launch-services",
   serviceLabel: "Kickstarter launch services for tabletop games",
@@ -109,7 +110,7 @@ export const guide: LaunchGuide = {
       paragraphs: [
         "You don't have to hire anyone to launch on Kickstarter, and plenty of first games are built by the creator alone. If you do want help, compare published prices rather than vague quotes.",
         "Our own prices are public. Creator Launch is $2,500 and covers the launch strategy, the campaign page and the campaign video, made from the images and videos you provide. Founder Launch is $3,500 and adds branding and a professional website. Ad spend, ad management, prelaunch emails, live campaign management, software, platform fees and production are quoted or paid separately. For comparison, BoostYourCampaign publishes full marketing packages at $3,499 to $6,997 flat in its 2026 pricing guide.",
-        "Our guides to [Kickstarter agency cost](/guides/kickstarter-agency-cost) and [campaign design cost](/guides/board-game-kickstarter-campaign-design-cost) compare pricing models and what a fair quote includes. Whoever you choose, put the fee in the before launch column, because the work happens before the campaign money arrives.",
+        "Our guide to [Kickstarter agency cost](/guides/kickstarter-agency-cost) compares pricing models and what a fair design quote includes. Whoever you choose, put the fee in the before launch column, because the work happens before the campaign money arrives.",
       ],
       source: 3,
     },

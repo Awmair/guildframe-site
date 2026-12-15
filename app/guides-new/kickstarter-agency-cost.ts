@@ -11,13 +11,13 @@ import type { LaunchGuide } from "../launch-guides";
  */
 export const guide: LaunchGuide = {
   published: "2026-11-25",
-  updated: contentDates.comparisonGuides,
+  updated: contentDates.seoFixDecember,
   slug: "kickstarter-agency-cost",
   title: "How Much Does a Kickstarter Agency Cost?",
-  seoTitle: "Kickstarter Agency Cost by Budget and Scope",
-  description: "Compare Kickstarter agency prices, decide what a $2,500 or $5,000 budget can cover, and calculate when a commission costs more than a flat fee.",
+  seoTitle: "Kickstarter Agency Cost: Fees, Retainers and Commissions",
+  description: "Kickstarter agencies charge a flat fee, a monthly retainer, a 5 to 15% commission on pledges or a mix. See published prices and when commission costs more.",
   tag: "Budget planning",
-  answer: "Guildframe charges $2,500 for a Kickstarter strategy, page and video, or $3,500 with branding and a website. BoostYourCampaign lists packages from $2,499 to $6,997. For a commission quote, multiply the eligible pledges by the rate and add any base fee, ad spend and extra work.",
+  answer: "Kickstarter agencies charge in one of four ways: a flat project fee, a monthly retainer, a commission on the pledges they bring in, or a base fee plus a smaller commission. BoostYourCampaign's 2026 pricing guide puts smaller flat packages at about $2,000 to $5,000, full service flat fees at $10,000 to $30,000, retainers at about $3,000 to $15,000 or more a month and commissions at 5 to 15% of pledges, with ad spend paid on top in every model. Guildframe charges a flat $2,500 for strategy, page and video, or $3,500 with branding and a website.",
   relatedSlugs: ["how-to-choose-a-kickstarter-agency", "kickstarter-agency-vs-freelancer-vs-diy", "kickstarter-campaign-cost", "kickstarter-fees", "choose-board-game-kickstarter-marketing-agency"],
   servicePath: "/buy",
   serviceLabel: "See Guildframe's packages and book a launch",
@@ -34,14 +34,14 @@ export const guide: LaunchGuide = {
       title: "What published agency prices cover",
       paragraphs: [
         "There is no standard price for a Kickstarter agency, because the word covers very different jobs. One agency designs your campaign page. Another runs your ads for four months and takes a share of every pledge.",
-        "Start with what you are buying. Once two quotes cover the same work, the numbers are easy to compare. Below are the public figures we found, each labelled with who published it.",
+        "Start with what you are buying. Once two quotes cover the same work, the numbers are easy to compare. Below are the public figures we found, each labelled with who published it. If you are still deciding whether you need an agency at all, our guide to [agency vs freelancer vs DIY](/guides/kickstarter-agency-vs-freelancer-vs-diy) helps you pick, and [how to choose a Kickstarter agency](/guides/how-to-choose-a-kickstarter-agency) lists the questions to ask before you sign.",
       ],
       visual: {
         kind: "stats",
         title: "Published Kickstarter agency prices run from a few thousand dollars to a share of your raise",
         stats: [
           { value: "$2,500", label: "Guildframe Creator Launch", note: "Strategy, campaign page and video" },
-          { value: "$2,499 to $6,997", label: "BoostYourCampaign done for you", note: "Its own published flat prices" },
+          { value: "$3,499 to $6,997", label: "BoostYourCampaign done for you", note: "Its own published flat prices" },
           { value: "$10,000 to $30,000", label: "Full service flat fees", note: "BoostYourCampaign's estimate for the market" },
           { value: "5 to 15%", label: "Commission on pledges", note: "BoostYourCampaign's estimate for the market" },
         ],
@@ -166,7 +166,7 @@ export const guide: LaunchGuide = {
       title: "Published prices you can check today",
       paragraphs: [
         "Very few agencies publish prices, so the public ones are worth seeing side by side. We checked each of these on December 12, 2026.",
-        "BoostYourCampaign lists flat, done for you marketing from $2,499 to $6,997, covering strategy, a prelaunch funnel, the page and live campaign management across its tiers. Hero Time's consultant list puts independent crowdfunding consultants at about $20 to $75 an hour, usually for advice and calls while you do the work.",
+        "BoostYourCampaign lists flat, done for you marketing from $3,499 to $6,997, covering strategy, a prelaunch funnel, the page and live campaign management across its tiers. Hero Time's consultant list puts independent crowdfunding consultants at about $20 to $75 an hour, usually for advice and calls while you do the work.",
       ],
       visual: {
         kind: "compare",
@@ -174,7 +174,7 @@ export const guide: LaunchGuide = {
         columns: [
           { name: "Consultant", points: ["Advice and calls", "You do the work", "Hero Time cites about $20 to $75 an hour"], verdict: "Hourly" },
           { name: "Guildframe", points: ["Strategy, page and video", "Founder Launch adds branding and a website", "Ads and live management quoted separately"], verdict: "$2,500 or $3,500", highlight: true },
-          { name: "BoostYourCampaign", points: ["Prelaunch funnel and emails at entry tier", "Higher tiers add ads and live management", "Its own published packages"], verdict: "$2,499 to $6,997" },
+          { name: "BoostYourCampaign", points: ["Prelaunch funnel and emails at entry tier", "Higher tiers add ads and live management", "Its own published packages"], verdict: "$3,499 to $6,997" },
           { name: "Full service market range", points: ["Strategy, creative and launch management", "BoostYourCampaign's estimate", "Not a quote from any one agency"], verdict: "$10,000 to $30,000" },
         ],
         caption: "Ad spend is billed separately in every column.",
@@ -256,13 +256,51 @@ export const guide: LaunchGuide = {
       },
       takeaway: "Once every quote covers the same scope, fee model, extras and ownership terms, the cheaper Kickstarter agency is usually obvious.",
     },
+    {
+      id: "design-quotes",
+      title: "How do you compare quotes for campaign page design?",
+      paragraphs: [
+        "Two quotes can both say Kickstarter design and cover very different jobs. A single opening image is a small task. Planning the whole page, editing the copy and designing reward comparisons is a much bigger one, and a board game page with editions, add ons and stretch goals adds more again.",
+        "So write down the sections you need first. For a tabletop game that usually means the introduction, gameplay, components, editions, rewards, stretch goals, reviews and production plan. Note which images and facts you will provide and what the designer will put together, then ask each designer the questions below so the quotes describe the same job. Our [campaign design scope template](/downloads/buyer-guides/campaign-design-scope.txt) has a row for each of these.",
+        "The workload grows when the brief needs new material or repeated versions. Final card art, component renders and confirmed rewards are a smaller job than a prototype photo and unfinished rules. Ask the designer to tell corrections apart from changed scope: fixing a typo in approved copy and replacing the reward structure after layout are different requests.",
+      ],
+      list: [
+        "Is campaign copy included, and who confirms the facts?",
+        "Which page sections and graphics are included?",
+        "Are reward comparisons and stretch goals in the agreed scope?",
+        "Who prepares the files and checks the page inside the platform?",
+        "What is the delivery schedule and how are changes handled?",
+      ],
+      table: {
+        headers: ["Cost driver", "What to settle in the brief"],
+        rows: [
+          ["Unfinished or missing assets", "Who produces new art, photos, renders or copy"],
+          ["Editions, bundles and languages", "How many versions and comparisons the quote covers"],
+          ["Review process", "Included rounds, one feedback owner and approval dates"],
+          ["Platform assembly", "Whether the provider delivers files or also assembles and reviews the page"],
+          ["Changes after approval", "The request, extra fee and effect on the delivery date"],
+        ],
+      },
+      visual: {
+        kind: "checklist",
+        title: "A fair design quote names every section, reward graphic and review round",
+        caption: "Ask every designer to price the same list. A lower total often means fewer items on it.",
+        groups: [
+          { name: "Page content", items: ["Opening and campaign copy", "Sample turn graphic", "Component spread"] },
+          { name: "Rewards", items: ["Edition comparison", "Add on panels", "Stretch goal graphics"] },
+          { name: "Process", items: ["Revision rounds", "Platform assembly", "Final and editable files"] },
+        ],
+      },
+      takeaway: "Campaign design quotes are only comparable when every designer prices the same list of sections, reward graphics and review rounds.",
+    },
   ],
   faqs: [
-    { question: "How much does a Kickstarter agency cost?", answer: "It depends on scope and fee model. Guildframe's Creator Launch is $2,500 for the strategy, campaign page and video. BoostYourCampaign publishes done for you packages at $2,499 to $6,997, and its 2026 guide estimates full service flat fees at $10,000 to $30,000, retainers at about $3,000 to $15,000 or more a month and commissions at 5 to 15% of pledges. Ad spend is extra in every case." },
+    { question: "How much does a Kickstarter agency cost?", answer: "It depends on scope and fee model. BoostYourCampaign publishes done for you packages at $3,499 to $6,997, and its 2026 guide estimates full service flat fees at $10,000 to $30,000, retainers at about $3,000 to $15,000 or more a month and commissions at 5 to 15% of pledges. Guildframe's Creator Launch is $2,500 for the strategy, campaign page and video. Ad spend is extra in every case." },
     { question: "How much does a Kickstarter marketing agency cost compared with a design studio?", answer: "A marketing agency usually runs prelaunch, ads and the live campaign, so it often bills monthly or takes a share of pledges, and the total is higher. A design studio like Guildframe builds the strategy, page and video for one package price and quotes ads and live management separately." },
     { question: "Is ad spend included in an agency's price?", answer: "Usually not. Ad spend is paid to Meta, Google or another network, on top of the agency's fee. Add the same ad budget to every quote you compare." },
     { question: "Is a commission agency cheaper than a flat fee?", answer: "At 10% with no base fee, commission is cheaper than a $3,500 flat fee below $35,000 in eligible pledges. Above that point the flat fee costs less for the same work. Ask in writing how the agency decides which pledges it brought in." },
     { question: "What does Kickstarter itself charge?", answer: "Kickstarter takes 5% of funds collected. US payment processing adds 3% plus $0.30 for each pledge of $10 or more, or 5% plus $0.08 below $10. Nothing is charged if the project does not reach its goal." },
+    { question: "What makes one campaign design quote higher than another?", answer: "Compare the copy and graphics, missing asset production, reward versions, languages, review rounds, platform assembly and final files. A lower total can reflect fewer deliverables, so send every designer the same brief before comparing prices." },
     { question: "Should I trust an agency that guarantees funding?", answer: "No. Nobody controls whether backers pledge. A good agency shows links to past campaigns and explains its process instead of promising a total." },
     { question: "What does Guildframe charge?", answer: "Creator Launch is $2,500 and covers the strategy, the campaign page and the campaign video. Founder Launch is $3,500 and adds branding and a professional website. Ad management, ad spend, prelaunch emails, live campaign management and platform fees are separate." },
   ],

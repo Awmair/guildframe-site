@@ -1,16 +1,17 @@
+import { contentDates } from "../content-dates";
 import type { LaunchGuide } from "../launch-guides";
 
 export const guide: LaunchGuide = {
   published: "2026-11-26",
-  updated: "2026-11-26",
+  updated: contentDates.seoFixDecember,
   slug: "kickstarter-campaign-cost",
-  title: "How Much Does a Kickstarter Campaign Cost? A 2026 Budget Guide",
-  seoTitle: "How Much Does a Kickstarter Campaign Cost? (2026)",
-  description: "How much a Kickstarter campaign costs: fees, samples, photos, page design, ads, shipping, pledge manager and taxes, with three example budgets by size.",
+  title: "How Much Does a Kickstarter Campaign Cost? A Budget Guide",
+  seoTitle: "How Much Does a Kickstarter Campaign Cost? Budget and Fees",
+  description: "A Kickstarter campaign costs about $1,000 to $31,000 before launch in our examples, plus 8 to 10% in fees if it funds. See every line in three budgets.",
   tag: "Platforms and costs",
   servicePath: "/kickstarter-launch-services",
   serviceLabel: "Kickstarter launch services",
-  answer: "A Kickstarter campaign costs nothing to list, but a funded one loses about 8 to 10 percent to fees, and before launch you pay for samples, photos, page design and ads yourself, from a few hundred dollars on a small project to tens of thousands on a large one. Manufacturing, shipping, taxes and a 20 to 30 percent reserve are then paid from the pledges.",
+  answer: "Plan on roughly $1,000 to $31,000 of your own money before launch: our worked examples come to $1,150 for a $6,000 goal, $9,300 for a $30,000 goal and $31,100 for a $100,000 goal, spent on samples, photos, page design and ads. Listing is free, a funded project then loses about 8 to 10 percent to fees, and manufacturing, shipping, taxes and a 20 to 30 percent reserve are paid from the pledges.",
   relatedSlugs: ["kickstarter-fees", "kickstarter-agency-cost", "board-game-kickstarter-cost", "kickstarter-shipping-physical-products", "manufacturing-quotes-before-kickstarter"],
   sources: [
     { label: "Kickstarter fees for creators", publisher: "Kickstarter", href: "https://www.kickstarter.com/help/fees?country=US" },
@@ -31,6 +32,7 @@ export const guide: LaunchGuide = {
       paragraphs: [
         "A Kickstarter campaign costs nothing to set up, so the real question is what you spend around it. We split every Kickstarter campaign cost into two budgets: what you pay before launch, and what the pledges pay for after funding.",
         "The first budget comes from your own pocket and is at risk if the campaign misses. The second only exists if you fund, so it has to be built into the goal.",
+        "This guide prices each line. For the fee math on its own, see our [Kickstarter fees guide](/guides/kickstarter-fees). For a tabletop version, see [how much a board game Kickstarter costs](/guides/board-game-kickstarter-cost), and for outside help, [what a Kickstarter agency costs](/guides/kickstarter-agency-cost).",
       ],
       visual: {
         kind: "compare",

@@ -213,9 +213,9 @@ export const growthGuides: LaunchGuide[] = [
     "slug": "board-game-kickstarter-reward-pricing",
     "title": "How to Price Kickstarter Rewards for a Board Game",
     "seoTitle": "Kickstarter Pricing for Board Game Rewards",
-    "description": "Kickstarter pricing for board games: build each reward price from its real costs, fees and margin. See where a $40 pledge goes and test core and deluxe tiers.",
+    "description": "Price each board game reward at costs plus margin plus $0.30, divided by 0.92 on US fees, then round up. See where a $40 pledge goes and test your tiers.",
     "tag": "Reward pricing",
-    "answer": "Price each Kickstarter reward from its own manufacturing, freight and fulfillment costs, then add platform and payment fees, an advertising allowance, a share of fixed work and the margin you need. On a US project Kickstarter takes 5% and payment processing takes 3% plus $0.30 per pledge, so a $40 pledge loses $3.50 to fees before any production cost.",
+    "answer": "Price each board game reward from its own costs up: add manufacturing, freight and fulfillment, an advertising allowance, a share of fixed work and the margin you want, then on a US project add $0.30 and divide by 0.92 to cover Kickstarter's fees, and round up to a real price. In our example, $62 of costs and margin gives a floor of about $67.72, so the reward goes on sale at $69. Kickstarter takes 5% and payment processing takes 3% plus $0.30 per pledge, so a $40 pledge loses $3.50 to fees before any production cost.",
     "sections": [
       {
         "id": "contents",
@@ -430,7 +430,7 @@ export const growthGuides: LaunchGuide[] = [
         "title": "Pricing rewards with us",
         "paragraphs": [
           "We check reward pricing as part of launch planning, because a price problem found after launch is expensive to fix. You bring the supplier quotes and the reward sheet. We test each tier against the fees, the ad allowance and the shipping plan, then design the reward graphics from the approved numbers.",
-          "You can do the sums yourself with the steps above. The honest limit is time and a second pair of eyes, since one wrong freight figure can erase a tier's margin. See [Kickstarter launch services for tabletop games](/kickstarter-launch-services) for how this fits into a full launch, or start with the [funding goal guide](/guides/board-game-kickstarter-funding-goal)."
+          "You can do the sums yourself with the steps above. The honest limit is time and a second pair of eyes, since one wrong freight figure can erase a tier's margin. See [Kickstarter launch services for tabletop games](/kickstarter-launch-services) for how this fits into a full launch, or start with the [funding goal guide](/guides/board-game-kickstarter-funding-goal). Our [tabletop Kickstarter campaigns](/tabletop-kickstarter-campaigns) page shows the reward comparisons we design for board games, card games and RPGs."
         ]
       }
     ],
@@ -504,7 +504,7 @@ export const growthGuides: LaunchGuide[] = [
     "servicePath": "/kickstarter-launch-services",
     "serviceLabel": "Kickstarter launch services for tabletop games",
     "published": "2026-10-28",
-    "updated": "2026-11-25"
+    "updated": contentDates.seoFixDecember
   },
   {
     "slug": "kickstarter-referral-tags-tracking",
