@@ -66,6 +66,7 @@ export const contentDates = {
   eventCalendar: "2026-12-12",
   comparisonGuides: "2026-12-12",
   seoRefreshDecember: "2026-12-02",
+  seoFixDecember: "2026-12-15",
 } as const;
 
 export function campaignModifiedDate(slug: string) {

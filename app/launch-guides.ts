@@ -1527,4 +1527,4 @@ const feeReviewedSlugs = new Set([
 ]);
 const growthUpdatedSlugs = new Set(["choose-board-game-kickstarter-marketing-agency", "board-game-kickstarter-campaign-design-cost", "kickstarter-prelaunch-email-list", "kickstarter-campaign-video-planning", "kickstarter-advertising-budget-board-games"]);
 export const launchGuides = originalLaunchGuides.map(reviseLaunchGuide).map(reviseBuyerGuide).map(guide => growthUpdatedSlugs.has(guide.slug) && !(guide.updated && guide.updated > contentDates.growthReview) ? {...guide, updated:contentDates.growthReview} : guide).map(applyVisualLayer)
-  .map(guide => feeReviewedSlugs.has(guide.slug) ? { ...guide, updated: contentDates.feeReview } : guide);
+  .map(guide => feeReviewedSlugs.has(guide.slug) && !(guide.updated && guide.updated > contentDates.feeReview) ? { ...guide, updated: contentDates.feeReview } : guide);
