@@ -36,6 +36,7 @@ export default function GuildframeAuthorPage() {
     <TrustPage
       label="Author"
       title="Umair, campaign designer at Guildframe"
+      heading={<><a href="https://umairqudoos.com/about/">Umair</a>, campaign designer at Guildframe</>}
       description="I write the guides, lead campaign creative and manage paid advertising at Guildframe."
       updated={contentDates.authorGuildframe}
       portrait

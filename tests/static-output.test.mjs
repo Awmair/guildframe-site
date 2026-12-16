@@ -51,7 +51,7 @@ const pages = [
   ["/guides/build-a-tabletop-shopify-store-with-ai", "Build a Tabletop Shopify Store With AI | Guildframe", "Build a Tabletop Shopify Store With AI"],
   ["/about", "About Guildframe | Guildframe", "About Guildframe"],
   ["/editorial-policy", "Editorial Policy | Guildframe", "Guildframe editorial policy"],
-  ["/authors/guildframe", "Umair: Campaign Designer & Guide Author | Guildframe", "Umair, campaign designer"],
+  ["/authors/guildframe", "Umair: Campaign Designer & Guide Author | Guildframe", "Umair ?, campaign designer"],
   ["/resources", "Tabletop Campaign Checklists & Resources | Guildframe", "Campaign checklists"],
   ["/resources/board-game-shopify-store-checklist", "Board Game Shopify Store Checklist | Guildframe", "Board Game Shopify Store Checklist"],
   ["/resources/kickstarter-to-shopify-migration-checklist", "Kickstarter to Shopify Migration Checklist | Guildframe", "Kickstarter to Shopify Migration Checklist"],
@@ -372,6 +372,12 @@ test("exports AEO and social metadata", async () => {
   assert.match(await readPage("/about"), /"@type":"AboutPage"/i);
   assert.match(await readPage("/editorial-policy"), /Guildframe Editorial Policy/i);
   assert.match(await readPage("/authors/guildframe"), /"@type":"ProfilePage"/i);
+  {
+    const author = await readPage("/authors/guildframe");
+    assert.equal((author.match(/href="https:\/\/umairqudoos\.com\/about\/"/g) ?? []).length, 1, "one visible founder credit link");
+    assert.match(author, /<h1\b[^>]*><a href="https:\/\/umairqudoos\.com\/about\/">Umair<\/a>, campaign designer at Guildframe<\/h1>/);
+    assert.match(author, /"@type":"Person","@id":"[^"]+\/authors\/guildframe#umair","name":"Umair","url":"[^"]+","sameAs":\["https:\/\/umairqudoos\.com\/about\/"\]/);
+  }
   assert.match(
     await readPage("/authors/guildframe"),
     /"dateCreated":"2026-07-16T19:00:00Z"/i,

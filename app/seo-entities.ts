@@ -34,6 +34,7 @@ export const authorEntity = () => ({
   "@id": authorId(),
   name: "Umair",
   url: absoluteUrl("/authors/guildframe"),
+  sameAs: ["https://umairqudoos.com/about/"],
   jobTitle: "Founder, campaign designer and paid advertising specialist",
   worksFor: { "@id": absoluteUrl("/#organization") },
   description: "Umair runs Guildframe, designs crowdfunding campaigns for products, tabletop games and books, and manages paid advertising.",
