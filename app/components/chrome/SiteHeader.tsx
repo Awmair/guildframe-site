@@ -12,12 +12,14 @@ const nav = [
   { href: "/work", label: "Work" },
   { href: "/#pricing", label: "Pricing" },
   { href: "/guides", label: "Guides" },
+  { href: "/tools", label: "Tools" },
 ];
 const menu = [
   { href: "/kickstarter-launch-services", label: "Services" },
   { href: "/work", label: "Work" },
   { href: "/#pricing", label: "Pricing" },
   { href: "/guides", label: "Guides" },
+  { href: "/tools", label: "Tools" },
   { href: "/about", label: "The studio" },
   { href: "#start-project", label: "Start a project" },
 ];

@@ -184,3 +184,13 @@ This supplemental summary does not replace the HTML pages or sitemap.
 - [Tabletop Campaign Checklists & Resources](https://guildframe.com/resources)
 - [Privacy Policy](https://guildframe.com/privacy)
 - [Website Terms](https://guildframe.com/terms)
+
+## Free launch tools
+
+- [Free Kickstarter Tools for Creators](https://guildframe.com/tools)
+- [Deluxe Reward Calculator for Kickstarter](https://guildframe.com/tools/deluxe-reward-calculator)
+- [STL Reward Tier and License Builder](https://guildframe.com/tools/stl-reward-tier-builder)
+- [Book Print Run and Special Edition Calculator](https://guildframe.com/tools/book-print-run-calculator)
+- [TTRPG Print and PDF Pledge Planner](https://guildframe.com/tools/ttrpg-pledge-planner)
+- [Hardware Prototype and Campaign Shot Planner](https://guildframe.com/tools/prototype-shot-planner)
+- [Kickstarter Launch Readiness Checklist](https://guildframe.com/tools/kickstarter-launch-readiness)

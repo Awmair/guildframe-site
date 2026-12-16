@@ -41,6 +41,7 @@ export function SeoFooter() {
         <nav aria-label="Guildframe resources">
           <strong>Guides and studio</strong>
           <Link href="/guides">Launch guides</Link>
+          <Link href="/tools">Free launch tools</Link>
           <Link href="/resources">Checklists and references</Link>
           <Link href="/work">Campaign case studies</Link>
           <Link href="/about">About Guildframe</Link>

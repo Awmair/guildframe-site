@@ -13,10 +13,11 @@ export function formatContentDate(value: string) {
 }
 
 export const contentDates = {
+  tools: "2026-12-17",
   growthReview: "2026-11-06",
   campaignCreative: "2026-12-13",
   campaignPageStudy: "2026-11-06",
-  privacy: "2026-12-16",
+  privacy: "2026-12-17",
   terms: "2026-11-25",
   home: "2026-12-16",
   work: "2026-11-25",

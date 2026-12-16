@@ -27,7 +27,7 @@ export const absoluteUrl = (path = "/") =>
 
 // Guide and resource artwork is produced from the exported titles by scripts/share-cards.mjs.
 export const articleImage = (path: string) =>
-  /^\/(guides|resources)(\/[a-z0-9-]+)?$/.test(path) ? `/share${path}.jpg` : siteConfig.socialImage;
+  /^\/(guides|resources|tools)(\/[a-z0-9-]+)?$/.test(path) ? `/share${path}.jpg` : siteConfig.socialImage;
 
 export function pageMetadata({
   title,

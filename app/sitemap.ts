@@ -1,3 +1,4 @@
+import { tools, toolPath } from "./tools/catalog";
 import type { MetadataRoute } from "next";
 import {caseStudies,workDate} from "./case-studies";
 import { absoluteUrl } from "./site-config";
@@ -11,6 +12,8 @@ export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     { path: "/campaign-creative", modified: contentDates.campaignCreative },
+    { path: "/tools", modified: contentDates.tools },
+    ...tools.map(tool => ({ path: toolPath(tool), modified: contentDates.tools })),
     { path: "/resources/tabletop-campaign-page-study", modified: contentDates.campaignPageStudy },
     { path: "/", modified: contentDates.home },
     { path: `/${tabletopHub.slug}`, modified: tabletopHubDate },

@@ -8,6 +8,13 @@ const ink = "#133033";
 const paper = "#efe6d4";
 const artwork = new Map();
 function figureFor(route) {
+  if (route === "/tools/deluxe-reward-calculator") return ["cart", "#f2b33d"];
+  if (route === "/tools/stl-reward-tier-builder") return ["lantern", "#5cc0a4"];
+  if (route === "/tools/book-print-run-calculator") return ["easel", "#f58468"];
+  if (route === "/tools/ttrpg-pledge-planner") return ["planning", "#c3b6f0"];
+  if (route === "/tools/prototype-shot-planner") return ["stall", "#5cc0a4"];
+  if (route === "/tools/kickstarter-launch-readiness") return ["post", "#f2b33d"];
+
   if (/shopify|preorder|store/.test(route)) return ["shop", "#5cc0a4"];
   if (/shipping|survey|backer|pledge|after-|fulfill/.test(route)) return ["post", "#c3b6f0"];
   if (/price|cost|funding|fees|budget|pricing|tariff/.test(route)) return ["cart", "#f2b33d"];
@@ -23,7 +30,7 @@ async function card(route, title) {
     const png = await sharp("public/images/world/standee-" + figure + "-v1.webp").png().toBuffer();
     artwork.set(figure, "data:image/png;base64," + png.toString("base64"));
   }
-  const label = route.startsWith("/guides") ? "CREATOR GUIDES" : "CREATOR RESOURCES";
+  const label = route.startsWith("/tools") ? "FREE LAUNCH TOOLS" : route.startsWith("/guides") ? "CREATOR GUIDES" : "CREATOR RESOURCES";
   const element = h("div", {style:{display:"flex",width:"100%",height:"100%",backgroundColor:ink,color:paper,padding:60}},
     h("div",{style:{display:"flex",width:662,flexDirection:"column",justifyContent:"space-between"}},
       h("div",{style:{display:"flex",alignItems:"center",fontSize:36,letterSpacing:-1}},
@@ -42,11 +49,11 @@ async function card(route, title) {
 // Use the finished page title so the card and the page cannot drift apart.
 export async function buildShareCards(root) {
   const xml = await readFile(path.join(root,"sitemap.xml"),"utf8");
-  for (const group of ["guides","resources"]) await mkdir(path.join(root,"share",group),{recursive:true});
+  for (const group of ["guides","resources","tools"]) await mkdir(path.join(root,"share",group),{recursive:true});
   let count=0;
   for (const [,url] of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) {
     const route=new URL(url).pathname;
-    if (!/^\/(guides|resources)(\/[a-z0-9-]+)?$/.test(route)) continue;
+    if (!/^\/(guides|resources|tools)(\/[a-z0-9-]+)?$/.test(route)) continue;
     const html=await readFile(path.join(root,route+".html"),"utf8");
     const title=html.match(/<title>([^<]+)<\/title>/)?.[1].replace(/ \| Guildframe$/,"")
       .replaceAll("&amp;","&").replaceAll("&#x27;","'").replaceAll("&quot;",'"');
@@ -55,5 +62,5 @@ export async function buildShareCards(root) {
     await sharp(Buffer.from(pixels)).jpeg({quality:86}).toFile(path.join(root,"share",route+".jpg"));
     count++;
   }
-  console.log("Generated "+count+" guide and resource cards.");
+  console.log("Generated "+count+" guide, resource and tool cards.");
 }

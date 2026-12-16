@@ -14,6 +14,7 @@ export const metadata = pageMetadata({
 });
 
 const resources = [
+  {title:"Free Kickstarter tools",copy:"Price deluxe rewards, compare print runs, plan STL tiers and RPG bundles, prepare a prototype shot list or check launch readiness.",href:"/tools",tag:"Interactive planning"},
   {title:"Tabletop campaign page study",copy:"Inspect 25 public campaign pages with source links, evidence notes and a downloadable comparison. Unknown details stay marked.",href:"/resources/tabletop-campaign-page-study",tag:"Original research"},
   {title:"Campaign advertising budget calculator",copy:"Change reward margins, signup costs and conversion assumptions to see whether your ad budget covers the costs entered.",href:"/guides/kickstarter-advertising-budget-board-games#advertising-calculator",tag:"Interactive planning"},
   {title:"Tabletop Campaign Launch Worksheet",copy:"A reusable brief for game facts, asset status, rewards, shipping and final launch checks. Download it and fill it in with your team.",href:"/resources/tabletop-campaign-launch-worksheet",tag:"Campaign planning"},
@@ -72,7 +73,7 @@ export default function ResourcesPage() {
             itemListElement: resources.map((resource, index) => ({
               "@type": "ListItem",
               position: index + 1,
-              item: { "@type": "TechArticle", name: resource.title, url: absoluteUrl(resource.href) },
+              item: { "@type": resource.href === "/tools" ? "CollectionPage" : "TechArticle", name: resource.title, url: absoluteUrl(resource.href) },
             })),
           },
           {

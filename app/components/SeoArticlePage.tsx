@@ -1,3 +1,4 @@
+import { tools, toolPath, type Key } from "../tools/catalog";
 import {guideWorkbooks} from "../guide-workbooks";
 import { GuideWorkbookSection, GuideReadingPath } from "./GuideWorkbook";
 import { ArticleNextStep } from "./ArticleNextStep";
@@ -16,6 +17,16 @@ export type ArticleSource = {
   label: string;
   publisher: string;
   href: string;
+};
+
+const relatedTools: Record<string,Key> = {
+  "board-game-kickstarter-funding-goal": "deluxe",
+  "kickstarter-stretch-goals-planning": "deluxe",
+  "manufacturing-quotes-before-kickstarter": "deluxe",
+  "kickstarter-prototype-rules": "proof",
+  "product-kickstarter-page": "proof",
+  "ttrpg-kickstarter-campaign-page-design": "rpg",
+  "kickstarter-for-beginners": "ready",
 };
 
 export function SeoArticlePage({
@@ -59,6 +70,7 @@ export function SeoArticlePage({
   children: ReactNode;
 }) {
   const canonicalPath = path ?? `/guides/${slug}`;
+  const tool = tools.find(item => item.guide === slug || item.key === relatedTools[slug]);
   const topic = topicForGuide(slug);
   const readingPath = guideReadingPath(slug);
   const relatedLinks = related?.filter(item => !readingPath.some(([id]) => item.href === `/guides/${id}`));
@@ -236,6 +248,7 @@ export function SeoArticlePage({
               <div className="article-direct-answer" aria-label="Direct answer">
                 <p>{answer}</p>
               </div>
+              {tool && <p>Try the free <Link href={toolPath(tool)}>{tool.title}</Link>. {tool.intro}</p>}
               {children}
               {collectionHref === "/guides" && <GuideWorkbookSection slug={slug} />}
               <section className="article-faq" id="faq">

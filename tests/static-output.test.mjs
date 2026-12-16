@@ -7,6 +7,13 @@ const siteOrigin = (process.env.STATIC_SITE_ORIGIN || "http://localhost:3000").r
 const originPattern = siteOrigin.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 const pages = [
+  ["/tools", "Free Kickstarter Tools for Creators | Guildframe", "Free Kickstarter"],
+  ["/tools/deluxe-reward-calculator", "Deluxe Reward Calculator for Kickstarter | Guildframe", "Is a deluxe tier worth it"],
+  ["/tools/stl-reward-tier-builder", "STL Reward Tier and License Builder | Guildframe", "What can each backer print"],
+  ["/tools/book-print-run-calculator", "Book Print Run and Special Edition Calculator | Guildframe", "Which print quote fits"],
+  ["/tools/ttrpg-pledge-planner", "TTRPG Print and PDF Pledge Planner | Guildframe", "PDF, print or both"],
+  ["/tools/prototype-shot-planner", "Hardware Prototype and Campaign Shot Planner | Guildframe", "What can your prototype prove"],
+  ["/tools/kickstarter-launch-readiness", "Kickstarter Launch Readiness Checklist | Guildframe", "Are you ready to launch"],
   ["/guides/kickstarter-alternatives", "4 Kickstarter Alternatives for Creators | Guildframe", "Kickstarter Alternatives"],
   ["/guides/kickstarter-backer-survey", "Kickstarter Backer Survey Guide and Worksheet | Guildframe", "How to Plan and Send a Kickstarter Backer Survey"],
   ["/guides/when-does-kickstarter-charge", "When Does Kickstarter Charge Backers? | Guildframe", "When Does Kickstarter Charge Backers"],
@@ -809,10 +816,12 @@ for (const path of [
   "/work",
 ]) datedPages.set(path, "2026-12-16");
 
-datedPages.set("/privacy", "2026-12-16");
+datedPages.set("/privacy", "2026-12-17");
 datedPages.set("/guides/kickstarter-campaign-video-planning", "2026-12-16");
 datedPages.set("/resources/kickstarter-tabletop-games-benchmark", "2026-12-16");
 datedPages.set("/guides/kickstarter-review-launch-timeline", "2026-12-16");
+
+for (const [path] of pages) if (path.startsWith("/tools")) datedPages.set(path, "2026-12-17");
 
 test("keeps visible review dates, schema dates and sitemap dates identical", async (t) => {
   const sitemap = await readFile(new URL("sitemap.xml", outputRoot), "utf8");
@@ -1341,7 +1350,7 @@ test("connects visible prices, founder and category data to their sources", asyn
 test("publishes matching guide previews, licensing terms and campaign images", async () => {
   const sitemap = await readFile(new URL("sitemap.xml", outputRoot), "utf8");
   const routes = Array.from(sitemap.matchAll(/<loc>([^<]+)<\/loc>/g), match => new URL(match[1]).pathname);
-  for (const path of routes.filter(route => /^\/(guides|resources)(\/|$)/.test(route))) {
+  for (const path of routes.filter(route => /^\/(guides|resources|tools)(\/|$)/.test(route))) {
     const html = await readFile(new URL("." + path + ".html", outputRoot), "utf8");
     const card = "/share" + path + ".jpg";
     assert.ok(html.includes('property="og:image" content="' + siteOrigin + card + '"'), path);
@@ -1362,4 +1371,32 @@ test("publishes matching guide previews, licensing terms and campaign images", a
   assert.doesNotMatch(missing,/rel="canonical"/);
   assert.equal((missing.match(/name="robots"/g) || []).length,1);
   assert.match(missing,/name="robots" content="noindex/);
+});
+
+test("each free planner has a guide handoff, visible example, ungated brief and enquiry option", async () => {
+  const hub=await readPage("/tools");
+  assert.match(hub,/"numberOfItems":6/);
+  for (const [slug,guide] of [
+    ["deluxe-reward-calculator","board-game-kickstarter-reward-pricing"],
+    ["stl-reward-tier-builder","miniatures-stl-kickstarter-launch-guide"],
+    ["book-print-run-calculator","how-to-launch-a-book-on-kickstarter"],
+    ["ttrpg-pledge-planner","ttrpg-kickstarter-launch-guide"],
+    ["prototype-shot-planner","tech-gadget-kickstarter-launch-guide"],
+    ["kickstarter-launch-readiness","how-to-launch-a-kickstarter-campaign"],
+  ]) {
+    const path="/tools/"+slug;
+    const page=await readPage(path);
+    assert.ok(hub.includes('href="'+path+'"'),slug);
+    assert.ok((await readPage("/guides/"+guide)).includes('href="'+path+'"'),guide);
+    assert.ok(page.includes('href="/guides/'+guide+'"'),slug);
+    assert.match(page,/"@type":"WebApplication"/);
+    assert.match(page,/"isAccessibleForFree":true/);
+    assert.match(page,/Worked example/);
+    const ui=page.split('id="planner"')[1].split("</main>")[0];
+    assert.match(ui,/data-clarity-mask="true"/);
+    assert.match(ui,/Download brief/);
+    assert.match(ui,/Copy brief/);
+    assert.match(ui,/href="#start-project"/);
+    assert.doesNotMatch(ui,/type="email"|<form\b/);
+  }
 });
